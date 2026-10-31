@@ -1,0 +1,1242 @@
+{
+  "purpose": "Post-decision error analysis of every observed A-to-D answer change; never selector input.",
+  "decision_sha256": "8a1f650d28dfd5b2191f07d4184238093237924fd8c5321a343ee6b73b7c2cbc",
+  "ledger_sha256": "26c49e2766641a3a3282b5a5466311ff62ed6ceb1e514c4fdd5f4b9e11adb6b5",
+  "count": 11,
+  "records": [
+    {
+      "case_id": "Q02",
+      "question": "How many chairs are next to the white cabinet? Answer the question using a single word or phrase.",
+      "A_answer": "1",
+      "D_answer": "0",
+      "direction": "decrease",
+      "selected_highres_frames": [
+        "1627"
+      ],
+      "D_fields_verbatim": {
+        "answer": "0",
+        "unit": "chairs",
+        "anchor": "white cabinet",
+        "scope": "immediately adjacent on floor",
+        "global_note": "no chair visible next to cabinet in any frame",
+        "changed": true,
+        "global_frames": [
+          "1627"
+        ],
+        "changes": [
+          {
+            "op": "exclude",
+            "subject": "chair 29",
+            "reason": "not_seen",
+            "frames": [
+              "1627"
+            ],
+            "evidence": "cabinet 29 has no chair beside it in frame 1627"
+          }
+        ]
+      },
+      "metadata_valid": true,
+      "metadata_issues": [],
+      "policy_valid": false,
+      "policy_violations": [
+        "changes[0]:absence_or_crop_is_not_global_removal_evidence",
+        "decrease:requires_two_global_frames",
+        "decrease:requires_cross_view_supported_removal"
+      ],
+      "visual_truth_verified": false,
+      "rule_decisions": {
+        "keep_A": {
+          "selected_from": "A",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "default_keep_initial"
+        },
+        "take_D": {
+          "selected_from": "D",
+          "answer": "0",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "verbatim_review_baseline"
+        },
+        "metadata": {
+          "selected_from": "D",
+          "answer": "0",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "policy": {
+          "selected_from": "A",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "metadata_policy": {
+          "selected_from": "A",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "agree_CD": {
+          "selected_from": "D",
+          "answer": "0",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "increase_new_visible": {
+          "selected_from": "A",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "no_decrease_control": {
+          "selected_from": "A",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        }
+      },
+      "evaluation_only": {
+        "references": [
+          "2 chairs",
+          "2 chairs"
+        ],
+        "counts": [
+          2
+        ],
+        "reference_conflict": false,
+        "A_correct": false,
+        "D_correct": false
+      }
+    },
+    {
+      "case_id": "Q07",
+      "question": "How many pairs of shoes is the table behind? Answer the question using a single word or phrase.",
+      "A_answer": "1",
+      "D_answer": "2",
+      "direction": "increase",
+      "selected_highres_frames": [
+        "1023"
+      ],
+      "D_fields_verbatim": {
+        "answer": "2",
+        "unit": "pairs of shoes",
+        "anchor": "desk (13)",
+        "scope": "floor directly behind desk",
+        "global_note": "Two shoe pairs: white sneakers (4) and brown shoes (5), both behind desk in multiple frames",
+        "changed": true,
+        "global_frames": [
+          "0",
+          "1023"
+        ],
+        "changes": [
+          {
+            "op": "add",
+            "subject": "brown shoes (5)",
+            "reason": "new_visible",
+            "frames": [
+              "0",
+              "1023"
+            ],
+            "evidence": "brown shoes visible near desk in frames 0 and 1023"
+          },
+          {
+            "op": "reinterpret",
+            "subject": "white sneakers (4) and brown shoes (5)",
+            "reason": "pairing confirmed across views",
+            "frames": [
+              "0",
+              "1023"
+            ],
+            "evidence": "two distinct shoe pairs on floor behind desk"
+          }
+        ]
+      },
+      "metadata_valid": false,
+      "metadata_issues": [
+        "changes[1].reason:invalid_reason"
+      ],
+      "policy_valid": true,
+      "policy_violations": [],
+      "visual_truth_verified": false,
+      "rule_decisions": {
+        "keep_A": {
+          "selected_from": "A",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "default_keep_initial"
+        },
+        "take_D": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "verbatim_review_baseline"
+        },
+        "metadata": {
+          "selected_from": "A",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "policy": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "metadata_policy": {
+          "selected_from": "A",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "agree_CD": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "increase_new_visible": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "no_decrease_control": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        }
+      },
+      "evaluation_only": {
+        "references": [
+          "2",
+          "2"
+        ],
+        "counts": [
+          2
+        ],
+        "reference_conflict": false,
+        "A_correct": false,
+        "D_correct": true
+      }
+    },
+    {
+      "case_id": "Q09",
+      "question": "How many chairs is the black tv above? Answer the question using a single word or phrase.",
+      "A_answer": "UNKNOWN",
+      "D_answer": "0",
+      "direction": "from_unknown",
+      "selected_highres_frames": [
+        "0",
+        "642"
+      ],
+      "D_fields_verbatim": {
+        "answer": "0",
+        "unit": "chairs",
+        "anchor": "black TV",
+        "scope": "directly beneath TV",
+        "global_note": "Black TV absent in all frames; cannot verify position or chairs beneath",
+        "changed": true,
+        "global_frames": [
+          "0",
+          "642"
+        ],
+        "changes": [
+          {
+            "op": "exclude",
+            "subject": "chairs near table",
+            "reason": "not_seen",
+            "frames": [
+              "0",
+              "642"
+            ],
+            "evidence": "TV not visible in any frame; no mounting evidence"
+          }
+        ]
+      },
+      "metadata_valid": true,
+      "metadata_issues": [],
+      "policy_valid": false,
+      "policy_violations": [
+        "changes[0]:absence_or_crop_is_not_global_removal_evidence"
+      ],
+      "visual_truth_verified": false,
+      "rule_decisions": {
+        "keep_A": {
+          "selected_from": "A",
+          "answer": "UNKNOWN",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "default_keep_initial"
+        },
+        "take_D": {
+          "selected_from": "D",
+          "answer": "0",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "verbatim_review_baseline"
+        },
+        "metadata": {
+          "selected_from": "D",
+          "answer": "0",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "policy": {
+          "selected_from": "A",
+          "answer": "UNKNOWN",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "metadata_policy": {
+          "selected_from": "A",
+          "answer": "UNKNOWN",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "agree_CD": {
+          "selected_from": "A",
+          "answer": "UNKNOWN",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "increase_new_visible": {
+          "selected_from": "A",
+          "answer": "UNKNOWN",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "no_decrease_control": {
+          "selected_from": "D",
+          "answer": "0",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        }
+      },
+      "evaluation_only": {
+        "references": [
+          "2 chairs with 1 black and 1 red office chair",
+          "2 office chairs"
+        ],
+        "counts": [
+          2
+        ],
+        "reference_conflict": false,
+        "A_correct": false,
+        "D_correct": false
+      }
+    },
+    {
+      "case_id": "Q11",
+      "question": "How many chalk boards are there? Answer the question using a single word or phrase.",
+      "A_answer": "2",
+      "D_answer": "1",
+      "direction": "decrease",
+      "selected_highres_frames": [
+        "0",
+        "1426"
+      ],
+      "D_fields_verbatim": {
+        "answer": "1",
+        "unit": "chalk board",
+        "anchor": "green board with chalk writing",
+        "scope": "entire indoor scene",
+        "global_note": "Single green chalk board visible across all frames; no second board present",
+        "changed": true,
+        "global_frames": [
+          "0",
+          "1426"
+        ],
+        "changes": [
+          {
+            "op": "merge",
+            "subject": "green boards in Frame 0 and Frame 1426",
+            "reason": "same physical board viewed from different angles",
+            "frames": [
+              "0",
+              "1426"
+            ],
+            "evidence": "identical chalk markings and wall position across frames"
+          }
+        ]
+      },
+      "metadata_valid": false,
+      "metadata_issues": [
+        "changes[0].reason:invalid_reason"
+      ],
+      "policy_valid": false,
+      "policy_violations": [
+        "decrease:requires_cross_view_supported_removal"
+      ],
+      "visual_truth_verified": false,
+      "rule_decisions": {
+        "keep_A": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "default_keep_initial"
+        },
+        "take_D": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "verbatim_review_baseline"
+        },
+        "metadata": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "policy": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "metadata_policy": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "agree_CD": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "increase_new_visible": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "no_decrease_control": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        }
+      },
+      "evaluation_only": {
+        "references": [
+          "2",
+          "2"
+        ],
+        "counts": [
+          2
+        ],
+        "reference_conflict": false,
+        "A_correct": true,
+        "D_correct": false
+      }
+    },
+    {
+      "case_id": "Q12",
+      "question": "How many green boards do the adjacent walls have? Answer the question using a single word or phrase.",
+      "A_answer": "2",
+      "D_answer": "1",
+      "direction": "decrease",
+      "selected_highres_frames": [
+        "0",
+        "1426"
+      ],
+      "D_fields_verbatim": {
+        "answer": "1",
+        "unit": "green board",
+        "anchor": "chalkboard wall",
+        "scope": "adjacent walls in room",
+        "global_note": "Single large green chalkboard visible across frames, mounted on two adjacent walls.",
+        "changed": true,
+        "global_frames": [
+          "0",
+          "1426"
+        ],
+        "changes": [
+          {
+            "op": "exclude",
+            "subject": "left-wall green board in Frame 0",
+            "reason": "duplicate",
+            "frames": [
+              "0",
+              "1426"
+            ],
+            "evidence": "Frame 0 left green board is same as main chalkboard in Frame 1426; only one continuous green board spans adjacent walls"
+          }
+        ]
+      },
+      "metadata_valid": true,
+      "metadata_issues": [],
+      "policy_valid": true,
+      "policy_violations": [],
+      "visual_truth_verified": false,
+      "rule_decisions": {
+        "keep_A": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "default_keep_initial"
+        },
+        "take_D": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "verbatim_review_baseline"
+        },
+        "metadata": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "policy": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "metadata_policy": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "agree_CD": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "increase_new_visible": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "no_decrease_control": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        }
+      },
+      "evaluation_only": {
+        "references": [
+          "2",
+          "2"
+        ],
+        "counts": [
+          2
+        ],
+        "reference_conflict": false,
+        "A_correct": true,
+        "D_correct": false
+      }
+    },
+    {
+      "case_id": "Q13",
+      "question": "How many shelves does the table have under it? Answer the question using a single word or phrase.",
+      "A_answer": "0",
+      "D_answer": "1",
+      "direction": "increase",
+      "selected_highres_frames": [
+        "0"
+      ],
+      "D_fields_verbatim": {
+        "answer": "1",
+        "unit": "shelf under table",
+        "anchor": "table 27",
+        "scope": "immediately beneath table top",
+        "global_note": "Table 27 in Frame 0 clearly shows one slatted shelf beneath its top.",
+        "changed": true,
+        "global_frames": [
+          "0"
+        ],
+        "changes": [
+          {
+            "op": "add",
+            "subject": "lower slatted shelf",
+            "reason": "new_visible",
+            "frames": [
+              "0"
+            ],
+            "evidence": "table 27 has visible slatted shelf directly underneath"
+          }
+        ]
+      },
+      "metadata_valid": true,
+      "metadata_issues": [],
+      "policy_valid": true,
+      "policy_violations": [],
+      "visual_truth_verified": false,
+      "rule_decisions": {
+        "keep_A": {
+          "selected_from": "A",
+          "answer": "0",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "default_keep_initial"
+        },
+        "take_D": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "verbatim_review_baseline"
+        },
+        "metadata": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "policy": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "metadata_policy": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "agree_CD": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "increase_new_visible": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "no_decrease_control": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        }
+      },
+      "evaluation_only": {
+        "references": [
+          "2",
+          "2"
+        ],
+        "counts": [
+          2
+        ],
+        "reference_conflict": false,
+        "A_correct": false,
+        "D_correct": false
+      }
+    },
+    {
+      "case_id": "Q14",
+      "question": "How many drawers does the light brown table have? Answer the question using a single word or phrase.",
+      "A_answer": "2",
+      "D_answer": "1",
+      "direction": "decrease",
+      "selected_highres_frames": [
+        "704"
+      ],
+      "D_fields_verbatim": {
+        "answer": "1",
+        "unit": "drawer",
+        "anchor": "light brown table in Frame 704",
+        "scope": "visible functional drawer front",
+        "global_note": "Table has one drawer with false divider line, not two drawers",
+        "changed": true,
+        "global_frames": [
+          "704",
+          "860"
+        ],
+        "changes": [
+          {
+            "op": "reinterpret",
+            "subject": "drawer count",
+            "reason": "category_mismatch",
+            "frames": [
+              "704",
+              "860"
+            ],
+            "evidence": "Frame 704 shows one pull-out drawer; Frame 860 confirms same unit has single drawer front, not two separate drawers"
+          }
+        ]
+      },
+      "metadata_valid": true,
+      "metadata_issues": [],
+      "policy_valid": true,
+      "policy_violations": [],
+      "visual_truth_verified": false,
+      "rule_decisions": {
+        "keep_A": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "default_keep_initial"
+        },
+        "take_D": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "verbatim_review_baseline"
+        },
+        "metadata": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "policy": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "metadata_policy": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "agree_CD": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "increase_new_visible": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "no_decrease_control": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        }
+      },
+      "evaluation_only": {
+        "references": [
+          "2 drawers",
+          "3"
+        ],
+        "counts": [
+          2,
+          3
+        ],
+        "reference_conflict": true,
+        "A_correct": true,
+        "D_correct": false
+      }
+    },
+    {
+      "case_id": "Q15",
+      "question": "How many trash cans are present on the right side of the fridge? Answer the question using a single word or phrase.",
+      "A_answer": "1",
+      "D_answer": "2",
+      "direction": "increase",
+      "selected_highres_frames": [
+        "2237"
+      ],
+      "D_fields_verbatim": {
+        "answer": "2",
+        "unit": "trash cans",
+        "anchor": "fridge (object 1)",
+        "scope": "right side of fridge",
+        "global_note": "Two bins visible right of fridge: 43 (blue) and another partially seen; bin 34 is consistently left-side",
+        "changed": true,
+        "global_frames": [
+          "2237",
+          "3097"
+        ],
+        "changes": [
+          {
+            "op": "add",
+            "subject": "blue bin 43",
+            "reason": "new_visible",
+            "frames": [
+              "2237"
+            ],
+            "evidence": "blue bin 43 clearly visible right of fridge"
+          },
+          {
+            "op": "exclude",
+            "subject": "bin 34",
+            "reason": "relation_mismatch",
+            "frames": [
+              "2237",
+              "3097"
+            ],
+            "evidence": "bin 34 is left of fridge in frame 3097, not right side"
+          }
+        ]
+      },
+      "metadata_valid": true,
+      "metadata_issues": [],
+      "policy_valid": true,
+      "policy_violations": [],
+      "visual_truth_verified": false,
+      "rule_decisions": {
+        "keep_A": {
+          "selected_from": "A",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "default_keep_initial"
+        },
+        "take_D": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "verbatim_review_baseline"
+        },
+        "metadata": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "policy": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "metadata_policy": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "agree_CD": {
+          "selected_from": "A",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "increase_new_visible": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "no_decrease_control": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        }
+      },
+      "evaluation_only": {
+        "references": [
+          "2",
+          "2 trash cans"
+        ],
+        "counts": [
+          2
+        ],
+        "reference_conflict": false,
+        "A_correct": false,
+        "D_correct": true
+      }
+    },
+    {
+      "case_id": "Q16",
+      "question": "How many beds does the desk sit between? Answer the question using a single word or phrase.",
+      "A_answer": "2",
+      "D_answer": "1",
+      "direction": "decrease",
+      "selected_highres_frames": [
+        "0",
+        "3097"
+      ],
+      "D_fields_verbatim": {
+        "answer": "1",
+        "unit": "bed",
+        "anchor": "desk (23)",
+        "scope": "immediately adjacent on both sides",
+        "global_note": "Desk (23) has bed (0) to left; right side shows chair (11)/pillow (49), not a bed",
+        "changed": true,
+        "global_frames": [
+          "0",
+          "3097"
+        ],
+        "changes": [
+          {
+            "op": "exclude",
+            "subject": "bed on right side",
+            "reason": "not_seen",
+            "frames": [
+              "0",
+              "3097"
+            ],
+            "evidence": "only one bed (0) visible left of desk; no second bed visible right of desk in any frame"
+          }
+        ]
+      },
+      "metadata_valid": true,
+      "metadata_issues": [],
+      "policy_valid": false,
+      "policy_violations": [
+        "changes[0]:absence_or_crop_is_not_global_removal_evidence",
+        "decrease:requires_cross_view_supported_removal"
+      ],
+      "visual_truth_verified": false,
+      "rule_decisions": {
+        "keep_A": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "default_keep_initial"
+        },
+        "take_D": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "verbatim_review_baseline"
+        },
+        "metadata": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "policy": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "metadata_policy": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "agree_CD": {
+          "selected_from": "D",
+          "answer": "1",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "increase_new_visible": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "no_decrease_control": {
+          "selected_from": "A",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        }
+      },
+      "evaluation_only": {
+        "references": [
+          "between 2 beds",
+          "2 beds"
+        ],
+        "counts": [
+          2
+        ],
+        "reference_conflict": false,
+        "A_correct": true,
+        "D_correct": false
+      }
+    },
+    {
+      "case_id": "Q19",
+      "question": "How many rectangular sections does the cabinet have? Answer the question using a single word or phrase.",
+      "A_answer": "UNKNOWN",
+      "D_answer": "2",
+      "direction": "from_unknown",
+      "selected_highres_frames": [
+        "1135"
+      ],
+      "D_fields_verbatim": {
+        "answer": "2",
+        "unit": "rectangular sections",
+        "anchor": "cabinet behind shower curtain",
+        "scope": "visible built-in shelves in tub wall",
+        "global_note": "Frame 1135 shows two distinct horizontal rectangular recesses (77) in the tub wall behind curtain; no other frames show this area clearly.",
+        "changed": true,
+        "global_frames": [
+          "1135"
+        ],
+        "changes": [
+          {
+            "op": "reinterpret",
+            "subject": "shelves as cabinet sections",
+            "reason": "category_mismatch",
+            "frames": [
+              "1135"
+            ],
+            "evidence": "two recessed rectangular shelves (77) in tub wall, labeled as cabinet structure"
+          }
+        ]
+      },
+      "metadata_valid": true,
+      "metadata_issues": [],
+      "policy_valid": true,
+      "policy_violations": [],
+      "visual_truth_verified": false,
+      "rule_decisions": {
+        "keep_A": {
+          "selected_from": "A",
+          "answer": "UNKNOWN",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "default_keep_initial"
+        },
+        "take_D": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "verbatim_review_baseline"
+        },
+        "metadata": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "policy": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "metadata_policy": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "agree_CD": {
+          "selected_from": "A",
+          "answer": "UNKNOWN",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "increase_new_visible": {
+          "selected_from": "A",
+          "answer": "UNKNOWN",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "no_decrease_control": {
+          "selected_from": "D",
+          "answer": "2",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        }
+      },
+      "evaluation_only": {
+        "references": [
+          "2",
+          "3 rectangular sections"
+        ],
+        "counts": [
+          2,
+          3
+        ],
+        "reference_conflict": true,
+        "A_correct": false,
+        "D_correct": true
+      }
+    },
+    {
+      "case_id": "Q20",
+      "question": "How many levels does the shelf have? Answer the question using a single word or phrase.",
+      "A_answer": "UNKNOWN",
+      "D_answer": "3",
+      "direction": "from_unknown",
+      "selected_highres_frames": [
+        "1387"
+      ],
+      "D_fields_verbatim": {
+        "answer": "3",
+        "unit": "horizontal levels",
+        "anchor": "white cabinet (25)",
+        "scope": "visible shelf structure in room",
+        "global_note": "Cabinet 25 shows three usable horizontal levels across multiple views",
+        "changed": true,
+        "global_frames": [
+          "1387",
+          "820"
+        ],
+        "changes": [
+          {
+            "op": "reinterpret",
+            "subject": "cabinet 25 as shelf",
+            "reason": "new_visible",
+            "frames": [
+              "1387",
+              "820"
+            ],
+            "evidence": "cabinet 25 has three distinct horizontal surfaces holding items in frames 1387 and 820"
+          }
+        ]
+      },
+      "metadata_valid": true,
+      "metadata_issues": [],
+      "policy_valid": true,
+      "policy_violations": [],
+      "visual_truth_verified": false,
+      "rule_decisions": {
+        "keep_A": {
+          "selected_from": "A",
+          "answer": "UNKNOWN",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "default_keep_initial"
+        },
+        "take_D": {
+          "selected_from": "D",
+          "answer": "3",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "verbatim_review_baseline"
+        },
+        "metadata": {
+          "selected_from": "D",
+          "answer": "3",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "policy": {
+          "selected_from": "D",
+          "answer": "3",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "metadata_policy": {
+          "selected_from": "D",
+          "answer": "3",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        },
+        "agree_CD": {
+          "selected_from": "A",
+          "answer": "UNKNOWN",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "increase_new_visible": {
+          "selected_from": "A",
+          "answer": "UNKNOWN",
+          "status": "ok",
+          "accepted_change": false,
+          "reason": "runtime_condition_failed"
+        },
+        "no_decrease_control": {
+          "selected_from": "D",
+          "answer": "3",
+          "status": "ok",
+          "accepted_change": true,
+          "reason": "runtime_condition_passed"
+        }
+      },
+      "evaluation_only": {
+        "references": [
+          "3",
+          "5"
+        ],
+        "counts": [
+          3,
+          5
+        ],
+        "reference_conflict": true,
+        "A_correct": false,
+        "D_correct": true
+      }
+    }
+  ]
+}

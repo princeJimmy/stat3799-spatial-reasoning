@@ -1,0 +1,139 @@
+全部答案修改：原始声明、帧引用、检查与匹配结果
+仅作决定后的错误分析；解释未获视觉验证。
+
+Q02：1 → 0 (decrease)
+How many chairs are next to the white cabinet? Answer the question using a single word or phrase.
+参考数量[2]；数量冲突False；A/D匹配False/False
+单位：chairs；参照：white cabinet；范围：immediately adjacent on floor
+高清选帧['1627']；全局引用['1627']
+字段检查True：[]
+声明检查False：['changes[0]:absence_or_crop_is_not_global_removal_evidence', 'decrease:requires_two_global_frames', 'decrease:requires_cross_view_supported_removal']
+  exclude / not_seen | chair 29 | 帧['1627']
+  cabinet 29 has no chair beside it in frame 1627
+全局说明：no chair visible next to cabinet in any frame
+接受该修改的规则：take_D, metadata, agree_CD
+
+Q07：1 → 2 (increase)
+How many pairs of shoes is the table behind? Answer the question using a single word or phrase.
+参考数量[2]；数量冲突False；A/D匹配False/True
+单位：pairs of shoes；参照：desk (13)；范围：floor directly behind desk
+高清选帧['1023']；全局引用['0', '1023']
+字段检查False：['changes[1].reason:invalid_reason']
+声明检查True：[]
+  add / new_visible | brown shoes (5) | 帧['0', '1023']
+  brown shoes visible near desk in frames 0 and 1023
+  reinterpret / pairing confirmed across views | white sneakers (4) and brown shoes (5) | 帧['0', '1023']
+  two distinct shoe pairs on floor behind desk
+全局说明：Two shoe pairs: white sneakers (4) and brown shoes (5), both behind desk in multiple frames
+接受该修改的规则：take_D, policy, agree_CD, increase_new_visible, no_decrease_control
+
+Q09：UNKNOWN → 0 (from_unknown)
+How many chairs is the black tv above? Answer the question using a single word or phrase.
+参考数量[2]；数量冲突False；A/D匹配False/False
+单位：chairs；参照：black TV；范围：directly beneath TV
+高清选帧['0', '642']；全局引用['0', '642']
+字段检查True：[]
+声明检查False：['changes[0]:absence_or_crop_is_not_global_removal_evidence']
+  exclude / not_seen | chairs near table | 帧['0', '642']
+  TV not visible in any frame; no mounting evidence
+全局说明：Black TV absent in all frames; cannot verify position or chairs beneath
+接受该修改的规则：take_D, metadata, no_decrease_control
+
+Q11：2 → 1 (decrease)
+How many chalk boards are there? Answer the question using a single word or phrase.
+参考数量[2]；数量冲突False；A/D匹配True/False
+单位：chalk board；参照：green board with chalk writing；范围：entire indoor scene
+高清选帧['0', '1426']；全局引用['0', '1426']
+字段检查False：['changes[0].reason:invalid_reason']
+声明检查False：['decrease:requires_cross_view_supported_removal']
+  merge / same physical board viewed from different angles | green boards in Frame 0 and Frame 1426 | 帧['0', '1426']
+  identical chalk markings and wall position across frames
+全局说明：Single green chalk board visible across all frames; no second board present
+接受该修改的规则：take_D
+
+Q12：2 → 1 (decrease)
+How many green boards do the adjacent walls have? Answer the question using a single word or phrase.
+参考数量[2]；数量冲突False；A/D匹配True/False
+单位：green board；参照：chalkboard wall；范围：adjacent walls in room
+高清选帧['0', '1426']；全局引用['0', '1426']
+字段检查True：[]
+声明检查True：[]
+  exclude / duplicate | left-wall green board in Frame 0 | 帧['0', '1426']
+  Frame 0 left green board is same as main chalkboard in Frame 1426; only one continuous green board spans adjacent walls
+全局说明：Single large green chalkboard visible across frames, mounted on two adjacent walls.
+接受该修改的规则：take_D, metadata, policy, metadata_policy, agree_CD
+
+Q13：0 → 1 (increase)
+How many shelves does the table have under it? Answer the question using a single word or phrase.
+参考数量[2]；数量冲突False；A/D匹配False/False
+单位：shelf under table；参照：table 27；范围：immediately beneath table top
+高清选帧['0']；全局引用['0']
+字段检查True：[]
+声明检查True：[]
+  add / new_visible | lower slatted shelf | 帧['0']
+  table 27 has visible slatted shelf directly underneath
+全局说明：Table 27 in Frame 0 clearly shows one slatted shelf beneath its top.
+接受该修改的规则：take_D, metadata, policy, metadata_policy, agree_CD, increase_new_visible, no_decrease_control
+
+Q14：2 → 1 (decrease)
+How many drawers does the light brown table have? Answer the question using a single word or phrase.
+参考数量[2, 3]；数量冲突True；A/D匹配True/False
+单位：drawer；参照：light brown table in Frame 704；范围：visible functional drawer front
+高清选帧['704']；全局引用['704', '860']
+字段检查True：[]
+声明检查True：[]
+  reinterpret / category_mismatch | drawer count | 帧['704', '860']
+  Frame 704 shows one pull-out drawer; Frame 860 confirms same unit has single drawer front, not two separate drawers
+全局说明：Table has one drawer with false divider line, not two drawers
+接受该修改的规则：take_D, metadata, policy, metadata_policy, agree_CD
+
+Q15：1 → 2 (increase)
+How many trash cans are present on the right side of the fridge? Answer the question using a single word or phrase.
+参考数量[2]；数量冲突False；A/D匹配False/True
+单位：trash cans；参照：fridge (object 1)；范围：right side of fridge
+高清选帧['2237']；全局引用['2237', '3097']
+字段检查True：[]
+声明检查True：[]
+  add / new_visible | blue bin 43 | 帧['2237']
+  blue bin 43 clearly visible right of fridge
+  exclude / relation_mismatch | bin 34 | 帧['2237', '3097']
+  bin 34 is left of fridge in frame 3097, not right side
+全局说明：Two bins visible right of fridge: 43 (blue) and another partially seen; bin 34 is consistently left-side
+接受该修改的规则：take_D, metadata, policy, metadata_policy, increase_new_visible, no_decrease_control
+
+Q16：2 → 1 (decrease)
+How many beds does the desk sit between? Answer the question using a single word or phrase.
+参考数量[2]；数量冲突False；A/D匹配True/False
+单位：bed；参照：desk (23)；范围：immediately adjacent on both sides
+高清选帧['0', '3097']；全局引用['0', '3097']
+字段检查True：[]
+声明检查False：['changes[0]:absence_or_crop_is_not_global_removal_evidence', 'decrease:requires_cross_view_supported_removal']
+  exclude / not_seen | bed on right side | 帧['0', '3097']
+  only one bed (0) visible left of desk; no second bed visible right of desk in any frame
+全局说明：Desk (23) has bed (0) to left; right side shows chair (11)/pillow (49), not a bed
+接受该修改的规则：take_D, metadata, agree_CD
+
+Q19：UNKNOWN → 2 (from_unknown)
+How many rectangular sections does the cabinet have? Answer the question using a single word or phrase.
+参考数量[2, 3]；数量冲突True；A/D匹配False/True
+单位：rectangular sections；参照：cabinet behind shower curtain；范围：visible built-in shelves in tub wall
+高清选帧['1135']；全局引用['1135']
+字段检查True：[]
+声明检查True：[]
+  reinterpret / category_mismatch | shelves as cabinet sections | 帧['1135']
+  two recessed rectangular shelves (77) in tub wall, labeled as cabinet structure
+全局说明：Frame 1135 shows two distinct horizontal rectangular recesses (77) in the tub wall behind curtain; no other frames show this area clearly.
+接受该修改的规则：take_D, metadata, policy, metadata_policy, no_decrease_control
+
+Q20：UNKNOWN → 3 (from_unknown)
+How many levels does the shelf have? Answer the question using a single word or phrase.
+参考数量[3, 5]；数量冲突True；A/D匹配False/True
+单位：horizontal levels；参照：white cabinet (25)；范围：visible shelf structure in room
+高清选帧['1387']；全局引用['1387', '820']
+字段检查True：[]
+声明检查True：[]
+  reinterpret / new_visible | cabinet 25 as shelf | 帧['1387', '820']
+  cabinet 25 has three distinct horizontal surfaces holding items in frames 1387 and 820
+全局说明：Cabinet 25 shows three usable horizontal levels across multiple views
+接受该修改的规则：take_D, metadata, policy, metadata_policy, no_decrease_control
+

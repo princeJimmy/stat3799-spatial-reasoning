@@ -1,0 +1,2164 @@
+[
+  {
+    "name": "supported_localized_chair",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sA"
+            ]
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "accepted_evidence_record"
+    ]
+  },
+  {
+    "name": "absent_id_with_null_not_applicable",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "absent",
+          "read_digits": null,
+          "bbox": null,
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": null,
+          "binding": {
+            "status": "not_applicable",
+            "reason": null,
+            "support_refs": []
+          },
+          "scope": {
+            "status": "not_applicable",
+            "evidence": null,
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "rejected"
+    ]
+  },
+  {
+    "name": "visible_id_bound_to_nonchair",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "not_chair",
+          "category_evidence": "SYNTHETIC cabinet panels and drawers."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sA"
+            ]
+          },
+          "scope": {
+            "status": "not_applicable",
+            "evidence": null,
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "rejected"
+    ]
+  },
+  {
+    "name": "chair_and_readable_digit_do_not_establish_binding",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sA"
+            ]
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": []
+    },
+    "expected_decisions": [
+      "invalid_row"
+    ]
+  },
+  {
+    "name": "self_declared_clear_without_external_reference",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC digit is nearby; self-declared clear.",
+            "support_refs": []
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "undetermined"
+    ]
+  },
+  {
+    "name": "external_binding_rejection_preserves_chair_category",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sA"
+            ]
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "unsupported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "rejected"
+    ]
+  },
+  {
+    "name": "readable_object_unknown_digits",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "unclear",
+          "read_digits": null,
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "unknown",
+            "reason": "SYNTHETIC digits unreadable.",
+            "support_refs": []
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "undetermined"
+    ]
+  },
+  {
+    "name": "occluded_category_known_unknown",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "unknown",
+          "category_evidence": "SYNTHETIC partial structure only."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sA"
+            ]
+          },
+          "scope": {
+            "status": "unknown",
+            "evidence": "SYNTHETIC category prevents membership decision.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "undetermined"
+    ]
+  },
+  {
+    "name": "scope_unknown_preserves_binding",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sA"
+            ]
+          },
+          "scope": {
+            "status": "unknown",
+            "evidence": "SYNTHETIC two plausible anchor tables.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "undetermined"
+    ]
+  },
+  {
+    "name": "scope_exclusion_preserves_chair",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sA"
+            ]
+          },
+          "scope": {
+            "status": "out_of_scope",
+            "evidence": "SYNTHETIC outside specified region.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "rejected"
+    ]
+  },
+  {
+    "name": "uncertainty_concrete_relevant",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sA"
+            ]
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": [
+            {
+              "kind": "concrete_relevant",
+              "stage": "category",
+              "detail": "SYNTHETIC uncertainty branch fixture."
+            }
+          ]
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "undetermined"
+    ]
+  },
+  {
+    "name": "uncertainty_out_of_scope",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sA"
+            ]
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": [
+            {
+              "kind": "out_of_scope",
+              "stage": "scope",
+              "detail": "SYNTHETIC uncertainty branch fixture."
+            }
+          ]
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "accepted_evidence_record"
+    ]
+  },
+  {
+    "name": "uncertainty_unsupported_offscreen",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sA"
+            ]
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": [
+            {
+              "kind": "unsupported_offscreen",
+              "stage": "coverage",
+              "detail": "SYNTHETIC uncertainty branch fixture."
+            }
+          ]
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "accepted_evidence_record"
+    ]
+  },
+  {
+    "name": "two_ids_one_physical_candidate",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        },
+        {
+          "marker_key": "m22",
+          "requested_digits": "22",
+          "visibility": "visible",
+          "read_digits": "22",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sA"
+            ]
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        },
+        {
+          "row_key": "rB",
+          "kind": "id_assertion",
+          "target_id": "22",
+          "marker_ref": "m22",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sB"
+            ]
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        },
+        {
+          "support_id": "sB",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "22",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "undetermined",
+      "undetermined"
+    ]
+  },
+  {
+    "name": "one_id_two_physical_candidates",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        },
+        {
+          "candidate_key": "cB",
+          "bbox": [
+            0.6,
+            0.1,
+            0.9,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sA"
+            ]
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        },
+        {
+          "row_key": "rB",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cB",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sB"
+            ]
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        },
+        {
+          "support_id": "sB",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.6,
+            0.1,
+            0.9,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "undetermined",
+      "undetermined"
+    ]
+  },
+  {
+    "name": "bad_row_does_not_invalidate_good_row",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        },
+        {
+          "marker_key": "m22",
+          "requested_digits": "22",
+          "visibility": "visible",
+          "read_digits": "22",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        },
+        {
+          "candidate_key": "cB",
+          "bbox": [
+            0.6,
+            0.1,
+            0.9,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sA"
+            ]
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        },
+        {
+          "row_key": "rB",
+          "kind": "id_assertion",
+          "target_id": "22",
+          "marker_ref": "m22",
+          "candidate_ref": "cB",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sB"
+            ]
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        },
+        {
+          "support_id": "sB",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "22",
+          "candidate_bbox": [
+            0.6,
+            0.1,
+            0.9,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "accepted_evidence_record",
+      "invalid_row"
+    ]
+  },
+  {
+    "name": "bad_shared_candidate_only_invalidates_dependents",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        },
+        {
+          "marker_key": "m22",
+          "requested_digits": "22",
+          "visibility": "visible",
+          "read_digits": "22",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        },
+        {
+          "candidate_key": "cB",
+          "bbox": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sA"
+            ]
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        },
+        {
+          "row_key": "rB",
+          "kind": "id_assertion",
+          "target_id": "22",
+          "marker_ref": "m22",
+          "candidate_ref": "cB",
+          "binding": {
+            "status": "supported",
+            "reason": "SYNTHETIC independently registered region check.",
+            "support_refs": [
+              "sB"
+            ]
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        },
+        {
+          "support_id": "sB",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "22",
+          "candidate_bbox": [
+            0.6,
+            0.1,
+            0.9,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "accepted_evidence_record",
+      "invalid_row"
+    ]
+  },
+  {
+    "name": "inventory_candidate_with_no_id_is_legal",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "candidate_inventory",
+          "target_id": null,
+          "marker_ref": null,
+          "candidate_ref": "cA",
+          "binding": {
+            "status": "not_applicable",
+            "reason": null,
+            "support_refs": []
+          },
+          "scope": {
+            "status": "in_scope",
+            "evidence": "SYNTHETIC candidate visible in supplied frame.",
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "accepted_evidence_record"
+    ]
+  },
+  {
+    "name": "visible_id_no_localizable_candidate",
+    "synthetic": true,
+    "document": {
+      "protocol_version": "object_evidence_v2.0",
+      "synthetic": true,
+      "frame": {
+        "frame_id": "SYNTHETIC_FRAME",
+        "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "width": 1000,
+        "height": 800
+      },
+      "question_scope": "visible_in_frame",
+      "markers": [
+        {
+          "marker_key": "m11",
+          "requested_digits": "11",
+          "visibility": "visible",
+          "read_digits": "11",
+          "bbox": [
+            0.11,
+            0.11,
+            0.15,
+            0.15
+          ],
+          "evidence": "SYNTHETIC readable label fixture."
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_key": "cA",
+          "bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "visible_parts": [
+            "seat",
+            "back",
+            "legs"
+          ],
+          "category": "chair",
+          "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+        }
+      ],
+      "observations": [
+        {
+          "row_key": "rA",
+          "kind": "id_assertion",
+          "target_id": "11",
+          "marker_ref": "m11",
+          "candidate_ref": null,
+          "binding": {
+            "status": "unknown",
+            "reason": "SYNTHETIC readable digit with no localizable owner.",
+            "support_refs": []
+          },
+          "scope": {
+            "status": "not_applicable",
+            "evidence": null,
+            "anchor_candidate": null,
+            "reference_frame": null
+          },
+          "uncertainties": []
+        }
+      ]
+    },
+    "registry": {
+      "registry_version": "object_evidence_v2.0",
+      "entries": [
+        {
+          "support_id": "sA",
+          "kind": "synthetic_fixture",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "marker_digits": "11",
+          "candidate_bbox": [
+            0.1,
+            0.1,
+            0.4,
+            0.8
+          ],
+          "binding_result": "supported",
+          "capabilities": [
+            "binding"
+          ],
+          "method": "SYNTHETIC regression support; no real person/image involved.",
+          "source_path": null,
+          "source_sha256": null,
+          "curator_confirmed": true,
+          "human_confirmed": false,
+          "synthetic": true
+        }
+      ]
+    },
+    "expected_decisions": [
+      "undetermined"
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "arm": "D",
+  "sample_id": "scanqa:val:scene0144_00:1566",
+  "payload_sha256": "4de018bbb0f7acbd79d7b92244cdb46906e90606657b7597b506b6f84b5cce77",
+  "request_bytes": 343308,
+  "prompt": "Review a counting answer about ONE indoor scene.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Reconcile ALL views.\nState the count unit, reference object (anchor), and scope. The previous answer\nAND its interpretation are hypotheses; revise either when evidence supports it.\nAn object missing or cropped in ONE clearer frame is NOT evidence to remove it\nfrom the global count. Before decreasing, compare at least TWO montage frames\nand explain duplication, wrong category, wrong relation, or corrected scope.\nDecreases remain allowed. Object numbers are optional cues, not ground truth.\nCheck the inspection target. Keep or change the answer on evidence, or UNKNOWN.\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"N or UNKNOWN\",\"unit\":\"short phrase\",\"anchor\":\"short phrase or none\",\n\"scope\":\"short phrase\",\"changed\":false,\"changes\":[],\"global_frames\":[\"frame ID\"],\n\"global_note\":\"short observation across views\"}.\nchanged means final answer differs from previous answer. If changing, include\n1-3 changes: {\"op\":\"add|exclude|merge|reinterpret\",\"subject\":\"short phrase\",\n\"reason\":\"new_visible|duplicate|category_mismatch|relation_mismatch|scope_correction|partial_visibility|not_seen|uncertain\",\n\"frames\":[\"allowed frame IDs\"],\"evidence\":\"short visible observation\"}.\nUse allowed frame IDs only. For a decrease, cite at least TWO frames in\nglobal_frames AND in a supported removal change. Unchanged answers may use\nchanges:[]; global_frames must still cite at least one reviewed frame.\nKeep every phrase under 8 words and the entire JSON brief. No chain of thought;\nreport short observations only, not a step-by-step reasoning trace.\nAllowed frame IDs: [\"0\", \"182\", \"410\", \"592\", \"820\", \"1002\", \"1230\", \"1413\"]\nQuestion: How many chairs face the opposite way in front of the closet door? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"1\", \"check\": \"verify if chair 1 is facing away from the closet door and is in front of it\", \"selected_frame_ids\": [\"0\"]}",
+  "images": [
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/evidence_integration20/assets/scene0144_00/frames_256.jpg",
+      "sha256": "f68982cf4b9ec261e4c0ff5ef82ec8ae659f0dd3583e7f22b2b1d700524ac496",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0144_00/0.jpg",
+      "sha256": "d2e8d4bb4ccbb97cf29499204ef7e6a889b394f9fa006f47da2cec26eb83cbb6",
+      "dimensions": [
+        640,
+        480
+      ]
+    }
+  ],
+  "initial_context_sha256": "cdec10c41c7407fa6ed06d1b2e6fe59d9edc73b2b7799a6bafdc3c334e5117fa",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "174e460b74f0ea68526645497fc2d9b12db0cc2e6029eed34e67942fd402c748"
+}

@@ -1,0 +1,36 @@
+{
+  "arm": "D",
+  "sample_id": "scanqa:val:scene0144_00:1577",
+  "payload_sha256": "c9e7cd3a92d3a656292d3a09336d70b243520bc9203d95e18b414bcca4461745",
+  "request_bytes": 441426,
+  "prompt": "Review a counting answer about ONE indoor scene.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Reconcile ALL views.\nState the count unit, reference object (anchor), and scope. The previous answer\nAND its interpretation are hypotheses; revise either when evidence supports it.\nAn object missing or cropped in ONE clearer frame is NOT evidence to remove it\nfrom the global count. Before decreasing, compare at least TWO montage frames\nand explain duplication, wrong category, wrong relation, or corrected scope.\nDecreases remain allowed. Object numbers are optional cues, not ground truth.\nCheck the inspection target. Keep or change the answer on evidence, or UNKNOWN.\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"N or UNKNOWN\",\"unit\":\"short phrase\",\"anchor\":\"short phrase or none\",\n\"scope\":\"short phrase\",\"changed\":false,\"changes\":[],\"global_frames\":[\"frame ID\"],\n\"global_note\":\"short observation across views\"}.\nchanged means final answer differs from previous answer. If changing, include\n1-3 changes: {\"op\":\"add|exclude|merge|reinterpret\",\"subject\":\"short phrase\",\n\"reason\":\"new_visible|duplicate|category_mismatch|relation_mismatch|scope_correction|partial_visibility|not_seen|uncertain\",\n\"frames\":[\"allowed frame IDs\"],\"evidence\":\"short visible observation\"}.\nUse allowed frame IDs only. For a decrease, cite at least TWO frames in\nglobal_frames AND in a supported removal change. Unchanged answers may use\nchanges:[]; global_frames must still cite at least one reviewed frame.\nKeep every phrase under 8 words and the entire JSON brief. No chain of thought;\nreport short observations only, not a step-by-step reasoning trace.\nAllowed frame IDs: [\"0\", \"182\", \"410\", \"592\", \"820\", \"1002\", \"1230\", \"1413\"]\nQuestion: How many curtains are next to the window? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"2\", \"check\": \"verify if both sides of the window have curtains in high-res\", \"selected_frame_ids\": [\"0\", \"1413\"]}",
+  "images": [
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/evidence_integration20/assets/scene0144_00/frames_256.jpg",
+      "sha256": "f68982cf4b9ec261e4c0ff5ef82ec8ae659f0dd3583e7f22b2b1d700524ac496",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0144_00/0.jpg",
+      "sha256": "d2e8d4bb4ccbb97cf29499204ef7e6a889b394f9fa006f47da2cec26eb83cbb6",
+      "dimensions": [
+        640,
+        480
+      ]
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0144_00/1413.jpg",
+      "sha256": "bf266e8e41cb849829c3133b845cbb5d61541a8a86c23637010d7fa84a915d20",
+      "dimensions": [
+        640,
+        480
+      ]
+    }
+  ],
+  "initial_context_sha256": "92ec6a4a2c6f77cea1c98a9e568318b21f5fd05e67954fca6fadda14b6a20d50",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "5a6aca915108960c504be14c92ae7d3dcc063aaeb3ce5c1728e3b21c951f28c4"
+}

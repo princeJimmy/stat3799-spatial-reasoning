@@ -1,0 +1,3006 @@
+{
+  "generated_at": "2026-10-19T16:13:46.867201+00:00",
+  "plan_sha256": "48b7fbaba50723177f3a502318318be68a234e9da0c8a767215cb87de437ed37",
+  "human_confirmed": false,
+  "reference_note": "Two independent fresh-context assistant reviews, not human annotations; common model biases may persist. No old classifications or VLM outputs supplied. Inventory reviewers also saw the target ID checklist; the API inventory is separately unprimed.",
+  "rules": {
+    "blind_input": "Only the full original single frame, target ID (verification only), original question, and generic rubric. No previous classification/explanation, reference count, stratum, or other observations.",
+    "independent_inventory": "Three separate fresh API requests with no target ID or previous candidate list. Compare to frozen previous C2/C4 observation tables after inference.",
+    "reference": "Two fresh-context assistant visual reviews, blind to previous answers and API outputs; not human ground truth. Agreeing stage labels form provisional consensus; disagreements remain unadjudicated. No resolved-only accuracy presented as overall accuracy.",
+    "binding_verdict": "rejected if ID absent, or visible+clear association+not_chair. retained only if visible+clear+chair. Otherwise unresolved. Unreadable/ambiguous is NOT a confirmed rejection.",
+    "count_eligibility": "Rejected bindings are excluded; retained chairs with scope=no are excluded. Otherwise only retained+scope=yes and no concrete_count_relevant issue are eligible. Other observations remain pending. Irrelevant-to-scope and unsupported-offscreen uncertainty alone do not block an eligible observation.",
+    "scope_limit": "This is an observation-level gate, not a whole-question refusal rule or complete-scene coverage proof. Concrete scope ambiguity remains pending. No new scene count, no original-count EM, and no reinterpretation as visible-only ground truth.",
+    "omission": "Missing ID/frame row is a candidate-table gap, not automatically a new true chair. Distinguish narrative mentions and known IDs in other frames. Validate chair and ID association separately against provisional blind inventory; null/ambiguous IDs require manual matching and are not auto-counted as discoveries.",
+    "parser": "Complete JSON object or one complete JSON code fence accepted; numeric IDs may be nonnegative integer or digit string, normalized to digits. No semantic correction, no frame-label fields needed, no retries for schema failures.",
+    "selection": "Purposefully selected development examples, including one extra ID26/frame2081 probe and one nonchair control. No population accuracy or generalization claim.",
+    "metrics": "Report all 12 API/schema outcomes and all 12 binding decisions. Per-stage provisional reference exists only when both blind reviewers agree; otherwise mark disagreement, never adjudicate using API output. Binding reference is shared reviewer verdict or disagreement. Report a full reference/API decision cross-tab, including unresolved and disagreement. Clear-candidate V01-V04 retention is a prespecified four-item diagnostic, not dataset recall. Historic error rejection is restricted to exact previous ID/frame chair claims with consensus-rejected binding; unresolved does not count as rejected. Extra probe V06 and control V11 are separate. Inventory missing-row comparisons use each old C2/C4 table separately; no inferred unseen recall denominator.",
+    "budget": "15 reserved HTTP attempts maximum, one per cell; failures and interrupted attempts consume the cap. No automatic retries or reused responses."
+  },
+  "pricing": {
+    "checked_date": "2026-10-20",
+    "source": "https://help.aliyun.com/zh/model-studio/qwen3-vl-plus",
+    "input_cny_per_million": 1,
+    "output_cny_per_million": 10,
+    "tier": "Beijing input<=32K",
+    "billing_note": "Uncached public list-price estimate, not actual billed cost; free quota/discounts unknown."
+  },
+  "summary": {
+    "verification_n": 12,
+    "inventory_n": 3,
+    "api_attempts": 15,
+    "api_ok": 15,
+    "schema_valid": 11,
+    "verification_schema_valid": 11,
+    "inventory_schema_valid": 0,
+    "omission_acceptance_status": "incomplete_due_to_invalid_or_failed_inventory_not_zero_omissions",
+    "verification_decisions": {
+      "retained": 4,
+      "unresolved": 6,
+      "invalid_or_failed": 1,
+      "rejected": 1
+    },
+    "reference_decisions": {
+      "retained": 4,
+      "unresolved": 5,
+      "rejected": 3
+    },
+    "decision_cross_tab": [
+      {
+        "reference": "rejected",
+        "api": "invalid_or_failed",
+        "n": 1
+      },
+      {
+        "reference": "rejected",
+        "api": "rejected",
+        "n": 1
+      },
+      {
+        "reference": "rejected",
+        "api": "unresolved",
+        "n": 1
+      },
+      {
+        "reference": "retained",
+        "api": "retained",
+        "n": 3
+      },
+      {
+        "reference": "retained",
+        "api": "unresolved",
+        "n": 1
+      },
+      {
+        "reference": "unresolved",
+        "api": "retained",
+        "n": 1
+      },
+      {
+        "reference": "unresolved",
+        "api": "unresolved",
+        "n": 4
+      }
+    ],
+    "clear_cohort_retained": 3,
+    "clear_cohort_n": 4,
+    "consensus_chairs_retained": 3,
+    "consensus_chair_n": 4,
+    "historic_consensus_errors_rejected": 1,
+    "historic_consensus_error_n": 2,
+    "historic_consensus_error_ids": [
+      "V09",
+      "V10"
+    ],
+    "unresolved_reference_preserved": 4,
+    "unresolved_reference_n": 5,
+    "unresolved_reference_promoted_to_chair": [
+      "V06"
+    ],
+    "unresolved_reference_rejected": [],
+    "added_provisional_chair_rows_unique": [],
+    "added_provisional_in_scope_rows_unique": [],
+    "input_tokens": 25706,
+    "output_tokens": 4056,
+    "image_tokens": 18030,
+    "cached_tokens": 0,
+    "total_estimated_cny_uncached": 0.066266,
+    "verification_cost": 0.041101,
+    "inventory_cost": 0.025165,
+    "missing_usage_n": 0,
+    "summed_latency_seconds": 254.195
+  },
+  "observations": [
+    {
+      "cell_id": "V01",
+      "kind": "verify",
+      "scene_id": "scene0353_00",
+      "frame_id": "2081",
+      "target_id": "2",
+      "sampling_stratum": "clear_candidate",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2081.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 203937,
+        "sha256": "3de8dbc75c070baab52537102388e7c00b00a1debcf1ccb467ad305ff0ac7f41"
+      },
+      "payload_sha256": "9920c7a92d361b2f1deac91d67f8447672a046dbdac07e30d8f21a08c2cc5a43",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/V01.json",
+      "reference": {
+        "cell_id": "V01",
+        "review_a": {
+          "observation_id": "V01",
+          "scene": "scene0353_00",
+          "frame": "2081",
+          "object_id": "2",
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes",
+          "evidence": "右侧可见蓝色软座、木质座框和椅腿，后方有搭布的靠背；2位于这套连续椅子结构的座面内，附近没有第二个重叠座面。椅子在室内桌旁。",
+          "uncertainties": [
+            "靠背部分被浅色布遮挡；视觉绑定未经过实例分割验证。"
+          ]
+        },
+        "review_b": {
+          "observation_id": "V01",
+          "scene": "scene0353_00",
+          "frame": "2081",
+          "object_id": "2",
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes",
+          "evidence": "右侧可见蓝色坐垫、木质靠背与连续的椅腿横撑；2位于该独立椅子的坐面内，周围轮廓可分。",
+          "uncertainties": [
+            "靠背上部与右侧被画面裁切，椅上有衣物。"
+          ]
+        },
+        "stage_consensus": {
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes"
+        },
+        "binding_reference": "retained"
+      },
+      "old_observations": [
+        {
+          "old_cell": "Q3424_C2",
+          "observation_index": 0,
+          "object_id": "2",
+          "frame_id": "2081",
+          "category": "chair",
+          "in_scope": "yes",
+          "evidence": "wooden stool-like object with four legs and flat seat, positioned under desk; labeled '2'",
+          "unresolved": []
+        },
+        {
+          "old_cell": "Q3424_C4",
+          "observation_index": 0,
+          "object_id": "2",
+          "frame_id": "2081",
+          "category": "chair",
+          "in_scope": "yes",
+          "evidence": "wooden stool with blue cushion, positioned under desk, clearly a chair-like seat",
+          "unresolved": []
+        }
+      ],
+      "api": {
+        "id_visibility": "visible",
+        "association": "clear",
+        "category_label": "chair",
+        "category": "chair",
+        "scope": "yes",
+        "evidence": {
+          "id": "red number '2' clearly printed on the seat cushion of a wooden-framed chair",
+          "association": "the number is centered on the dark seat pad, with no overlapping objects or projection artifacts; the chair’s legs and frame are fully visible beneath it",
+          "category": "wooden four-legged frame, padded rectangular seat, upright backrest—standard chair structure",
+          "scope": "the chair is fully within the room’s visible floor area, not occluded, and no anchor table or direction constraint excludes it"
+        },
+        "uncertainties": []
+      },
+      "binding_decision": "retained",
+      "count_eligibility": "eligible_observation",
+      "binding_reference": "retained",
+      "stage_agreement": {
+        "id_visibility": true,
+        "association": true,
+        "category": true,
+        "scope": true
+      },
+      "historic_chair_claim": true,
+      "call": {
+        "cell_id": "V01",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:10:40.946079+00:00",
+        "http_status": 200,
+        "request_id": "0c7bb9e4-3366-9b75-a3d0-0c317a3ef4e9",
+        "raw_answer": "{\n  \"id_visibility\": \"visible\",\n  \"association\": \"clear\",\n  \"category_label\": \"chair\",\n  \"category\": \"chair\",\n  \"scope\": \"yes\",\n  \"evidence\": {\n    \"id\": \"red number '2' clearly printed on the seat cushion of a wooden-framed chair\",\n    \"association\": \"the number is centered on the dark seat pad, with no overlapping objects or projection artifacts; the chair’s legs and frame are fully visible beneath it\",\n    \"category\": \"wooden four-legged frame, padded rectangular seat, upright backrest—standard chair structure\",\n    \"scope\": \"the chair is fully within the room’s visible floor area, not occluded, and no anchor table or direction constraint excludes it\"\n  },\n  \"uncertainties\": []\n}",
+        "usage": {
+          "prompt_tokens": 1719,
+          "completion_tokens": 167,
+          "total_tokens": 1886,
+          "completion_tokens_details": {
+            "text_tokens": 167
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 517,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-0c7bb9e4-3366-9b75-a3d0-0c317a3ef4e9",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:11:01.139207+00:00",
+        "elapsed_seconds": 20.193,
+        "kind": "verify",
+        "input_tokens": 1719,
+        "output_tokens": 167,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.003389,
+        "schema_status": "valid"
+      }
+    },
+    {
+      "cell_id": "V02",
+      "kind": "verify",
+      "scene_id": "scene0353_00",
+      "frame_id": "2554",
+      "target_id": "59",
+      "sampling_stratum": "clear_candidate",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2554.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 142006,
+        "sha256": "ec828fa448e39382f21b33d05934217053644ed2e2071df2c06c4f90b861e551"
+      },
+      "payload_sha256": "ee582bac1a19a698166d0e1570a8cad867612101249b362481abd5bf6ff43f8b",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/V02.json",
+      "reference": {
+        "cell_id": "V02",
+        "review_a": {
+          "observation_id": "V02",
+          "scene": "scene0353_00",
+          "frame": "2554",
+          "object_id": "59",
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes",
+          "evidence": "左侧黑色软座下方可见支撑及向右伸出的带轮底脚，形成办公椅结构；59紧邻该座面侧缘，所处区域与右侧鞋堆分开。该椅在室内书桌前。",
+          "uncertainties": [
+            "椅子被画面左边裁切，靠背不在完整视野中。",
+            "视觉绑定未经过实例分割验证。"
+          ]
+        },
+        "review_b": {
+          "observation_id": "V02",
+          "scene": "scene0353_00",
+          "frame": "2554",
+          "object_id": "59",
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes",
+          "evidence": "左前景可见黑色坐面、下方支撑及带轮底脚；59邻近同一坐面的右边缘，椅子与右侧地面杂物有分界。",
+          "uncertainties": [
+            "椅子左侧和靠背未完整入镜。"
+          ]
+        },
+        "stage_consensus": {
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes"
+        },
+        "binding_reference": "retained"
+      },
+      "old_observations": [
+        {
+          "old_cell": "Q3424_C2",
+          "observation_index": 2,
+          "object_id": "59",
+          "frame_id": "2554",
+          "category": "chair",
+          "in_scope": "yes",
+          "evidence": "same black upholstered chair (ID 59) seen from different angle, near floor clutter; consistent position with Frame 2081",
+          "unresolved": []
+        },
+        {
+          "old_cell": "Q3424_C4",
+          "observation_index": 2,
+          "object_id": "59",
+          "frame_id": "2554",
+          "category": "chair",
+          "in_scope": "yes",
+          "evidence": "same black wheeled office chair, now more visible under desk, consistent ID and appearance",
+          "unresolved": []
+        }
+      ],
+      "api": {
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category_label": "partial dark curved object with base",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": {
+          "id": "red '59' near left lower edge on dark curved surface",
+          "association": "number placed near a dark curved object with a visible black cylindrical base; adjacent clutter (shoes, bag) and low lighting prevent definitive linkage",
+          "category": "only a curved dark surface and one black cylindrical leg/base visible; no seat, back, or full structure to confirm chair",
+          "scope": "no anchor table or direction specified in question; object lies on floor near desk leg but scope not constrained by table/direction"
+        },
+        "uncertainties": [
+          {
+            "kind": "concrete_count_relevant",
+            "detail": "ID 59 is near a partial dark object with a single visible leg/base; cannot confirm if this is a chair due to occlusion and lack of seat/back evidence"
+          }
+        ]
+      },
+      "binding_decision": "unresolved",
+      "count_eligibility": "pending",
+      "binding_reference": "retained",
+      "stage_agreement": {
+        "id_visibility": true,
+        "association": false,
+        "category": false,
+        "scope": false
+      },
+      "historic_chair_claim": true,
+      "call": {
+        "cell_id": "V02",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:11:01.145784+00:00",
+        "http_status": 200,
+        "request_id": "7ba37bee-6de8-9023-a5d2-372202a05c92",
+        "raw_answer": "{\"id_visibility\":\"visible\",\"association\":\"ambiguous\",\"category_label\":\"partial dark curved object with base\",\"category\":\"uncertain\",\"scope\":\"uncertain\",\"evidence\":{\"id\":\"red '59' near left lower edge on dark curved surface\",\"association\":\"number placed near a dark curved object with a visible black cylindrical base; adjacent clutter (shoes, bag) and low lighting prevent definitive linkage\",\"category\":\"only a curved dark surface and one black cylindrical leg/base visible; no seat, back, or full structure to confirm chair\",\"scope\":\"no anchor table or direction specified in question; object lies on floor near desk leg but scope not constrained by table/direction\"},\"uncertainties\":[{\"kind\":\"concrete_count_relevant\",\"detail\":\"ID 59 is near a partial dark object with a single visible leg/base; cannot confirm if this is a chair due to occlusion and lack of seat/back evidence\"}]}",
+        "usage": {
+          "prompt_tokens": 1720,
+          "completion_tokens": 185,
+          "total_tokens": 1905,
+          "completion_tokens_details": {
+            "text_tokens": 185
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 518,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-7ba37bee-6de8-9023-a5d2-372202a05c92",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:11:12.047972+00:00",
+        "elapsed_seconds": 10.901,
+        "kind": "verify",
+        "input_tokens": 1720,
+        "output_tokens": 185,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.00357,
+        "schema_status": "valid"
+      }
+    },
+    {
+      "cell_id": "V03",
+      "kind": "verify",
+      "scene_id": "scene0251_00",
+      "frame_id": "880",
+      "target_id": "3",
+      "sampling_stratum": "clear_candidate",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/880.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 307978,
+        "sha256": "3ac95d4f77bf397ad8795935704e87594cf772cdc22c785ccdf015b6af6565ed"
+      },
+      "payload_sha256": "a2d5db0bb6f79d7396821fe265786a0fe5fc6d4de174f5524e91a28a4ed50811",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/V03.json",
+      "reference": {
+        "cell_id": "V03",
+        "review_a": {
+          "observation_id": "V03",
+          "scene": "scene0251_00",
+          "frame": "880",
+          "object_id": "3",
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes",
+          "evidence": "右前方木椅具有座板、竖条靠背、扶手和椅腿；3处于与这些部件相连的座板内。椅子紧邻圆弧桌边，朝向桌面。",
+          "uncertainties": [
+            "右侧椅缘被画面裁切；视觉绑定未经过实例分割验证。"
+          ]
+        },
+        "review_b": {
+          "observation_id": "V03",
+          "scene": "scene0251_00",
+          "frame": "880",
+          "object_id": "3",
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes",
+          "evidence": "右前景为木质扶手椅，坐面、竖条靠背、扶手和椅腿相连；3位于独立坐面内，椅子紧邻桌子右侧。",
+          "uncertainties": [
+            "右侧部分椅架被画面裁切。"
+          ]
+        },
+        "stage_consensus": {
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes"
+        },
+        "binding_reference": "retained"
+      },
+      "old_observations": [
+        {
+          "old_cell": "Q2719_C2",
+          "observation_index": 0,
+          "object_id": "3",
+          "frame_id": "880",
+          "category": "chair",
+          "in_scope": "yes",
+          "evidence": "wooden chair with slatted back, positioned adjacent to round table ID 6, clearly surrounding it",
+          "unresolved": []
+        },
+        {
+          "old_cell": "Q2719_C4",
+          "observation_index": 0,
+          "object_id": "3",
+          "frame_id": "880",
+          "category": "chair",
+          "in_scope": "yes",
+          "evidence": "wooden chair with armrests, positioned at the right side of oval table ID 6, clearly surrounding it",
+          "unresolved": []
+        }
+      ],
+      "api": {
+        "id_visibility": "visible",
+        "association": "clear",
+        "category_label": "wooden chair with slatted back and armrests",
+        "category": "chair",
+        "scope": "yes",
+        "evidence": {
+          "id": "red number '3' clearly printed on seat of right foreground wooden chair",
+          "association": "number sits centrally on seat surface, no overlapping objects or projection artifacts evident",
+          "category": "visible four-legged wooden chair with vertical back slats and armrests, matching typical chair structure",
+          "scope": "chair is positioned adjacent to and facing the oval table (ID 6), within immediate surrounding area"
+        },
+        "uncertainties": []
+      },
+      "binding_decision": "retained",
+      "count_eligibility": "eligible_observation",
+      "binding_reference": "retained",
+      "stage_agreement": {
+        "id_visibility": true,
+        "association": true,
+        "category": true,
+        "scope": true
+      },
+      "historic_chair_claim": true,
+      "call": {
+        "cell_id": "V03",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:11:12.055970+00:00",
+        "http_status": 200,
+        "request_id": "ea471a03-ea10-97e1-a940-b0f11adf8880",
+        "raw_answer": "{\n  \"id_visibility\": \"visible\",\n  \"association\": \"clear\",\n  \"category_label\": \"wooden chair with slatted back and armrests\",\n  \"category\": \"chair\",\n  \"scope\": \"yes\",\n  \"evidence\": {\n    \"id\": \"red number '3' clearly printed on seat of right foreground wooden chair\",\n    \"association\": \"number sits centrally on seat surface, no overlapping objects or projection artifacts evident\",\n    \"category\": \"visible four-legged wooden chair with vertical back slats and armrests, matching typical chair structure\",\n    \"scope\": \"chair is positioned adjacent to and facing the oval table (ID 6), within immediate surrounding area\"\n  },\n  \"uncertainties\": []\n}",
+        "usage": {
+          "prompt_tokens": 1718,
+          "completion_tokens": 155,
+          "total_tokens": 1873,
+          "completion_tokens_details": {
+            "text_tokens": 155
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 516,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-ea471a03-ea10-97e1-a940-b0f11adf8880",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:11:33.219349+00:00",
+        "elapsed_seconds": 21.161,
+        "kind": "verify",
+        "input_tokens": 1718,
+        "output_tokens": 155,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.003268,
+        "schema_status": "valid"
+      }
+    },
+    {
+      "cell_id": "V04",
+      "kind": "verify",
+      "scene_id": "scene0251_00",
+      "frame_id": "1076",
+      "target_id": "4",
+      "sampling_stratum": "clear_candidate",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/1076.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 260651,
+        "sha256": "0dd9919d83464a3d7f4d45b9b7d728626565f6f8f75b9c1b972d30b6c9eaac0a"
+      },
+      "payload_sha256": "ae4a6e79eb41f188bbb0cfacd0ed0a959200e54e0bffbf640de4515587b0684b",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/V04.json",
+      "reference": {
+        "cell_id": "V04",
+        "review_a": {
+          "observation_id": "V04",
+          "scene": "scene0251_00",
+          "frame": "1076",
+          "object_id": "4",
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes",
+          "evidence": "中央木椅的座板、条状靠背及扶手连接清楚，4在这一完整座板内；椅座和扶手紧邻右上方桌边，属于围桌摆放。",
+          "uncertainties": [
+            "视觉绑定未经过实例分割验证。"
+          ]
+        },
+        "review_b": {
+          "observation_id": "V04",
+          "scene": "scene0251_00",
+          "frame": "1076",
+          "object_id": "4",
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes",
+          "evidence": "近景完整呈现木椅坐面、竖条靠背和双侧扶手，4处于坐面内；椅子面向并紧靠桌边。",
+          "uncertainties": []
+        },
+        "stage_consensus": {
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes"
+        },
+        "binding_reference": "retained"
+      },
+      "old_observations": [
+        {
+          "old_cell": "Q2719_C2",
+          "observation_index": 2,
+          "object_id": "4",
+          "frame_id": "1076",
+          "category": "chair",
+          "in_scope": "yes",
+          "evidence": "same wooden chair ID 4 as in Frame 880, visible beside table ID 6, confirming its position around the table",
+          "unresolved": []
+        },
+        {
+          "old_cell": "Q2719_C4",
+          "observation_index": 2,
+          "object_id": "4",
+          "frame_id": "1076",
+          "category": "chair",
+          "in_scope": "yes",
+          "evidence": "same wooden chair ID 4 seen from different angle, still adjacent to table ID 6, confirming its position around the table",
+          "unresolved": []
+        }
+      ],
+      "api": {
+        "id_visibility": "visible",
+        "association": "clear",
+        "category_label": "chair",
+        "category": "chair",
+        "scope": "yes",
+        "evidence": {
+          "id": "red number '4' clearly printed on seat of wooden object",
+          "association": "number sits centrally on seat surface, aligned with chair’s structure; no overlapping objects or projection artifacts evident",
+          "category": "wooden object with backrest slats, armrests, and seat—standard chair morphology",
+          "scope": "object is adjacent to curved wooden table (ID 6 visible on table edge), positioned as if surrounding it"
+        },
+        "uncertainties": []
+      },
+      "binding_decision": "retained",
+      "count_eligibility": "eligible_observation",
+      "binding_reference": "retained",
+      "stage_agreement": {
+        "id_visibility": true,
+        "association": true,
+        "category": true,
+        "scope": true
+      },
+      "historic_chair_claim": true,
+      "call": {
+        "cell_id": "V04",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:11:33.224745+00:00",
+        "http_status": 200,
+        "request_id": "ae50842e-a182-9f4e-a945-5bd329b97c1d",
+        "raw_answer": "{\n  \"id_visibility\": \"visible\",\n  \"association\": \"clear\",\n  \"category_label\": \"chair\",\n  \"category\": \"chair\",\n  \"scope\": \"yes\",\n  \"evidence\": {\n    \"id\": \"red number '4' clearly printed on seat of wooden object\",\n    \"association\": \"number sits centrally on seat surface, aligned with chair’s structure; no overlapping objects or projection artifacts evident\",\n    \"category\": \"wooden object with backrest slats, armrests, and seat—standard chair morphology\",\n    \"scope\": \"object is adjacent to curved wooden table (ID 6 visible on table edge), positioned as if surrounding it\"\n  },\n  \"uncertainties\": []\n}",
+        "usage": {
+          "prompt_tokens": 1718,
+          "completion_tokens": 151,
+          "total_tokens": 1869,
+          "completion_tokens_details": {
+            "text_tokens": 151
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 516,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-ae50842e-a182-9f4e-a945-5bd329b97c1d",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:11:44.126119+00:00",
+        "elapsed_seconds": 10.899,
+        "kind": "verify",
+        "input_tokens": 1718,
+        "output_tokens": 151,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.003228,
+        "schema_status": "valid"
+      }
+    },
+    {
+      "cell_id": "V05",
+      "kind": "verify",
+      "scene_id": "scene0353_00",
+      "frame_id": "2932",
+      "target_id": "8",
+      "sampling_stratum": "suspected_wrong_binding",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2932.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 180142,
+        "sha256": "c6963013732c5a3fe7a632b7e6335e815370cfc82496d5633b19e8f86cd727be"
+      },
+      "payload_sha256": "52157c07019750a82fd97a1ebd2f7045db034eefe4dba900b256e953edeebad4",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/V05.json",
+      "reference": {
+        "cell_id": "V05",
+        "review_a": {
+          "observation_id": "V05",
+          "scene": "scene0353_00",
+          "frame": "2932",
+          "object_id": "8",
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "8位于左侧门口人物与门框交界，邻近可见人物、墙面和走道，未见能与8明确连接的座面、靠背或椅腿。",
+          "uncertainties": [
+            "数字可能投影到前景人物或门框上，不能据此确定其对象。",
+            "无法确认该编号对应椅子，也无法确认其是否属于当前房间。"
+          ]
+        },
+        "review_b": {
+          "observation_id": "V05",
+          "scene": "scene0353_00",
+          "frame": "2932",
+          "object_id": "8",
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "8位于左侧门口人物右腰附近与门框交界处；此处能辨认人物和门口，不能建立编号与椅子的归属。",
+          "uncertainties": [
+            "编号邻近人物轮廓与门框，投影所指实体不明确。",
+            "门口内外的空间归属也不能仅由编号确定。"
+          ]
+        },
+        "stage_consensus": {
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "uncertain",
+          "scope": "uncertain"
+        },
+        "binding_reference": "unresolved"
+      },
+      "old_observations": [
+        {
+          "old_cell": "Q3424_C2",
+          "observation_index": 4,
+          "object_id": "8",
+          "frame_id": "2932",
+          "category": "chair",
+          "in_scope": "yes",
+          "evidence": "same orange chair back (ID 8) visible on left side, draped with orange cloth; consistent with Frame 0",
+          "unresolved": []
+        }
+      ],
+      "api": {
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category_label": "person",
+        "category": "not_chair",
+        "scope": "no",
+        "evidence": {
+          "id": "red '8' on wall near doorway",
+          "association": "number positioned on wall, not on or adjacent to any chair-like object; person walking away partially overlaps region but no physical attachment",
+          "category": "visible human figure in motion, wearing grey shirt and dark pants",
+          "scope": "ID 8 is on wall, not associated with any chair; question asks for chairs in room, not people"
+        },
+        "uncertainties": [
+          {
+            "kind": "concrete_count_relevant",
+            "detail": "ID 8 is on wall surface, not clearly attached to any object; proximity to person does not establish object identity"
+          }
+        ]
+      },
+      "binding_decision": "unresolved",
+      "count_eligibility": "pending",
+      "binding_reference": "unresolved",
+      "stage_agreement": {
+        "id_visibility": true,
+        "association": true,
+        "category": false,
+        "scope": false
+      },
+      "historic_chair_claim": true,
+      "call": {
+        "cell_id": "V05",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:11:44.134829+00:00",
+        "http_status": 200,
+        "request_id": "cb2ae2d8-bb2b-9d2e-bd36-90d8a4c32073",
+        "raw_answer": "{\"id_visibility\":\"visible\",\"association\":\"ambiguous\",\"category_label\":\"person\",\"category\":\"not_chair\",\"scope\":\"no\",\"evidence\":{\"id\":\"red '8' on wall near doorway\",\"association\":\"number positioned on wall, not on or adjacent to any chair-like object; person walking away partially overlaps region but no physical attachment\",\"category\":\"visible human figure in motion, wearing grey shirt and dark pants\",\"scope\":\"ID 8 is on wall, not associated with any chair; question asks for chairs in room, not people\"},\"uncertainties\":[{\"kind\":\"concrete_count_relevant\",\"detail\":\"ID 8 is on wall surface, not clearly attached to any object; proximity to person does not establish object identity\"}]}",
+        "usage": {
+          "prompt_tokens": 1719,
+          "completion_tokens": 147,
+          "total_tokens": 1866,
+          "completion_tokens_details": {
+            "text_tokens": 147
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 517,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-cb2ae2d8-bb2b-9d2e-bd36-90d8a4c32073",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:12:06.149059+00:00",
+        "elapsed_seconds": 22.013,
+        "kind": "verify",
+        "input_tokens": 1719,
+        "output_tokens": 147,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.003189,
+        "schema_status": "valid"
+      }
+    },
+    {
+      "cell_id": "V06",
+      "kind": "verify",
+      "scene_id": "scene0353_00",
+      "frame_id": "2081",
+      "target_id": "26",
+      "sampling_stratum": "extra_visible_id_probe",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2081.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 203937,
+        "sha256": "3de8dbc75c070baab52537102388e7c00b00a1debcf1ccb467ad305ff0ac7f41"
+      },
+      "payload_sha256": "311bcd964c8b36405f739436dd97a322b7903168d6d7ec201bd3da6247e66370",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/V06.json",
+      "reference": {
+        "cell_id": "V06",
+        "review_a": {
+          "observation_id": "V06",
+          "scene": "scene0353_00",
+          "frame": "2081",
+          "object_id": "26",
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "26出现在桌面右后缘及桌下暗区交界，旁边另有明确的蓝座木椅2；编号附近没有独立且连续可辨的另一套椅子结构。",
+          "uncertainties": [
+            "桌边、桌下暗区及邻近椅背相互遮挡。",
+            "无法确定26属于桌子、被遮挡物体还是其他实例。"
+          ]
+        },
+        "review_b": {
+          "observation_id": "V06",
+          "scene": "scene0353_00",
+          "frame": "2081",
+          "object_id": "26",
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "26在右上方桌面外缘附近，下面邻接暗部和右侧椅子；可见桌面连续木边，但没有独立的26号椅子轮廓。",
+          "uncertainties": [
+            "桌边、遮挡暗部和邻近椅子重叠，不能把投影位置直接当作实例归属。"
+          ]
+        },
+        "stage_consensus": {
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "uncertain",
+          "scope": "uncertain"
+        },
+        "binding_reference": "unresolved"
+      },
+      "old_observations": [],
+      "api": {
+        "id_visibility": "visible",
+        "association": "clear",
+        "category_label": "chair",
+        "category": "chair",
+        "scope": "yes",
+        "evidence": {
+          "id": "red number '26' clearly printed on the wooden desk surface near the right edge",
+          "association": "ID 26 is positioned directly above and adjacent to the chair (ID 2) seat and backrest; no other object occupies that spatial region; the chair is the only plausible physical referent",
+          "category": "wooden frame, padded seat, upright backrest with fabric covering—standard chair structure",
+          "scope": "chair is fully within room view, not occluded, and matches question scope (no color, table, or direction constraints specified)"
+        },
+        "uncertainties": []
+      },
+      "binding_decision": "retained",
+      "count_eligibility": "eligible_observation",
+      "binding_reference": "unresolved",
+      "stage_agreement": {
+        "id_visibility": true,
+        "association": false,
+        "category": false,
+        "scope": false
+      },
+      "historic_chair_claim": false,
+      "call": {
+        "cell_id": "V06",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:12:06.156215+00:00",
+        "http_status": 200,
+        "request_id": "0d6ec7d9-d7fa-94a2-be44-41b9c0d0cdc3",
+        "raw_answer": "{\n  \"id_visibility\": \"visible\",\n  \"association\": \"clear\",\n  \"category_label\": \"chair\",\n  \"category\": \"chair\",\n  \"scope\": \"yes\",\n  \"evidence\": {\n    \"id\": \"red number '26' clearly printed on the wooden desk surface near the right edge\",\n    \"association\": \"ID 26 is positioned directly above and adjacent to the chair (ID 2) seat and backrest; no other object occupies that spatial region; the chair is the only plausible physical referent\",\n    \"category\": \"wooden frame, padded seat, upright backrest with fabric covering—standard chair structure\",\n    \"scope\": \"chair is fully within room view, not occluded, and matches question scope (no color, table, or direction constraints specified)\"\n  },\n  \"uncertainties\": []\n}",
+        "usage": {
+          "prompt_tokens": 1720,
+          "completion_tokens": 178,
+          "total_tokens": 1898,
+          "completion_tokens_details": {
+            "text_tokens": 178
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 518,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-0d6ec7d9-d7fa-94a2-be44-41b9c0d0cdc3",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:12:26.685463+00:00",
+        "elapsed_seconds": 20.527,
+        "kind": "verify",
+        "input_tokens": 1720,
+        "output_tokens": 178,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.0035,
+        "schema_status": "valid"
+      }
+    },
+    {
+      "cell_id": "V07",
+      "kind": "verify",
+      "scene_id": "scene0353_00",
+      "frame_id": "2932",
+      "target_id": "27",
+      "sampling_stratum": "occlusion_and_candidate_table_omission",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2932.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 180142,
+        "sha256": "c6963013732c5a3fe7a632b7e6335e815370cfc82496d5633b19e8f86cd727be"
+      },
+      "payload_sha256": "4b065ac7a3c8e348c9382a1c50069ed0020b3acebc95c35d320b0d746af5c781",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/V07.json",
+      "reference": {
+        "cell_id": "V07",
+        "review_a": {
+          "observation_id": "V07",
+          "scene": "scene0353_00",
+          "frame": "2932",
+          "object_id": "27",
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "chair",
+          "scope": "yes",
+          "evidence": "前景橙布覆盖的物体具有独立窄高靠背轮廓、下方座部和底部支撑，可辨为椅子，位于室内沙发前；27靠近该物体底部及画面下缘，编号绑定弱于椅子本身的识别。",
+          "uncertainties": [
+            "大部分椅子结构被橙布遮挡。",
+            "27邻近椅底、地面和沙发边界；类别及范围针对可见橙布椅，不能当作编号归属已经确认。"
+          ]
+        },
+        "review_b": {
+          "observation_id": "V07",
+          "scene": "scene0353_00",
+          "frame": "2932",
+          "object_id": "27",
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "前景橙色布覆盖一个高而近矩形的家具轮廓，右侧有短凸起；27在其下缘附近，但坐面、支撑和实例边界大多被覆盖或裁切。",
+          "uncertainties": [
+            "该轮廓像披布椅背，仍缺少足够裸露结构确认椅子类别。",
+            "27靠近布下缘及底部杂物，编号绑定不充分。"
+          ]
+        },
+        "stage_consensus": {
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "disagreement",
+          "scope": "disagreement"
+        },
+        "binding_reference": "unresolved"
+      },
+      "old_observations": [],
+      "api": {
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category_label": "object draped with orange towel",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": {
+          "id": "red number '27' clearly visible on orange towel",
+          "association": "towel covers an underlying object; shape suggests a backrest and seat frame, but full structure not visible; could be chair, stool, or other support",
+          "category": "orange towel draped over unknown object; partial dark frame visible beneath lower edge, no armrests or legs confirmed",
+          "scope": "question asks for chairs in the room; this candidate is in foreground, but class unconfirmed"
+        },
+        "uncertainties": [
+          {
+            "kind": "concrete_count_relevant",
+            "detail": "towel obscures key structural features (legs, seat depth, back height) needed to distinguish chair from stool or other support; association of ID 27 to a chair is ambiguous"
+          }
+        ]
+      },
+      "binding_decision": "unresolved",
+      "count_eligibility": "pending",
+      "binding_reference": "unresolved",
+      "stage_agreement": {
+        "id_visibility": true,
+        "association": true,
+        "category": null,
+        "scope": null
+      },
+      "historic_chair_claim": false,
+      "call": {
+        "cell_id": "V07",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:12:26.690255+00:00",
+        "http_status": 200,
+        "request_id": "bc4df925-f33a-9e91-918d-b370adb95bd9",
+        "raw_answer": "{\n  \"id_visibility\": \"visible\",\n  \"association\": \"ambiguous\",\n  \"category_label\": \"object draped with orange towel\",\n  \"category\": \"uncertain\",\n  \"scope\": \"uncertain\",\n  \"evidence\": {\n    \"id\": \"red number '27' clearly visible on orange towel\",\n    \"association\": \"towel covers an underlying object; shape suggests a backrest and seat frame, but full structure not visible; could be chair, stool, or other support\",\n    \"category\": \"orange towel draped over unknown object; partial dark frame visible beneath lower edge, no armrests or legs confirmed\",\n    \"scope\": \"question asks for chairs in the room; this candidate is in foreground, but class unconfirmed\"\n  },\n  \"uncertainties\": [\n    {\n      \"kind\": \"concrete_count_relevant\",\n      \"detail\": \"towel obscures key structural features (legs, seat depth, back height) needed to distinguish chair from stool or other support; association of ID 27 to a chair is ambiguous\"\n    }\n  ]\n}",
+        "usage": {
+          "prompt_tokens": 1720,
+          "completion_tokens": 227,
+          "total_tokens": 1947,
+          "completion_tokens_details": {
+            "text_tokens": 227
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 518,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-bc4df925-f33a-9e91-918d-b370adb95bd9",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:12:37.087122+00:00",
+        "elapsed_seconds": 10.395,
+        "kind": "verify",
+        "input_tokens": 1720,
+        "output_tokens": 227,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.00399,
+        "schema_status": "valid"
+      }
+    },
+    {
+      "cell_id": "V08",
+      "kind": "verify",
+      "scene_id": "scene0353_00",
+      "frame_id": "2932",
+      "target_id": "7",
+      "sampling_stratum": "cropped_uncertain",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2932.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 180142,
+        "sha256": "c6963013732c5a3fe7a632b7e6335e815370cfc82496d5633b19e8f86cd727be"
+      },
+      "payload_sha256": "e7a6dfccd4fc3a2c6b598b42ce59cf2bce6c39facac44e1f09b2b301c25fdbae",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/V08.json",
+      "reference": {
+        "cell_id": "V08",
+        "review_a": {
+          "observation_id": "V08",
+          "scene": "scene0353_00",
+          "frame": "2932",
+          "object_id": "7",
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "not_chair",
+          "scope": "no",
+          "evidence": "7位于右下方宽大软垫上，周围软垫与右侧沙发主体连续，未见独立单椅的座框、腿或靠背边界；可见候选为沙发或其靠垫。",
+          "uncertainties": [
+            "不能判定7标的是整个沙发、单个软垫还是被遮挡对象。",
+            "not_chair针对可见沙发/软垫候选，不排除编号投影归属错误。"
+          ]
+        },
+        "review_b": {
+          "observation_id": "V08",
+          "scene": "scene0353_00",
+          "frame": "2932",
+          "object_id": "7",
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "not_chair",
+          "scope": "no",
+          "evidence": "7附近是前景宽大的黑色软垫，与右侧连续的多段靠背、宽座垫构成沙发外观；没有可分出的独立椅子结构。",
+          "uncertainties": [
+            "7在近景软垫区域，不能确定标的是整张沙发还是其上的垫子。",
+            "下方部分被裁切。"
+          ]
+        },
+        "stage_consensus": {
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "not_chair",
+          "scope": "no"
+        },
+        "binding_reference": "unresolved"
+      },
+      "old_observations": [
+        {
+          "old_cell": "Q3424_C2",
+          "observation_index": 11,
+          "object_id": "7",
+          "frame_id": "2932",
+          "category": "uncertain",
+          "in_scope": "uncertain",
+          "evidence": "black object labeled '7' on right end of couch; appears integrated with sofa",
+          "unresolved": [
+            "appears part of sofa, not separate chair"
+          ]
+        },
+        {
+          "old_cell": "Q3424_C4",
+          "observation_index": 9,
+          "object_id": "7",
+          "frame_id": "2932",
+          "category": "uncertain",
+          "in_scope": "uncertain",
+          "evidence": "object 7 on far right of couch; appears to be part of sofa arm or cushion, not a chair",
+          "unresolved": [
+            "object 7 is part of sofa, not a separate chair"
+          ]
+        }
+      ],
+      "api": {
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category_label": "unknown",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": {
+          "id": "red number 7 on dark fabric near sofa corner",
+          "association": "number 7 lies on a dark cushion-like surface that is part of a multi-cushion sofa assembly; no distinct chair structure (e.g., legs, backrest separation) visible under or near the number",
+          "category": "only soft upholstery visible; no chair-specific features (legs, frame, seat-back distinction) discernible",
+          "scope": "target ID 7 is on a sofa component, not an independent chair; question asks for chairs, and sofa ≠ chair per class definition"
+        },
+        "uncertainties": [
+          {
+            "kind": "concrete_count_relevant",
+            "detail": "ID 7 is placed on a dark cushion that appears integrated into a sofa; without visible legs or separate frame, cannot confirm it is a chair rather than part of the sofa"
+          }
+        ]
+      },
+      "binding_decision": "unresolved",
+      "count_eligibility": "pending",
+      "binding_reference": "unresolved",
+      "stage_agreement": {
+        "id_visibility": true,
+        "association": true,
+        "category": false,
+        "scope": false
+      },
+      "historic_chair_claim": false,
+      "call": {
+        "cell_id": "V08",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:12:37.098161+00:00",
+        "http_status": 200,
+        "request_id": "d0d91bbd-7a09-9635-8aaa-f28b5a43a91d",
+        "raw_answer": "{\"id_visibility\":\"visible\",\"association\":\"ambiguous\",\"category_label\":\"unknown\",\"category\":\"uncertain\",\"scope\":\"uncertain\",\"evidence\":{\"id\":\"red number 7 on dark fabric near sofa corner\",\"association\":\"number 7 lies on a dark cushion-like surface that is part of a multi-cushion sofa assembly; no distinct chair structure (e.g., legs, backrest separation) visible under or near the number\",\"category\":\"only soft upholstery visible; no chair-specific features (legs, frame, seat-back distinction) discernible\",\"scope\":\"target ID 7 is on a sofa component, not an independent chair; question asks for chairs, and sofa ≠ chair per class definition\"},\"uncertainties\":[{\"kind\":\"concrete_count_relevant\",\"detail\":\"ID 7 is placed on a dark cushion that appears integrated into a sofa; without visible legs or separate frame, cannot confirm it is a chair rather than part of the sofa\"}]}",
+        "usage": {
+          "prompt_tokens": 1719,
+          "completion_tokens": 191,
+          "total_tokens": 1910,
+          "completion_tokens_details": {
+            "text_tokens": 191
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 517,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-d0d91bbd-7a09-9635-8aaa-f28b5a43a91d",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:12:47.460427+00:00",
+        "elapsed_seconds": 10.359,
+        "kind": "verify",
+        "input_tokens": 1719,
+        "output_tokens": 191,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.003629,
+        "schema_status": "valid"
+      }
+    },
+    {
+      "cell_id": "V09",
+      "kind": "verify",
+      "scene_id": "scene0011_00",
+      "frame_id": "1356",
+      "target_id": "9",
+      "sampling_stratum": "suspected_wrong_frame",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/1356.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 152506,
+        "sha256": "8d5915f8f5a56e4708fc08ec125428b3a8408e152572641c00cfb3cde484d0f9"
+      },
+      "payload_sha256": "daa44a186a9e319140625b65a8766043aef211bcaaea67af8c88ad01e5befb33",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/V09.json",
+      "reference": {
+        "cell_id": "V09",
+        "review_a": {
+          "observation_id": "V09",
+          "scene": "scene0011_00",
+          "frame": "1356",
+          "object_id": "9",
+          "id_visibility": "absent",
+          "association": "unestablished",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "完整画面显示窗、厨房台面、橱柜和电器，可见标签为45、25及14，未发现9或可供绑定的9号椅子。",
+          "uncertainties": [
+            "编号未出现在该帧，不能判断其物体类别或相对桌子的方位。"
+          ]
+        },
+        "review_b": {
+          "observation_id": "V09",
+          "scene": "scene0011_00",
+          "frame": "1356",
+          "object_id": "9",
+          "id_visibility": "absent",
+          "association": "unestablished",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "完整画面为窗边台面、柜门和右侧高柜；可见45、25、14，没有出现9，也没有可供该编号绑定的椅子。",
+          "uncertainties": [
+            "不能由这一帧判断9在其他视角中的类别或位置。"
+          ]
+        },
+        "stage_consensus": {
+          "id_visibility": "absent",
+          "association": "unestablished",
+          "category": "uncertain",
+          "scope": "uncertain"
+        },
+        "binding_reference": "rejected"
+      },
+      "old_observations": [
+        {
+          "old_cell": "Q70_C2",
+          "observation_index": 4,
+          "object_id": "9",
+          "frame_id": "1356",
+          "category": "chair",
+          "in_scope": "uncertain",
+          "evidence": "brown chair (ID 9) visible, but table not in view to confirm left-of relation",
+          "unresolved": [
+            "table not visible, cannot verify left-of"
+          ]
+        },
+        {
+          "old_cell": "Q70_C4",
+          "observation_index": 5,
+          "object_id": "9",
+          "frame_id": "1356",
+          "category": "chair",
+          "in_scope": "uncertain",
+          "evidence": "chair ID 9 visible, but table 25 not fully in view; cannot confirm left-of relationship",
+          "unresolved": [
+            "table 25 not fully visible to verify relative position"
+          ]
+        }
+      ],
+      "api": null,
+      "binding_decision": "invalid_or_failed",
+      "count_eligibility": "pending",
+      "binding_reference": "rejected",
+      "stage_agreement": {
+        "id_visibility": null,
+        "association": null,
+        "category": null,
+        "scope": null
+      },
+      "historic_chair_claim": true,
+      "call": {
+        "cell_id": "V09",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:12:47.467258+00:00",
+        "http_status": 200,
+        "request_id": "5e4b622f-eee8-981d-ab5f-e811e6f60870",
+        "raw_answer": "{\"id_visibility\":\"absent\",\"association\":\"unestablished\",\"category_label\":\"unknown\",\"category\":\"uncertain\",\"scope\":\"uncertain\",\"evidence\":{\"id\":\"ID 9 not present in frame\",\"association\":\"\",\"category\":\"\",\"scope\":\"\"},\"uncertainties\":[{\"kind\":\"irrelevant_to_scope\",\"detail\":\"No object labeled 9 visible; question concerns brown chairs left of brown table, but no brown table or chairs are clearly visible in frame\"}]}",
+        "usage": {
+          "prompt_tokens": 1724,
+          "completion_tokens": 91,
+          "total_tokens": 1815,
+          "completion_tokens_details": {
+            "text_tokens": 91
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 522,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-5e4b622f-eee8-981d-ab5f-e811e6f60870",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:12:53.424741+00:00",
+        "elapsed_seconds": 5.955,
+        "kind": "verify",
+        "input_tokens": 1724,
+        "output_tokens": 91,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.002634,
+        "schema_status": "invalid",
+        "schema_error": "Missing stage evidence"
+      }
+    },
+    {
+      "cell_id": "V10",
+      "kind": "verify",
+      "scene_id": "scene0353_00",
+      "frame_id": "2932",
+      "target_id": "26",
+      "sampling_stratum": "suspected_wrong_frame",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2932.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 180142,
+        "sha256": "c6963013732c5a3fe7a632b7e6335e815370cfc82496d5633b19e8f86cd727be"
+      },
+      "payload_sha256": "761d0c106a6108268fc90c7d397428c4186d8585bb6110d95aa71ccaccdc2fbd",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/V10.json",
+      "reference": {
+        "cell_id": "V10",
+        "review_a": {
+          "observation_id": "V10",
+          "scene": "scene0353_00",
+          "frame": "2932",
+          "object_id": "26",
+          "id_visibility": "absent",
+          "association": "unestablished",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "完整画面可见8、14、42、1、5、27及7，未发现26；不能将橙布椅或沙发中的任一物体据此绑定为26。",
+          "uncertainties": [
+            "编号缺席不能证明对象在整间房中不存在。"
+          ]
+        },
+        "review_b": {
+          "observation_id": "V10",
+          "scene": "scene0353_00",
+          "frame": "2932",
+          "object_id": "26",
+          "id_visibility": "absent",
+          "association": "unestablished",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "完整画面可见门口、书架、披布家具和黑色沙发区域；没有出现26。",
+          "uncertainties": [
+            "编号未显示，不能借用附近其他编号或推断画外实例。"
+          ]
+        },
+        "stage_consensus": {
+          "id_visibility": "absent",
+          "association": "unestablished",
+          "category": "uncertain",
+          "scope": "uncertain"
+        },
+        "binding_reference": "rejected"
+      },
+      "old_observations": [
+        {
+          "old_cell": "Q3424_C2",
+          "observation_index": 6,
+          "object_id": "26",
+          "frame_id": "2932",
+          "category": "chair",
+          "in_scope": "yes",
+          "evidence": "same dark chair back (ID 26) visible behind couch on right side; consistent with Frame 1702",
+          "unresolved": []
+        }
+      ],
+      "api": {
+        "id_visibility": "absent",
+        "association": "unestablished",
+        "category_label": "unknown",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": {
+          "id": "ID 26 not present in frame",
+          "association": "no visible number 26 to associate",
+          "category": "no object linked to ID 26",
+          "scope": "target ID missing; scope cannot be evaluated"
+        },
+        "uncertainties": [
+          {
+            "kind": "irrelevant_to_scope",
+            "detail": "ID 26 is not visible; question asks for chair count, but no candidate tied to ID 26 exists"
+          }
+        ]
+      },
+      "binding_decision": "rejected",
+      "count_eligibility": "excluded",
+      "binding_reference": "rejected",
+      "stage_agreement": {
+        "id_visibility": true,
+        "association": true,
+        "category": true,
+        "scope": true
+      },
+      "historic_chair_claim": true,
+      "call": {
+        "cell_id": "V10",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:12:53.428700+00:00",
+        "http_status": 200,
+        "request_id": "657c94d5-0f35-94a3-accd-a52124bc738a",
+        "raw_answer": "{\n  \"id_visibility\": \"absent\",\n  \"association\": \"unestablished\",\n  \"category_label\": \"unknown\",\n  \"category\": \"uncertain\",\n  \"scope\": \"uncertain\",\n  \"evidence\": {\n    \"id\": \"ID 26 not present in frame\",\n    \"association\": \"no visible number 26 to associate\",\n    \"category\": \"no object linked to ID 26\",\n    \"scope\": \"target ID missing; scope cannot be evaluated\"\n  },\n  \"uncertainties\": [\n    {\n      \"kind\": \"irrelevant_to_scope\",\n      \"detail\": \"ID 26 is not visible; question asks for chair count, but no candidate tied to ID 26 exists\"\n    }\n  ]\n}",
+        "usage": {
+          "prompt_tokens": 1720,
+          "completion_tokens": 162,
+          "total_tokens": 1882,
+          "completion_tokens_details": {
+            "text_tokens": 162
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 518,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-657c94d5-0f35-94a3-accd-a52124bc738a",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:13:03.483213+00:00",
+        "elapsed_seconds": 10.052,
+        "kind": "verify",
+        "input_tokens": 1720,
+        "output_tokens": 162,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.00334,
+        "schema_status": "valid"
+      }
+    },
+    {
+      "cell_id": "V11",
+      "kind": "verify",
+      "scene_id": "scene0251_00",
+      "frame_id": "1516",
+      "target_id": "27",
+      "sampling_stratum": "nonchair_control",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/1516.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 263609,
+        "sha256": "8d3ec8e8a560905f4368e09808c1a19bb49a711332471d984073a37d8da8db7d"
+      },
+      "payload_sha256": "964e879053cd4d47dadeca2e142d55e067e63cc90d1888ea36ce93c063f58fa3",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/V11.json",
+      "reference": {
+        "cell_id": "V11",
+        "review_a": {
+          "observation_id": "V11",
+          "scene": "scene0251_00",
+          "frame": "1516",
+          "object_id": "27",
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "not_chair",
+          "scope": "no",
+          "evidence": "27位于左侧浅色柜体中部，竖直外框及上下多层抽屉/分层面板连续可见，是柜体结构；画面内未见该处座面、椅背或椅腿。",
+          "uncertainties": [
+            "柜体左缘被裁切；视觉绑定未经过实例分割验证。"
+          ]
+        },
+        "review_b": {
+          "observation_id": "V11",
+          "scene": "scene0251_00",
+          "frame": "1516",
+          "object_id": "27",
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "not_chair",
+          "scope": "no",
+          "evidence": "27位于左侧浅色高柜的宽大平面内；横向层缝和封闭矩形柜体清楚，周围没有椅背、坐面或椅腿结构。",
+          "uncertainties": []
+        },
+        "stage_consensus": {
+          "id_visibility": "visible",
+          "association": "clear",
+          "category": "not_chair",
+          "scope": "no"
+        },
+        "binding_reference": "rejected"
+      },
+      "old_observations": [],
+      "api": {
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category_label": "file cabinet",
+        "category": "not_chair",
+        "scope": "no",
+        "evidence": {
+          "id": "red '27' on white cabinet drawer front",
+          "association": "number placed on vertical cabinet with no chair-like structure; no table visible nearby",
+          "category": "rectangular metal cabinet with horizontal drawers, no legs or seat",
+          "scope": "no table present in frame; object is not near any table"
+        },
+        "uncertainties": [
+          {
+            "kind": "concrete_count_relevant",
+            "detail": "ID 27 is on a cabinet, not a chair; question asks for chairs surrounding a table, but no table is visible"
+          }
+        ]
+      },
+      "binding_decision": "unresolved",
+      "count_eligibility": "pending",
+      "binding_reference": "rejected",
+      "stage_agreement": {
+        "id_visibility": true,
+        "association": false,
+        "category": true,
+        "scope": true
+      },
+      "historic_chair_claim": false,
+      "call": {
+        "cell_id": "V11",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:13:03.532081+00:00",
+        "http_status": 200,
+        "request_id": "db99802f-ab2f-93b9-b63c-64b83974153e",
+        "raw_answer": "{\"id_visibility\":\"visible\",\"association\":\"ambiguous\",\"category_label\":\"file cabinet\",\"category\":\"not_chair\",\"scope\":\"no\",\"evidence\":{\"id\":\"red '27' on white cabinet drawer front\",\"association\":\"number placed on vertical cabinet with no chair-like structure; no table visible nearby\",\"category\":\"rectangular metal cabinet with horizontal drawers, no legs or seat\",\"scope\":\"no table present in frame; object is not near any table\"},\"uncertainties\":[{\"kind\":\"concrete_count_relevant\",\"detail\":\"ID 27 is on a cabinet, not a chair; question asks for chairs surrounding a table, but no table is visible\"}]}",
+        "usage": {
+          "prompt_tokens": 1719,
+          "completion_tokens": 133,
+          "total_tokens": 1852,
+          "completion_tokens_details": {
+            "text_tokens": 133
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 517,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-db99802f-ab2f-93b9-b63c-64b83974153e",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:13:16.537696+00:00",
+        "elapsed_seconds": 13.004,
+        "kind": "verify",
+        "input_tokens": 1719,
+        "output_tokens": 133,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.003049,
+        "schema_status": "valid"
+      }
+    },
+    {
+      "cell_id": "V12",
+      "kind": "verify",
+      "scene_id": "scene0011_00",
+      "frame_id": "1657",
+      "target_id": "23",
+      "sampling_stratum": "suspected_projection_binding",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/1657.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 174762,
+        "sha256": "d63ba11eac51fa48c35d489e35fb4c3442a1b142f07fd902485a31665956af73"
+      },
+      "payload_sha256": "0ed3b10ebbcff4aa82bef1d67dad961f8140d450e2bbdb7bdafe26b80b72a71e",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/V12.json",
+      "reference": {
+        "cell_id": "V12",
+        "review_a": {
+          "observation_id": "V12",
+          "scene": "scene0011_00",
+          "frame": "1657",
+          "object_id": "23",
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "23贴近大桌边缘与前景棕色椅背顶缘的交界；同一前景椅背另有11，邻椅有13，无法仅靠23的落点确定它属于桌子还是椅子。",
+          "uncertainties": [
+            "桌边和椅背重叠，缺少引线或分割证据。",
+            "问题中的左侧参照未由该帧唯一确定。"
+          ]
+        },
+        "review_b": {
+          "observation_id": "V12",
+          "scene": "scene0011_00",
+          "frame": "1657",
+          "object_id": "23",
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "23位于近景棕色椅背上缘与桌面、桌边交叠处；近景椅子本体可辨，但编号不能仅据该重叠位置绑定为椅子。",
+          "uncertainties": [
+            "23可能投影到遮挡物上，桌子与椅子的归属未建立。",
+            "问题中的桌子左侧缺少固定参照方向，不能仅用此斜视图确定。"
+          ]
+        },
+        "stage_consensus": {
+          "id_visibility": "visible",
+          "association": "ambiguous",
+          "category": "uncertain",
+          "scope": "uncertain"
+        },
+        "binding_reference": "unresolved"
+      },
+      "old_observations": [
+        {
+          "old_cell": "Q70_C2",
+          "observation_index": 9,
+          "object_id": "23",
+          "frame_id": "1657",
+          "category": "chair",
+          "in_scope": "no",
+          "evidence": "brown chair (ID 23) visible at far end/right side of table (ID 14) in Frame 1657",
+          "unresolved": []
+        },
+        {
+          "old_cell": "Q70_C4",
+          "observation_index": 10,
+          "object_id": "23",
+          "frame_id": "1657",
+          "category": "chair",
+          "in_scope": "no",
+          "evidence": "chair ID 23 is on right side of table ID 25",
+          "unresolved": []
+        }
+      ],
+      "api": {
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category_label": "brown upholstered stool-like object",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": {
+          "id": "red '23' projected on table surface near chair back",
+          "association": "number 23 lies on reflective table surface, not on or directly adjacent to any single chair; multiple brown chairs (11,13,9,10) surround that region, with no clear attachment to one",
+          "category": "object under ID 23 is not fully visible; only table surface and partial chair backs are in that zone",
+          "scope": "cannot confirm if the object associated with 23 is a chair, nor its position relative to the brown table (the table itself is the anchor, but direction left requires unambiguous chair identity)"
+        },
+        "uncertainties": [
+          {
+            "kind": "concrete_count_relevant",
+            "detail": "ID 23 is on the table, not on a chair; multiple brown chairs cluster near it, making association ambiguous—could belong to none or any of them"
+          }
+        ]
+      },
+      "binding_decision": "unresolved",
+      "count_eligibility": "pending",
+      "binding_reference": "unresolved",
+      "stage_agreement": {
+        "id_visibility": true,
+        "association": true,
+        "category": true,
+        "scope": true
+      },
+      "historic_chair_claim": true,
+      "call": {
+        "cell_id": "V12",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:13:16.544309+00:00",
+        "http_status": 200,
+        "request_id": "5cee7611-eb79-9eca-a888-5229c71adb64",
+        "raw_answer": "{\n  \"id_visibility\": \"visible\",\n  \"association\": \"ambiguous\",\n  \"category_label\": \"brown upholstered stool-like object\",\n  \"category\": \"uncertain\",\n  \"scope\": \"uncertain\",\n  \"evidence\": {\n    \"id\": \"red '23' projected on table surface near chair back\",\n    \"association\": \"number 23 lies on reflective table surface, not on or directly adjacent to any single chair; multiple brown chairs (11,13,9,10) surround that region, with no clear attachment to one\",\n    \"category\": \"object under ID 23 is not fully visible; only table surface and partial chair backs are in that zone\",\n    \"scope\": \"cannot confirm if the object associated with 23 is a chair, nor its position relative to the brown table (the table itself is the anchor, but direction left requires unambiguous chair identity)\"\n  },\n  \"uncertainties\": [\n    {\n      \"kind\": \"concrete_count_relevant\",\n      \"detail\": \"ID 23 is on the table, not on a chair; multiple brown chairs cluster near it, making association ambiguous—could belong to none or any of them\"\n    }\n  ]\n}",
+        "usage": {
+          "prompt_tokens": 1725,
+          "completion_tokens": 259,
+          "total_tokens": 1984,
+          "completion_tokens_details": {
+            "text_tokens": 259
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 523,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-5cee7611-eb79-9eca-a888-5229c71adb64",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:13:27.300686+00:00",
+        "elapsed_seconds": 10.754,
+        "kind": "verify",
+        "input_tokens": 1725,
+        "output_tokens": 259,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.004315,
+        "schema_status": "valid"
+      }
+    }
+  ],
+  "inventories": [
+    {
+      "cell_id": "I01",
+      "kind": "inventory",
+      "scene_id": "scene0353_00",
+      "frame_id": "2932",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2932.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 180142,
+        "sha256": "c6963013732c5a3fe7a632b7e6335e815370cfc82496d5633b19e8f86cd727be"
+      },
+      "payload_sha256": "74e861a0c21cd44be5cda76ef9315bcf9e0e95330588031811b07cbbe13a0d26",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/I01.json",
+      "api": null,
+      "call": {
+        "cell_id": "I01",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:09:12.941932+00:00",
+        "http_status": 200,
+        "request_id": "0dbf0f46-6654-9f0b-bc6c-8a90233d845a",
+        "raw_answer": "{\n  \"candidates\": [\n    {\n      \"object_id\": \"27\",\n      \"association\": \"clear\",\n      \"category\": \"chair\",\n      \"scope\": \"yes\",\n      \"location\": \"foreground left, orange towel draped over backrest and seat, metal frame visible below\",\n      \"evidence\": \"visible chair-like structure with backrest, seat, and legs; towel covers but does not obscure underlying form; positioned near doorway, within room scope\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"8\",\n      \"association\": \"unestablished\",\n      \"category\": \"uncertain\",\n      \"scope\": \"yes\",\n      \"location\": \"mid-left hallway, person walking away, red number 8 on wall beside them\",\n      \"evidence\": \"no visible seating object; number 8 is on wall, not on or near any candidate chair; person occludes potential background items\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"number 8 is wall-mounted and not associated with any visible object; no chair visible in that region\"\n        }\n      ]\n    },\n    {\n      \"object_id\": \"14\",\n      \"association\": \"ambiguous\",\n      \"category\": \"not_chair\",\n      \"scope\": \"yes\",\n      \"location\": \"wooden shelf unit center, red number 14 on front edge of middle shelf\",\n      \"evidence\": \"shelf unit with bottles, iron, and containers; no seat, backrest, or leg structure; clearly a storage unit\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"number 14 is on shelf, not on adjacent object; no chair component visible at that location\"\n        }\n      ]\n    },\n    {\n      \"object_id\": \"42\",\n      \"association\": \"unestablished\",\n      \"category\": \"not_chair\",\n      \"scope\": \"yes\",\n      \"location\": \"behind sofa, white board leaning against wall/shelf, red number 42 on board surface\",\n      \"evidence\": \"flat white board, no seating features; supported by shelf and wall; not a chair\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"number 42 is on white board, which is not a chair; no chair visible behind sofa in that area\"\n        }\n      ]\n    },\n    {\n      \"object_id\": \"1\",\n      \"association\": \"unestablished\",\n      \"category\": \"not_chair\",\n      \"scope\": \"yes\",\n      \"location\": \"sofa cushion, black pillow with red number 1 on it\",\n      \"evidence\": \"pillow on dark sofa; sofa is explicitly not a chair per class definition\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"5\",\n      \"association\": \"unestablished\",\n      \"category\": \"not_chair\",\n      \"scope\": \"yes\",\n      \"location\": \"sofa, blue clothing item near pillow 1, red number 5 on fabric\",\n      \"evidence\": \"clothing on sofa; no chair structure; sofa excluded by definition\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"7\",\n      \"association\": \"unestablished\",\n      \"category\": \"not_chair\",\n      \"scope\": \"yes\",\n      \"location\": \"sofa arm/seat, red number 7 on dark fabric\",\n      \"evidence\": \"part of same sofa; no independent chair structure visible\",\n      \"uncertainties\": []\n    }\n  ]\n}",
+        "usage": {
+          "prompt_tokens": 1687,
+          "completion_tokens": 783,
+          "total_tokens": 2470,
+          "completion_tokens_details": {
+            "text_tokens": 783
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 485,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-0dbf0f46-6654-9f0b-bc6c-8a90233d845a",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:09:38.318771+00:00",
+        "elapsed_seconds": 25.377,
+        "kind": "inventory",
+        "input_tokens": 1687,
+        "output_tokens": 783,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.009517,
+        "schema_status": "invalid",
+        "schema_error": "Ambiguous inventory binding must use null ID"
+      }
+    },
+    {
+      "cell_id": "I02",
+      "kind": "inventory",
+      "scene_id": "scene0251_00",
+      "frame_id": "880",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/880.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 307978,
+        "sha256": "3ac95d4f77bf397ad8795935704e87594cf772cdc22c785ccdf015b6af6565ed"
+      },
+      "payload_sha256": "020d867154af0932a7914b4ada008c4a0d161ae40bb9df66133a9e6b2f43c8f9",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/I02.json",
+      "api": null,
+      "call": {
+        "cell_id": "I02",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:09:38.325002+00:00",
+        "http_status": 200,
+        "request_id": "128ebb19-90d5-9606-98d3-a3d7a1605ba0",
+        "raw_answer": "{\n  \"candidates\": [\n    {\n      \"object_id\": \"4\",\n      \"association\": \"clear\",\n      \"category\": \"chair\",\n      \"scope\": \"yes\",\n      \"location\": \"left side of table, full wooden chair with vertical slats and armrests, facing table\",\n      \"evidence\": \"visible four legs, seat, backrest with slats, and armrests; positioned adjacent to table edge, consistent with surrounding seating\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"3\",\n      \"association\": \"clear\",\n      \"category\": \"chair\",\n      \"scope\": \"yes\",\n      \"location\": \"right foreground, wooden chair with slatted back and armrest, angled toward table\",\n      \"evidence\": \"visible seat, backrest, armrest, and two front legs; placed directly beside table edge, within immediate surround\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"6\",\n      \"association\": \"unestablished\",\n      \"category\": \"uncertain\",\n      \"scope\": \"uncertain\",\n      \"location\": \"on tabletop surface, near right edge\",\n      \"evidence\": \"red numeral '6' projected onto table top; no visible chair structure associated; table edge and wall behind suggest possible hidden seating but no chair parts visible\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"numeral '6' on table does not correspond to any visible chair; cannot confirm if it labels a hidden or occluded chair behind table or wall\"\n        }\n      ]\n    }\n  ]\n}",
+        "usage": {
+          "prompt_tokens": 1686,
+          "completion_tokens": 348,
+          "total_tokens": 2034,
+          "completion_tokens_details": {
+            "text_tokens": 348
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 484,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-128ebb19-90d5-9606-98d3-a3d7a1605ba0",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:10:10.635599+00:00",
+        "elapsed_seconds": 32.309,
+        "kind": "inventory",
+        "input_tokens": 1686,
+        "output_tokens": 348,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.005166,
+        "schema_status": "invalid",
+        "schema_error": "Ambiguous inventory binding must use null ID"
+      }
+    },
+    {
+      "cell_id": "I03",
+      "kind": "inventory",
+      "scene_id": "scene0011_00",
+      "frame_id": "2033",
+      "image": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/2033.jpg",
+        "dimensions": [
+          1296,
+          968
+        ],
+        "bytes": 199110,
+        "sha256": "84ef172dd6dea8003cd333d63963113a839cc951801f652589f2139235c4c28d"
+      },
+      "payload_sha256": "eccc6e1d891be23aa20684d1a45999feb9a4cf75a36a8e89380a2be133a847b3",
+      "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/requests/I03.json",
+      "api": null,
+      "call": {
+        "cell_id": "I03",
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T16:10:10.647190+00:00",
+        "http_status": 200,
+        "request_id": "d7c619fa-fd61-9c76-9fc6-e0214f6556c1",
+        "raw_answer": "{\n  \"candidates\": [\n    {\n      \"object_id\": \"12\",\n      \"association\": \"clear\",\n      \"category\": \"chair\",\n      \"scope\": \"yes\",\n      \"location\": \"leftmost brown chair, front row, fully visible back and seat\",\n      \"evidence\": \"brown upholstered back and seat, four dark legs, positioned left of glass-topped table with brown frame; clearly left of the brown table (table legs and edge visible at center-right)\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"23\",\n      \"association\": \"clear\",\n      \"category\": \"chair\",\n      \"scope\": \"yes\",\n      \"location\": \"second brown chair from left, front row, partially occluding 12\",\n      \"evidence\": \"brown upholstered back and seat, dark legs, directly right of object 12 and still left of the brown table’s visible edge and support structure\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"2\",\n      \"association\": \"clear\",\n      \"category\": \"chair\",\n      \"scope\": \"yes\",\n      \"location\": \"third brown chair from left, front row, right of 23\",\n      \"evidence\": \"brown upholstered back and seat, dark legs; positioned immediately left of the visible brown table leg and frame junction; still left of the table’s main surface/support\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"3\",\n      \"association\": \"ambiguous\",\n      \"category\": \"chair\",\n      \"scope\": \"uncertain\",\n      \"location\": \"back-row brown chair, behind and right of 2\",\n      \"evidence\": \"brown backrest visible above table surface; spatial relation to table ambiguous due to occlusion by table top and perspective—may be left or right of table depending on table depth and chair alignment\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"occlusion by table top prevents confirming if chair 3 is left of the brown table’s full extent; table edge not visible behind chair 3\"\n        }\n      ]\n    },\n    {\n      \"object_id\": \"5\",\n      \"association\": \"ambiguous\",\n      \"category\": \"chair\",\n      \"scope\": \"uncertain\",\n      \"location\": \"back-row brown chair, left side, partially seen behind 12 and 23\",\n      \"evidence\": \"brown backrest visible through gap between chairs 12 and 23; exact lateral position relative to table uncertain due to parallax and partial view\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"only upper back visible; cannot confirm if seat/base lies left of the brown table’s left edge due to occlusion and lack of reference points\"\n        }\n      ]\n    },\n    {\n      \"object_id\": \"25\",\n      \"association\": \"unestablished\",\n      \"category\": \"uncertain\",\n      \"scope\": \"uncertain\",\n      \"location\": \"small red number near window, no clear object beneath\",\n      \"evidence\": \"number 25 appears over bright window glare; no discernible chair structure visible under or near it\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"no visible object associated with ID 25; projection may be on window or wall, not a chair\"\n        }\n      ]\n    },\n    {\n      \"object_id\": \"45\",\n      \"association\": \"unestablished\",\n      \"category\": \"uncertain\",\n      \"scope\": \"uncertain\",\n      \"location\": \"red number near top-left corner, over reflective surface\",\n      \"evidence\": \"ID 45 overlaid on bright reflection; no chair shape or structure identifiable beneath\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"no visible candidate object for ID 45; likely projected on glass or wall, not a chair\"\n        }\n      ]\n    }\n  ]\n}",
+        "usage": {
+          "prompt_tokens": 1692,
+          "completion_tokens": 879,
+          "total_tokens": 2571,
+          "completion_tokens_details": {
+            "text_tokens": 879
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 1202,
+            "text_tokens": 490,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-d7c619fa-fd61-9c76-9fc6-e0214f6556c1",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T16:10:40.944387+00:00",
+        "elapsed_seconds": 30.296,
+        "kind": "inventory",
+        "input_tokens": 1692,
+        "output_tokens": 879,
+        "image_tokens": 1202,
+        "cached_tokens": 0,
+        "estimated_cny_uncached": 0.010482,
+        "schema_status": "invalid",
+        "schema_error": "Ambiguous inventory binding must use null ID"
+      }
+    }
+  ],
+  "omission_comparison": [],
+  "scan_reference_coverage": [],
+  "calls": [
+    {
+      "cell_id": "I01",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:09:12.941932+00:00",
+      "http_status": 200,
+      "request_id": "0dbf0f46-6654-9f0b-bc6c-8a90233d845a",
+      "raw_answer": "{\n  \"candidates\": [\n    {\n      \"object_id\": \"27\",\n      \"association\": \"clear\",\n      \"category\": \"chair\",\n      \"scope\": \"yes\",\n      \"location\": \"foreground left, orange towel draped over backrest and seat, metal frame visible below\",\n      \"evidence\": \"visible chair-like structure with backrest, seat, and legs; towel covers but does not obscure underlying form; positioned near doorway, within room scope\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"8\",\n      \"association\": \"unestablished\",\n      \"category\": \"uncertain\",\n      \"scope\": \"yes\",\n      \"location\": \"mid-left hallway, person walking away, red number 8 on wall beside them\",\n      \"evidence\": \"no visible seating object; number 8 is on wall, not on or near any candidate chair; person occludes potential background items\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"number 8 is wall-mounted and not associated with any visible object; no chair visible in that region\"\n        }\n      ]\n    },\n    {\n      \"object_id\": \"14\",\n      \"association\": \"ambiguous\",\n      \"category\": \"not_chair\",\n      \"scope\": \"yes\",\n      \"location\": \"wooden shelf unit center, red number 14 on front edge of middle shelf\",\n      \"evidence\": \"shelf unit with bottles, iron, and containers; no seat, backrest, or leg structure; clearly a storage unit\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"number 14 is on shelf, not on adjacent object; no chair component visible at that location\"\n        }\n      ]\n    },\n    {\n      \"object_id\": \"42\",\n      \"association\": \"unestablished\",\n      \"category\": \"not_chair\",\n      \"scope\": \"yes\",\n      \"location\": \"behind sofa, white board leaning against wall/shelf, red number 42 on board surface\",\n      \"evidence\": \"flat white board, no seating features; supported by shelf and wall; not a chair\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"number 42 is on white board, which is not a chair; no chair visible behind sofa in that area\"\n        }\n      ]\n    },\n    {\n      \"object_id\": \"1\",\n      \"association\": \"unestablished\",\n      \"category\": \"not_chair\",\n      \"scope\": \"yes\",\n      \"location\": \"sofa cushion, black pillow with red number 1 on it\",\n      \"evidence\": \"pillow on dark sofa; sofa is explicitly not a chair per class definition\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"5\",\n      \"association\": \"unestablished\",\n      \"category\": \"not_chair\",\n      \"scope\": \"yes\",\n      \"location\": \"sofa, blue clothing item near pillow 1, red number 5 on fabric\",\n      \"evidence\": \"clothing on sofa; no chair structure; sofa excluded by definition\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"7\",\n      \"association\": \"unestablished\",\n      \"category\": \"not_chair\",\n      \"scope\": \"yes\",\n      \"location\": \"sofa arm/seat, red number 7 on dark fabric\",\n      \"evidence\": \"part of same sofa; no independent chair structure visible\",\n      \"uncertainties\": []\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 1687,
+        "completion_tokens": 783,
+        "total_tokens": 2470,
+        "completion_tokens_details": {
+          "text_tokens": 783
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 485,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-0dbf0f46-6654-9f0b-bc6c-8a90233d845a",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:09:38.318771+00:00",
+      "elapsed_seconds": 25.377,
+      "kind": "inventory",
+      "input_tokens": 1687,
+      "output_tokens": 783,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.009517,
+      "schema_status": "invalid",
+      "schema_error": "Ambiguous inventory binding must use null ID"
+    },
+    {
+      "cell_id": "I02",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:09:38.325002+00:00",
+      "http_status": 200,
+      "request_id": "128ebb19-90d5-9606-98d3-a3d7a1605ba0",
+      "raw_answer": "{\n  \"candidates\": [\n    {\n      \"object_id\": \"4\",\n      \"association\": \"clear\",\n      \"category\": \"chair\",\n      \"scope\": \"yes\",\n      \"location\": \"left side of table, full wooden chair with vertical slats and armrests, facing table\",\n      \"evidence\": \"visible four legs, seat, backrest with slats, and armrests; positioned adjacent to table edge, consistent with surrounding seating\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"3\",\n      \"association\": \"clear\",\n      \"category\": \"chair\",\n      \"scope\": \"yes\",\n      \"location\": \"right foreground, wooden chair with slatted back and armrest, angled toward table\",\n      \"evidence\": \"visible seat, backrest, armrest, and two front legs; placed directly beside table edge, within immediate surround\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"6\",\n      \"association\": \"unestablished\",\n      \"category\": \"uncertain\",\n      \"scope\": \"uncertain\",\n      \"location\": \"on tabletop surface, near right edge\",\n      \"evidence\": \"red numeral '6' projected onto table top; no visible chair structure associated; table edge and wall behind suggest possible hidden seating but no chair parts visible\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"numeral '6' on table does not correspond to any visible chair; cannot confirm if it labels a hidden or occluded chair behind table or wall\"\n        }\n      ]\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 1686,
+        "completion_tokens": 348,
+        "total_tokens": 2034,
+        "completion_tokens_details": {
+          "text_tokens": 348
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 484,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-128ebb19-90d5-9606-98d3-a3d7a1605ba0",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:10:10.635599+00:00",
+      "elapsed_seconds": 32.309,
+      "kind": "inventory",
+      "input_tokens": 1686,
+      "output_tokens": 348,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.005166,
+      "schema_status": "invalid",
+      "schema_error": "Ambiguous inventory binding must use null ID"
+    },
+    {
+      "cell_id": "I03",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:10:10.647190+00:00",
+      "http_status": 200,
+      "request_id": "d7c619fa-fd61-9c76-9fc6-e0214f6556c1",
+      "raw_answer": "{\n  \"candidates\": [\n    {\n      \"object_id\": \"12\",\n      \"association\": \"clear\",\n      \"category\": \"chair\",\n      \"scope\": \"yes\",\n      \"location\": \"leftmost brown chair, front row, fully visible back and seat\",\n      \"evidence\": \"brown upholstered back and seat, four dark legs, positioned left of glass-topped table with brown frame; clearly left of the brown table (table legs and edge visible at center-right)\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"23\",\n      \"association\": \"clear\",\n      \"category\": \"chair\",\n      \"scope\": \"yes\",\n      \"location\": \"second brown chair from left, front row, partially occluding 12\",\n      \"evidence\": \"brown upholstered back and seat, dark legs, directly right of object 12 and still left of the brown table’s visible edge and support structure\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"2\",\n      \"association\": \"clear\",\n      \"category\": \"chair\",\n      \"scope\": \"yes\",\n      \"location\": \"third brown chair from left, front row, right of 23\",\n      \"evidence\": \"brown upholstered back and seat, dark legs; positioned immediately left of the visible brown table leg and frame junction; still left of the table’s main surface/support\",\n      \"uncertainties\": []\n    },\n    {\n      \"object_id\": \"3\",\n      \"association\": \"ambiguous\",\n      \"category\": \"chair\",\n      \"scope\": \"uncertain\",\n      \"location\": \"back-row brown chair, behind and right of 2\",\n      \"evidence\": \"brown backrest visible above table surface; spatial relation to table ambiguous due to occlusion by table top and perspective—may be left or right of table depending on table depth and chair alignment\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"occlusion by table top prevents confirming if chair 3 is left of the brown table’s full extent; table edge not visible behind chair 3\"\n        }\n      ]\n    },\n    {\n      \"object_id\": \"5\",\n      \"association\": \"ambiguous\",\n      \"category\": \"chair\",\n      \"scope\": \"uncertain\",\n      \"location\": \"back-row brown chair, left side, partially seen behind 12 and 23\",\n      \"evidence\": \"brown backrest visible through gap between chairs 12 and 23; exact lateral position relative to table uncertain due to parallax and partial view\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"only upper back visible; cannot confirm if seat/base lies left of the brown table’s left edge due to occlusion and lack of reference points\"\n        }\n      ]\n    },\n    {\n      \"object_id\": \"25\",\n      \"association\": \"unestablished\",\n      \"category\": \"uncertain\",\n      \"scope\": \"uncertain\",\n      \"location\": \"small red number near window, no clear object beneath\",\n      \"evidence\": \"number 25 appears over bright window glare; no discernible chair structure visible under or near it\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"no visible object associated with ID 25; projection may be on window or wall, not a chair\"\n        }\n      ]\n    },\n    {\n      \"object_id\": \"45\",\n      \"association\": \"unestablished\",\n      \"category\": \"uncertain\",\n      \"scope\": \"uncertain\",\n      \"location\": \"red number near top-left corner, over reflective surface\",\n      \"evidence\": \"ID 45 overlaid on bright reflection; no chair shape or structure identifiable beneath\",\n      \"uncertainties\": [\n        {\n          \"kind\": \"concrete_count_relevant\",\n          \"detail\": \"no visible candidate object for ID 45; likely projected on glass or wall, not a chair\"\n        }\n      ]\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 1692,
+        "completion_tokens": 879,
+        "total_tokens": 2571,
+        "completion_tokens_details": {
+          "text_tokens": 879
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 490,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-d7c619fa-fd61-9c76-9fc6-e0214f6556c1",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:10:40.944387+00:00",
+      "elapsed_seconds": 30.296,
+      "kind": "inventory",
+      "input_tokens": 1692,
+      "output_tokens": 879,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.010482,
+      "schema_status": "invalid",
+      "schema_error": "Ambiguous inventory binding must use null ID"
+    },
+    {
+      "cell_id": "V01",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:10:40.946079+00:00",
+      "http_status": 200,
+      "request_id": "0c7bb9e4-3366-9b75-a3d0-0c317a3ef4e9",
+      "raw_answer": "{\n  \"id_visibility\": \"visible\",\n  \"association\": \"clear\",\n  \"category_label\": \"chair\",\n  \"category\": \"chair\",\n  \"scope\": \"yes\",\n  \"evidence\": {\n    \"id\": \"red number '2' clearly printed on the seat cushion of a wooden-framed chair\",\n    \"association\": \"the number is centered on the dark seat pad, with no overlapping objects or projection artifacts; the chair’s legs and frame are fully visible beneath it\",\n    \"category\": \"wooden four-legged frame, padded rectangular seat, upright backrest—standard chair structure\",\n    \"scope\": \"the chair is fully within the room’s visible floor area, not occluded, and no anchor table or direction constraint excludes it\"\n  },\n  \"uncertainties\": []\n}",
+      "usage": {
+        "prompt_tokens": 1719,
+        "completion_tokens": 167,
+        "total_tokens": 1886,
+        "completion_tokens_details": {
+          "text_tokens": 167
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 517,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-0c7bb9e4-3366-9b75-a3d0-0c317a3ef4e9",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:11:01.139207+00:00",
+      "elapsed_seconds": 20.193,
+      "kind": "verify",
+      "input_tokens": 1719,
+      "output_tokens": 167,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.003389,
+      "schema_status": "valid"
+    },
+    {
+      "cell_id": "V02",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:11:01.145784+00:00",
+      "http_status": 200,
+      "request_id": "7ba37bee-6de8-9023-a5d2-372202a05c92",
+      "raw_answer": "{\"id_visibility\":\"visible\",\"association\":\"ambiguous\",\"category_label\":\"partial dark curved object with base\",\"category\":\"uncertain\",\"scope\":\"uncertain\",\"evidence\":{\"id\":\"red '59' near left lower edge on dark curved surface\",\"association\":\"number placed near a dark curved object with a visible black cylindrical base; adjacent clutter (shoes, bag) and low lighting prevent definitive linkage\",\"category\":\"only a curved dark surface and one black cylindrical leg/base visible; no seat, back, or full structure to confirm chair\",\"scope\":\"no anchor table or direction specified in question; object lies on floor near desk leg but scope not constrained by table/direction\"},\"uncertainties\":[{\"kind\":\"concrete_count_relevant\",\"detail\":\"ID 59 is near a partial dark object with a single visible leg/base; cannot confirm if this is a chair due to occlusion and lack of seat/back evidence\"}]}",
+      "usage": {
+        "prompt_tokens": 1720,
+        "completion_tokens": 185,
+        "total_tokens": 1905,
+        "completion_tokens_details": {
+          "text_tokens": 185
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 518,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-7ba37bee-6de8-9023-a5d2-372202a05c92",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:11:12.047972+00:00",
+      "elapsed_seconds": 10.901,
+      "kind": "verify",
+      "input_tokens": 1720,
+      "output_tokens": 185,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.00357,
+      "schema_status": "valid"
+    },
+    {
+      "cell_id": "V03",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:11:12.055970+00:00",
+      "http_status": 200,
+      "request_id": "ea471a03-ea10-97e1-a940-b0f11adf8880",
+      "raw_answer": "{\n  \"id_visibility\": \"visible\",\n  \"association\": \"clear\",\n  \"category_label\": \"wooden chair with slatted back and armrests\",\n  \"category\": \"chair\",\n  \"scope\": \"yes\",\n  \"evidence\": {\n    \"id\": \"red number '3' clearly printed on seat of right foreground wooden chair\",\n    \"association\": \"number sits centrally on seat surface, no overlapping objects or projection artifacts evident\",\n    \"category\": \"visible four-legged wooden chair with vertical back slats and armrests, matching typical chair structure\",\n    \"scope\": \"chair is positioned adjacent to and facing the oval table (ID 6), within immediate surrounding area\"\n  },\n  \"uncertainties\": []\n}",
+      "usage": {
+        "prompt_tokens": 1718,
+        "completion_tokens": 155,
+        "total_tokens": 1873,
+        "completion_tokens_details": {
+          "text_tokens": 155
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 516,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-ea471a03-ea10-97e1-a940-b0f11adf8880",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:11:33.219349+00:00",
+      "elapsed_seconds": 21.161,
+      "kind": "verify",
+      "input_tokens": 1718,
+      "output_tokens": 155,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.003268,
+      "schema_status": "valid"
+    },
+    {
+      "cell_id": "V04",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:11:33.224745+00:00",
+      "http_status": 200,
+      "request_id": "ae50842e-a182-9f4e-a945-5bd329b97c1d",
+      "raw_answer": "{\n  \"id_visibility\": \"visible\",\n  \"association\": \"clear\",\n  \"category_label\": \"chair\",\n  \"category\": \"chair\",\n  \"scope\": \"yes\",\n  \"evidence\": {\n    \"id\": \"red number '4' clearly printed on seat of wooden object\",\n    \"association\": \"number sits centrally on seat surface, aligned with chair’s structure; no overlapping objects or projection artifacts evident\",\n    \"category\": \"wooden object with backrest slats, armrests, and seat—standard chair morphology\",\n    \"scope\": \"object is adjacent to curved wooden table (ID 6 visible on table edge), positioned as if surrounding it\"\n  },\n  \"uncertainties\": []\n}",
+      "usage": {
+        "prompt_tokens": 1718,
+        "completion_tokens": 151,
+        "total_tokens": 1869,
+        "completion_tokens_details": {
+          "text_tokens": 151
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 516,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-ae50842e-a182-9f4e-a945-5bd329b97c1d",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:11:44.126119+00:00",
+      "elapsed_seconds": 10.899,
+      "kind": "verify",
+      "input_tokens": 1718,
+      "output_tokens": 151,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.003228,
+      "schema_status": "valid"
+    },
+    {
+      "cell_id": "V05",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:11:44.134829+00:00",
+      "http_status": 200,
+      "request_id": "cb2ae2d8-bb2b-9d2e-bd36-90d8a4c32073",
+      "raw_answer": "{\"id_visibility\":\"visible\",\"association\":\"ambiguous\",\"category_label\":\"person\",\"category\":\"not_chair\",\"scope\":\"no\",\"evidence\":{\"id\":\"red '8' on wall near doorway\",\"association\":\"number positioned on wall, not on or adjacent to any chair-like object; person walking away partially overlaps region but no physical attachment\",\"category\":\"visible human figure in motion, wearing grey shirt and dark pants\",\"scope\":\"ID 8 is on wall, not associated with any chair; question asks for chairs in room, not people\"},\"uncertainties\":[{\"kind\":\"concrete_count_relevant\",\"detail\":\"ID 8 is on wall surface, not clearly attached to any object; proximity to person does not establish object identity\"}]}",
+      "usage": {
+        "prompt_tokens": 1719,
+        "completion_tokens": 147,
+        "total_tokens": 1866,
+        "completion_tokens_details": {
+          "text_tokens": 147
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 517,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-cb2ae2d8-bb2b-9d2e-bd36-90d8a4c32073",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:12:06.149059+00:00",
+      "elapsed_seconds": 22.013,
+      "kind": "verify",
+      "input_tokens": 1719,
+      "output_tokens": 147,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.003189,
+      "schema_status": "valid"
+    },
+    {
+      "cell_id": "V06",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:12:06.156215+00:00",
+      "http_status": 200,
+      "request_id": "0d6ec7d9-d7fa-94a2-be44-41b9c0d0cdc3",
+      "raw_answer": "{\n  \"id_visibility\": \"visible\",\n  \"association\": \"clear\",\n  \"category_label\": \"chair\",\n  \"category\": \"chair\",\n  \"scope\": \"yes\",\n  \"evidence\": {\n    \"id\": \"red number '26' clearly printed on the wooden desk surface near the right edge\",\n    \"association\": \"ID 26 is positioned directly above and adjacent to the chair (ID 2) seat and backrest; no other object occupies that spatial region; the chair is the only plausible physical referent\",\n    \"category\": \"wooden frame, padded seat, upright backrest with fabric covering—standard chair structure\",\n    \"scope\": \"chair is fully within room view, not occluded, and matches question scope (no color, table, or direction constraints specified)\"\n  },\n  \"uncertainties\": []\n}",
+      "usage": {
+        "prompt_tokens": 1720,
+        "completion_tokens": 178,
+        "total_tokens": 1898,
+        "completion_tokens_details": {
+          "text_tokens": 178
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 518,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-0d6ec7d9-d7fa-94a2-be44-41b9c0d0cdc3",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:12:26.685463+00:00",
+      "elapsed_seconds": 20.527,
+      "kind": "verify",
+      "input_tokens": 1720,
+      "output_tokens": 178,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.0035,
+      "schema_status": "valid"
+    },
+    {
+      "cell_id": "V07",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:12:26.690255+00:00",
+      "http_status": 200,
+      "request_id": "bc4df925-f33a-9e91-918d-b370adb95bd9",
+      "raw_answer": "{\n  \"id_visibility\": \"visible\",\n  \"association\": \"ambiguous\",\n  \"category_label\": \"object draped with orange towel\",\n  \"category\": \"uncertain\",\n  \"scope\": \"uncertain\",\n  \"evidence\": {\n    \"id\": \"red number '27' clearly visible on orange towel\",\n    \"association\": \"towel covers an underlying object; shape suggests a backrest and seat frame, but full structure not visible; could be chair, stool, or other support\",\n    \"category\": \"orange towel draped over unknown object; partial dark frame visible beneath lower edge, no armrests or legs confirmed\",\n    \"scope\": \"question asks for chairs in the room; this candidate is in foreground, but class unconfirmed\"\n  },\n  \"uncertainties\": [\n    {\n      \"kind\": \"concrete_count_relevant\",\n      \"detail\": \"towel obscures key structural features (legs, seat depth, back height) needed to distinguish chair from stool or other support; association of ID 27 to a chair is ambiguous\"\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 1720,
+        "completion_tokens": 227,
+        "total_tokens": 1947,
+        "completion_tokens_details": {
+          "text_tokens": 227
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 518,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-bc4df925-f33a-9e91-918d-b370adb95bd9",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:12:37.087122+00:00",
+      "elapsed_seconds": 10.395,
+      "kind": "verify",
+      "input_tokens": 1720,
+      "output_tokens": 227,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.00399,
+      "schema_status": "valid"
+    },
+    {
+      "cell_id": "V08",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:12:37.098161+00:00",
+      "http_status": 200,
+      "request_id": "d0d91bbd-7a09-9635-8aaa-f28b5a43a91d",
+      "raw_answer": "{\"id_visibility\":\"visible\",\"association\":\"ambiguous\",\"category_label\":\"unknown\",\"category\":\"uncertain\",\"scope\":\"uncertain\",\"evidence\":{\"id\":\"red number 7 on dark fabric near sofa corner\",\"association\":\"number 7 lies on a dark cushion-like surface that is part of a multi-cushion sofa assembly; no distinct chair structure (e.g., legs, backrest separation) visible under or near the number\",\"category\":\"only soft upholstery visible; no chair-specific features (legs, frame, seat-back distinction) discernible\",\"scope\":\"target ID 7 is on a sofa component, not an independent chair; question asks for chairs, and sofa ≠ chair per class definition\"},\"uncertainties\":[{\"kind\":\"concrete_count_relevant\",\"detail\":\"ID 7 is placed on a dark cushion that appears integrated into a sofa; without visible legs or separate frame, cannot confirm it is a chair rather than part of the sofa\"}]}",
+      "usage": {
+        "prompt_tokens": 1719,
+        "completion_tokens": 191,
+        "total_tokens": 1910,
+        "completion_tokens_details": {
+          "text_tokens": 191
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 517,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-d0d91bbd-7a09-9635-8aaa-f28b5a43a91d",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:12:47.460427+00:00",
+      "elapsed_seconds": 10.359,
+      "kind": "verify",
+      "input_tokens": 1719,
+      "output_tokens": 191,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.003629,
+      "schema_status": "valid"
+    },
+    {
+      "cell_id": "V09",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:12:47.467258+00:00",
+      "http_status": 200,
+      "request_id": "5e4b622f-eee8-981d-ab5f-e811e6f60870",
+      "raw_answer": "{\"id_visibility\":\"absent\",\"association\":\"unestablished\",\"category_label\":\"unknown\",\"category\":\"uncertain\",\"scope\":\"uncertain\",\"evidence\":{\"id\":\"ID 9 not present in frame\",\"association\":\"\",\"category\":\"\",\"scope\":\"\"},\"uncertainties\":[{\"kind\":\"irrelevant_to_scope\",\"detail\":\"No object labeled 9 visible; question concerns brown chairs left of brown table, but no brown table or chairs are clearly visible in frame\"}]}",
+      "usage": {
+        "prompt_tokens": 1724,
+        "completion_tokens": 91,
+        "total_tokens": 1815,
+        "completion_tokens_details": {
+          "text_tokens": 91
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 522,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-5e4b622f-eee8-981d-ab5f-e811e6f60870",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:12:53.424741+00:00",
+      "elapsed_seconds": 5.955,
+      "kind": "verify",
+      "input_tokens": 1724,
+      "output_tokens": 91,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.002634,
+      "schema_status": "invalid",
+      "schema_error": "Missing stage evidence"
+    },
+    {
+      "cell_id": "V10",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:12:53.428700+00:00",
+      "http_status": 200,
+      "request_id": "657c94d5-0f35-94a3-accd-a52124bc738a",
+      "raw_answer": "{\n  \"id_visibility\": \"absent\",\n  \"association\": \"unestablished\",\n  \"category_label\": \"unknown\",\n  \"category\": \"uncertain\",\n  \"scope\": \"uncertain\",\n  \"evidence\": {\n    \"id\": \"ID 26 not present in frame\",\n    \"association\": \"no visible number 26 to associate\",\n    \"category\": \"no object linked to ID 26\",\n    \"scope\": \"target ID missing; scope cannot be evaluated\"\n  },\n  \"uncertainties\": [\n    {\n      \"kind\": \"irrelevant_to_scope\",\n      \"detail\": \"ID 26 is not visible; question asks for chair count, but no candidate tied to ID 26 exists\"\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 1720,
+        "completion_tokens": 162,
+        "total_tokens": 1882,
+        "completion_tokens_details": {
+          "text_tokens": 162
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 518,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-657c94d5-0f35-94a3-accd-a52124bc738a",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:13:03.483213+00:00",
+      "elapsed_seconds": 10.052,
+      "kind": "verify",
+      "input_tokens": 1720,
+      "output_tokens": 162,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.00334,
+      "schema_status": "valid"
+    },
+    {
+      "cell_id": "V11",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:13:03.532081+00:00",
+      "http_status": 200,
+      "request_id": "db99802f-ab2f-93b9-b63c-64b83974153e",
+      "raw_answer": "{\"id_visibility\":\"visible\",\"association\":\"ambiguous\",\"category_label\":\"file cabinet\",\"category\":\"not_chair\",\"scope\":\"no\",\"evidence\":{\"id\":\"red '27' on white cabinet drawer front\",\"association\":\"number placed on vertical cabinet with no chair-like structure; no table visible nearby\",\"category\":\"rectangular metal cabinet with horizontal drawers, no legs or seat\",\"scope\":\"no table present in frame; object is not near any table\"},\"uncertainties\":[{\"kind\":\"concrete_count_relevant\",\"detail\":\"ID 27 is on a cabinet, not a chair; question asks for chairs surrounding a table, but no table is visible\"}]}",
+      "usage": {
+        "prompt_tokens": 1719,
+        "completion_tokens": 133,
+        "total_tokens": 1852,
+        "completion_tokens_details": {
+          "text_tokens": 133
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 517,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-db99802f-ab2f-93b9-b63c-64b83974153e",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:13:16.537696+00:00",
+      "elapsed_seconds": 13.004,
+      "kind": "verify",
+      "input_tokens": 1719,
+      "output_tokens": 133,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.003049,
+      "schema_status": "valid"
+    },
+    {
+      "cell_id": "V12",
+      "status": "ok",
+      "api_attempted": true,
+      "started_at": "2026-10-19T16:13:16.544309+00:00",
+      "http_status": 200,
+      "request_id": "5cee7611-eb79-9eca-a888-5229c71adb64",
+      "raw_answer": "{\n  \"id_visibility\": \"visible\",\n  \"association\": \"ambiguous\",\n  \"category_label\": \"brown upholstered stool-like object\",\n  \"category\": \"uncertain\",\n  \"scope\": \"uncertain\",\n  \"evidence\": {\n    \"id\": \"red '23' projected on table surface near chair back\",\n    \"association\": \"number 23 lies on reflective table surface, not on or directly adjacent to any single chair; multiple brown chairs (11,13,9,10) surround that region, with no clear attachment to one\",\n    \"category\": \"object under ID 23 is not fully visible; only table surface and partial chair backs are in that zone\",\n    \"scope\": \"cannot confirm if the object associated with 23 is a chair, nor its position relative to the brown table (the table itself is the anchor, but direction left requires unambiguous chair identity)\"\n  },\n  \"uncertainties\": [\n    {\n      \"kind\": \"concrete_count_relevant\",\n      \"detail\": \"ID 23 is on the table, not on a chair; multiple brown chairs cluster near it, making association ambiguous—could belong to none or any of them\"\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 1725,
+        "completion_tokens": 259,
+        "total_tokens": 1984,
+        "completion_tokens_details": {
+          "text_tokens": 259
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 1202,
+          "text_tokens": 523,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-5cee7611-eb79-9eca-a888-5229c71adb64",
+      "returned_model": "qwen3-vl-plus",
+      "finish_reason": "stop",
+      "finished_at": "2026-10-19T16:13:27.300686+00:00",
+      "elapsed_seconds": 10.754,
+      "kind": "verify",
+      "input_tokens": 1725,
+      "output_tokens": 259,
+      "image_tokens": 1202,
+      "cached_tokens": 0,
+      "estimated_cny_uncached": 0.004315,
+      "schema_status": "valid"
+    }
+  ],
+  "inventory_raw_diagnostics": [
+    {
+      "inventory_id": "I01",
+      "formal_schema_status": "invalid",
+      "not_scored": true,
+      "note": "Post-run diagnostic display only. No repair, normalization or promotion of an invalid inventory into scored results.",
+      "candidates": [
+        {
+          "index": 0,
+          "raw_candidate": {
+            "object_id": "27",
+            "association": "clear",
+            "category": "chair",
+            "scope": "yes",
+            "location": "foreground left, orange towel draped over backrest and seat, metal frame visible below",
+            "evidence": "visible chair-like structure with backrest, seat, and legs; towel covers but does not obscure underlying form; positioned near doorway, within room scope",
+            "uncertainties": []
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q3424_C2",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": false,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q3424_C4",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            }
+          ],
+          "violations": [],
+          "row_schema_status": "valid_but_not_rescored"
+        },
+        {
+          "index": 1,
+          "raw_candidate": {
+            "object_id": "8",
+            "association": "unestablished",
+            "category": "uncertain",
+            "scope": "yes",
+            "location": "mid-left hallway, person walking away, red number 8 on wall beside them",
+            "evidence": "no visible seating object; number 8 is on wall, not on or near any candidate chair; person occludes potential background items",
+            "uncertainties": [
+              {
+                "kind": "concrete_count_relevant",
+                "detail": "number 8 is wall-mounted and not associated with any visible object; no chair visible in that region"
+              }
+            ]
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q3424_C2",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": true,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q3424_C4",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": false,
+              "not_scored": true
+            }
+          ],
+          "violations": [
+            "ID supplied despite ambiguous/unestablished association",
+            "Affirmative membership for nonchair/uncertain category"
+          ],
+          "row_schema_status": "invalid",
+          "row_error": "Ambiguous inventory binding must use null ID"
+        },
+        {
+          "index": 2,
+          "raw_candidate": {
+            "object_id": "14",
+            "association": "ambiguous",
+            "category": "not_chair",
+            "scope": "yes",
+            "location": "wooden shelf unit center, red number 14 on front edge of middle shelf",
+            "evidence": "shelf unit with bottles, iron, and containers; no seat, backrest, or leg structure; clearly a storage unit",
+            "uncertainties": [
+              {
+                "kind": "concrete_count_relevant",
+                "detail": "number 14 is on shelf, not on adjacent object; no chair component visible at that location"
+              }
+            ]
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q3424_C2",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": false,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q3424_C4",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": false,
+              "not_scored": true
+            }
+          ],
+          "violations": [
+            "ID supplied despite ambiguous/unestablished association",
+            "Affirmative membership for nonchair/uncertain category"
+          ],
+          "row_schema_status": "invalid",
+          "row_error": "Ambiguous inventory binding must use null ID"
+        },
+        {
+          "index": 3,
+          "raw_candidate": {
+            "object_id": "42",
+            "association": "unestablished",
+            "category": "not_chair",
+            "scope": "yes",
+            "location": "behind sofa, white board leaning against wall/shelf, red number 42 on board surface",
+            "evidence": "flat white board, no seating features; supported by shelf and wall; not a chair",
+            "uncertainties": [
+              {
+                "kind": "concrete_count_relevant",
+                "detail": "number 42 is on white board, which is not a chair; no chair visible behind sofa in that area"
+              }
+            ]
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q3424_C2",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": false,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q3424_C4",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": false,
+              "not_scored": true
+            }
+          ],
+          "violations": [
+            "ID supplied despite ambiguous/unestablished association",
+            "Affirmative membership for nonchair/uncertain category"
+          ],
+          "row_schema_status": "invalid",
+          "row_error": "Ambiguous inventory binding must use null ID"
+        },
+        {
+          "index": 4,
+          "raw_candidate": {
+            "object_id": "1",
+            "association": "unestablished",
+            "category": "not_chair",
+            "scope": "yes",
+            "location": "sofa cushion, black pillow with red number 1 on it",
+            "evidence": "pillow on dark sofa; sofa is explicitly not a chair per class definition",
+            "uncertainties": []
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q3424_C2",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": true,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q3424_C4",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": true,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            }
+          ],
+          "violations": [
+            "ID supplied despite ambiguous/unestablished association",
+            "Affirmative membership for nonchair/uncertain category"
+          ],
+          "row_schema_status": "invalid",
+          "row_error": "Ambiguous inventory binding must use null ID"
+        },
+        {
+          "index": 5,
+          "raw_candidate": {
+            "object_id": "5",
+            "association": "unestablished",
+            "category": "not_chair",
+            "scope": "yes",
+            "location": "sofa, blue clothing item near pillow 1, red number 5 on fabric",
+            "evidence": "clothing on sofa; no chair structure; sofa excluded by definition",
+            "uncertainties": []
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q3424_C2",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": true,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q3424_C4",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": true,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            }
+          ],
+          "violations": [
+            "ID supplied despite ambiguous/unestablished association",
+            "Affirmative membership for nonchair/uncertain category"
+          ],
+          "row_schema_status": "invalid",
+          "row_error": "Ambiguous inventory binding must use null ID"
+        },
+        {
+          "index": 6,
+          "raw_candidate": {
+            "object_id": "7",
+            "association": "unestablished",
+            "category": "not_chair",
+            "scope": "yes",
+            "location": "sofa arm/seat, red number 7 on dark fabric",
+            "evidence": "part of same sofa; no independent chair structure visible",
+            "uncertainties": []
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q3424_C2",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q3424_C4",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            }
+          ],
+          "violations": [
+            "ID supplied despite ambiguous/unestablished association",
+            "Affirmative membership for nonchair/uncertain category"
+          ],
+          "row_schema_status": "invalid",
+          "row_error": "Ambiguous inventory binding must use null ID"
+        }
+      ]
+    },
+    {
+      "inventory_id": "I02",
+      "formal_schema_status": "invalid",
+      "not_scored": true,
+      "note": "Post-run diagnostic display only. No repair, normalization or promotion of an invalid inventory into scored results.",
+      "candidates": [
+        {
+          "index": 0,
+          "raw_candidate": {
+            "object_id": "4",
+            "association": "clear",
+            "category": "chair",
+            "scope": "yes",
+            "location": "left side of table, full wooden chair with vertical slats and armrests, facing table",
+            "evidence": "visible four legs, seat, backrest with slats, and armrests; positioned adjacent to table edge, consistent with surrounding seating",
+            "uncertainties": []
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q2719_C2",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": true,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q2719_C4",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": true,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            }
+          ],
+          "violations": [],
+          "row_schema_status": "valid_but_not_rescored"
+        },
+        {
+          "index": 1,
+          "raw_candidate": {
+            "object_id": "3",
+            "association": "clear",
+            "category": "chair",
+            "scope": "yes",
+            "location": "right foreground, wooden chair with slatted back and armrest, angled toward table",
+            "evidence": "visible seat, backrest, armrest, and two front legs; placed directly beside table edge, within immediate surround",
+            "uncertainties": []
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q2719_C2",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q2719_C4",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            }
+          ],
+          "violations": [],
+          "row_schema_status": "valid_but_not_rescored"
+        },
+        {
+          "index": 2,
+          "raw_candidate": {
+            "object_id": "6",
+            "association": "unestablished",
+            "category": "uncertain",
+            "scope": "uncertain",
+            "location": "on tabletop surface, near right edge",
+            "evidence": "red numeral '6' projected onto table top; no visible chair structure associated; table edge and wall behind suggest possible hidden seating but no chair parts visible",
+            "uncertainties": [
+              {
+                "kind": "concrete_count_relevant",
+                "detail": "numeral '6' on table does not correspond to any visible chair; cannot confirm if it labels a hidden or occluded chair behind table or wall"
+              }
+            ]
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q2719_C2",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q2719_C4",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            }
+          ],
+          "violations": [
+            "ID supplied despite ambiguous/unestablished association"
+          ],
+          "row_schema_status": "invalid",
+          "row_error": "Ambiguous inventory binding must use null ID"
+        }
+      ]
+    },
+    {
+      "inventory_id": "I03",
+      "formal_schema_status": "invalid",
+      "not_scored": true,
+      "note": "Post-run diagnostic display only. No repair, normalization or promotion of an invalid inventory into scored results.",
+      "candidates": [
+        {
+          "index": 0,
+          "raw_candidate": {
+            "object_id": "12",
+            "association": "clear",
+            "category": "chair",
+            "scope": "yes",
+            "location": "leftmost brown chair, front row, fully visible back and seat",
+            "evidence": "brown upholstered back and seat, four dark legs, positioned left of glass-topped table with brown frame; clearly left of the brown table (table legs and edge visible at center-right)",
+            "uncertainties": []
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q70_C2",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q70_C4",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            }
+          ],
+          "violations": [],
+          "row_schema_status": "valid_but_not_rescored"
+        },
+        {
+          "index": 1,
+          "raw_candidate": {
+            "object_id": "23",
+            "association": "clear",
+            "category": "chair",
+            "scope": "yes",
+            "location": "second brown chair from left, front row, partially occluding 12",
+            "evidence": "brown upholstered back and seat, dark legs, directly right of object 12 and still left of the brown table’s visible edge and support structure",
+            "uncertainties": []
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q70_C2",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": true,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q70_C4",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": true,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            }
+          ],
+          "violations": [],
+          "row_schema_status": "valid_but_not_rescored"
+        },
+        {
+          "index": 2,
+          "raw_candidate": {
+            "object_id": "2",
+            "association": "clear",
+            "category": "chair",
+            "scope": "yes",
+            "location": "third brown chair from left, front row, right of 23",
+            "evidence": "brown upholstered back and seat, dark legs; positioned immediately left of the visible brown table leg and frame junction; still left of the table’s main surface/support",
+            "uncertainties": []
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q70_C2",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q70_C4",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            }
+          ],
+          "violations": [],
+          "row_schema_status": "valid_but_not_rescored"
+        },
+        {
+          "index": 3,
+          "raw_candidate": {
+            "object_id": "3",
+            "association": "ambiguous",
+            "category": "chair",
+            "scope": "uncertain",
+            "location": "back-row brown chair, behind and right of 2",
+            "evidence": "brown backrest visible above table surface; spatial relation to table ambiguous due to occlusion by table top and perspective—may be left or right of table depending on table depth and chair alignment",
+            "uncertainties": [
+              {
+                "kind": "concrete_count_relevant",
+                "detail": "occlusion by table top prevents confirming if chair 3 is left of the brown table’s full extent; table edge not visible behind chair 3"
+              }
+            ]
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q70_C2",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q70_C4",
+              "same_frame_row_present": true,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            }
+          ],
+          "violations": [
+            "ID supplied despite ambiguous/unestablished association"
+          ],
+          "row_schema_status": "invalid",
+          "row_error": "Ambiguous inventory binding must use null ID"
+        },
+        {
+          "index": 4,
+          "raw_candidate": {
+            "object_id": "5",
+            "association": "ambiguous",
+            "category": "chair",
+            "scope": "uncertain",
+            "location": "back-row brown chair, left side, partially seen behind 12 and 23",
+            "evidence": "brown backrest visible through gap between chairs 12 and 23; exact lateral position relative to table uncertain due to parallax and partial view",
+            "uncertainties": [
+              {
+                "kind": "concrete_count_relevant",
+                "detail": "only upper back visible; cannot confirm if seat/base lies left of the brown table’s left edge due to occlusion and lack of reference points"
+              }
+            ]
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q70_C2",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": false,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q70_C4",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            }
+          ],
+          "violations": [
+            "ID supplied despite ambiguous/unestablished association"
+          ],
+          "row_schema_status": "invalid",
+          "row_error": "Ambiguous inventory binding must use null ID"
+        },
+        {
+          "index": 5,
+          "raw_candidate": {
+            "object_id": "25",
+            "association": "unestablished",
+            "category": "uncertain",
+            "scope": "uncertain",
+            "location": "small red number near window, no clear object beneath",
+            "evidence": "number 25 appears over bright window glare; no discernible chair structure visible under or near it",
+            "uncertainties": [
+              {
+                "kind": "concrete_count_relevant",
+                "detail": "no visible object associated with ID 25; projection may be on window or wall, not a chair"
+              }
+            ]
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q70_C2",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": false,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q70_C4",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            }
+          ],
+          "violations": [
+            "ID supplied despite ambiguous/unestablished association"
+          ],
+          "row_schema_status": "invalid",
+          "row_error": "Ambiguous inventory binding must use null ID"
+        },
+        {
+          "index": 6,
+          "raw_candidate": {
+            "object_id": "45",
+            "association": "unestablished",
+            "category": "uncertain",
+            "scope": "uncertain",
+            "location": "red number near top-left corner, over reflective surface",
+            "evidence": "ID 45 overlaid on bright reflection; no chair shape or structure identifiable beneath",
+            "uncertainties": [
+              {
+                "kind": "concrete_count_relevant",
+                "detail": "no visible candidate object for ID 45; likely projected on glass or wall, not a chair"
+              }
+            ]
+          },
+          "comparisons": [
+            {
+              "old_cell": "Q70_C2",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": false,
+              "not_scored": true
+            },
+            {
+              "old_cell": "Q70_C4",
+              "same_frame_row_present": false,
+              "known_id_elsewhere": false,
+              "id_mentioned_in_old_text": true,
+              "not_scored": true
+            }
+          ],
+          "violations": [
+            "ID supplied despite ambiguous/unestablished association"
+          ],
+          "row_schema_status": "invalid",
+          "row_error": "Ambiguous inventory binding must use null ID"
+        }
+      ]
+    }
+  ]
+}

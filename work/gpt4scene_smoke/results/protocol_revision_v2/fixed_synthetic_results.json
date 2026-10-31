@@ -1,0 +1,1056 @@
+{
+  "protocol_version": "object_evidence_v2.0",
+  "synthetic": true,
+  "visual_accuracy": null,
+  "api_calls": 0,
+  "cases": [
+    {
+      "case": "supported_localized_chair",
+      "synthetic": true,
+      "expected": [
+        "accepted_evidence_record"
+      ],
+      "actual": [
+        "accepted_evidence_record"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "accepted_evidence_record",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "supported",
+            "category_status": "chair",
+            "scope_status": "in_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": true,
+            "reasons": [
+              "traceable_record_admitted_not_ground_truth"
+            ],
+            "warnings": [],
+            "accepted_support_ids": [
+              "sA"
+            ]
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 1,
+          "invalid_row": 0,
+          "rejected": 0,
+          "undetermined": 0
+        }
+      }
+    },
+    {
+      "case": "absent_id_with_null_not_applicable",
+      "synthetic": true,
+      "expected": [
+        "rejected"
+      ],
+      "actual": [
+        "rejected"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "rejected",
+            "claim": "target_id_visible_in_this_frame",
+            "marker_status": "absent",
+            "binding_status": "not_applicable",
+            "category_status": "not_applicable",
+            "scope_status": "not_applicable",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "target_id_reported_absent_not_no_chairs"
+            ],
+            "warnings": [],
+            "accepted_support_ids": []
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 0,
+          "invalid_row": 0,
+          "rejected": 1,
+          "undetermined": 0
+        }
+      }
+    },
+    {
+      "case": "visible_id_bound_to_nonchair",
+      "synthetic": true,
+      "expected": [
+        "rejected"
+      ],
+      "actual": [
+        "rejected"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "rejected",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "supported",
+            "category_status": "not_chair",
+            "scope_status": "not_applicable",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "localized_candidate_visually_described_as_not_chair"
+            ],
+            "warnings": [],
+            "accepted_support_ids": [
+              "sA"
+            ]
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 0,
+          "invalid_row": 0,
+          "rejected": 1,
+          "undetermined": 0
+        }
+      }
+    },
+    {
+      "case": "chair_and_readable_digit_do_not_establish_binding",
+      "synthetic": true,
+      "expected": [
+        "invalid_row"
+      ],
+      "actual": [
+        "invalid_row"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "invalid_row",
+            "claim": "none",
+            "marker_status": "unvalidated",
+            "binding_status": "unvalidated",
+            "category_status": "unvalidated",
+            "scope_status": "unvalidated",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "missing_or_invalid_support_dependency"
+            ],
+            "warnings": [],
+            "accepted_support_ids": []
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 0,
+          "invalid_row": 1,
+          "rejected": 0,
+          "undetermined": 0
+        }
+      }
+    },
+    {
+      "case": "self_declared_clear_without_external_reference",
+      "synthetic": true,
+      "expected": [
+        "undetermined"
+      ],
+      "actual": [
+        "undetermined"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "undetermined",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "unknown",
+            "category_status": "chair",
+            "scope_status": "in_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "binding_lacks_concordant_external_support"
+            ],
+            "warnings": [],
+            "accepted_support_ids": []
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 0,
+          "invalid_row": 0,
+          "rejected": 0,
+          "undetermined": 1
+        }
+      }
+    },
+    {
+      "case": "external_binding_rejection_preserves_chair_category",
+      "synthetic": true,
+      "expected": [
+        "rejected"
+      ],
+      "actual": [
+        "rejected"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "rejected",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "unsupported",
+            "category_status": "chair",
+            "scope_status": "in_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "external_support_rejects_this_binding_not_candidate_class"
+            ],
+            "warnings": [],
+            "accepted_support_ids": [
+              "sA"
+            ]
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 0,
+          "invalid_row": 0,
+          "rejected": 1,
+          "undetermined": 0
+        }
+      }
+    },
+    {
+      "case": "readable_object_unknown_digits",
+      "synthetic": true,
+      "expected": [
+        "undetermined"
+      ],
+      "actual": [
+        "undetermined"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "undetermined",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "unclear",
+            "binding_status": "unknown",
+            "category_status": "chair",
+            "scope_status": "in_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "target_digits_unreadable"
+            ],
+            "warnings": [],
+            "accepted_support_ids": []
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 0,
+          "invalid_row": 0,
+          "rejected": 0,
+          "undetermined": 1
+        }
+      }
+    },
+    {
+      "case": "occluded_category_known_unknown",
+      "synthetic": true,
+      "expected": [
+        "undetermined"
+      ],
+      "actual": [
+        "undetermined"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "undetermined",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "supported",
+            "category_status": "unknown",
+            "scope_status": "unknown",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "candidate_category_unresolved"
+            ],
+            "warnings": [],
+            "accepted_support_ids": [
+              "sA"
+            ]
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 0,
+          "invalid_row": 0,
+          "rejected": 0,
+          "undetermined": 1
+        }
+      }
+    },
+    {
+      "case": "scope_unknown_preserves_binding",
+      "synthetic": true,
+      "expected": [
+        "undetermined"
+      ],
+      "actual": [
+        "undetermined"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "undetermined",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "supported",
+            "category_status": "chair",
+            "scope_status": "unknown",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "scope_unresolved_binding_and_category_preserved"
+            ],
+            "warnings": [],
+            "accepted_support_ids": [
+              "sA"
+            ]
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 0,
+          "invalid_row": 0,
+          "rejected": 0,
+          "undetermined": 1
+        }
+      }
+    },
+    {
+      "case": "scope_exclusion_preserves_chair",
+      "synthetic": true,
+      "expected": [
+        "rejected"
+      ],
+      "actual": [
+        "rejected"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "rejected",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "supported",
+            "category_status": "chair",
+            "scope_status": "out_of_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "chair_evidence_preserved_but_scope_excluded"
+            ],
+            "warnings": [],
+            "accepted_support_ids": [
+              "sA"
+            ]
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 0,
+          "invalid_row": 0,
+          "rejected": 1,
+          "undetermined": 0
+        }
+      }
+    },
+    {
+      "case": "uncertainty_concrete_relevant",
+      "synthetic": true,
+      "expected": [
+        "undetermined"
+      ],
+      "actual": [
+        "undetermined"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "undetermined",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "supported",
+            "category_status": "chair",
+            "scope_status": "in_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "traceable_record_admitted_not_ground_truth",
+              "concrete_relevant_issue_requires_resolution"
+            ],
+            "warnings": [],
+            "accepted_support_ids": [
+              "sA"
+            ]
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 0,
+          "invalid_row": 0,
+          "rejected": 0,
+          "undetermined": 1
+        }
+      }
+    },
+    {
+      "case": "uncertainty_out_of_scope",
+      "synthetic": true,
+      "expected": [
+        "accepted_evidence_record"
+      ],
+      "actual": [
+        "accepted_evidence_record"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "accepted_evidence_record",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "supported",
+            "category_status": "chair",
+            "scope_status": "in_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": true,
+            "reasons": [
+              "traceable_record_admitted_not_ground_truth"
+            ],
+            "warnings": [
+              "declared_out_of_scope_uncertainty_is_nonblocking_and_requires_review"
+            ],
+            "accepted_support_ids": [
+              "sA"
+            ]
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 1,
+          "invalid_row": 0,
+          "rejected": 0,
+          "undetermined": 0
+        }
+      }
+    },
+    {
+      "case": "uncertainty_unsupported_offscreen",
+      "synthetic": true,
+      "expected": [
+        "accepted_evidence_record"
+      ],
+      "actual": [
+        "accepted_evidence_record"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "accepted_evidence_record",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "supported",
+            "category_status": "chair",
+            "scope_status": "in_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": true,
+            "reasons": [
+              "traceable_record_admitted_not_ground_truth"
+            ],
+            "warnings": [
+              "generic_offscreen_concern_does_not_block_visible_record_or_prove_scene_completeness"
+            ],
+            "accepted_support_ids": [
+              "sA"
+            ]
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 1,
+          "invalid_row": 0,
+          "rejected": 0,
+          "undetermined": 0
+        }
+      }
+    },
+    {
+      "case": "two_ids_one_physical_candidate",
+      "synthetic": true,
+      "expected": [
+        "undetermined",
+        "undetermined"
+      ],
+      "actual": [
+        "undetermined",
+        "undetermined"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "undetermined",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "supported",
+            "category_status": "chair",
+            "scope_status": "in_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "traceable_record_admitted_not_ground_truth",
+              "multiple_ids_one_physical_candidate"
+            ],
+            "warnings": [],
+            "accepted_support_ids": [
+              "sA"
+            ]
+          },
+          {
+            "row_index": 1,
+            "row_key": "rB",
+            "decision": "undetermined",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "supported",
+            "category_status": "chair",
+            "scope_status": "in_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "traceable_record_admitted_not_ground_truth",
+              "multiple_ids_one_physical_candidate"
+            ],
+            "warnings": [],
+            "accepted_support_ids": [
+              "sB"
+            ]
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 0,
+          "invalid_row": 0,
+          "rejected": 0,
+          "undetermined": 2
+        }
+      }
+    },
+    {
+      "case": "one_id_two_physical_candidates",
+      "synthetic": true,
+      "expected": [
+        "undetermined",
+        "undetermined"
+      ],
+      "actual": [
+        "undetermined",
+        "undetermined"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "undetermined",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "supported",
+            "category_status": "chair",
+            "scope_status": "in_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "traceable_record_admitted_not_ground_truth",
+              "one_id_multiple_physical_candidates"
+            ],
+            "warnings": [],
+            "accepted_support_ids": [
+              "sA"
+            ]
+          },
+          {
+            "row_index": 1,
+            "row_key": "rB",
+            "decision": "undetermined",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "supported",
+            "category_status": "chair",
+            "scope_status": "in_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "traceable_record_admitted_not_ground_truth",
+              "one_id_multiple_physical_candidates"
+            ],
+            "warnings": [],
+            "accepted_support_ids": [
+              "sB"
+            ]
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 0,
+          "invalid_row": 0,
+          "rejected": 0,
+          "undetermined": 2
+        }
+      }
+    },
+    {
+      "case": "bad_row_does_not_invalidate_good_row",
+      "synthetic": true,
+      "expected": [
+        "accepted_evidence_record",
+        "invalid_row"
+      ],
+      "actual": [
+        "accepted_evidence_record",
+        "invalid_row"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "accepted_evidence_record",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "supported",
+            "category_status": "chair",
+            "scope_status": "in_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": true,
+            "reasons": [
+              "traceable_record_admitted_not_ground_truth"
+            ],
+            "warnings": [],
+            "accepted_support_ids": [
+              "sA"
+            ]
+          },
+          {
+            "row_index": 1,
+            "row_key": "rB",
+            "decision": "invalid_row",
+            "claim": "none",
+            "marker_status": "unvalidated",
+            "binding_status": "unvalidated",
+            "category_status": "unvalidated",
+            "scope_status": "unvalidated",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "scope_evidence_required_for_possible_target"
+            ],
+            "warnings": [],
+            "accepted_support_ids": []
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 1,
+          "invalid_row": 1,
+          "rejected": 0,
+          "undetermined": 0
+        }
+      }
+    },
+    {
+      "case": "bad_shared_candidate_only_invalidates_dependents",
+      "synthetic": true,
+      "expected": [
+        "accepted_evidence_record",
+        "invalid_row"
+      ],
+      "actual": [
+        "accepted_evidence_record",
+        "invalid_row"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {
+            "cB": "empty_or_reversed_bbox"
+          },
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "accepted_evidence_record",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "supported",
+            "category_status": "chair",
+            "scope_status": "in_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": true,
+            "reasons": [
+              "traceable_record_admitted_not_ground_truth"
+            ],
+            "warnings": [],
+            "accepted_support_ids": [
+              "sA"
+            ]
+          },
+          {
+            "row_index": 1,
+            "row_key": "rB",
+            "decision": "invalid_row",
+            "claim": "none",
+            "marker_status": "unvalidated",
+            "binding_status": "unvalidated",
+            "category_status": "unvalidated",
+            "scope_status": "unvalidated",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "missing_or_invalid_candidate_dependency"
+            ],
+            "warnings": [],
+            "accepted_support_ids": []
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 1,
+          "invalid_row": 1,
+          "rejected": 0,
+          "undetermined": 0
+        }
+      }
+    },
+    {
+      "case": "inventory_candidate_with_no_id_is_legal",
+      "synthetic": true,
+      "expected": [
+        "accepted_evidence_record"
+      ],
+      "actual": [
+        "accepted_evidence_record"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "accepted_evidence_record",
+            "claim": "physical_chair_candidate_in_scope",
+            "marker_status": "not_applicable",
+            "binding_status": "not_applicable",
+            "category_status": "chair",
+            "scope_status": "in_scope",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "traceable_record_admitted_not_ground_truth"
+            ],
+            "warnings": [],
+            "accepted_support_ids": []
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 1,
+          "invalid_row": 0,
+          "rejected": 0,
+          "undetermined": 0
+        }
+      }
+    },
+    {
+      "case": "visible_id_no_localizable_candidate",
+      "synthetic": true,
+      "expected": [
+        "undetermined"
+      ],
+      "actual": [
+        "undetermined"
+      ],
+      "pass": true,
+      "validation": {
+        "protocol_version": "object_evidence_v2.0",
+        "document_status": "validated_with_row_results",
+        "global_errors": [],
+        "shared_errors": {
+          "markers": {},
+          "candidates": {},
+          "support_registry": {}
+        },
+        "rows": [
+          {
+            "row_index": 0,
+            "row_key": "rA",
+            "decision": "undetermined",
+            "claim": "id_bound_chair_in_scope",
+            "marker_status": "visible",
+            "binding_status": "unknown",
+            "category_status": "not_applicable",
+            "scope_status": "not_applicable",
+            "id_merge_allowed": false,
+            "id_link_record_eligible": false,
+            "reasons": [
+              "no_localized_physical_candidate"
+            ],
+            "warnings": [],
+            "accepted_support_ids": []
+          }
+        ],
+        "semantics": "protocol_admissibility_not_physical_truth",
+        "scene_count": null,
+        "human_ground_truth": false,
+        "summary": {
+          "accepted_evidence_record": 0,
+          "invalid_row": 0,
+          "rejected": 0,
+          "undetermined": 1
+        }
+      }
+    }
+  ]
+}

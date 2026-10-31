@@ -1,0 +1,58 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+*.so
+
+# Local environment and editor settings
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.ipynb_checkpoints/
+*.swp
+*.swo
+
+# Runtime and experiment artifacts
+outputs/
+workspace/
+/checkpoints/
+/wandb/
+/runs/
+*.pid
+*.pid.lock
+
+# Local datasets and model weights
+/data/*
+!/data/README.md
+# Keep the model directory skeleton and documentation, but ignore downloaded checkpoints.
+/models/**
+!/models/README.md
+!/models/SpatialCLI-8B/
+!/models/SpatialCLI-8B/.gitkeep
+!/models/specialist_model/
+!/models/specialist_model/.gitkeep
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# Vendored third-party source trees are tracked in this repository.
+
+tool_servers/logs/
+tool_servers/*/logs/
+*.log
+.DS_Store

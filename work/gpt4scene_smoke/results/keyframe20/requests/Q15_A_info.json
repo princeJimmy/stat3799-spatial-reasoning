@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0025_00:308",
+  "payload_sha256": "81978faf01dd2ca370362d8164e4699a4736d488c489277a197be49fd809251c",
+  "request_bytes": 219560,
+  "prompt": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"246\", \"555\", \"802\", \"1110\", \"1357\", \"1666\", \"1913\"]\nQuestion: How many empty bottles of coke are behind the black desk chair? Answer the question using a single word or phrase.",
+  "images": [
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/keyframe20/assets/scene0025_00/frames_256.jpg",
+      "sha256": "278387299b48be112563140596ea613a21d4a6f325e2e3bf963311da60264d33",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "d764278cbf5749bad4950b5946ba29bb1d61569babde2bee293a1523269c6bd5"
+}

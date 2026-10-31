@@ -1,0 +1,551 @@
+{
+  "rule": "frame_label_prefix_v1",
+  "changes": [
+    {
+      "path": "observations[0].frame_id",
+      "before": "Frame 0",
+      "after": "0"
+    },
+    {
+      "path": "observations[1].frame_id",
+      "before": "Frame 0",
+      "after": "0"
+    },
+    {
+      "path": "observations[2].frame_id",
+      "before": "Frame 0",
+      "after": "0"
+    },
+    {
+      "path": "observations[3].frame_id",
+      "before": "Frame 0",
+      "after": "0"
+    },
+    {
+      "path": "observations[4].frame_id",
+      "before": "Frame 0",
+      "after": "0"
+    },
+    {
+      "path": "observations[5].frame_id",
+      "before": "Frame 1356",
+      "after": "1356"
+    },
+    {
+      "path": "observations[6].frame_id",
+      "before": "Frame 0",
+      "after": "0"
+    },
+    {
+      "path": "observations[7].frame_id",
+      "before": "Frame 1657",
+      "after": "1657"
+    },
+    {
+      "path": "observations[8].frame_id",
+      "before": "Frame 1657",
+      "after": "1657"
+    },
+    {
+      "path": "observations[9].frame_id",
+      "before": "Frame 1657",
+      "after": "1657"
+    },
+    {
+      "path": "observations[10].frame_id",
+      "before": "Frame 1657",
+      "after": "1657"
+    },
+    {
+      "path": "observations[11].frame_id",
+      "before": "Frame 2033",
+      "after": "2033"
+    },
+    {
+      "path": "observations[12].frame_id",
+      "before": "Frame 2033",
+      "after": "2033"
+    },
+    {
+      "path": "observations[13].frame_id",
+      "before": "Frame 2033",
+      "after": "2033"
+    },
+    {
+      "path": "observations[14].frame_id",
+      "before": "Frame 2335",
+      "after": "2335"
+    },
+    {
+      "path": "observations[15].frame_id",
+      "before": "Frame 2335",
+      "after": "2335"
+    }
+  ],
+  "analysis_status": "unresolved",
+  "aggregation": {
+    "scope": {
+      "anchor_id": "25",
+      "reference_frame_id": null,
+      "interpretation": "brown table is object 25 (visible in multiple frames as large dark-topped table with white legs or integrated into kitchen island); 'left of' interpreted as viewer’s left in frames where both table and chairs are visible and spatial relationship is unambiguous",
+      "ambiguous": false
+    },
+    "coverage": {
+      "complete": false,
+      "unresolved": [
+        "Chair IDs 10, 11, 13, 14, 2, 3 are consistently on right or ends, not left; only IDs 9, 12 appear on left across multiple frames. However, frame coverage does not guarantee all chairs around the table are captured—e.g., possible chair behind camera or occluded in all views. No frame shows full 360° view of table 25."
+      ]
+    },
+    "complete_claim": false,
+    "raw_observations": [
+      {
+        "object_id": "9",
+        "frame_id": "Frame 0",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "brown upholstered chair (ID 9) clearly visible on left side of table ID 25",
+        "unresolved": []
+      },
+      {
+        "object_id": "13",
+        "frame_id": "Frame 0",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "brown chair ID 13 is on right side of table ID 25 in Frame 0",
+        "unresolved": []
+      },
+      {
+        "object_id": "10",
+        "frame_id": "Frame 0",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "brown chair ID 10 is on far right side of table ID 25 in Frame 0",
+        "unresolved": []
+      },
+      {
+        "object_id": "14",
+        "frame_id": "Frame 0",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "brown chair ID 14 is at head/end of table ID 25, not on left side",
+        "unresolved": []
+      },
+      {
+        "object_id": "23",
+        "frame_id": "Frame 0",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "brown chair ID 23 is on right side of table ID 25 in Frame 0",
+        "unresolved": []
+      },
+      {
+        "object_id": "9",
+        "frame_id": "Frame 1356",
+        "category": "chair",
+        "in_scope": "uncertain",
+        "evidence": "chair ID 9 visible, but table 25 not fully in view; cannot confirm left-of relationship",
+        "unresolved": [
+          "table 25 not fully visible to verify relative position"
+        ]
+      },
+      {
+        "object_id": "11",
+        "frame_id": "Frame 0",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "brown chair ID 11 is at head/end of table ID 25, not on left side",
+        "unresolved": []
+      },
+      {
+        "object_id": "9",
+        "frame_id": "Frame 1657",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "chair ID 9 is on left side of table ID 25 (table visible with IDs 23, 13, 9, 11 around it)",
+        "unresolved": []
+      },
+      {
+        "object_id": "11",
+        "frame_id": "Frame 1657",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "chair ID 11 is on near side/front of table ID 25, not left side",
+        "unresolved": []
+      },
+      {
+        "object_id": "13",
+        "frame_id": "Frame 1657",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "chair ID 13 is on right side of table ID 25",
+        "unresolved": []
+      },
+      {
+        "object_id": "23",
+        "frame_id": "Frame 1657",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "chair ID 23 is on right side of table ID 25",
+        "unresolved": []
+      },
+      {
+        "object_id": "12",
+        "frame_id": "Frame 2033",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "brown chair ID 12 is on left side of table ID 25 (table has IDs 23, 5, 45, 12, 2, 3 around it; 12 is leftmost visible chair)",
+        "unresolved": []
+      },
+      {
+        "object_id": "2",
+        "frame_id": "Frame 2033",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "chair ID 2 is on right side of table ID 25",
+        "unresolved": []
+      },
+      {
+        "object_id": "3",
+        "frame_id": "Frame 2033",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "chair ID 3 is on right side of table ID 25",
+        "unresolved": []
+      },
+      {
+        "object_id": "9",
+        "frame_id": "Frame 2335",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "chair ID 9 is on left side of table ID 25 (table visible with IDs 23, 9, 14, 25)",
+        "unresolved": []
+      },
+      {
+        "object_id": "23",
+        "frame_id": "Frame 2335",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "chair ID 23 is on right side of table ID 25",
+        "unresolved": []
+      }
+    ],
+    "normalized_observations": [
+      {
+        "object_id": "9",
+        "frame_id": "0",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "brown upholstered chair (ID 9) clearly visible on left side of table ID 25",
+        "unresolved": [],
+        "observation_index": 0
+      },
+      {
+        "object_id": "13",
+        "frame_id": "0",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "brown chair ID 13 is on right side of table ID 25 in Frame 0",
+        "unresolved": [],
+        "observation_index": 1
+      },
+      {
+        "object_id": "10",
+        "frame_id": "0",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "brown chair ID 10 is on far right side of table ID 25 in Frame 0",
+        "unresolved": [],
+        "observation_index": 2
+      },
+      {
+        "object_id": "14",
+        "frame_id": "0",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "brown chair ID 14 is at head/end of table ID 25, not on left side",
+        "unresolved": [],
+        "observation_index": 3
+      },
+      {
+        "object_id": "23",
+        "frame_id": "0",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "brown chair ID 23 is on right side of table ID 25 in Frame 0",
+        "unresolved": [],
+        "observation_index": 4
+      },
+      {
+        "object_id": "9",
+        "frame_id": "1356",
+        "category": "chair",
+        "in_scope": "uncertain",
+        "evidence": "chair ID 9 visible, but table 25 not fully in view; cannot confirm left-of relationship",
+        "unresolved": [
+          "table 25 not fully visible to verify relative position"
+        ],
+        "observation_index": 5
+      },
+      {
+        "object_id": "11",
+        "frame_id": "0",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "brown chair ID 11 is at head/end of table ID 25, not on left side",
+        "unresolved": [],
+        "observation_index": 6
+      },
+      {
+        "object_id": "9",
+        "frame_id": "1657",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "chair ID 9 is on left side of table ID 25 (table visible with IDs 23, 13, 9, 11 around it)",
+        "unresolved": [],
+        "observation_index": 7
+      },
+      {
+        "object_id": "11",
+        "frame_id": "1657",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "chair ID 11 is on near side/front of table ID 25, not left side",
+        "unresolved": [],
+        "observation_index": 8
+      },
+      {
+        "object_id": "13",
+        "frame_id": "1657",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "chair ID 13 is on right side of table ID 25",
+        "unresolved": [],
+        "observation_index": 9
+      },
+      {
+        "object_id": "23",
+        "frame_id": "1657",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "chair ID 23 is on right side of table ID 25",
+        "unresolved": [],
+        "observation_index": 10
+      },
+      {
+        "object_id": "12",
+        "frame_id": "2033",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "brown chair ID 12 is on left side of table ID 25 (table has IDs 23, 5, 45, 12, 2, 3 around it; 12 is leftmost visible chair)",
+        "unresolved": [],
+        "observation_index": 11
+      },
+      {
+        "object_id": "2",
+        "frame_id": "2033",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "chair ID 2 is on right side of table ID 25",
+        "unresolved": [],
+        "observation_index": 12
+      },
+      {
+        "object_id": "3",
+        "frame_id": "2033",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "chair ID 3 is on right side of table ID 25",
+        "unresolved": [],
+        "observation_index": 13
+      },
+      {
+        "object_id": "9",
+        "frame_id": "2335",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "chair ID 9 is on left side of table ID 25 (table visible with IDs 23, 9, 14, 25)",
+        "unresolved": [],
+        "observation_index": 14
+      },
+      {
+        "object_id": "23",
+        "frame_id": "2335",
+        "category": "chair",
+        "in_scope": "no",
+        "evidence": "chair ID 23 is on right side of table ID 25",
+        "unresolved": [],
+        "observation_index": 15
+      }
+    ],
+    "groups": [
+      {
+        "object_id": "9",
+        "frames": [
+          "0",
+          "1356",
+          "1657",
+          "2335"
+        ],
+        "observation_indices": [
+          0,
+          5,
+          7,
+          14
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "object_id": "13",
+        "frames": [
+          "0",
+          "1657"
+        ],
+        "observation_indices": [
+          1,
+          9
+        ],
+        "decision": "excluded",
+        "reasons": []
+      },
+      {
+        "object_id": "10",
+        "frames": [
+          "0"
+        ],
+        "observation_indices": [
+          2
+        ],
+        "decision": "excluded",
+        "reasons": []
+      },
+      {
+        "object_id": "14",
+        "frames": [
+          "0"
+        ],
+        "observation_indices": [
+          3
+        ],
+        "decision": "excluded",
+        "reasons": []
+      },
+      {
+        "object_id": "23",
+        "frames": [
+          "0",
+          "1657",
+          "2335"
+        ],
+        "observation_indices": [
+          4,
+          10,
+          15
+        ],
+        "decision": "excluded",
+        "reasons": []
+      },
+      {
+        "object_id": "11",
+        "frames": [
+          "0",
+          "1657"
+        ],
+        "observation_indices": [
+          6,
+          8
+        ],
+        "decision": "excluded",
+        "reasons": []
+      },
+      {
+        "object_id": "12",
+        "frames": [
+          "2033"
+        ],
+        "observation_indices": [
+          11
+        ],
+        "decision": "confirmed",
+        "reasons": []
+      },
+      {
+        "object_id": "2",
+        "frames": [
+          "2033"
+        ],
+        "observation_indices": [
+          12
+        ],
+        "decision": "excluded",
+        "reasons": []
+      },
+      {
+        "object_id": "3",
+        "frames": [
+          "2033"
+        ],
+        "observation_indices": [
+          13
+        ],
+        "decision": "excluded",
+        "reasons": []
+      }
+    ],
+    "confirmed_ids": [
+      "12"
+    ],
+    "confirmed_count": 1,
+    "excluded_ids": [
+      "2",
+      "3",
+      "10",
+      "11",
+      "13",
+      "14",
+      "23"
+    ],
+    "excluded_unknown_observations": [],
+    "unresolved_items": [
+      {
+        "kind": "object_conflict",
+        "object_id": "9",
+        "frames": [
+          "0",
+          "1356",
+          "1657",
+          "2335"
+        ],
+        "observation_indices": [
+          0,
+          5,
+          7,
+          14
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "kind": "coverage_unresolved",
+        "details": [
+          "Chair IDs 10, 11, 13, 14, 2, 3 are consistently on right or ends, not left; only IDs 9, 12 appear on left across multiple frames. However, frame coverage does not guarantee all chairs around the table are captured—e.g., possible chair behind camera or occluded in all views. No frame shows full 360° view of table 25."
+        ]
+      }
+    ],
+    "unresolved_count": 2,
+    "raw_observation_count": 16,
+    "duplicate_observation_count": 0,
+    "unique_readable_ids": 9,
+    "resolved_total": null,
+    "interpretation_note": "Confirmed means consistent model-supplied records, not independently verified objects. Complete coverage is a model claim. An unresolved confirmed_count is not a final total."
+  },
+  "prediction": null,
+  "exact_match": null,
+  "absolute_error": null
+}

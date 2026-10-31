@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0030_00:387",
+  "payload_sha256": "386fde27041b31f999fe90050fe1d48311e187ccee607f1de93393ea4ff60640",
+  "request_bytes": 247459,
+  "prompt": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"317\", \"713\", \"1030\", \"1426\", \"1743\", \"2140\", \"2457\"]\nQuestion: How many green boards do the adjacent walls have? Answer the question using a single word or phrase.",
+  "images": [
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/evidence_integration20/assets/scene0030_00/frames_256.jpg",
+      "sha256": "fc658af863106ab198aaa0e5ad973ab4422aafe379e141e979941837643fa13f",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "479e837027c8d2f0c5ad5b664ea03d91b7704215695c9db97ccfb7a98c398364"
+}

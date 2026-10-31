@@ -1,0 +1,81 @@
+{
+  "analysis": "zero_new_call_posthoc_development_replay",
+  "completed_at": "2026-10-23T17:44:12.188351+00:00",
+  "new_api_calls": 0,
+  "new_api_cost": 0,
+  "network_guard": {
+    "network_disabled_during_replay": true,
+    "attempts": 0,
+    "new_api_calls": 0,
+    "new_api_cost": 0
+  },
+  "production_default": "keep_A",
+  "candidate_deployed": false,
+  "new_independent_evaluation": false,
+  "question_count": 20,
+  "scene_count": 10,
+  "candidate_rules": 8,
+  "fixed_development_cases": 7,
+  "observed_modification_records": 11,
+  "missing_historical_D_proposals": 2,
+  "observed_beneficial_decrease_proposals": 0,
+  "reference_derived_proposals_created": false,
+  "previous_files_checked": 247,
+  "previous_files_unchanged": true,
+  "changed_previous_files": [],
+  "decisions_persisted_before_reference_read_verified_by_integration_test": true,
+  "decisions_hash_matches_label_join": true,
+  "frozen_code_hash_matches": true,
+  "all_source_hashes_match": true,
+  "all20_and_reference_strata_denominators_preserved": true,
+  "UNKNOWN_invalid_and_failures_kept_in_denominator_verified_by_tests": true,
+  "full_workflow_cost_includes_rejected_D": true,
+  "independent_readonly_recalculation": "8 rules, selections, metrics and costs agree with original saved ledger",
+  "tests": {
+    "tests_run": 27,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true
+  },
+  "code": [
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/modification_acceptance.py",
+      "sha256": "9df1fab741f93c29c07ae8d46566726a64768e3553d9de8fb7a933dae5605ddb"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/modification_acceptance_details.py",
+      "sha256": "34d2f524e3c21525b55c95fa365aa32b4fd82f18a64be419a21559ea323bc8af"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/test_modification_acceptance.py",
+      "sha256": "cd1330cf16887956b74fe883b52e7d91a86ab72ed21e4e080241b8ef7ccb49b2"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/count_scoring_v2.py",
+      "sha256": "f579d732f0ba918e0a840ab228c5788417330d99a91d690e24fc6d78f03f32ee"
+    }
+  ],
+  "output_hashes": {
+    "FINDINGS.txt": "4057e58b58173777748076e7d94438f42d179ce0f8d8a8562a7106f2d44283f3",
+    "candidate_rules.json": "083aeb4d8afbc8373706b87c170c187c146343be271c27c5da50243ed124000f",
+    "decisions.json": "8a1f650d28dfd5b2191f07d4184238093237924fd8c5321a343ee6b73b7c2cbc",
+    "development_cases.json": "231484b1e0db06d6eace3b5fd2c4f1ca1625b97152fd2f3402ad3f5ba57f23e8",
+    "development_history.json": "b04d58a9d26efccc03012bf5182c8c4d71d65ae8e5296e9c22d244488d6b9a1f",
+    "evaluation_labels.json": "54c529186abb130d239bb30325be62632d246d84eb6311241af54e8de5d76a01",
+    "modification_records.json": "e888627d384e7c8cbd47af37fcfe2e4724cfdfb86766d78e5ee343b5d149a177",
+    "modification_records.txt": "2b16dbe2de8e81ac74d825e658bfcd9689fed8fd518178ea240963ae028e0c6d",
+    "network_guard.json": "ff1ca7da85ef21f5051d3ac0582eee5fe0c084b2f0fbc26dccf01a1818dddee0",
+    "paired_acceptance.txt": "f25a6232cf6f6a9217740e01bf8ce5d0d08950984b60e8f5930e4d139c8542e8",
+    "replay_results.json": "84024f7a9d6e906e7cd4cfd3783c955e86635e76e02efcacb99caa4bc917caa2",
+    "runtime_features.json": "f8cf8d8b79425369ad7276bb8286079a1854dd532cc7cff656c95fc68b27dda0",
+    "source_snapshot_before.json": "dd31d4e67428b142735a97fa798faa7c6584d01366eaeedcf2d2b0cd49a2c814",
+    "test_results.txt": "a1541f7fd2dcc378e35a0b743de9aca8d5749dbaba06465ccfb491ad59d68d94",
+    "test_summary.json": "569d253374373ea50c63e2e32b77c43812f5cda1dc35e0826ee4edea5c041b19"
+  },
+  "limits": [
+    "All rule choices are post-hoc development. No independent effect is claimed.",
+    "Beneficial-decrease preservation cannot be tested from missing D proposals.",
+    "No new data or model inference was run."
+  ]
+}

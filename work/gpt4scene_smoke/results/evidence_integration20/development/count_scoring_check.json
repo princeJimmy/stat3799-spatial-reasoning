@@ -1,0 +1,2797 @@
+{
+  "kind": "legacy20_offline_scoring_compatibility_check_only",
+  "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+  "generated_at": "2026-10-23T16:09:50.777862+00:00",
+  "rules_fixed_before_legacy_reference_extraction": true,
+  "does_not_replace_frozen_legacy_primary_scores": true,
+  "legacy_comparison_sha256": "54f275e0c179151ce226b630e3e889889df02e7e8b7d1dc0d546d82fcac9fd8e",
+  "all20": {
+    "A": {
+      "correct": 10,
+      "denominator": 20,
+      "accuracy": 0.5
+    },
+    "B": {
+      "correct": 10,
+      "denominator": 20,
+      "accuracy": 0.5
+    },
+    "C": {
+      "correct": 9,
+      "denominator": 20,
+      "accuracy": 0.45
+    }
+  },
+  "strata": {
+    "consistent": {
+      "A": {
+        "correct": 7,
+        "denominator": 15,
+        "accuracy": 0.4666666666666667
+      },
+      "B": {
+        "correct": 7,
+        "denominator": 15,
+        "accuracy": 0.4666666666666667
+      },
+      "C": {
+        "correct": 6,
+        "denominator": 15,
+        "accuracy": 0.4
+      }
+    },
+    "conflicting": {
+      "A": {
+        "correct": 3,
+        "denominator": 5,
+        "accuracy": 0.6
+      },
+      "B": {
+        "correct": 3,
+        "denominator": 5,
+        "accuracy": 0.6
+      },
+      "C": {
+        "correct": 3,
+        "denominator": 5,
+        "accuracy": 0.6
+      }
+    },
+    "unscorable": {
+      "A": {
+        "correct": 0,
+        "denominator": 0,
+        "accuracy": null
+      },
+      "B": {
+        "correct": 0,
+        "denominator": 0,
+        "accuracy": null
+      },
+      "C": {
+        "correct": 0,
+        "denominator": 0,
+        "accuracy": null
+      }
+    }
+  },
+  "conflict_case_ids": [
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q13"
+  ],
+  "partial_parse_case_ids": [
+    "Q08"
+  ],
+  "unscorable_case_ids": [],
+  "format_sensitive_cases_Q07_Q08_Q10_Q17": {
+    "Q07": {
+      "counts": [
+        2
+      ],
+      "all_reference_syntax_parseable": true
+    },
+    "Q08": {
+      "counts": [
+        2
+      ],
+      "all_reference_syntax_parseable": false
+    },
+    "Q10": {
+      "counts": [
+        2
+      ],
+      "all_reference_syntax_parseable": true
+    },
+    "Q17": {
+      "counts": [
+        3
+      ],
+      "all_reference_syntax_parseable": true
+    }
+  },
+  "rows": [
+    {
+      "case_id": "Q01",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "0",
+        "legacy_primary_correct_unchanged": false
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "0",
+        "legacy_primary_correct_unchanged": false
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "0",
+        "legacy_primary_correct_unchanged": false
+      }
+    },
+    {
+      "case_id": "Q02",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1,
+          2
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1,
+          2
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": true
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1,
+          2
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": true
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1,
+          2
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": true
+      }
+    },
+    {
+      "case_id": "Q03",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2,
+          4
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2,
+          4
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": true
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2,
+          4
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": true
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2,
+          4
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": true
+      }
+    },
+    {
+      "case_id": "Q04",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3,
+          5
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "5",
+            "count": 5,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3,
+          5
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "5",
+            "count": 5,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3,
+          5
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "5",
+            "count": 5,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3,
+          5
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "5",
+            "count": 5,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      }
+    },
+    {
+      "case_id": "Q05",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2,
+          6
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "6",
+            "count": 6,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2,
+          6
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "6",
+            "count": 6,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": false
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2,
+          6
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "6",
+            "count": 6,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": false
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2,
+          6
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "6",
+            "count": 6,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": false
+      }
+    },
+    {
+      "case_id": "Q06",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4 drawer file cabinet",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4 drawer file cabinet",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": true
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4 drawer file cabinet",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": true
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4 drawer file cabinet",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": true
+      }
+    },
+    {
+      "case_id": "Q07",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 supports on each side",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2 sawhorse supports",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 supports on each side",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2 sawhorse supports",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 supports on each side",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2 sawhorse supports",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 supports on each side",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2 sawhorse supports",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      }
+    },
+    {
+      "case_id": "Q08",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": true,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 1,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 boxes",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "small",
+            "count": null,
+            "status": "unparseable",
+            "reason": "no_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": true,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 1,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 boxes",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "small",
+            "count": null,
+            "status": "unparseable",
+            "reason": "no_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": true,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 1,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 boxes",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "small",
+            "count": null,
+            "status": "unparseable",
+            "reason": "no_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": true,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 1,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 boxes",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "small",
+            "count": null,
+            "status": "unparseable",
+            "reason": "no_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      }
+    },
+    {
+      "case_id": "Q09",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": true
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": true
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": true
+      }
+    },
+    {
+      "case_id": "Q10",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 bookshelves",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2 bookshelves",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 bookshelves",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2 bookshelves",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 bookshelves",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2 bookshelves",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 bookshelves",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2 bookshelves",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      }
+    },
+    {
+      "case_id": "Q11",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          9
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "9 photos",
+            "count": 9,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "9",
+            "count": 9,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          9
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "9 photos",
+            "count": 9,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "9",
+            "count": 9,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": null,
+        "answer_status": "unknown",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "UNKNOWN",
+        "legacy_primary_correct_unchanged": false
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          9
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "9 photos",
+            "count": 9,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "9",
+            "count": 9,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          9
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "9 photos",
+            "count": 9,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "9",
+            "count": 9,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 3,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "3",
+        "legacy_primary_correct_unchanged": false
+      }
+    },
+    {
+      "case_id": "Q12",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          8
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "8 pictures",
+            "count": 8,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "8",
+            "count": 8,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          8
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "8 pictures",
+            "count": 8,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "8",
+            "count": 8,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          8
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "8 pictures",
+            "count": 8,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "8",
+            "count": 8,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          8
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "8 pictures",
+            "count": 8,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "8",
+            "count": 8,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      }
+    },
+    {
+      "case_id": "Q13",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1,
+          5
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "5",
+            "count": 5,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1,
+          5
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "5",
+            "count": 5,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 5,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "5",
+        "legacy_primary_correct_unchanged": true
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1,
+          5
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "5",
+            "count": 5,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 5,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "5",
+        "legacy_primary_correct_unchanged": true
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1,
+          5
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "5",
+            "count": 5,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 5,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "5",
+        "legacy_primary_correct_unchanged": true
+      }
+    },
+    {
+      "case_id": "Q14",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3 monitors",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "3",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3 monitors",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "3",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3 monitors",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "3",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3 monitors",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "3",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      }
+    },
+    {
+      "case_id": "Q15",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "1 empty coke bottle",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "1 empty coke bottle",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "0",
+        "legacy_primary_correct_unchanged": false
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "1 empty coke bottle",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "0",
+        "legacy_primary_correct_unchanged": false
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "1 empty coke bottle",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "1",
+        "legacy_primary_correct_unchanged": true
+      }
+    },
+    {
+      "case_id": "Q16",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4 of them",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4 of them",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 3,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "3",
+        "legacy_primary_correct_unchanged": false
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4 of them",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 3,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "3",
+        "legacy_primary_correct_unchanged": false
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4 of them",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 3,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "3",
+        "legacy_primary_correct_unchanged": false
+      }
+    },
+    {
+      "case_id": "Q17",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3 black office chairs",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "3 black office chairs",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3 black office chairs",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "3 black office chairs",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": false
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3 black office chairs",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "3 black office chairs",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": false
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3 black office chairs",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "3 black office chairs",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": false
+      }
+    },
+    {
+      "case_id": "Q18",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": true
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": true
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "2",
+        "legacy_primary_correct_unchanged": false
+      }
+    },
+    {
+      "case_id": "Q19",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4 chairs",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4 chairs",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": true
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4 chairs",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1,
+        "original_answer": "4",
+        "legacy_primary_correct_unchanged": true
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4 chairs",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 3,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "3",
+        "legacy_primary_correct_unchanged": false
+      }
+    },
+    {
+      "case_id": "Q20",
+      "reference_analysis": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "0",
+        "legacy_primary_correct_unchanged": false
+      },
+      "B": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "0",
+        "legacy_primary_correct_unchanged": false
+      },
+      "C": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1,
+        "original_answer": "0",
+        "legacy_primary_correct_unchanged": false
+      }
+    }
+  ]
+}

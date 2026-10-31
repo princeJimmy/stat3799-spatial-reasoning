@@ -1,0 +1,131 @@
+{
+  "scene_id": "scene0251_00",
+  "qid": 2719,
+  "question": "How many chairs surround the table?",
+  "reviewer": "assistant_visual_audit",
+  "human_confirmed": false,
+  "observations": [
+    {
+      "object_id": "3",
+      "frames": [
+        "880.jpg"
+      ],
+      "object_description": "木质扶手椅，竖条椅背；位于画面右前方，紧邻木桌 ID 6 的一端。",
+      "id_readability_montage": {
+        "880.jpg": "clear: 3"
+      },
+      "id_readability_original": {
+        "880.jpg": "clear: 3"
+      },
+      "in_scope": "yes",
+      "visible_evidence": "880 原图同时显示椅座、椅背、扶手和部分椅腿；桌 6 位于其左侧，空间关系直接可见。",
+      "unresolved": "以木桌 ID 6 为题目所指桌子时纳入；椅子右侧被画面边缘截断，但不影响其为独立椅子的识别。"
+    },
+    {
+      "object_id": "4",
+      "frames": [
+        "880.jpg",
+        "1076.jpg"
+      ],
+      "object_description": "木质扶手椅，竖条椅背；880 中位于桌 6 左端，1076 为同椅近景。",
+      "id_readability_montage": {
+        "880.jpg": "clear: 4",
+        "1076.jpg": "clear: 4"
+      },
+      "id_readability_original": {
+        "880.jpg": "clear: 4",
+        "1076.jpg": "clear: 4"
+      },
+      "in_scope": "yes",
+      "visible_evidence": "两帧均可读 ID 4，椅座与木质扶手/椅背结构相符，且均紧邻桌 6。",
+      "unresolved": "两帧是重复观测，不能各计为一把。题目指称仍取决于是否选择桌 6。"
+    },
+    {
+      "object_id": null,
+      "frames": [
+        "0.jpg"
+      ],
+      "object_description": "左侧开门外、相邻空间内的黑色办公椅可见区域；多个黑色部件重叠，作为未分解候选区域记录。",
+      "id_readability_montage": {
+        "0.jpg": "no chair ID visible; very small distant geometry"
+      },
+      "id_readability_original": {
+        "0.jpg": "no chair ID visible"
+      },
+      "in_scope": "no",
+      "visible_evidence": "门外可见黑色椅背、扶手及轮脚样结构；不在桌 6 的同一画面区域，也无环绕桌 6 的可见关系。",
+      "unresolved": "未将重叠部件强行拆成实例；本条不是可用于计数的单个对象。若题目另指门外桌子，则当前取景不足以确定其范围。"
+    }
+  ],
+  "duplicates": [
+    {
+      "object_id": "4",
+      "frames": [
+        "880.jpg",
+        "1076.jpg"
+      ],
+      "status": "confirmed_same_visible_id",
+      "basis": "同一可读标号、相同木椅结构及桌 6 邻接关系。"
+    },
+    {
+      "object_id": null,
+      "frames": [
+        "0.jpg"
+      ],
+      "status": "unresolved_group_not_counted",
+      "basis": "门外办公椅部件重叠，无标号，不用部件数量推导实例数量。"
+    }
+  ],
+  "scope_assessment": {
+    "most_supported_table": "木质半圆/椭圆边桌 ID 6（880、1076）是唯一在选定帧中直接伴随可辨椅子的桌。",
+    "table_ambiguity": "195、440、1320 另见沿墙摆放的矩形折叠桌（可读 ID 10），因此问题中的 the table 并非由文字唯一指定。0 还透出相邻办公空间。",
+    "membership_rule": "yes 表示在把 the table 解释为 ID 6 时直接可见的邻接椅子；门外未标号区域不纳入。",
+    "confirmed_visible_in_scope_ids": [
+      "3",
+      "4"
+    ],
+    "frame_coverage": {
+      "0.jpg": "墙面/门口；门外未标号办公椅区域，不能归入桌 6。",
+      "195.jpg": "沿墙矩形折叠桌、垃圾桶；未见椅子。",
+      "440.jpg": "垃圾桶、门、矩形桌一角；未见椅子。",
+      "635.jpg": "垃圾桶、门；未见椅子。",
+      "880.jpg": "桌 6 及 ID 3、4 两个直接可辨椅子实例。",
+      "1076.jpg": "桌 6 与重复椅子 ID 4。",
+      "1320.jpg": "沿墙矩形折叠桌；未见椅子。",
+      "1516.jpg": "墙面、门、文件柜；未见椅子。"
+    }
+  },
+  "input_sufficiency_montage": {
+    "assessment": "对桌 6 周围的两个已见实例及 ID 4 去重，256 格拼图已提供清晰证据；它不能独自消除桌子指称歧义或证明画外没有其他椅子。",
+    "readable_chair_ids": [
+      "3",
+      "4"
+    ],
+    "supports_exhaustive_count": false
+  },
+  "input_sufficiency_original": {
+    "assessment": "原图确认 ID 3、4 的椅子结构、桌 6 邻接关系和跨帧重复。分辨率提高没有增加可确认的桌 6 周围椅子 ID；若固定桌 6，可支持已见实例计数，但八帧不是完整闭合的全桌周边巡览。",
+    "readable_chair_ids": [
+      "3",
+      "4"
+    ],
+    "supports_exhaustive_count": false,
+    "inspected_original_frames": [
+      "0.jpg",
+      "195.jpg",
+      "440.jpg",
+      "635.jpg",
+      "880.jpg",
+      "1076.jpg",
+      "1320.jpg",
+      "1516.jpg"
+    ]
+  },
+  "limitations": [
+    "仅离线查看 prepared.json 指定的八张二维标号原图及当前 frames.jpg；未查看 BEV、case、ledger、annotation、参考答案或历史模型输出，未联网、未读取 .env、未调用 VLM/API。",
+    "这是 assistant_visual_audit，未获真人逐项确认；视觉记录不是评测参考答案，也不进入 API 输入。",
+    "标号只按图中可读字形记录；它不自动证明物体类别，部分遮挡或画面外空间不能靠标号补全。",
+    "没有把全房间/门外椅子与桌 6 周围椅子混合，也没有把重复帧累加。",
+    "没有从没有拍到某位置推断该处没有椅子。"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "experiment": "evidence_integration20",
+  "completed_at": "2026-10-23T16:28:37.320367+00:00",
+  "status": "complete",
+  "question_count": 20,
+  "new_scene_count": 10,
+  "excluded_prior_scene_count": 13,
+  "new_api_calls": 60,
+  "paid_development_calls": 0,
+  "max_new_calls": 60,
+  "all_calls_successful": true,
+  "all_outputs_finish_stop": true,
+  "model_aliases": [
+    "qwen3-vl-plus"
+  ],
+  "max_completion_tokens_by_arm": {
+    "A": 63,
+    "C": 104,
+    "D": 167
+  },
+  "source_files_unchanged": 13,
+  "old_snapshot_files_unchanged": 5,
+  "reference_read_only_after_all_cells_terminal": true,
+  "metadata_never_caused_fallback": true,
+  "checks": [
+    {
+      "case_id": "Q01",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q02",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q03",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q04",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q05",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q06",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q07",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q08",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q09",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q10",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q11",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q12",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q13",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q14",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q15",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q16",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q17",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q18",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q19",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    },
+    {
+      "case_id": "Q20",
+      "same_initial_images_generation": true,
+      "real_request_fingerprints_verified": true
+    }
+  ],
+  "primary_accuracy": {
+    "A": 0.35,
+    "C": 0.2,
+    "D": 0.35
+  },
+  "D_audit": {
+    "usable_D_outputs": 20,
+    "metadata_valid": 18,
+    "metadata_invalid": 2,
+    "declared_policy_violations": 4,
+    "decreases": 5,
+    "decrease_case_ids": [
+      "Q02",
+      "Q11",
+      "Q12",
+      "Q14",
+      "Q16"
+    ],
+    "metadata_issue_counts": {
+      "changes[1].reason:invalid_reason": 1,
+      "changes[0].reason:invalid_reason": 1
+    },
+    "policy_violation_counts": {
+      "changes[0]:absence_or_crop_is_not_global_removal_evidence": 3,
+      "decrease:requires_two_global_frames": 1,
+      "decrease:requires_cross_view_supported_removal": 3
+    },
+    "visual_truth_verified": false,
+    "fallback_applied": false,
+    "note": "Audits test declarations and consistency only; valid answers remain scored when audit fails."
+  },
+  "actual_resources": {
+    "records": 60,
+    "api_calls": 60,
+    "prompt_tokens": 107919,
+    "completion_tokens": 3818,
+    "total_tokens": 111737,
+    "elapsed_seconds": 603.392,
+    "estimated_cost": 0.146099,
+    "known_prompt_tokens": 107919,
+    "known_completion_tokens": 3818,
+    "known_total_tokens": 111737,
+    "known_elapsed_seconds": 603.392,
+    "known_estimated_cost": 0.146099,
+    "called_records_with_missing_usage": 0,
+    "called_records_with_unknown_cost": 0,
+    "called_records_with_missing_elapsed": 0
+  },
+  "comparison_sha256": "bf114ed8c3fb35e5c0c3bb3ff8e987b98e80c00211181ad3877094f756274e7c",
+  "ledger_sha256": "26c49e2766641a3a3282b5a5466311ff62ed6ceb1e514c4fdd5f4b9e11adb6b5"
+}

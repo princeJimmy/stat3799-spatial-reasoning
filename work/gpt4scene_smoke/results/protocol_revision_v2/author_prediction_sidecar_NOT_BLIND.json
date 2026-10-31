@@ -1,0 +1,64 @@
+{
+  "source_file": "results/protocol_revision_v2/metadata_sources/GPT4Scene-Val-Annotation_scannet_mask3d_val_attributes.pt",
+  "sha256": "158c45db828ad3d047eedb07a7f25957a1bfd02c0d97e2e19391f0796ce92a71",
+  "source_kind": "author_mask3d_predictions_not_ground_truth",
+  "safe_load": "torch.load(map_location=cpu,weights_only=True)",
+  "scene_count": 312,
+  "index_basis": "zero-based eval object index; rendered-image index mapping not independently reconstructed",
+  "targets": [
+    {
+      "scene_id": "scene0353_00",
+      "prediction_index": 2,
+      "predicted_class": "chair",
+      "locs": [
+        -0.34409427642822266,
+        1.9779753684997559,
+        0.4231231212615967,
+        0.7243490219116211,
+        0.6989774703979492,
+        0.8314864635467529
+      ]
+    },
+    {
+      "scene_id": "scene0353_00",
+      "prediction_index": 26,
+      "predicted_class": "bed",
+      "locs": [
+        -0.97760009765625,
+        1.2872742414474487,
+        0.8394394516944885,
+        1.2015438079833984,
+        2.430976629257202,
+        1.8407055139541626
+      ]
+    },
+    {
+      "scene_id": "scene0353_00",
+      "prediction_index": 59,
+      "predicted_class": "office chair",
+      "locs": [
+        0.26095616817474365,
+        1.4015133380889893,
+        0.44653624296188354,
+        0.740858793258667,
+        0.6561977863311768,
+        0.9565747976303101
+      ]
+    },
+    {
+      "scene_id": "scene0011_00",
+      "prediction_index": 23,
+      "predicted_class": "table",
+      "locs": [
+        -0.41852033138275146,
+        0.1873842477798462,
+        0.4268540143966675,
+        1.1921370029449463,
+        3.6363070011138916,
+        0.8621208667755127
+      ]
+    }
+  ],
+  "warning": "Do not show to human blind reviewers. These are detector predictions, not ground truth. JPEG marker-to-instance rendering chain remains incomplete.",
+  "schema_caveat": "Checked scenes have 150 predicted class labels but only first 100 loc rows. Target indices are all <100."
+}

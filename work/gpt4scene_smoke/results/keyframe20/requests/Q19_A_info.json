@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0423_00:4259",
+  "payload_sha256": "cc38e3ea97c3e3332f16629abd90edf2a37f490b7f8e3715e08bbffb17d901d0",
+  "request_bytes": 210871,
+  "prompt": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"97\", \"219\", \"316\", \"438\", \"536\", \"658\", \"755\"]\nQuestion: How many white chairs surround the brown end table? Answer the question using a single word or phrase.",
+  "images": [
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/keyframe20/assets/scene0423_00/frames_256.jpg",
+      "sha256": "01c430f36032fb0f3f3af072befa272c059bf677a75ac184b9a65d3b755c2a5c",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "e023ffc9556f10c731f2db9ce9c60bd449ac5a664b836583e16063ea6be0fe3c"
+}

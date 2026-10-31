@@ -1,0 +1,132 @@
+{
+  "scene_id": "scene0011_00",
+  "qid": 70,
+  "reviewer": "assistant_posthoc_visual_review",
+  "human_confirmed": false,
+  "review_type": "posthoc_after_12_calls",
+  "frozen_audit": "offline_scene0011_00.json",
+  "source_outputs": [
+    "aggregations/Q70_C2_supplemental.json",
+    "aggregations/Q70_C4_supplemental.json",
+    "comparison.json"
+  ],
+  "invariants": [
+    "未修改offline审查、请求、模型输出、补充聚合或评分。",
+    "未新增API调用。",
+    "本复核不提出新的最终数量，不以reference_count校准视觉判断。"
+  ],
+  "result_interpretation": {
+    "C2": {
+      "confirmed_ids": [],
+      "unresolved_object_ids": [
+        "9",
+        "10",
+        "12",
+        "2"
+      ],
+      "coverage_complete": false,
+      "resolved_total": null
+    },
+    "C4": {
+      "confirmed_ids": [
+        "12"
+      ],
+      "unresolved_object_ids": [
+        "9"
+      ],
+      "coverage_complete": false,
+      "resolved_total": null
+    },
+    "meaning": "这里的confirmed只是同一响应中模型提供的记录未发生聚合规则所检测的冲突，不是人工或独立视觉确认；两组最终数量均未解决。"
+  },
+  "aggregation_conflicts": [
+    {
+      "object_id": "9",
+      "conditions": [
+        "C2",
+        "C4"
+      ],
+      "pattern": "0/1657/2335标yes；1356标uncertain并有显式未决项。",
+      "effect": "组被列为unresolved。",
+      "visual_review": "冻结审查的1356没有清楚椅子或9标记，模型声称该帧椅9可见缺乏支持。这是帧归属/可见性错误风险，不只是同对象多次出现。2335的9本身也投影在桌面，逐椅配号未确定。"
+    },
+    {
+      "object_id": "10",
+      "conditions": [
+        "C2"
+      ],
+      "pattern": "0/1657标yes；1356标uncertain。",
+      "effect": "C2组被列为unresolved。",
+      "visual_review": "1356的10号椅观测同样没有支持。0里10的可见局部在画面最右侧，C2却按自己声明的Frame0 viewer-left将它列为左侧，缺乏一致的可见依据。"
+    },
+    {
+      "object_id": "12",
+      "conditions": [
+        "C2",
+        "C4"
+      ],
+      "pattern": "C2在2033标uncertain；C4在2033标yes且无冲突记录。",
+      "effect": "C2未决；C4唯一confirmed ID为12。",
+      "visual_review": "12在2033确实是一张清楚棕色椅。但C4以leftmost visible chair推导left of table，这并不建立固定参考桌与参考方向。只有一个12观测；C4覆盖说明中的跨多帧表述没有对应的多帧12记录。"
+    },
+    {
+      "object_id": "2",
+      "conditions": [
+        "C2",
+        "C4"
+      ],
+      "pattern": "C2在2033标uncertain；C4标no。",
+      "effect": "C2未决；C4排除。",
+      "visual_review": "2的椅体可见；两次响应对归属的改变并非简单去重造成，仍依赖不同且未被验证的桌子和左侧解释。"
+    }
+  ],
+  "scope_and_category_risks": [
+    {
+      "issue": "参考桌漂移",
+      "model_evidence": "C2 anchor_id=14，reference_frame_id=0；C4 anchor_id=25，reference_frame_id=null。两者均ambiguous=false。",
+      "frozen_visual_evidence": "厨房帧中14标在柜体区域，25标在沿墙工作台区域；大面积反光桌面、白色桌腿和跨帧23是更合理的参考桌候选。此判断是视觉候选，不是读取语义映射得到的真值。",
+      "implication": "两次枚举未稳定指向同一参考物。即使每个ID只保留一次，左侧集合仍不能等同。"
+    },
+    {
+      "issue": "左侧参考方向未固定",
+      "model_evidence": "C2声明Frame0 viewer-left，却在后续帧直接断言left/right；C4按多个帧的viewer-left判断且无固定参考帧。",
+      "frozen_visual_evidence": "相机绕桌移动，画面左侧随视角变化；未提供共同坐标或可靠跨帧空间变换。",
+      "implication": "不能用各帧左边出现过的椅子的并集替代场景中桌子左侧的集合。"
+    },
+    {
+      "issue": "ID14类别在条件间改变",
+      "model_evidence": "C2把14作为桌子，另有not_chair；C4把14作为chair并排除。",
+      "frozen_visual_evidence": "301/678/979/1356中14落在柜体区域，而0中其投影落在桌面区域。",
+      "implication": "清楚的数字不保证清楚的语义归属。此类别分歧没有被单个条件内的同ID合并发现。"
+    },
+    {
+      "issue": "ID23被两组一致误配为椅子风险",
+      "model_evidence": "C2/C4均把23列为chair并在多帧标no。",
+      "frozen_visual_evidence": "23在0/2335位于大桌面/边沿，在1657及2033可落在遮挡桌子的前景椅背附近。冻结审查把23作为大桌的候选参考标记。",
+      "implication": "一致错误不会触发同ID矛盾检测。不能因投影数字落在椅背就把该ID的类别定义为chair。"
+    },
+    {
+      "issue": "遗漏与帧概括失真",
+      "model_evidence": "两组没有枚举2033清楚标5的远侧椅背；C2覆盖说明笼统称678无相关椅。",
+      "frozen_visual_evidence": "2033的5与棕色椅背配对可见；678含前景9、远侧棕色椅背和右边缘11。",
+      "implication": "枚举不覆盖所有清楚可见候选；也不能用不准确的缺席描述证明集合完整。5是否满足左侧仍未决。"
+    }
+  ],
+  "deduplication_assessment": {
+    "simple_deduplication_sufficient": false,
+    "basis": [
+      "聚合已经按object_id建立跨帧组。相同ID的多视角记录具有不同frame_id、范围值和证据，不是可无损删除的相同记录。",
+      "C2的9/10、两组的9存在yes/uncertain和显式未决项；只挑yes或采用多数票会改变语义判断，不能算单纯去重。",
+      "C2的12/2是单帧不确定，C4的12是单帧肯定；不存在通过删除重复项就能解决的矛盾。",
+      "参考桌ID变化、视角左侧混用、类别误配、未支持的1356观测和覆盖缺失都不属于重复计数。",
+      "即使事后剔除1356的无支持记录，也不能自动认可其余yes，因为错误参考物与未固定方向仍在；本复核没有执行这种重新聚合。"
+    ],
+    "duplicate_count_note": "补充文件中的duplicate_observation_count=0与存在同ID跨帧观测不矛盾；它不能被解释成所有物体只出现了一次。"
+  },
+  "conclusion": "C4比C2多出confirmed ID12，主要反映模型把单帧范围从uncertain改为yes以及聚合规则的记录一致性结果。现有证据不能据此证明512格已解决真实的桌左侧计数；冻结离线审查所指出的范围、投影配号和覆盖限制仍存在。",
+  "limitations": [
+    "事后复核已看到模型输出，故与冻结离线审查分开保存。",
+    "ID类别判断依据带投影数字的原帧，未经物体语义表或三维几何验证。",
+    "本次未重新查看其他图像、参考答案文件或新增外部信息；comparison.json提供的参考计数没有用于修订视觉审查。"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0314_00:3029",
+  "payload_sha256": "56a1cccd5960c0686fd8237186d512c225fb1572f11b515d25ee7a9ef5044960",
+  "request_bytes": 287868,
+  "prompt": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"117\", \"264\", \"382\", \"529\", \"647\", \"794\", \"912\"]\nQuestion: How many monitors are on the table? Answer the question using a single word or phrase.",
+  "images": [
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/keyframe20/assets/scene0314_00/frames_256.jpg",
+      "sha256": "d3aca0f252e7cd54fb33ecfaf856be7b94f13933c6aa670a1e63a8d8e556af5d",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "9d795c74d44742d556fe27106c7ca72bcaef56dbe21b70dd0b00c41957c03110"
+}

@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0378_00:3779",
+  "payload_sha256": "013d0ca2493135d8225e520f2a5aad7d440d18aab5d400a524eb8a14466edc7e",
+  "request_bytes": 278494,
+  "prompt": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"240\", \"540\", \"780\", \"1080\", \"1320\", \"1620\", \"1860\"]\nQuestion: How many shelves does the bookshelf have? Answer the question using a single word or phrase.",
+  "images": [
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/keyframe20/assets/scene0378_00/frames_256.jpg",
+      "sha256": "f30870b2330d9cc3da5990db8e9e8e42b571a906d05abd5856edc9c5eb754ef8",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "6748684eed0847cb8d137835a51256d3c936e66f5c5d103504eb6b17327d85b3"
+}

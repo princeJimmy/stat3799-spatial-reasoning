@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0412_00:4124",
+  "payload_sha256": "be3f45687315310fd7fc06d5eb7e8593deb3aa1bbf29ce9aab454503b9e21a65",
+  "request_bytes": 208237,
+  "prompt": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"300\", \"675\", \"975\", \"1350\", \"1651\", \"2026\", \"2326\"]\nQuestion: How many openings does the lid have? Answer the question using a single word or phrase.",
+  "images": [
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/evidence_integration20/assets/scene0412_00/frames_256.jpg",
+      "sha256": "eaf4b1358bf7d72ae65012d9a6e23e172d511096553340cf02bec505a0d4bd42",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "9c62e83078aafa7b6ceb276a4335fdd046b366ee355e20795d3f1cdd4589dd53"
+}

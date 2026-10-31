@@ -1,0 +1,4740 @@
+{
+  "experiment": "evidence_integration20",
+  "generated_at": "2026-10-23T16:23:50.996588+00:00",
+  "model": "qwen3-vl-plus",
+  "generation": {
+    "max_tokens": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false
+  },
+  "question_count": 20,
+  "scene_count": 10,
+  "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+  "reference_policy": "Numeric agreement with any explicitly parsed public reference count; all20 questions in main denominator, even unscorable refs/failures/UNKNOWN. Numeric conflicts are flagged and reported as separate predeclared strata, never resolved from model outputs. Consistent-reference stratum is supplementary; partially unparseable refs separately flagged.",
+  "metadata_policy": "Valid numeric final answers are scored even if D metadata or rule audit fails. Such failures are reported separately. Never fallback, clamp, or cherry-pick initial answers. Invalid/truncated/no-answer responses receive0. No automatic retries.",
+  "arms": {
+    "A": {
+      "correct": 7,
+      "accuracy": 0.35,
+      "denominator": 20,
+      "unknown": 4,
+      "invalid_output": 0,
+      "request_failed": 0,
+      "blocked": 0,
+      "status_counts": {
+        "ok": 20
+      },
+      "resources": {
+        "records": 20,
+        "api_calls": 20,
+        "prompt_tokens": 15523,
+        "completion_tokens": 741,
+        "total_tokens": 16264,
+        "elapsed_seconds": 148.998,
+        "estimated_cost": 0.022933,
+        "known_prompt_tokens": 15523,
+        "known_completion_tokens": 741,
+        "known_total_tokens": 16264,
+        "known_elapsed_seconds": 148.998,
+        "known_estimated_cost": 0.022933,
+        "called_records_with_missing_usage": 0,
+        "called_records_with_unknown_cost": 0,
+        "called_records_with_missing_elapsed": 0
+      }
+    },
+    "C": {
+      "correct": 4,
+      "accuracy": 0.2,
+      "denominator": 20,
+      "unknown": 4,
+      "invalid_output": 0,
+      "request_failed": 0,
+      "blocked": 0,
+      "status_counts": {
+        "ok": 20
+      },
+      "resources": {
+        "records": 20,
+        "api_calls": 20,
+        "prompt_tokens": 44248,
+        "completion_tokens": 1011,
+        "total_tokens": 45259,
+        "elapsed_seconds": 219.065,
+        "estimated_cost": 0.054358000000000004,
+        "known_prompt_tokens": 44248,
+        "known_completion_tokens": 1011,
+        "known_total_tokens": 45259,
+        "known_elapsed_seconds": 219.065,
+        "known_estimated_cost": 0.054358000000000004,
+        "called_records_with_missing_usage": 0,
+        "called_records_with_unknown_cost": 0,
+        "called_records_with_missing_elapsed": 0
+      }
+    },
+    "D": {
+      "correct": 7,
+      "accuracy": 0.35,
+      "denominator": 20,
+      "unknown": 1,
+      "invalid_output": 0,
+      "request_failed": 0,
+      "blocked": 0,
+      "status_counts": {
+        "ok": 20
+      },
+      "resources": {
+        "records": 20,
+        "api_calls": 20,
+        "prompt_tokens": 48148,
+        "completion_tokens": 2066,
+        "total_tokens": 50214,
+        "elapsed_seconds": 235.329,
+        "estimated_cost": 0.068808,
+        "known_prompt_tokens": 48148,
+        "known_completion_tokens": 2066,
+        "known_total_tokens": 50214,
+        "known_elapsed_seconds": 235.329,
+        "known_estimated_cost": 0.068808,
+        "called_records_with_missing_usage": 0,
+        "called_records_with_unknown_cost": 0,
+        "called_records_with_missing_elapsed": 0
+      }
+    }
+  },
+  "reference_strata": {
+    "all20": {
+      "denominator": 20,
+      "case_ids": [
+        "Q01",
+        "Q02",
+        "Q03",
+        "Q04",
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q08",
+        "Q09",
+        "Q10",
+        "Q11",
+        "Q12",
+        "Q13",
+        "Q14",
+        "Q15",
+        "Q16",
+        "Q17",
+        "Q18",
+        "Q19",
+        "Q20"
+      ],
+      "arms": {
+        "A": {
+          "correct": 7,
+          "accuracy": 0.35
+        },
+        "C": {
+          "correct": 4,
+          "accuracy": 0.2
+        },
+        "D": {
+          "correct": 7,
+          "accuracy": 0.35
+        }
+      },
+      "paired": {
+        "C_vs_A": {
+          "baseline": "A",
+          "revised": "C",
+          "denominator": 20,
+          "corrected": 1,
+          "regressed": 4,
+          "both_correct": 3,
+          "both_wrong": 12,
+          "net_correct_change": -3,
+          "corrected_case_ids": [
+            "Q07"
+          ],
+          "regressed_case_ids": [
+            "Q06",
+            "Q12",
+            "Q14",
+            "Q16"
+          ],
+          "initial_correct_denominator": 7,
+          "harmful_revision_rate": 0.5714285714285714,
+          "answers_changed": 7
+        },
+        "D_vs_A": {
+          "baseline": "A",
+          "revised": "D",
+          "denominator": 20,
+          "corrected": 4,
+          "regressed": 4,
+          "both_correct": 3,
+          "both_wrong": 9,
+          "net_correct_change": 0,
+          "corrected_case_ids": [
+            "Q07",
+            "Q15",
+            "Q19",
+            "Q20"
+          ],
+          "regressed_case_ids": [
+            "Q11",
+            "Q12",
+            "Q14",
+            "Q16"
+          ],
+          "initial_correct_denominator": 7,
+          "harmful_revision_rate": 0.5714285714285714,
+          "answers_changed": 11
+        },
+        "D_vs_C": {
+          "baseline": "C",
+          "revised": "D",
+          "denominator": 20,
+          "corrected": 4,
+          "regressed": 1,
+          "both_correct": 3,
+          "both_wrong": 12,
+          "net_correct_change": 3,
+          "corrected_case_ids": [
+            "Q06",
+            "Q15",
+            "Q19",
+            "Q20"
+          ],
+          "regressed_case_ids": [
+            "Q11"
+          ],
+          "initial_correct_denominator": 4,
+          "harmful_revision_rate": 0.25,
+          "answers_changed": 6
+        }
+      }
+    },
+    "consistent": {
+      "denominator": 14,
+      "case_ids": [
+        "Q02",
+        "Q03",
+        "Q04",
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q08",
+        "Q09",
+        "Q11",
+        "Q12",
+        "Q13",
+        "Q15",
+        "Q16",
+        "Q17"
+      ],
+      "arms": {
+        "A": {
+          "correct": 6,
+          "accuracy": 0.42857142857142855
+        },
+        "C": {
+          "correct": 4,
+          "accuracy": 0.2857142857142857
+        },
+        "D": {
+          "correct": 5,
+          "accuracy": 0.35714285714285715
+        }
+      },
+      "paired": {
+        "C_vs_A": {
+          "baseline": "A",
+          "revised": "C",
+          "denominator": 14,
+          "corrected": 1,
+          "regressed": 3,
+          "both_correct": 3,
+          "both_wrong": 7,
+          "net_correct_change": -2,
+          "corrected_case_ids": [
+            "Q07"
+          ],
+          "regressed_case_ids": [
+            "Q06",
+            "Q12",
+            "Q16"
+          ],
+          "initial_correct_denominator": 6,
+          "harmful_revision_rate": 0.5,
+          "answers_changed": 6
+        },
+        "D_vs_A": {
+          "baseline": "A",
+          "revised": "D",
+          "denominator": 14,
+          "corrected": 2,
+          "regressed": 3,
+          "both_correct": 3,
+          "both_wrong": 6,
+          "net_correct_change": -1,
+          "corrected_case_ids": [
+            "Q07",
+            "Q15"
+          ],
+          "regressed_case_ids": [
+            "Q11",
+            "Q12",
+            "Q16"
+          ],
+          "initial_correct_denominator": 6,
+          "harmful_revision_rate": 0.5,
+          "answers_changed": 8
+        },
+        "D_vs_C": {
+          "baseline": "C",
+          "revised": "D",
+          "denominator": 14,
+          "corrected": 2,
+          "regressed": 1,
+          "both_correct": 3,
+          "both_wrong": 8,
+          "net_correct_change": 1,
+          "corrected_case_ids": [
+            "Q06",
+            "Q15"
+          ],
+          "regressed_case_ids": [
+            "Q11"
+          ],
+          "initial_correct_denominator": 4,
+          "harmful_revision_rate": 0.25,
+          "answers_changed": 4
+        }
+      }
+    },
+    "conflicting": {
+      "denominator": 6,
+      "case_ids": [
+        "Q01",
+        "Q10",
+        "Q14",
+        "Q18",
+        "Q19",
+        "Q20"
+      ],
+      "arms": {
+        "A": {
+          "correct": 1,
+          "accuracy": 0.16666666666666666
+        },
+        "C": {
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "D": {
+          "correct": 2,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "paired": {
+        "C_vs_A": {
+          "baseline": "A",
+          "revised": "C",
+          "denominator": 6,
+          "corrected": 0,
+          "regressed": 1,
+          "both_correct": 0,
+          "both_wrong": 5,
+          "net_correct_change": -1,
+          "corrected_case_ids": [],
+          "regressed_case_ids": [
+            "Q14"
+          ],
+          "initial_correct_denominator": 1,
+          "harmful_revision_rate": 1.0,
+          "answers_changed": 1
+        },
+        "D_vs_A": {
+          "baseline": "A",
+          "revised": "D",
+          "denominator": 6,
+          "corrected": 2,
+          "regressed": 1,
+          "both_correct": 0,
+          "both_wrong": 3,
+          "net_correct_change": 1,
+          "corrected_case_ids": [
+            "Q19",
+            "Q20"
+          ],
+          "regressed_case_ids": [
+            "Q14"
+          ],
+          "initial_correct_denominator": 1,
+          "harmful_revision_rate": 1.0,
+          "answers_changed": 3
+        },
+        "D_vs_C": {
+          "baseline": "C",
+          "revised": "D",
+          "denominator": 6,
+          "corrected": 2,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 4,
+          "net_correct_change": 2,
+          "corrected_case_ids": [
+            "Q19",
+            "Q20"
+          ],
+          "regressed_case_ids": [],
+          "initial_correct_denominator": 0,
+          "harmful_revision_rate": null,
+          "answers_changed": 2
+        }
+      }
+    },
+    "unscorable": {
+      "denominator": 0,
+      "case_ids": [],
+      "arms": {
+        "A": {
+          "correct": 0,
+          "accuracy": null
+        },
+        "C": {
+          "correct": 0,
+          "accuracy": null
+        },
+        "D": {
+          "correct": 0,
+          "accuracy": null
+        }
+      },
+      "paired": {
+        "C_vs_A": {
+          "baseline": "A",
+          "revised": "C",
+          "denominator": 0,
+          "corrected": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "net_correct_change": 0,
+          "corrected_case_ids": [],
+          "regressed_case_ids": [],
+          "initial_correct_denominator": 0,
+          "harmful_revision_rate": null,
+          "answers_changed": 0
+        },
+        "D_vs_A": {
+          "baseline": "A",
+          "revised": "D",
+          "denominator": 0,
+          "corrected": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "net_correct_change": 0,
+          "corrected_case_ids": [],
+          "regressed_case_ids": [],
+          "initial_correct_denominator": 0,
+          "harmful_revision_rate": null,
+          "answers_changed": 0
+        },
+        "D_vs_C": {
+          "baseline": "C",
+          "revised": "D",
+          "denominator": 0,
+          "corrected": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "net_correct_change": 0,
+          "corrected_case_ids": [],
+          "regressed_case_ids": [],
+          "initial_correct_denominator": 0,
+          "harmful_revision_rate": null,
+          "answers_changed": 0
+        }
+      }
+    }
+  },
+  "paired_changes": {
+    "C_vs_A": {
+      "baseline": "A",
+      "revised": "C",
+      "denominator": 20,
+      "corrected": 1,
+      "regressed": 4,
+      "both_correct": 3,
+      "both_wrong": 12,
+      "net_correct_change": -3,
+      "corrected_case_ids": [
+        "Q07"
+      ],
+      "regressed_case_ids": [
+        "Q06",
+        "Q12",
+        "Q14",
+        "Q16"
+      ],
+      "initial_correct_denominator": 7,
+      "harmful_revision_rate": 0.5714285714285714,
+      "answers_changed": 7
+    },
+    "D_vs_A": {
+      "baseline": "A",
+      "revised": "D",
+      "denominator": 20,
+      "corrected": 4,
+      "regressed": 4,
+      "both_correct": 3,
+      "both_wrong": 9,
+      "net_correct_change": 0,
+      "corrected_case_ids": [
+        "Q07",
+        "Q15",
+        "Q19",
+        "Q20"
+      ],
+      "regressed_case_ids": [
+        "Q11",
+        "Q12",
+        "Q14",
+        "Q16"
+      ],
+      "initial_correct_denominator": 7,
+      "harmful_revision_rate": 0.5714285714285714,
+      "answers_changed": 11
+    },
+    "D_vs_C": {
+      "baseline": "C",
+      "revised": "D",
+      "denominator": 20,
+      "corrected": 4,
+      "regressed": 1,
+      "both_correct": 3,
+      "both_wrong": 12,
+      "net_correct_change": 3,
+      "corrected_case_ids": [
+        "Q06",
+        "Q15",
+        "Q19",
+        "Q20"
+      ],
+      "regressed_case_ids": [
+        "Q11"
+      ],
+      "initial_correct_denominator": 4,
+      "harmful_revision_rate": 0.25,
+      "answers_changed": 6
+    }
+  },
+  "D_declaration_audit": {
+    "usable_D_outputs": 20,
+    "metadata_valid": 18,
+    "metadata_invalid": 2,
+    "declared_policy_violations": 4,
+    "decreases": 5,
+    "decrease_case_ids": [
+      "Q02",
+      "Q11",
+      "Q12",
+      "Q14",
+      "Q16"
+    ],
+    "metadata_issue_counts": {
+      "changes[1].reason:invalid_reason": 1,
+      "changes[0].reason:invalid_reason": 1
+    },
+    "policy_violation_counts": {
+      "changes[0]:absence_or_crop_is_not_global_removal_evidence": 3,
+      "decrease:requires_two_global_frames": 1,
+      "decrease:requires_cross_view_supported_removal": 3
+    },
+    "visual_truth_verified": false,
+    "fallback_applied": false,
+    "note": "Audits test declarations and consistency only; valid answers remain scored when audit fails."
+  },
+  "pricing": {
+    "currency": "CNY",
+    "input_per_million": 1.0,
+    "output_per_million": 10.0,
+    "tiers": [
+      {
+        "max_input_tokens": 32000,
+        "input_per_million": 1.0,
+        "output_per_million": 10.0
+      },
+      {
+        "max_input_tokens": 128000,
+        "input_per_million": 1.5,
+        "output_per_million": 15.0
+      },
+      {
+        "max_input_tokens": 256000,
+        "input_per_million": 3.0,
+        "output_per_million": 30.0
+      }
+    ],
+    "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "checked_date": "2026-10-24",
+    "region": "Beijing, mainland China",
+    "caveat": "Uncached nominal list-price estimate; actual bills, quotas and discounts unknown.",
+    "usable": true,
+    "estimate_basis": "Frozen uncached list rates applied to reported prompt/completion tokens; not an invoice; missing usage remains unknown."
+  },
+  "full_pipelines": {
+    "A+C": {
+      "records": 40,
+      "api_calls": 40,
+      "prompt_tokens": 59771,
+      "completion_tokens": 1752,
+      "total_tokens": 61523,
+      "elapsed_seconds": 368.063,
+      "estimated_cost": 0.077291,
+      "known_prompt_tokens": 59771,
+      "known_completion_tokens": 1752,
+      "known_total_tokens": 61523,
+      "known_elapsed_seconds": 368.063,
+      "known_estimated_cost": 0.077291,
+      "called_records_with_missing_usage": 0,
+      "called_records_with_unknown_cost": 0,
+      "called_records_with_missing_elapsed": 0
+    },
+    "A+D": {
+      "records": 40,
+      "api_calls": 40,
+      "prompt_tokens": 63671,
+      "completion_tokens": 2807,
+      "total_tokens": 66478,
+      "elapsed_seconds": 384.327,
+      "estimated_cost": 0.091741,
+      "known_prompt_tokens": 63671,
+      "known_completion_tokens": 2807,
+      "known_total_tokens": 66478,
+      "known_elapsed_seconds": 384.327,
+      "known_estimated_cost": 0.091741,
+      "called_records_with_missing_usage": 0,
+      "called_records_with_unknown_cost": 0,
+      "called_records_with_missing_elapsed": 0
+    }
+  },
+  "actual_experiment_resources": {
+    "records": 60,
+    "api_calls": 60,
+    "prompt_tokens": 107919,
+    "completion_tokens": 3818,
+    "total_tokens": 111737,
+    "elapsed_seconds": 603.392,
+    "estimated_cost": 0.146099,
+    "known_prompt_tokens": 107919,
+    "known_completion_tokens": 3818,
+    "known_total_tokens": 111737,
+    "known_elapsed_seconds": 603.392,
+    "known_estimated_cost": 0.146099,
+    "called_records_with_missing_usage": 0,
+    "called_records_with_unknown_cost": 0,
+    "called_records_with_missing_elapsed": 0
+  },
+  "partial_parse_reference_case_ids": [
+    "Q09",
+    "Q16"
+  ],
+  "rows": [
+    {
+      "case_id": "Q01",
+      "sample_id": "scanqa:val:scene0095_00:1386",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0095_00",
+      "qid": 1386,
+      "prompt": "How many a mac desktop monitors are there? Answer the question using a single word or phrase.",
+      "annotation_index": 1386,
+      "dataset_question_index": 1386,
+      "reference_answers": [
+        "6",
+        "10"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          6,
+          10
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "6",
+            "count": 6,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "10",
+            "count": 10,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "3",
+        "correct": false,
+        "canonical_answer": 3,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 774,
+          "completion_tokens": 63,
+          "total_tokens": 837,
+          "reported_total_tokens": 837,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 10.157,
+          "estimated_cost": 0.001404,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "3",
+          "check": "verify if object 1 in Frame 0 and object 19 in Frame 1155 are the same physical iMac, and whether object 4 in Frame 0 is a second distinct iMac",
+          "selected_frame_ids": [
+            "0",
+            "1155"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "0",
+            "1155"
+          ]
+        },
+        "request_id": "9fa94b57-2cb1-9c0d-89ab-9c5def01a48f",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "3",
+        "correct": false,
+        "canonical_answer": 3,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3276,
+          "completion_tokens": 104,
+          "total_tokens": 3380,
+          "reported_total_tokens": 3380,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 15.811,
+          "estimated_cost": 0.004316,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "3",
+          "note": "Frame 0 shows two iMacs (objects 0 and 1); Frame 1155 shows three iMacs (objects 0, 1, 19), with object 19 matching object 1 in design and position relative to window 37, and object 0 in Frame 1155 matching object 0 in Frame 0; object 4 in Frame 0 is a laptop, not an iMac."
+        },
+        "request_id": "d5f5a339-85ba-9d28-8459-252ba00dcec5",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "3",
+        "correct": false,
+        "canonical_answer": 3,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3471,
+          "completion_tokens": 125,
+          "total_tokens": 3596,
+          "reported_total_tokens": 3596,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 16.034,
+          "estimated_cost": 0.004721,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "3",
+          "fields": {
+            "answer": "3",
+            "unit": "iMac desktop monitors",
+            "anchor": "desk with keyboard/mouse",
+            "scope": "entire indoor scene across all frames",
+            "global_note": "Three distinct iMacs visible across frames: one at left (0/1155), center (0/1155), right (1155); object 1 and 19 are same iMac, object 4 is separate second iMac, third iMac appears only in 1155 (label 0)",
+            "changed": false,
+            "global_frames": [
+              "0",
+              "1155"
+            ],
+            "changes": []
+          },
+          "answer_changed": false,
+          "numeric_decrease": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "53628c40-cc34-98a1-9b68-0963bd823856",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 4050,
+          "completion_tokens": 167,
+          "total_tokens": 4217,
+          "elapsed_seconds": 25.968,
+          "estimated_cost": 0.00572,
+          "known_prompt_tokens": 4050,
+          "known_completion_tokens": 167,
+          "known_total_tokens": 4217,
+          "known_elapsed_seconds": 25.968,
+          "known_estimated_cost": 0.00572,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 4245,
+          "completion_tokens": 188,
+          "total_tokens": 4433,
+          "elapsed_seconds": 26.191,
+          "estimated_cost": 0.006125,
+          "known_prompt_tokens": 4245,
+          "known_completion_tokens": 188,
+          "known_total_tokens": 4433,
+          "known_elapsed_seconds": 26.191,
+          "known_estimated_cost": 0.006125,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q02",
+      "sample_id": "scanqa:val:scene0095_00:1358",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0095_00",
+      "qid": 1358,
+      "prompt": "How many chairs are next to the white cabinet? Answer the question using a single word or phrase.",
+      "annotation_index": 1358,
+      "dataset_question_index": 1358,
+      "reference_answers": [
+        "2 chairs",
+        "2 chairs"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 chairs",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2 chairs",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 775,
+          "completion_tokens": 34,
+          "total_tokens": 809,
+          "reported_total_tokens": 809,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.776,
+          "estimated_cost": 0.001115,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "check": "verify if chair 29 is next to the white cabinet or part of it",
+          "selected_frame_ids": [
+            "1627"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "1627"
+          ]
+        },
+        "request_id": "6bb2b1b9-eb3d-9bb9-8b83-738501975ce6",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "0",
+        "correct": false,
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2041,
+          "completion_tokens": 48,
+          "total_tokens": 2089,
+          "reported_total_tokens": 2089,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.968,
+          "estimated_cost": 0.002521,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "0",
+          "note": "Frame 1627 shows only the white cabinet (29) with no chairs adjacent to it; other frames show chairs near desks or walls, but none directly next to this cabinet."
+        },
+        "request_id": "d05e408c-490c-93a0-b9c7-a7180b7fa0f7",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "0",
+        "correct": false,
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2236,
+          "completion_tokens": 96,
+          "total_tokens": 2332,
+          "reported_total_tokens": 2332,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.929,
+          "estimated_cost": 0.003196,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "0",
+          "fields": {
+            "answer": "0",
+            "unit": "chairs",
+            "anchor": "white cabinet",
+            "scope": "immediately adjacent on floor",
+            "global_note": "no chair visible next to cabinet in any frame",
+            "changed": true,
+            "global_frames": [
+              "1627"
+            ],
+            "changes": [
+              {
+                "op": "exclude",
+                "subject": "chair 29",
+                "reason": "not_seen",
+                "frames": [
+                  "1627"
+                ],
+                "evidence": "cabinet 29 has no chair beside it in frame 1627"
+              }
+            ]
+          },
+          "answer_changed": true,
+          "numeric_decrease": true,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": false,
+          "policy_violations": [
+            "changes[0]:absence_or_crop_is_not_global_removal_evidence",
+            "decrease:requires_two_global_frames",
+            "decrease:requires_cross_view_supported_removal"
+          ],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "0092424f-2e95-971a-a661-46521580f143",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": false,
+        "policy_violations": [
+          "changes[0]:absence_or_crop_is_not_global_removal_evidence",
+          "decrease:requires_two_global_frames",
+          "decrease:requires_cross_view_supported_removal"
+        ]
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2816,
+          "completion_tokens": 82,
+          "total_tokens": 2898,
+          "elapsed_seconds": 14.744,
+          "estimated_cost": 0.003636,
+          "known_prompt_tokens": 2816,
+          "known_completion_tokens": 82,
+          "known_total_tokens": 2898,
+          "known_elapsed_seconds": 14.744,
+          "known_estimated_cost": 0.003636,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 3011,
+          "completion_tokens": 130,
+          "total_tokens": 3141,
+          "elapsed_seconds": 15.705,
+          "estimated_cost": 0.004311000000000001,
+          "known_prompt_tokens": 3011,
+          "known_completion_tokens": 130,
+          "known_total_tokens": 3141,
+          "known_elapsed_seconds": 15.705,
+          "known_estimated_cost": 0.004311000000000001,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q03",
+      "sample_id": "scanqa:val:scene0050_00:618",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0050_00",
+      "qid": 618,
+      "prompt": "How many boxes does the stool have on top of it? Answer the question using a single word or phrase.",
+      "annotation_index": 618,
+      "dataset_question_index": 618,
+      "reference_answers": [
+        "2",
+        "2"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "0",
+        "correct": false,
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 780,
+          "completion_tokens": 29,
+          "total_tokens": 809,
+          "reported_total_tokens": 809,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.413,
+          "estimated_cost": 0.00107,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "0",
+          "check": "verify if any box rests directly on the stool surface in Frame 0",
+          "selected_frame_ids": [
+            "0"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "0"
+          ]
+        },
+        "request_id": "74a50c06-af73-9279-b9d4-474bf0ae20fe",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "0",
+        "correct": false,
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2038,
+          "completion_tokens": 31,
+          "total_tokens": 2069,
+          "reported_total_tokens": 2069,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.207,
+          "estimated_cost": 0.002348,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "0",
+          "note": "In Frame 0, the stool (36) is empty; no box rests directly on its surface."
+        },
+        "request_id": "866a8912-448e-9347-acd7-f7e39e16a057",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "0",
+        "correct": false,
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2233,
+          "completion_tokens": 73,
+          "total_tokens": 2306,
+          "reported_total_tokens": 2306,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.819,
+          "estimated_cost": 0.002963,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "0",
+          "fields": {
+            "answer": "0",
+            "unit": "boxes",
+            "anchor": "stool (36)",
+            "scope": "objects directly resting on stool surface",
+            "global_note": "Stool (36) surface is empty across all frames; boxes 13/58 are on floor beside piano, not on stool.",
+            "changed": false,
+            "global_frames": [
+              "0"
+            ],
+            "changes": []
+          },
+          "answer_changed": false,
+          "numeric_decrease": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "17d2e4d2-fa4a-938d-bdd9-4661885d1816",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2818,
+          "completion_tokens": 60,
+          "total_tokens": 2878,
+          "elapsed_seconds": 14.620000000000001,
+          "estimated_cost": 0.003418,
+          "known_prompt_tokens": 2818,
+          "known_completion_tokens": 60,
+          "known_total_tokens": 2878,
+          "known_elapsed_seconds": 14.620000000000001,
+          "known_estimated_cost": 0.003418,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 3013,
+          "completion_tokens": 102,
+          "total_tokens": 3115,
+          "elapsed_seconds": 14.232,
+          "estimated_cost": 0.004033,
+          "known_prompt_tokens": 3013,
+          "known_completion_tokens": 102,
+          "known_total_tokens": 3115,
+          "known_elapsed_seconds": 14.232,
+          "known_estimated_cost": 0.004033,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q04",
+      "sample_id": "scanqa:val:scene0050_00:671",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0050_00",
+      "qid": 671,
+      "prompt": "How many laptops are on top of the desk? Answer the question using a single word or phrase.",
+      "annotation_index": 671,
+      "dataset_question_index": 671,
+      "reference_answers": [
+        "2",
+        "2 laptops"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2 laptops",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "0",
+        "correct": false,
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 778,
+          "completion_tokens": 29,
+          "total_tokens": 807,
+          "reported_total_tokens": 807,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 10.823,
+          "estimated_cost": 0.001068,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "0",
+          "check": "verify if object 14 on shelf is a laptop",
+          "selected_frame_ids": [
+            "3248"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "3248"
+          ]
+        },
+        "request_id": "8ab89cca-49a9-9d32-b707-9b61040739e6",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "0",
+        "correct": false,
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2039,
+          "completion_tokens": 45,
+          "total_tokens": 2084,
+          "reported_total_tokens": 2084,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.277,
+          "estimated_cost": 0.002489,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "0",
+          "note": "Frame 3248 shows a sofa with object 11 (a book and fabric), no desk or laptops visible; other frames also show no laptops on a desk."
+        },
+        "request_id": "4b8ceab8-bee1-9d89-bcca-f78f606a6933",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "0",
+        "correct": false,
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2234,
+          "completion_tokens": 58,
+          "total_tokens": 2292,
+          "reported_total_tokens": 2292,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.062,
+          "estimated_cost": 0.002814,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "0",
+          "fields": {
+            "answer": "0",
+            "unit": "laptops",
+            "anchor": "desk",
+            "scope": "on top of the desk",
+            "global_note": "No laptop visible on desk in any frame; object 14 is on shelf, not desk",
+            "changed": false,
+            "global_frames": [
+              "0"
+            ],
+            "changes": []
+          },
+          "answer_changed": false,
+          "numeric_decrease": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "2e5b01b1-6dd5-9e1d-86f0-d8f49d341cca",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2817,
+          "completion_tokens": 74,
+          "total_tokens": 2891,
+          "elapsed_seconds": 18.1,
+          "estimated_cost": 0.003557,
+          "known_prompt_tokens": 2817,
+          "known_completion_tokens": 74,
+          "known_total_tokens": 2891,
+          "known_elapsed_seconds": 18.1,
+          "known_estimated_cost": 0.003557,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 3012,
+          "completion_tokens": 87,
+          "total_tokens": 3099,
+          "elapsed_seconds": 17.885,
+          "estimated_cost": 0.003882,
+          "known_prompt_tokens": 3012,
+          "known_completion_tokens": 87,
+          "known_total_tokens": 3099,
+          "known_elapsed_seconds": 17.885,
+          "known_estimated_cost": 0.003882,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q05",
+      "sample_id": "scanqa:val:scene0144_00:1566",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0144_00",
+      "qid": 1566,
+      "prompt": "How many chairs face the opposite way in front of the closet door? Answer the question using a single word or phrase.",
+      "annotation_index": 1566,
+      "dataset_question_index": 1566,
+      "reference_answers": [
+        "1 armchair",
+        "1 armchair"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "1 armchair",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1 armchair",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "1",
+        "correct": true,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 779,
+          "completion_tokens": 33,
+          "total_tokens": 812,
+          "reported_total_tokens": 812,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.213,
+          "estimated_cost": 0.001109,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "check": "verify if chair 1 is facing away from the closet door and is in front of it",
+          "selected_frame_ids": [
+            "0"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "0"
+          ]
+        },
+        "request_id": "7b06cd26-9814-9753-ac27-ed9fcbb18ec7",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "1",
+        "correct": true,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 1141,
+          "completion_tokens": 53,
+          "total_tokens": 1194,
+          "reported_total_tokens": 1194,
+          "image_tokens": 848,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 13.113,
+          "estimated_cost": 0.001671,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "note": "In Frame 0, chair 1 is positioned in front of the closet door (object 10) and its back faces the door, while chair 2 faces the desk; only one chair meets both criteria."
+        },
+        "request_id": "437bfdef-b07a-9011-a36d-729444cea6ea",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "1",
+        "correct": true,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 1336,
+          "completion_tokens": 98,
+          "total_tokens": 1434,
+          "reported_total_tokens": 1434,
+          "image_tokens": 848,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.366,
+          "estimated_cost": 0.002316,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "fields": {
+            "answer": "1",
+            "unit": "chair",
+            "anchor": "closet door (frame 1002, 1230)",
+            "scope": "in front of closet door, facing away",
+            "global_note": "Chair 1 faces away from closet door in frames 0, 1002, 1230; chair 2 faces toward it.",
+            "changed": false,
+            "global_frames": [
+              "0",
+              "1002",
+              "1230"
+            ],
+            "changes": []
+          },
+          "answer_changed": false,
+          "numeric_decrease": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "9f94155f-cde5-9b67-bb48-1407e8c1aa92",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 1920,
+          "completion_tokens": 86,
+          "total_tokens": 2006,
+          "elapsed_seconds": 19.326,
+          "estimated_cost": 0.00278,
+          "known_prompt_tokens": 1920,
+          "known_completion_tokens": 86,
+          "known_total_tokens": 2006,
+          "known_elapsed_seconds": 19.326,
+          "known_estimated_cost": 0.00278,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2115,
+          "completion_tokens": 131,
+          "total_tokens": 2246,
+          "elapsed_seconds": 13.579,
+          "estimated_cost": 0.003425,
+          "known_prompt_tokens": 2115,
+          "known_completion_tokens": 131,
+          "known_total_tokens": 2246,
+          "known_elapsed_seconds": 13.579,
+          "known_estimated_cost": 0.003425,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q06",
+      "sample_id": "scanqa:val:scene0144_00:1577",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0144_00",
+      "qid": 1577,
+      "prompt": "How many curtains are next to the window? Answer the question using a single word or phrase.",
+      "annotation_index": 1577,
+      "dataset_question_index": 1577,
+      "reference_answers": [
+        "2 curtains",
+        "2"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 curtains",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "2",
+        "correct": true,
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 774,
+          "completion_tokens": 32,
+          "total_tokens": 806,
+          "reported_total_tokens": 806,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.872,
+          "estimated_cost": 0.001094,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "2",
+          "check": "verify if both sides of the window have curtains in high-res",
+          "selected_frame_ids": [
+            "0",
+            "1413"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "0",
+            "1413"
+          ]
+        },
+        "request_id": "80cba845-67b0-958e-993b-cb04b400cc15",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "0",
+        "correct": false,
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 1445,
+          "completion_tokens": 53,
+          "total_tokens": 1498,
+          "reported_total_tokens": 1498,
+          "image_tokens": 1150,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.135,
+          "estimated_cost": 0.001975,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "0",
+          "note": "No curtains are visible next to the window in either Frame 0 or Frame 1413; only a bed, desk, chairs, and a striped fabric draped over a dresser are present near the window area."
+        },
+        "request_id": "9970b6be-5fed-9a0b-8e3d-399287f8c16d",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "2",
+        "correct": true,
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 1640,
+          "completion_tokens": 63,
+          "total_tokens": 1703,
+          "reported_total_tokens": 1703,
+          "image_tokens": 1150,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 10.949,
+          "estimated_cost": 0.00227,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "2",
+          "fields": {
+            "answer": "2",
+            "unit": "curtains",
+            "anchor": "window",
+            "scope": "immediately adjacent to window frame",
+            "global_note": "Both sides of window show curtain panels in frames 0 and 1413",
+            "changed": false,
+            "global_frames": [
+              "0",
+              "1413"
+            ],
+            "changes": []
+          },
+          "answer_changed": false,
+          "numeric_decrease": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "f28c9596-42a4-9a6d-bda9-89d992b67519",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2219,
+          "completion_tokens": 85,
+          "total_tokens": 2304,
+          "elapsed_seconds": 14.007,
+          "estimated_cost": 0.003069,
+          "known_prompt_tokens": 2219,
+          "known_completion_tokens": 85,
+          "known_total_tokens": 2304,
+          "known_elapsed_seconds": 14.007,
+          "known_estimated_cost": 0.003069,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2414,
+          "completion_tokens": 95,
+          "total_tokens": 2509,
+          "elapsed_seconds": 17.820999999999998,
+          "estimated_cost": 0.003364,
+          "known_prompt_tokens": 2414,
+          "known_completion_tokens": 95,
+          "known_total_tokens": 2509,
+          "known_elapsed_seconds": 17.820999999999998,
+          "known_estimated_cost": 0.003364,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q07",
+      "sample_id": "scanqa:val:scene0046_00:461",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0046_00",
+      "qid": 461,
+      "prompt": "How many pairs of shoes is the table behind? Answer the question using a single word or phrase.",
+      "annotation_index": 461,
+      "dataset_question_index": 461,
+      "reference_answers": [
+        "2",
+        "2"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 777,
+          "completion_tokens": 30,
+          "total_tokens": 807,
+          "reported_total_tokens": 807,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 5.903,
+          "estimated_cost": 0.001077,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "check": "verify if the two shoes on floor near desk form one pair",
+          "selected_frame_ids": [
+            "1023"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "1023"
+          ]
+        },
+        "request_id": "8bd65899-3758-906e-9ec6-90920dc241e1",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "2",
+        "correct": true,
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2039,
+          "completion_tokens": 47,
+          "total_tokens": 2086,
+          "reported_total_tokens": 2086,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.457,
+          "estimated_cost": 0.002509,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "2",
+          "note": "Frame 1023 shows two distinct pairs of shoes on the floor behind the table: one pair of brown loafers (5) and one pair of white/blue sneakers (4)."
+        },
+        "request_id": "484eae53-cca0-91e7-83e3-a0542964cc5a",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "2",
+        "correct": true,
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2234,
+          "completion_tokens": 158,
+          "total_tokens": 2392,
+          "reported_total_tokens": 2392,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 14.287,
+          "estimated_cost": 0.003814,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "2",
+          "fields": {
+            "answer": "2",
+            "unit": "pairs of shoes",
+            "anchor": "desk (13)",
+            "scope": "floor directly behind desk",
+            "global_note": "Two shoe pairs: white sneakers (4) and brown shoes (5), both behind desk in multiple frames",
+            "changed": true,
+            "global_frames": [
+              "0",
+              "1023"
+            ],
+            "changes": [
+              {
+                "op": "add",
+                "subject": "brown shoes (5)",
+                "reason": "new_visible",
+                "frames": [
+                  "0",
+                  "1023"
+                ],
+                "evidence": "brown shoes visible near desk in frames 0 and 1023"
+              },
+              {
+                "op": "reinterpret",
+                "subject": "white sneakers (4) and brown shoes (5)",
+                "reason": "pairing confirmed across views",
+                "frames": [
+                  "0",
+                  "1023"
+                ],
+                "evidence": "two distinct shoe pairs on floor behind desk"
+              }
+            ]
+          },
+          "answer_changed": true,
+          "numeric_decrease": false,
+          "metadata_valid": false,
+          "metadata_issues": [
+            "changes[1].reason:invalid_reason"
+          ],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "5d69d140-9ad1-9676-ac98-a8cb2b0b4785",
+        "metadata_valid": false,
+        "metadata_issues": [
+          "changes[1].reason:invalid_reason"
+        ],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2816,
+          "completion_tokens": 77,
+          "total_tokens": 2893,
+          "elapsed_seconds": 12.36,
+          "estimated_cost": 0.0035859999999999998,
+          "known_prompt_tokens": 2816,
+          "known_completion_tokens": 77,
+          "known_total_tokens": 2893,
+          "known_elapsed_seconds": 12.36,
+          "known_estimated_cost": 0.0035859999999999998,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 3011,
+          "completion_tokens": 188,
+          "total_tokens": 3199,
+          "elapsed_seconds": 20.19,
+          "estimated_cost": 0.004891,
+          "known_prompt_tokens": 3011,
+          "known_completion_tokens": 188,
+          "known_total_tokens": 3199,
+          "known_elapsed_seconds": 20.19,
+          "known_estimated_cost": 0.004891,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q08",
+      "sample_id": "scanqa:val:scene0046_00:532",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0046_00",
+      "qid": 532,
+      "prompt": "How many legs does the arm chair have? Answer the question using a single word or phrase.",
+      "annotation_index": 532,
+      "dataset_question_index": 532,
+      "reference_answers": [
+        "4",
+        "4 of them"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          4
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4 of them",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "4",
+        "correct": true,
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 776,
+          "completion_tokens": 25,
+          "total_tokens": 801,
+          "reported_total_tokens": 801,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 10.047,
+          "estimated_cost": 0.001026,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "4",
+          "check": "verify all four chair legs are visible and not obscured",
+          "selected_frame_ids": [
+            "0"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "0"
+          ]
+        },
+        "request_id": "02070350-470e-9751-a73e-c7d632b731ae",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "4",
+        "correct": true,
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2030,
+          "completion_tokens": 31,
+          "total_tokens": 2061,
+          "reported_total_tokens": 2061,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 14.597,
+          "estimated_cost": 0.00234,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "4",
+          "note": "Frame 0 shows all four wooden legs of the armchair clearly visible on the carpet, with no obstruction."
+        },
+        "request_id": "a29ce98c-f495-916a-9028-7574fa6f1be1",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "4",
+        "correct": true,
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2225,
+          "completion_tokens": 79,
+          "total_tokens": 2304,
+          "reported_total_tokens": 2304,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 11.106,
+          "estimated_cost": 0.003015,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "4",
+          "fields": {
+            "answer": "4",
+            "unit": "legs",
+            "anchor": "arm chair",
+            "scope": "visible and structural legs",
+            "global_note": "All four wooden legs visible in Frame 0; consistent across other frames showing chair (314, 1023, 2440) where legs are partially or fully visible.",
+            "changed": false,
+            "global_frames": [
+              "0"
+            ],
+            "changes": []
+          },
+          "answer_changed": false,
+          "numeric_decrease": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "4712fd67-930f-93b1-a05a-329da7936781",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2806,
+          "completion_tokens": 56,
+          "total_tokens": 2862,
+          "elapsed_seconds": 24.644,
+          "estimated_cost": 0.003366,
+          "known_prompt_tokens": 2806,
+          "known_completion_tokens": 56,
+          "known_total_tokens": 2862,
+          "known_elapsed_seconds": 24.644,
+          "known_estimated_cost": 0.003366,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 3001,
+          "completion_tokens": 104,
+          "total_tokens": 3105,
+          "elapsed_seconds": 21.153,
+          "estimated_cost": 0.0040409999999999995,
+          "known_prompt_tokens": 3001,
+          "known_completion_tokens": 104,
+          "known_total_tokens": 3105,
+          "known_elapsed_seconds": 21.153,
+          "known_estimated_cost": 0.0040409999999999995,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q09",
+      "sample_id": "scanqa:val:scene0354_00:3516",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0354_00",
+      "qid": 3516,
+      "prompt": "How many chairs is the black tv above? Answer the question using a single word or phrase.",
+      "annotation_index": 3516,
+      "dataset_question_index": 3516,
+      "reference_answers": [
+        "2 chairs with 1 black and 1 red office chair",
+        "2 office chairs"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": true,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 1,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 chairs with 1 black and 1 red office chair",
+            "count": null,
+            "status": "unparseable",
+            "reason": "multiple_cardinal_expressions"
+          },
+          {
+            "index": 1,
+            "text": "2 office chairs",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "correct": false,
+        "canonical_answer": null,
+        "answer_status": "unknown",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 772,
+          "completion_tokens": 37,
+          "total_tokens": 809,
+          "reported_total_tokens": 809,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 5.736,
+          "estimated_cost": 0.001142,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "UNKNOWN",
+          "check": "verify if the black TV is mounted above any chairs and how many chairs are directly beneath it",
+          "selected_frame_ids": [
+            "0",
+            "642"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "0",
+            "642"
+          ]
+        },
+        "request_id": "9dc073fd-bc5b-9fb3-b899-264913e2ac7a",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "correct": false,
+        "canonical_answer": null,
+        "answer_status": "unknown",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 1447,
+          "completion_tokens": 30,
+          "total_tokens": 1477,
+          "reported_total_tokens": 1477,
+          "image_tokens": 1150,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 5.916,
+          "estimated_cost": 0.001747,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "UNKNOWN",
+          "note": "The black TV is not visible in any supplied frame, so its position relative to chairs cannot be determined."
+        },
+        "request_id": "9603a070-33da-9f4b-964c-c259acbab791",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "0",
+        "correct": false,
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 1642,
+          "completion_tokens": 94,
+          "total_tokens": 1736,
+          "reported_total_tokens": 1736,
+          "image_tokens": 1150,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.197,
+          "estimated_cost": 0.002582,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "0",
+          "fields": {
+            "answer": "0",
+            "unit": "chairs",
+            "anchor": "black TV",
+            "scope": "directly beneath TV",
+            "global_note": "Black TV absent in all frames; cannot verify position or chairs beneath",
+            "changed": true,
+            "global_frames": [
+              "0",
+              "642"
+            ],
+            "changes": [
+              {
+                "op": "exclude",
+                "subject": "chairs near table",
+                "reason": "not_seen",
+                "frames": [
+                  "0",
+                  "642"
+                ],
+                "evidence": "TV not visible in any frame; no mounting evidence"
+              }
+            ]
+          },
+          "answer_changed": true,
+          "numeric_decrease": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": false,
+          "policy_violations": [
+            "changes[0]:absence_or_crop_is_not_global_removal_evidence"
+          ],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "8ffb9f67-7ca1-9317-ab57-e1bada05008f",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": false,
+        "policy_violations": [
+          "changes[0]:absence_or_crop_is_not_global_removal_evidence"
+        ]
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2219,
+          "completion_tokens": 67,
+          "total_tokens": 2286,
+          "elapsed_seconds": 11.652000000000001,
+          "estimated_cost": 0.002889,
+          "known_prompt_tokens": 2219,
+          "known_completion_tokens": 67,
+          "known_total_tokens": 2286,
+          "known_elapsed_seconds": 11.652000000000001,
+          "known_estimated_cost": 0.002889,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2414,
+          "completion_tokens": 131,
+          "total_tokens": 2545,
+          "elapsed_seconds": 13.933,
+          "estimated_cost": 0.003724,
+          "known_prompt_tokens": 2414,
+          "known_completion_tokens": 131,
+          "known_total_tokens": 2545,
+          "known_elapsed_seconds": 13.933,
+          "known_estimated_cost": 0.003724,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q10",
+      "sample_id": "scanqa:val:scene0354_00:3476",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0354_00",
+      "qid": 3476,
+      "prompt": "How many chairs have a red backside? Answer the question using a single word or phrase.",
+      "annotation_index": 3476,
+      "dataset_question_index": 3476,
+      "reference_answers": [
+        "4 chairs",
+        "3"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3,
+          4
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "4 chairs",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "3",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "2",
+        "correct": false,
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 772,
+          "completion_tokens": 40,
+          "total_tokens": 812,
+          "reported_total_tokens": 812,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.516,
+          "estimated_cost": 0.001172,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "2",
+          "check": "verify if chairs 12 and 19 both have red backsides and are distinct chairs",
+          "selected_frame_ids": [
+            "321",
+            "642"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "321",
+            "642"
+          ]
+        },
+        "request_id": "76e589fa-8274-9c2b-9340-706b45ebbdf3",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "2",
+        "correct": false,
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 1452,
+          "completion_tokens": 49,
+          "total_tokens": 1501,
+          "reported_total_tokens": 1501,
+          "image_tokens": 1150,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.283,
+          "estimated_cost": 0.001942,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "2",
+          "note": "Frames 321 and 642 show two distinct chairs (19 and 12) with red backside upholstery; no other chairs with red backs are visible across all frames."
+        },
+        "request_id": "edd45aa8-983d-9861-ad08-4e8d0fe1d9d8",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "2",
+        "correct": false,
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 1647,
+          "completion_tokens": 70,
+          "total_tokens": 1717,
+          "reported_total_tokens": 1717,
+          "image_tokens": 1150,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.969,
+          "estimated_cost": 0.002347,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "2",
+          "fields": {
+            "answer": "2",
+            "unit": "chairs",
+            "anchor": "red backside",
+            "scope": "indoor meeting room",
+            "global_note": "Chairs 19 and 12 both show red backsides across frames; no duplication or misclassification evident.",
+            "changed": false,
+            "global_frames": [
+              "321",
+              "642"
+            ],
+            "changes": []
+          },
+          "answer_changed": false,
+          "numeric_decrease": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "8d6643ee-4b4a-9416-bfca-1d8ea1f0efbb",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2224,
+          "completion_tokens": 89,
+          "total_tokens": 2313,
+          "elapsed_seconds": 13.799,
+          "estimated_cost": 0.003114,
+          "known_prompt_tokens": 2224,
+          "known_completion_tokens": 89,
+          "known_total_tokens": 2313,
+          "known_elapsed_seconds": 13.799,
+          "known_estimated_cost": 0.003114,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2419,
+          "completion_tokens": 110,
+          "total_tokens": 2529,
+          "elapsed_seconds": 13.485,
+          "estimated_cost": 0.0035190000000000004,
+          "known_prompt_tokens": 2419,
+          "known_completion_tokens": 110,
+          "known_total_tokens": 2529,
+          "known_elapsed_seconds": 13.485,
+          "known_estimated_cost": 0.0035190000000000004,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q11",
+      "sample_id": "scanqa:val:scene0030_00:335",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0030_00",
+      "qid": 335,
+      "prompt": "How many chalk boards are there? Answer the question using a single word or phrase.",
+      "annotation_index": 335,
+      "dataset_question_index": 335,
+      "reference_answers": [
+        "2",
+        "2"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "2",
+        "correct": true,
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 774,
+          "completion_tokens": 48,
+          "total_tokens": 822,
+          "reported_total_tokens": 822,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 9.205,
+          "estimated_cost": 0.001254,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "2",
+          "check": "verify if the green board in Frame 0 and the one in Frame 1426 are the same physical board or two separate boards",
+          "selected_frame_ids": [
+            "0",
+            "1426"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "0",
+            "1426"
+          ]
+        },
+        "request_id": "51fc0392-ed73-966b-b8ce-9778b0cd3b9a",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "2",
+        "correct": true,
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3261,
+          "completion_tokens": 65,
+          "total_tokens": 3326,
+          "reported_total_tokens": 3326,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.732,
+          "estimated_cost": 0.003911,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "2",
+          "note": "Frame 0 shows a green chalkboard on the left wall next to an armchair; Frame 1426 shows a different, larger green chalkboard centered above a white table with no armchair nearby—distinct location, size, and surrounding objects confirm two separate boards."
+        },
+        "request_id": "924dc3da-1455-9b9d-a3d6-9c2269d3bbd5",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3456,
+          "completion_tokens": 112,
+          "total_tokens": 3568,
+          "reported_total_tokens": 3568,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 20.663,
+          "estimated_cost": 0.004576,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "fields": {
+            "answer": "1",
+            "unit": "chalk board",
+            "anchor": "green board with chalk writing",
+            "scope": "entire indoor scene",
+            "global_note": "Single green chalk board visible across all frames; no second board present",
+            "changed": true,
+            "global_frames": [
+              "0",
+              "1426"
+            ],
+            "changes": [
+              {
+                "op": "merge",
+                "subject": "green boards in Frame 0 and Frame 1426",
+                "reason": "same physical board viewed from different angles",
+                "frames": [
+                  "0",
+                  "1426"
+                ],
+                "evidence": "identical chalk markings and wall position across frames"
+              }
+            ]
+          },
+          "answer_changed": true,
+          "numeric_decrease": true,
+          "metadata_valid": false,
+          "metadata_issues": [
+            "changes[0].reason:invalid_reason"
+          ],
+          "policy_valid": false,
+          "policy_violations": [
+            "decrease:requires_cross_view_supported_removal"
+          ],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "a8bd521d-6265-9729-8838-e1606088e9d3",
+        "metadata_valid": false,
+        "metadata_issues": [
+          "changes[0].reason:invalid_reason"
+        ],
+        "policy_valid": false,
+        "policy_violations": [
+          "decrease:requires_cross_view_supported_removal"
+        ]
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 4035,
+          "completion_tokens": 113,
+          "total_tokens": 4148,
+          "elapsed_seconds": 16.937,
+          "estimated_cost": 0.005165,
+          "known_prompt_tokens": 4035,
+          "known_completion_tokens": 113,
+          "known_total_tokens": 4148,
+          "known_elapsed_seconds": 16.937,
+          "known_estimated_cost": 0.005165,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 4230,
+          "completion_tokens": 160,
+          "total_tokens": 4390,
+          "elapsed_seconds": 29.868000000000002,
+          "estimated_cost": 0.00583,
+          "known_prompt_tokens": 4230,
+          "known_completion_tokens": 160,
+          "known_total_tokens": 4390,
+          "known_elapsed_seconds": 29.868000000000002,
+          "known_estimated_cost": 0.00583,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q12",
+      "sample_id": "scanqa:val:scene0030_00:387",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0030_00",
+      "qid": 387,
+      "prompt": "How many green boards do the adjacent walls have? Answer the question using a single word or phrase.",
+      "annotation_index": 387,
+      "dataset_question_index": 387,
+      "reference_answers": [
+        "2",
+        "2"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "2",
+        "correct": true,
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 777,
+          "completion_tokens": 54,
+          "total_tokens": 831,
+          "reported_total_tokens": 831,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.714,
+          "estimated_cost": 0.001317,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "2",
+          "check": "verify if the green board on left wall in Frame 0 is same physical board as one in Frame 1426, and count distinct green boards on adjacent walls",
+          "selected_frame_ids": [
+            "0",
+            "1426"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "0",
+            "1426"
+          ]
+        },
+        "request_id": "32b34ce8-ef91-9278-b4e8-1967e56a3d39",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3270,
+          "completion_tokens": 59,
+          "total_tokens": 3329,
+          "reported_total_tokens": 3329,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 14.005,
+          "estimated_cost": 0.00386,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "note": "Frame 0 shows one green chalkboard on the left wall; Frame 1426 shows a single large green chalkboard spanning the back wall, which is adjacent to the left wall—no second distinct green board is visible on adjacent walls."
+        },
+        "request_id": "951267e5-4a50-9505-aeb8-19ee0b0b83dc",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3465,
+          "completion_tokens": 121,
+          "total_tokens": 3586,
+          "reported_total_tokens": 3586,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 14.098,
+          "estimated_cost": 0.004675,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "fields": {
+            "answer": "1",
+            "unit": "green board",
+            "anchor": "chalkboard wall",
+            "scope": "adjacent walls in room",
+            "global_note": "Single large green chalkboard visible across frames, mounted on two adjacent walls.",
+            "changed": true,
+            "global_frames": [
+              "0",
+              "1426"
+            ],
+            "changes": [
+              {
+                "op": "exclude",
+                "subject": "left-wall green board in Frame 0",
+                "reason": "duplicate",
+                "frames": [
+                  "0",
+                  "1426"
+                ],
+                "evidence": "Frame 0 left green board is same as main chalkboard in Frame 1426; only one continuous green board spans adjacent walls"
+              }
+            ]
+          },
+          "answer_changed": true,
+          "numeric_decrease": true,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "7e892422-7ff0-9a4e-af61-e5a8958e8dd8",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 4047,
+          "completion_tokens": 113,
+          "total_tokens": 4160,
+          "elapsed_seconds": 22.719,
+          "estimated_cost": 0.005177,
+          "known_prompt_tokens": 4047,
+          "known_completion_tokens": 113,
+          "known_total_tokens": 4160,
+          "known_elapsed_seconds": 22.719,
+          "known_estimated_cost": 0.005177,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 4242,
+          "completion_tokens": 175,
+          "total_tokens": 4417,
+          "elapsed_seconds": 22.812,
+          "estimated_cost": 0.005992000000000001,
+          "known_prompt_tokens": 4242,
+          "known_completion_tokens": 175,
+          "known_total_tokens": 4417,
+          "known_elapsed_seconds": 22.812,
+          "known_estimated_cost": 0.005992000000000001,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q13",
+      "sample_id": "scanqa:val:scene0343_00:3273",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0343_00",
+      "qid": 3273,
+      "prompt": "How many shelves does the table have under it? Answer the question using a single word or phrase.",
+      "annotation_index": 3273,
+      "dataset_question_index": 3273,
+      "reference_answers": [
+        "2",
+        "2"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "0",
+        "correct": false,
+        "canonical_answer": 0,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 774,
+          "completion_tokens": 27,
+          "total_tokens": 801,
+          "reported_total_tokens": 801,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.016,
+          "estimated_cost": 0.001044,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "0",
+          "check": "verify if the table in Frame 0 has any shelves underneath",
+          "selected_frame_ids": [
+            "0"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "0"
+          ]
+        },
+        "request_id": "a335313a-a042-9617-b53c-20962ea95feb",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2030,
+          "completion_tokens": 34,
+          "total_tokens": 2064,
+          "reported_total_tokens": 2064,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 10.498,
+          "estimated_cost": 0.00237,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "note": "Frame 0 shows table 27 has one slatted shelf underneath; no other shelves are attached directly under the tabletop."
+        },
+        "request_id": "2ba48a9b-dc36-9c02-9538-d7d14b5f5609",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2225,
+          "completion_tokens": 96,
+          "total_tokens": 2321,
+          "reported_total_tokens": 2321,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 13.736,
+          "estimated_cost": 0.003185,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "fields": {
+            "answer": "1",
+            "unit": "shelf under table",
+            "anchor": "table 27",
+            "scope": "immediately beneath table top",
+            "global_note": "Table 27 in Frame 0 clearly shows one slatted shelf beneath its top.",
+            "changed": true,
+            "global_frames": [
+              "0"
+            ],
+            "changes": [
+              {
+                "op": "add",
+                "subject": "lower slatted shelf",
+                "reason": "new_visible",
+                "frames": [
+                  "0"
+                ],
+                "evidence": "table 27 has visible slatted shelf directly underneath"
+              }
+            ]
+          },
+          "answer_changed": true,
+          "numeric_decrease": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "cfd4132b-2da4-9ada-9d33-c8bf0de7a587",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2804,
+          "completion_tokens": 61,
+          "total_tokens": 2865,
+          "elapsed_seconds": 16.514,
+          "estimated_cost": 0.0034140000000000004,
+          "known_prompt_tokens": 2804,
+          "known_completion_tokens": 61,
+          "known_total_tokens": 2865,
+          "known_elapsed_seconds": 16.514,
+          "known_estimated_cost": 0.0034140000000000004,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2999,
+          "completion_tokens": 123,
+          "total_tokens": 3122,
+          "elapsed_seconds": 19.752000000000002,
+          "estimated_cost": 0.004229,
+          "known_prompt_tokens": 2999,
+          "known_completion_tokens": 123,
+          "known_total_tokens": 3122,
+          "known_elapsed_seconds": 19.752000000000002,
+          "known_estimated_cost": 0.004229,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q14",
+      "sample_id": "scanqa:val:scene0343_00:3250",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0343_00",
+      "qid": 3250,
+      "prompt": "How many drawers does the light brown table have? Answer the question using a single word or phrase.",
+      "annotation_index": 3250,
+      "dataset_question_index": 3250,
+      "reference_answers": [
+        "2 drawers",
+        "3"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2,
+          3
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 drawers",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "3",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "2",
+        "correct": true,
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 774,
+          "completion_tokens": 39,
+          "total_tokens": 813,
+          "reported_total_tokens": 813,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 5.042,
+          "estimated_cost": 0.001164,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "2",
+          "check": "verify if the light brown table in Frame 704 has two drawers or one drawer with a false front",
+          "selected_frame_ids": [
+            "704"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "704"
+          ]
+        },
+        "request_id": "4bc5e247-70da-9b77-bd11-256c68e3a135",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2044,
+          "completion_tokens": 44,
+          "total_tokens": 2088,
+          "reported_total_tokens": 2088,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 13.532,
+          "estimated_cost": 0.002484,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "note": "Frame 704 shows a single drawer unit with a visible front panel and handle; the structure appears to be one drawer, not two separate drawers or a false front."
+        },
+        "request_id": "263310ab-74d7-993f-865e-6be7487754bc",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2239,
+          "completion_tokens": 120,
+          "total_tokens": 2359,
+          "reported_total_tokens": 2359,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 11.501,
+          "estimated_cost": 0.003439,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "fields": {
+            "answer": "1",
+            "unit": "drawer",
+            "anchor": "light brown table in Frame 704",
+            "scope": "visible functional drawer front",
+            "global_note": "Table has one drawer with false divider line, not two drawers",
+            "changed": true,
+            "global_frames": [
+              "704",
+              "860"
+            ],
+            "changes": [
+              {
+                "op": "reinterpret",
+                "subject": "drawer count",
+                "reason": "category_mismatch",
+                "frames": [
+                  "704",
+                  "860"
+                ],
+                "evidence": "Frame 704 shows one pull-out drawer; Frame 860 confirms same unit has single drawer front, not two separate drawers"
+              }
+            ]
+          },
+          "answer_changed": true,
+          "numeric_decrease": true,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "6cec5a5d-bec1-91e9-a258-8b47dad9ffd3",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2818,
+          "completion_tokens": 83,
+          "total_tokens": 2901,
+          "elapsed_seconds": 18.573999999999998,
+          "estimated_cost": 0.003648,
+          "known_prompt_tokens": 2818,
+          "known_completion_tokens": 83,
+          "known_total_tokens": 2901,
+          "known_elapsed_seconds": 18.573999999999998,
+          "known_estimated_cost": 0.003648,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 3013,
+          "completion_tokens": 159,
+          "total_tokens": 3172,
+          "elapsed_seconds": 16.543,
+          "estimated_cost": 0.004603,
+          "known_prompt_tokens": 3013,
+          "known_completion_tokens": 159,
+          "known_total_tokens": 3172,
+          "known_elapsed_seconds": 16.543,
+          "known_estimated_cost": 0.004603,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q15",
+      "sample_id": "scanqa:val:scene0222_00:2354",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0222_00",
+      "qid": 2354,
+      "prompt": "How many trash cans are present on the right side of the fridge? Answer the question using a single word or phrase.",
+      "annotation_index": 2354,
+      "dataset_question_index": 2354,
+      "reference_answers": [
+        "2",
+        "2 trash cans"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2 trash cans",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 782,
+          "completion_tokens": 36,
+          "total_tokens": 818,
+          "reported_total_tokens": 818,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.321,
+          "estimated_cost": 0.001142,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "check": "verify if blue bin labeled 43 is a trash can and its position relative to fridge",
+          "selected_frame_ids": [
+            "2237"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "2237"
+          ]
+        },
+        "request_id": "ff0469f3-293a-93bb-9f70-e3887c033f3c",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2050,
+          "completion_tokens": 45,
+          "total_tokens": 2095,
+          "reported_total_tokens": 2095,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 14.315,
+          "estimated_cost": 0.0025,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "note": "Frame 2237 shows one blue trash can (43) on the right side of the fridge (24), with no other trash cans visible in that area."
+        },
+        "request_id": "0f274407-276f-9464-a634-e9c27b9348fd",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "2",
+        "correct": true,
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2245,
+          "completion_tokens": 167,
+          "total_tokens": 2412,
+          "reported_total_tokens": 2412,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 12.067,
+          "estimated_cost": 0.003915,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "2",
+          "fields": {
+            "answer": "2",
+            "unit": "trash cans",
+            "anchor": "fridge (object 1)",
+            "scope": "right side of fridge",
+            "global_note": "Two bins visible right of fridge: 43 (blue) and another partially seen; bin 34 is consistently left-side",
+            "changed": true,
+            "global_frames": [
+              "2237",
+              "3097"
+            ],
+            "changes": [
+              {
+                "op": "add",
+                "subject": "blue bin 43",
+                "reason": "new_visible",
+                "frames": [
+                  "2237"
+                ],
+                "evidence": "blue bin 43 clearly visible right of fridge"
+              },
+              {
+                "op": "exclude",
+                "subject": "bin 34",
+                "reason": "relation_mismatch",
+                "frames": [
+                  "2237",
+                  "3097"
+                ],
+                "evidence": "bin 34 is left of fridge in frame 3097, not right side"
+              }
+            ]
+          },
+          "answer_changed": true,
+          "numeric_decrease": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "798d688a-a56e-9b31-81b9-d5a62cd66d26",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2832,
+          "completion_tokens": 81,
+          "total_tokens": 2913,
+          "elapsed_seconds": 21.636,
+          "estimated_cost": 0.0036420000000000003,
+          "known_prompt_tokens": 2832,
+          "known_completion_tokens": 81,
+          "known_total_tokens": 2913,
+          "known_elapsed_seconds": 21.636,
+          "known_estimated_cost": 0.0036420000000000003,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 3027,
+          "completion_tokens": 203,
+          "total_tokens": 3230,
+          "elapsed_seconds": 19.387999999999998,
+          "estimated_cost": 0.005057,
+          "known_prompt_tokens": 3027,
+          "known_completion_tokens": 203,
+          "known_total_tokens": 3230,
+          "known_elapsed_seconds": 19.387999999999998,
+          "known_estimated_cost": 0.005057,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q16",
+      "sample_id": "scanqa:val:scene0222_00:2308",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0222_00",
+      "qid": 2308,
+      "prompt": "How many beds does the desk sit between? Answer the question using a single word or phrase.",
+      "annotation_index": 2308,
+      "dataset_question_index": 2308,
+      "reference_answers": [
+        "between 2 beds",
+        "2 beds"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": true,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 1,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "between 2 beds",
+            "count": null,
+            "status": "unparseable",
+            "reason": "nonexact_or_fractional_expression"
+          },
+          {
+            "index": 1,
+            "text": "2 beds",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "2",
+        "correct": true,
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 777,
+          "completion_tokens": 35,
+          "total_tokens": 812,
+          "reported_total_tokens": 812,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 9.025,
+          "estimated_cost": 0.001127,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "2",
+          "check": "verify if the desk is positioned between two beds or adjacent to only one bed",
+          "selected_frame_ids": [
+            "0",
+            "3097"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "0",
+            "3097"
+          ]
+        },
+        "request_id": "b00430eb-943b-9ac6-8a30-7815295eb013",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3251,
+          "completion_tokens": 64,
+          "total_tokens": 3315,
+          "reported_total_tokens": 3315,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 13.078,
+          "estimated_cost": 0.003891,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "note": "Frame 0 shows the desk adjacent to one bed (object 0) on its left; Frame 3097 shows the opposite side of the desk next to a chair (11) and no second bed, confirming only one bed is present in the scene."
+        },
+        "request_id": "ab181549-505f-980b-b3d3-80daed2465a5",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3446,
+          "completion_tokens": 127,
+          "total_tokens": 3573,
+          "reported_total_tokens": 3573,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 10.714,
+          "estimated_cost": 0.004716,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "fields": {
+            "answer": "1",
+            "unit": "bed",
+            "anchor": "desk (23)",
+            "scope": "immediately adjacent on both sides",
+            "global_note": "Desk (23) has bed (0) to left; right side shows chair (11)/pillow (49), not a bed",
+            "changed": true,
+            "global_frames": [
+              "0",
+              "3097"
+            ],
+            "changes": [
+              {
+                "op": "exclude",
+                "subject": "bed on right side",
+                "reason": "not_seen",
+                "frames": [
+                  "0",
+                  "3097"
+                ],
+                "evidence": "only one bed (0) visible left of desk; no second bed visible right of desk in any frame"
+              }
+            ]
+          },
+          "answer_changed": true,
+          "numeric_decrease": true,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": false,
+          "policy_violations": [
+            "changes[0]:absence_or_crop_is_not_global_removal_evidence",
+            "decrease:requires_cross_view_supported_removal"
+          ],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "449a7d8c-a68c-928b-aef6-afc594fd3d75",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": false,
+        "policy_violations": [
+          "changes[0]:absence_or_crop_is_not_global_removal_evidence",
+          "decrease:requires_cross_view_supported_removal"
+        ]
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 4028,
+          "completion_tokens": 99,
+          "total_tokens": 4127,
+          "elapsed_seconds": 22.103,
+          "estimated_cost": 0.005018,
+          "known_prompt_tokens": 4028,
+          "known_completion_tokens": 99,
+          "known_total_tokens": 4127,
+          "known_elapsed_seconds": 22.103,
+          "known_estimated_cost": 0.005018,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 4223,
+          "completion_tokens": 162,
+          "total_tokens": 4385,
+          "elapsed_seconds": 19.739,
+          "estimated_cost": 0.005842999999999999,
+          "known_prompt_tokens": 4223,
+          "known_completion_tokens": 162,
+          "known_total_tokens": 4385,
+          "known_elapsed_seconds": 19.739,
+          "known_estimated_cost": 0.005842999999999999,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q17",
+      "sample_id": "scanqa:val:scene0412_00:4124",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0412_00",
+      "qid": 4124,
+      "prompt": "How many openings does the lid have? Answer the question using a single word or phrase.",
+      "annotation_index": 4124,
+      "dataset_question_index": 4124,
+      "reference_answers": [
+        "2 round circular openings",
+        "2"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 round circular openings",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "correct": false,
+        "canonical_answer": null,
+        "answer_status": "unknown",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 774,
+          "completion_tokens": 34,
+          "total_tokens": 808,
+          "reported_total_tokens": 808,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 5.449,
+          "estimated_cost": 0.001114,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "UNKNOWN",
+          "check": "inspect the lid (object 27) for visible openings",
+          "selected_frame_ids": [
+            "675",
+            "2026"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "675",
+            "2026"
+          ]
+        },
+        "request_id": "b5cad121-f175-9bd3-a979-fc697ffe0964",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "correct": false,
+        "canonical_answer": null,
+        "answer_status": "unknown",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3249,
+          "completion_tokens": 48,
+          "total_tokens": 3297,
+          "reported_total_tokens": 3297,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 13.425,
+          "estimated_cost": 0.003729,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "UNKNOWN",
+          "note": "Object 27 (lid) is not clearly visible in frames 675 or 2026; only crates, cables, and a box are shown near the labeled region."
+        },
+        "request_id": "1619ae4b-373a-9d85-b793-54a43b29dfaf",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "correct": false,
+        "canonical_answer": null,
+        "answer_status": "unknown",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3444,
+          "completion_tokens": 69,
+          "total_tokens": 3513,
+          "reported_total_tokens": 3513,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 13.97,
+          "estimated_cost": 0.004134,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "UNKNOWN",
+          "fields": {
+            "answer": "UNKNOWN",
+            "unit": "openings",
+            "anchor": "lid (object 27)",
+            "scope": "visible on lid surface",
+            "global_note": "lid not clearly visible in any frame; object 27 appears to be crate or box, not a lid with openings",
+            "changed": false,
+            "global_frames": [
+              "675"
+            ],
+            "changes": []
+          },
+          "answer_changed": false,
+          "numeric_decrease": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "80f0eb64-e9d6-94ab-b992-414c61023e64",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 4023,
+          "completion_tokens": 82,
+          "total_tokens": 4105,
+          "elapsed_seconds": 18.874000000000002,
+          "estimated_cost": 0.004843,
+          "known_prompt_tokens": 4023,
+          "known_completion_tokens": 82,
+          "known_total_tokens": 4105,
+          "known_elapsed_seconds": 18.874000000000002,
+          "known_estimated_cost": 0.004843,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 4218,
+          "completion_tokens": 103,
+          "total_tokens": 4321,
+          "elapsed_seconds": 19.419,
+          "estimated_cost": 0.005247999999999999,
+          "known_prompt_tokens": 4218,
+          "known_completion_tokens": 103,
+          "known_total_tokens": 4321,
+          "known_elapsed_seconds": 19.419,
+          "known_estimated_cost": 0.005247999999999999,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q18",
+      "sample_id": "scanqa:val:scene0412_00:4112",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0412_00",
+      "qid": 4112,
+      "prompt": "How many trash cans are in between a stainless steel bed and a brown cabinet with a sink? Answer the question using a single word or phrase.",
+      "annotation_index": 4112,
+      "dataset_question_index": 4112,
+      "reference_answers": [
+        "3",
+        "4 trash cans"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3,
+          4
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "4 trash cans",
+            "count": 4,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 785,
+          "completion_tokens": 37,
+          "total_tokens": 822,
+          "reported_total_tokens": 822,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 5.8,
+          "estimated_cost": 0.001155,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "check": "verify if the green bin (18) is between the stainless steel bed and brown cabinet with sink",
+          "selected_frame_ids": [
+            "300"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "300"
+          ]
+        },
+        "request_id": "f4295dd4-2485-9827-979c-74a2ca449ba9",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2053,
+          "completion_tokens": 51,
+          "total_tokens": 2104,
+          "reported_total_tokens": 2104,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 14.796,
+          "estimated_cost": 0.002563,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "note": "In Frame 300, the green-lidded trash can (18) is positioned between the stainless steel bed (1) and the brown cabinet with sink (2), satisfying the spatial condition."
+        },
+        "request_id": "4882022a-8f05-9145-b408-c1421b272d34",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "1",
+        "correct": false,
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2248,
+          "completion_tokens": 86,
+          "total_tokens": 2334,
+          "reported_total_tokens": 2334,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 12.259,
+          "estimated_cost": 0.003108,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "1",
+          "fields": {
+            "answer": "1",
+            "unit": "trash can",
+            "anchor": "stainless steel bed and brown cabinet with sink",
+            "scope": "between them horizontally in same room",
+            "global_note": "Green bin (18) is between bed (1) and cabinet (2) in frame 300; other frames confirm only one such bin in that spatial relation.",
+            "changed": false,
+            "global_frames": [
+              "300"
+            ],
+            "changes": []
+          },
+          "answer_changed": false,
+          "numeric_decrease": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "967d2972-58fa-9f1f-ae51-8c4e330eb945",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2838,
+          "completion_tokens": 88,
+          "total_tokens": 2926,
+          "elapsed_seconds": 20.596,
+          "estimated_cost": 0.003718,
+          "known_prompt_tokens": 2838,
+          "known_completion_tokens": 88,
+          "known_total_tokens": 2926,
+          "known_elapsed_seconds": 20.596,
+          "known_estimated_cost": 0.003718,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 3033,
+          "completion_tokens": 123,
+          "total_tokens": 3156,
+          "elapsed_seconds": 18.059,
+          "estimated_cost": 0.004263,
+          "known_prompt_tokens": 3033,
+          "known_completion_tokens": 123,
+          "known_total_tokens": 3156,
+          "known_elapsed_seconds": 18.059,
+          "known_estimated_cost": 0.004263,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q19",
+      "sample_id": "scanqa:val:scene0207_00:2101",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0207_00",
+      "qid": 2101,
+      "prompt": "How many rectangular sections does the cabinet have? Answer the question using a single word or phrase.",
+      "annotation_index": 2101,
+      "dataset_question_index": 2101,
+      "reference_answers": [
+        "2",
+        "3 rectangular sections"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2,
+          3
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "3 rectangular sections",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "correct": false,
+        "canonical_answer": null,
+        "answer_status": "unknown",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 775,
+          "completion_tokens": 31,
+          "total_tokens": 806,
+          "reported_total_tokens": 806,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 9.189,
+          "estimated_cost": 0.001085,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "UNKNOWN",
+          "check": "cabinet structure behind shower curtain in Frame 1135",
+          "selected_frame_ids": [
+            "1135"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "1135"
+          ]
+        },
+        "request_id": "f92b3e5a-bff7-9deb-a162-80d23f1f7d00",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "correct": false,
+        "canonical_answer": null,
+        "answer_status": "unknown",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2038,
+          "completion_tokens": 45,
+          "total_tokens": 2083,
+          "reported_total_tokens": 2083,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 15.097,
+          "estimated_cost": 0.002488,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "UNKNOWN",
+          "note": "Frame 1135 shows a bathtub with shower curtain and wall-mounted soap holders, but no cabinet is visible behind the curtain; the target cabinet cannot be confirmed or counted."
+        },
+        "request_id": "08d2a529-41eb-9957-8e46-3c4d5e9a7048",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "2",
+        "correct": true,
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2233,
+          "completion_tokens": 133,
+          "total_tokens": 2366,
+          "reported_total_tokens": 2366,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 12.231,
+          "estimated_cost": 0.003563,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "2",
+          "fields": {
+            "answer": "2",
+            "unit": "rectangular sections",
+            "anchor": "cabinet behind shower curtain",
+            "scope": "visible built-in shelves in tub wall",
+            "global_note": "Frame 1135 shows two distinct horizontal rectangular recesses (77) in the tub wall behind curtain; no other frames show this area clearly.",
+            "changed": true,
+            "global_frames": [
+              "1135"
+            ],
+            "changes": [
+              {
+                "op": "reinterpret",
+                "subject": "shelves as cabinet sections",
+                "reason": "category_mismatch",
+                "frames": [
+                  "1135"
+                ],
+                "evidence": "two recessed rectangular shelves (77) in tub wall, labeled as cabinet structure"
+              }
+            ]
+          },
+          "answer_changed": true,
+          "numeric_decrease": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "e2ea7869-e73f-9f39-a732-297311441127",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2813,
+          "completion_tokens": 76,
+          "total_tokens": 2889,
+          "elapsed_seconds": 24.286,
+          "estimated_cost": 0.0035730000000000002,
+          "known_prompt_tokens": 2813,
+          "known_completion_tokens": 76,
+          "known_total_tokens": 2889,
+          "known_elapsed_seconds": 24.286,
+          "known_estimated_cost": 0.0035730000000000002,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 3008,
+          "completion_tokens": 164,
+          "total_tokens": 3172,
+          "elapsed_seconds": 21.42,
+          "estimated_cost": 0.004648,
+          "known_prompt_tokens": 3008,
+          "known_completion_tokens": 164,
+          "known_total_tokens": 3172,
+          "known_elapsed_seconds": 21.42,
+          "known_estimated_cost": 0.004648,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    {
+      "case_id": "Q20",
+      "sample_id": "scanqa:val:scene0207_00:2083",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0207_00",
+      "qid": 2083,
+      "prompt": "How many levels does the shelf have? Answer the question using a single word or phrase.",
+      "annotation_index": 2083,
+      "dataset_question_index": 2083,
+      "reference_answers": [
+        "3",
+        "5"
+      ],
+      "reference_info": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3,
+          5
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "5",
+            "count": 5,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "A": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "correct": false,
+        "canonical_answer": null,
+        "answer_status": "unknown",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 774,
+          "completion_tokens": 48,
+          "total_tokens": 822,
+          "reported_total_tokens": 822,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.781,
+          "estimated_cost": 0.001254,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "UNKNOWN",
+          "check": "verify if the white cabinet with objects (e.g., 14, 9, 49) is a shelf and count its horizontal levels",
+          "selected_frame_ids": [
+            "1387"
+          ],
+          "selection_status": "ok",
+          "selection_error": null,
+          "raw_selected_frame_ids": [
+            "1387"
+          ]
+        },
+        "request_id": "b666562b-a1ac-9c4e-9be5-d42a7de185e5",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "C": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "correct": false,
+        "canonical_answer": null,
+        "answer_status": "unknown",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2054,
+          "completion_tokens": 65,
+          "total_tokens": 2119,
+          "reported_total_tokens": 2119,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.823,
+          "estimated_cost": 0.002704,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "UNKNOWN",
+          "note": "Frame 1387 shows a white cabinet (25) in the background, but its front is not visible and no horizontal levels can be discerned; objects 14, 9, 49 are on a table (5), not on the cabinet."
+        },
+        "request_id": "7441a88c-6de5-9b5f-ba00-f3e1cabbd07b",
+        "metadata_valid": null,
+        "metadata_issues": [],
+        "policy_valid": null,
+        "policy_violations": []
+      },
+      "D": {
+        "status": "ok",
+        "answer": "3",
+        "correct": true,
+        "canonical_answer": 3,
+        "answer_status": "ok",
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2249,
+          "completion_tokens": 121,
+          "total_tokens": 2370,
+          "reported_total_tokens": 2370,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 15.372,
+          "estimated_cost": 0.003459,
+          "cost_known": true
+        },
+        "parsed": {
+          "answer": "3",
+          "fields": {
+            "answer": "3",
+            "unit": "horizontal levels",
+            "anchor": "white cabinet (25)",
+            "scope": "visible shelf structure in room",
+            "global_note": "Cabinet 25 shows three usable horizontal levels across multiple views",
+            "changed": true,
+            "global_frames": [
+              "1387",
+              "820"
+            ],
+            "changes": [
+              {
+                "op": "reinterpret",
+                "subject": "cabinet 25 as shelf",
+                "reason": "new_visible",
+                "frames": [
+                  "1387",
+                  "820"
+                ],
+                "evidence": "cabinet 25 has three distinct horizontal surfaces holding items in frames 1387 and 820"
+              }
+            ]
+          },
+          "answer_changed": true,
+          "numeric_decrease": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "policy_valid": true,
+          "policy_violations": [],
+          "visual_truth_verified": false,
+          "fallback_applied": false,
+          "protocol_version": "global_evidence_review_v1"
+        },
+        "request_id": "5a2a3a75-3067-91cf-8d96-6105ea31f779",
+        "metadata_valid": true,
+        "metadata_issues": [],
+        "policy_valid": true,
+        "policy_violations": []
+      },
+      "pipelines": {
+        "A+C": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 2828,
+          "completion_tokens": 113,
+          "total_tokens": 2941,
+          "elapsed_seconds": 16.604,
+          "estimated_cost": 0.003958,
+          "known_prompt_tokens": 2828,
+          "known_completion_tokens": 113,
+          "known_total_tokens": 2941,
+          "known_elapsed_seconds": 16.604,
+          "known_estimated_cost": 0.003958,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        },
+        "A+D": {
+          "records": 2,
+          "api_calls": 2,
+          "prompt_tokens": 3023,
+          "completion_tokens": 169,
+          "total_tokens": 3192,
+          "elapsed_seconds": 23.153,
+          "estimated_cost": 0.004713,
+          "known_prompt_tokens": 3023,
+          "known_completion_tokens": 169,
+          "known_total_tokens": 3192,
+          "known_elapsed_seconds": 23.153,
+          "known_estimated_cost": 0.004713,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    }
+  ],
+  "limits": [
+    "20-question exploratory test, 10 scenes with correlated questions.",
+    "Treatment includes evidence-integration instruction and structured short output together; no isolated claim about one clause or output length.",
+    "Frame references and deletion reasons are model claims, not verified visual truth.",
+    "Mutable model alias and service nondeterminism remain even at temperature0."
+  ],
+  "input_hashes": {
+    "plan_sha256": "63a1cf298695776735fc02c6558d8176fa7825dc96b2df56a52f465ea6324285",
+    "ledger_sha256": "26c49e2766641a3a3282b5a5466311ff62ed6ceb1e514c4fdd5f4b9e11adb6b5",
+    "manifest_sha256": "392742297e87cc6a73b7ccfbc80872f71a156554e3fb7ffadaa33501cb8267c7",
+    "reference_source_sha256": "066c4cd4a9c82dc2f73515c60163e407660ac9e982d953c88c8e510dd176aee4"
+  }
+}

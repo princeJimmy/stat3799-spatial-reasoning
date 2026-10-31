@@ -1,0 +1,107 @@
+% !TEX program = xelatex
+% Overleaf: select XeLaTeX as the compiler.
+% Source deck: STAT3799_First_Meeting_WANG_ZIJIE_Research_Proposal.pptx
+% Source SHA256: a91e6d58bc7782109d524804bb0ab677a78adf988092d40b06e05220a6d91110
+% Each numbered section matches one slide. Each language has one paragraph.
+\documentclass[UTF8,12pt,a4paper,fontset=fandol]{ctexart}
+\usepackage[top=24mm,bottom=24mm,left=24mm,right=24mm,headheight=16pt,headsep=9mm]{geometry}
+\usepackage{xcolor}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+
+\definecolor{navy}{HTML}{112E3B}
+\definecolor{teal}{HTML}{126B6B}
+\definecolor{muted}{HTML}{53676D}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={STAT3799 Bilingual Speaking Script},pdfauthor={WANG ZIJIE}}
+\setstretch{1.28}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{muted}{STAT3799 / First Project Meeting}}
+\fancyhead[R]{\small\textcolor{muted}{WANG ZIJIE}}
+\fancyfoot[L]{\small\textcolor{muted}{Bilingual Speaking Script / 中英文演讲稿}}
+\fancyfoot[R]{\small\textcolor{muted}{\thepage\ / 15}}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\newcommand{\Slide}[3]{%
+  \ifnum#1>1\clearpage\fi
+  {\small\bfseries\textcolor{teal}{SLIDE #1}}\par\vspace{3mm}
+  {\Large\bfseries\textcolor{navy}{#2}}\par\vspace{2mm}
+  {\large\textcolor{muted}{#3}}\par\vspace{8mm}
+}
+\newcommand{\English}[1]{%
+  {\small\bfseries\textcolor{teal}{ENGLISH}}\par\vspace{2mm}
+  #1\par\vspace{8mm}
+}
+\newcommand{\CNscript}[1]{%
+  {\small\bfseries\textcolor{teal}{中文对照}}\par\vspace{2mm}
+  #1\par
+}
+
+\begin{document}
+
+\Slide{1}{Spatial AI}{项目介绍与开场}
+\English{Hi Xiaohu, thank you for meeting with me. Today, I would like to introduce my background, share my initial understanding of the three reference papers, and discuss some possible research directions for this Spatial AI project. My main interest is how a system can turn visual observations into a stable three-dimensional memory and use that memory to answer spatial questions reliably. The ideas in the second half are still proposals. I have not run model experiments yet, so I hope this meeting can help us agree on a clear research question and a useful first milestone.}
+\CNscript{Xiaohu，你好，谢谢你抽时间和我讨论。今天我想先介绍自己的背景，分享我对三篇参考论文的初步理解，再讨论这个 Spatial AI 项目的一些可能研究方向。我最感兴趣的是，系统如何把视觉观察转化为稳定的三维记忆，并利用这种记忆可靠地回答空间问题。后半部分的想法目前仍是初步提案，我还没有运行模型实验，所以希望通过这次讨论，确认一个清晰的研究问题和有意义的第一个阶段成果。}
+
+\Slide{2}{Research and Engineering Background}{个人科研与工程背景}
+\English{I am a Decision Analytics student at HKU, and I have studied Python, machine learning and deep learning. Through the Young Scientist Scheme, I worked on competitive insurance pricing in a stochastic duopoly. This involved stochastic game modelling and Python numerical optimisation, and I contributed reproducible code for a paper submitted to ASTIN Bulletin. During my internship at ICBC Asia, I worked on a harness for locally deployed LLM agents, including Python and Java SDK components, ReAct execution, MCP tool integration, and timeout and recovery handling. These experiences gave me a foundation in research implementation and agent engineering. I have not studied computer vision comprehensively yet, so strengthening my understanding of vision and three-dimensional geometry will be an important part of this project.}
+\CNscript{我在港大学习 Decision Analytics，已经学过 Python、机器学习和深度学习。在 Young Scientist Scheme 的科研项目中，我参与了随机双寡头环境下的保险竞争定价研究，主要涉及随机博弈建模和 Python 数值优化，并为一篇已投稿至 ASTIN Bulletin 的论文贡献了可复现代码。在工银亚洲实习期间，我参与了本地部署 LLM agent 的 harness 开发，包括 Python 和 Java SDK 组件、ReAct 执行、MCP 工具集成，以及超时和恢复处理。这些经历让我具备一定的科研实现和 agent 工程基础。不过，我还没有全面学习计算机视觉，因此补强视觉和三维几何知识会是这个项目的重要一部分。}
+
+\Slide{3}{My Understanding of the Project}{我对项目的理解}
+\English{I understand this project as connecting visual perception, three-dimensional scene structure and language-based reasoning. The first challenge is open-world perception: a real environment may contain unfamiliar objects outside a fixed category list. The second challenge is spatial reasoning: recognising a cup and a chair does not automatically tell us which one is closer to the camera. The room on this slide is only an illustration, but it shows the kind of question I have in mind. A reliable answer should depend on geometric evidence, with a clear reference frame and scale when needed. I would like to study how the system can maintain and use that evidence across different observations.}
+\CNscript{我理解这个项目需要连接视觉感知、三维场景结构和基于语言的推理。第一个挑战是开放世界感知，因为真实环境中可能出现固定类别列表之外的陌生物体。第二个挑战是空间推理：识别出杯子和椅子，并不代表系统就知道哪个离相机更近。这一页的房间图片只是示意图，但它展示了我想研究的问题类型。可靠的答案应当依赖几何证据，并在需要时明确参考坐标系和尺度。我希望研究系统如何在不同观察之间持续保存并使用这些证据。}
+
+\Slide{4}{CLIP: Image-Language Matching}{第一篇论文：图像与语言匹配}
+\English{The first paper is CLIP, which connects images and language through contrastive learning. It trains an image encoder and a text encoder so that matching image-text pairs have higher similarity than mismatched pairs. At inference time, we can compare an image with different text descriptions and rank their similarity, which supports zero-shot classification. In this project, CLIP could help match an object region to a description such as a red chair. Its outputs are embeddings and matching scores. Those scores describe semantic similarity, so we still need other modules for object boundaries and physical distance. My understanding is currently conceptual, and I have not reproduced the model.}
+\CNscript{第一篇论文是 CLIP，它通过对比学习连接图像和语言。它训练图像编码器和文本编码器，让正确配对的图文具有比错误配对更高的相似度。使用时，我们可以把一张图片与不同文字描述进行比较并排序，从而支持零样本分类。在这个项目中，CLIP 可以帮助把物体区域与“红色椅子”等描述匹配起来。它输出的是特征向量和匹配分数，这些分数反映语义相似度，因此物体边界和真实空间距离仍需要其他模块处理。目前我的理解主要停留在概念层面，还没有完成模型复现。}
+
+\Slide{5}{SAM: Promptable Segmentation}{第二篇论文：可提示的物体分割}
+\English{The second paper is Segment Anything, or SAM. It takes an image and a prompt, such as a point or a bounding box, and predicts masks for the target region. The model has an image encoder, a prompt encoder and a mask decoder. Image features can be reused for additional prompts, and multiple candidate masks help handle ambiguous requests. The original public model mainly supports points, boxes and masks, while text prompting in this figure reflects exploratory experiments. For our project, SAM could isolate object regions before semantic matching and three-dimensional association. It does not automatically name the objects or establish that two regions in different views belong to the same physical object.}
+\CNscript{第二篇论文是 Segment Anything，也就是 SAM。它接收一张图片和一个提示，例如点击点或矩形框，然后预测目标区域的分割掩码。模型由图像编码器、提示编码器和掩码解码器组成。后续提示可以复用图像特征，而多个候选掩码有助于处理存在歧义的请求。原始公开模型主要支持点、框和掩码提示，图中出现的文字提示对应的是探索性实验。对于我们的项目，SAM 可以在语义匹配和三维关联之前提取物体区域，但它不会自动给物体命名，也不会直接确定不同视角中的两个区域是否属于同一个真实物体。}
+
+\Slide{6}{3D Gaussian Splatting (3DGS)}{第三篇论文：三维场景表示与渲染}
+\English{The third paper is three-dimensional Gaussian Splatting, or 3DGS. It represents a scene using many learnable Gaussians and renders images from new viewpoints. Starting from multi-view images, estimated cameras and a sparse point cloud, it optimises the Gaussians' positions, shapes, opacity and view-dependent colour. It also clones, splits and removes Gaussians to improve the representation. For this project, 3DGS is a possible carrier for scene appearance and spatial information. However, the original method does not automatically tell us which Gaussians belong to a chair. Good rendering quality also does not establish accurate geometry or metric scale, so object semantics, geometric accuracy and scale would need separate evaluation.}
+\CNscript{第三篇论文是三维高斯泼溅，也就是 3DGS。它用大量可学习的高斯表示场景，并从新的观察位置渲染图像。它从多视角图片、估计的相机信息和稀疏点云开始，优化高斯的位置、形状、不透明度和随视角变化的颜色，同时通过复制、分裂和删除高斯改善表示。对于这个项目，3DGS 可以作为场景外观和空间信息的一种载体。不过，原始方法不会自动告诉我们哪些高斯属于某把椅子。良好的渲染画质也不能直接证明几何准确或尺度正确，因此物体语义、几何精度和真实尺度需要分别评价。}
+
+\Slide{7}{Proposed Research Question}{暂定的主要研究问题}
+\English{Building on these foundations, my proposed question is whether stable three-dimensional object memory and active observation can improve reliable spatial question answering. I would focus on two possible sources of error. One is cross-view identity: the system may create duplicate objects or merge two similar chairs. The other is uncertain geometry: two chairs may appear almost equally close to a door. In that situation, the system could inspect an additional view or report uncertainty instead of making an unsupported choice. I would first consider static scenes to isolate these problems. This is a hypothesis to test, and I would like your advice on which part could become the main research contribution.}
+\CNscript{基于前面的基础，我提出的研究问题是：稳定的三维物体记忆和主动观察，能否提高空间问答的可靠性？我希望重点关注两类可能的错误。第一类是跨视角身份问题，例如系统重复建立同一个物体，或者把两把相似椅子错误合并。第二类是几何不确定性，例如两把椅子到门的距离非常接近。在这种情况下，系统可以补看一个视角，或者说明不确定性，而不是作出缺乏依据的选择。我会先考虑静态场景，以便单独分析这些问题。这仍然是待验证的假设，希望听取你对主要研究贡献应该落在哪里的建议。}
+
+\Slide{8}{Queryable 3D State and Agent Loop}{可查询的三维状态与智能体循环}
+\English{This slide outlines a possible system. Multi-view images, video or RGB-D observations provide object regions, semantic features and geometry. An association module matches observations of the same object, and a memory stores a persistent instance ID, geometric estimates, semantic information, source views and uncertainty. Given a question, the agent can retrieve candidate objects, calculate a distance and check the supporting evidence. If the evidence is insufficient, it can request another observation and update the memory before answering. Unknown objects can still have an ID and a location even when their category name is uncertain. The state could use object boxes, point clouds or scene graphs, so the system does not have to depend entirely on 3DGS.}
+\CNscript{这一页展示一种可能的系统结构。多视角图片、视频或 RGB-D 观察提供物体区域、语义特征和几何信息。关联模块判断哪些观察属于同一个物体，记忆模块则保存稳定的实例 ID、几何估计、语义信息、来源视角和不确定性。收到问题后，agent 可以检索候选物体、计算距离，并检查支持答案的证据。如果证据不足，它可以请求新的观察，更新记忆后再回答。即使类别名称尚不确定，未知物体仍然可以拥有自己的 ID 和位置。空间状态可以使用物体包围盒、点云或场景图，因此整个系统不必完全依赖 3DGS。}
+
+\Slide{9}{Six Research Directions}{六个候选研究方向}
+\English{I have organised the possibilities into six related directions. The first is language queries that combine object attributes with spatial relations. The second is keeping object identity consistent across views. The third is learning representations that capture depth and geometry beyond object categories. The fourth is spatial supervised fine-tuning, or SFT, and reinforcement learning with verifiable rewards. The fifth is active observation: deciding which view to inspect next and when to stop. The sixth is open-world reliability, including unknown objects and calibrated uncertainty. These are candidate questions within the same system, rather than six separate deliverables. I would like to select one primary question and use the other components only where they help test it.}
+\CNscript{我把可能的研究问题整理成六个相互关联的方向。第一个是把物体属性和空间关系组合起来的语言查询。第二个是在不同视角之间保持物体身份一致。第三个是学习超出物体类别信息、能够表达深度和几何的表征。第四个是空间任务的监督微调，也就是 SFT，以及使用可验证奖励的强化学习。第五个是主动观察，即决定下一步看哪个视角，以及什么时候停止观察。第六个是开放世界可靠性，包括未知物体处理和经过校准的不确定性。这些是同一系统中的候选问题，不是六项分别承诺完成的任务。我希望选择一个主问题，再根据验证它的需要使用其他组件。}
+
+\Slide{10}{Three Candidate Project Proposals}{三个完整的候选选题方案}
+\English{These directions lead to three possible project proposals. Proposal A studies multi-view object memory and an agent that actively acquires evidence. Proposal B focuses on geometry-aware multimodal training and the separate contributions of alignment, spatial SFT, reinforcement learning and tools. Proposal C studies language-queryable semantic 3DGS for grounded relation queries. My current preference is A because it connects stable spatial state with my interest in agent systems. B could provide a learned reasoning or observation policy within A. I would examine ConceptGraphs and SpaceTools for A, SpatialRGPT for B, and LangSplat for C. Since LangSplat already connects CLIP, SAM and Gaussians, simply combining those components would be a baseline, and any contribution would need a more specific improvement.}
+\CNscript{这些方向可以归纳成三个完整的候选选题。方案 A 研究多视角物体记忆和能够主动获取证据的 agent。方案 B 关注几何感知的多模态训练，并分别分析对齐、空间 SFT、强化学习和工具的贡献。方案 C 研究可用语言查询的语义 3DGS，以支持有几何依据的关系查询。目前我更倾向 A，因为它把稳定空间状态和我对 agent 系统的兴趣连接起来。B 中的训练方法也可以为 A 提供学习后的推理或观察策略。我计划针对 A 查看 ConceptGraphs 和 SpaceTools，针对 B 查看 SpatialRGPT，针对 C 查看 LangSplat。由于 LangSplat 已经连接了 CLIP、SAM 和高斯表示，单纯组合这些组件应当作为基线，研究贡献还需要落到更具体的改进上。}
+
+\Slide{11}{Learning Modules and Harness}{模型学习、场景优化与工具执行的分工}
+\English{The learning methods have different roles in this system. Geometry or multimodal alignment could connect visual and depth features to language. Spatial SFT could teach the model to select instances, express relations and use structured tools. Reinforcement learning could then improve tool choice, view selection and stopping decisions, using rewards based on actual spatial correctness and evidence. Separately, scene optimisation adjusts geometry or Gaussian parameters for the current scene. The harness manages persistent state and executes retrieval, calculation and verification tools. I would establish a frozen-model tool baseline before attributing gains to training. I would also use checkable targets and geometric rewards, because a model becoming more confident does not necessarily mean it has become more accurate.}
+\CNscript{这些学习方法在系统中承担不同的角色。几何或多模态对齐可以把视觉、深度特征与语言连接起来。空间 SFT 可以教模型选择实例、表达关系和使用结构化工具。随后，强化学习可以利用真实空间正确性和证据作为奖励，改善工具选择、视角选择和停止决策。与此分开，逐场景优化调整的是当前场景中的几何或高斯参数。Harness 则负责维护持续状态，并执行检索、计算和验证工具。我希望先建立使用冻结模型的工具基线，再分析训练带来的收益。同时，我会使用可以检查的监督目标和几何奖励，因为模型变得更自信，并不一定意味着它变得更准确。}
+
+\Slide{12}{Evaluation Across System Levels}{系统各层次的评价方法}
+\English{For evaluation, I would measure both the scene state and the final answer. Perception and geometry need checks such as mask quality and localisation error. Memory needs measures of false merges, fragmented instances and duplicates. Spatial questions need the correct object ID, relation or ordering, and numerical distance. Active observation needs accuracy at matched observation counts, while reliability needs error comparisons at the same answer coverage when the system can abstain. I would also test unseen scenes and changes in question wording or reference frame. Before doing this, we need to define whether distance means centre-to-centre or surface distance, and how metric scale is established. Training and test scenes should remain separate so that many questions from one room do not create a misleading evaluation.}
+\CNscript{在评价方面，我希望同时衡量场景状态和最终答案。感知与几何需要检查掩码质量、定位误差等指标；记忆需要衡量错误合并、同一实例被拆成多个片段和重复物体；空间问答需要检查正确的物体 ID、关系或排序，以及数值距离。主动观察需要比较相同观察次数下的准确率；如果允许系统拒答，可靠性评价则需要在相同回答覆盖率下比较错误率。我也会测试未见场景，以及问题措辞和参考方向的变化。在开展这些评价之前，需要明确距离指中心距离还是表面距离，以及真实尺度如何确定。训练和测试应当按场景隔离，避免同一个房间里的大量问题造成误导性的评价。}
+
+\Slide{13}{Controlled Comparisons}{能够解释收益来源的受控对照}
+\English{Controlled comparisons would help explain where an improvement comes from. Ground-truth geometry versus predicted geometry separates the use of spatial information from perception and state errors. Giving the same geometry in the prompt or through a tool tests the effect of tool use without adding information. Comparing SFT with SFT plus reinforcement learning should also include extra SFT updates, to check whether gains simply come from more training. For active observation, I would compare fixed, random, heuristic and learned views with the same initial state and observation counts. For memory, different association methods should receive the same view sequence. Adding depth to RGB can improve the overall system, but that comparison alone cannot establish that the agent policy caused the gain.}
+\CNscript{受控对照有助于解释改进究竟来自哪里。真实几何与预测几何的比较，可以区分空间信息使用能力和感知、状态误差。把相同几何写入提示，或通过工具提供，可以在不增加信息的情况下检验工具使用的作用。比较 SFT 和 SFT 加强化学习时，还应增加额外 SFT 更新的对照，以检查收益是否只是来自更多训练。对于主动观察，我会在相同初始状态和观察次数下，比较固定、随机、启发式和学习后的视角选择。对于记忆，不同关联方法应当接收相同的视角序列。在 RGB 基础上增加深度信息可以改善整体系统，但仅凭这个对照，无法证明收益是由 agent 策略带来的。}
+
+\Slide{14}{Candidate Data and Research Resources}{候选数据集与研究资源}
+\English{These are candidate resources rather than a final dataset selection. Rendered Replica RGB-D trajectories and the ConceptGraphs implementation could support a multi-view mapping baseline. ScanRefer and ScanNet could support language-based three-dimensional localisation and instance evaluation. SpatialRGPT data and its benchmark could inform spatial training and question answering, while VSI-Bench could provide an external video evaluation. Synthetic scenes or a simulator could give controlled geometry, occlusion and observation choices for reinforcement learning. For every resource, I would first check access conditions, annotation quality, depth units, camera conventions and independent test splits. The agent must also receive only the information allowed by the evaluation task. I would choose the data after we agree on the main hypothesis.}
+\CNscript{这些资源目前只是候选项，还不是最终的数据集选择。Replica 渲染 RGB-D 轨迹和 ConceptGraphs 实现，可以支持多视角建图基线。ScanRefer 和 ScanNet 可以支持基于语言的三维定位和实例评价。SpatialRGPT 的数据及基准可以为空间训练与问答提供参考，而 VSI-Bench 可以提供外部视频评价。合成场景或模拟器可以提供可控的几何、遮挡和观察选择，用于强化学习。对每种资源，我都会先检查访问条件、标注质量、深度单位、相机约定和独立测试划分。同时，agent 只能接收评价任务允许的信息。我希望在确认主研究假设之后，再决定使用哪些数据。}
+
+\Slide{15}{Questions for Discussion}{希望与导师确认的问题与结束语}
+\English{To conclude, I would like your advice on the main hypothesis, the closest baseline, and the evidence that would make the project a meaningful contribution. My current preference is persistent multi-view object memory with active evidence acquisition, but I am open to making geometry-aware training or semantic 3DGS the main focus. I would also like to agree on which modules to vary and what scientific result to prepare for our next meeting. A possible first milestone is a precise task definition and a baseline evaluation that separates state errors from reasoning errors. Thank you for listening. I would be very interested to hear which part you think is most promising and what I should investigate next.}
+\CNscript{最后，我希望听取你对主研究假设、最接近的基线方法，以及什么证据能够构成有意义的研究贡献的建议。目前我更倾向持续的多视角物体记忆和主动证据获取，但也愿意根据你的建议，把几何感知训练或语义 3DGS 作为主线。我还希望确认应该改变和比较哪些模块，以及下次会议应当准备什么科学结果。一个可能的第一个阶段成果，是明确任务定义，并建立能够区分状态错误和推理错误的基线评价。谢谢你的聆听，我很想了解你认为哪一部分最值得研究，以及我接下来应该重点探索什么。}
+
+\end{document}

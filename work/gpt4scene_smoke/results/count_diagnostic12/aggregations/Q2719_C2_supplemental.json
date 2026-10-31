@@ -1,0 +1,328 @@
+{
+  "rule": "frame_label_prefix_v1",
+  "changes": [
+    {
+      "path": "scope.reference_frame_id",
+      "before": "Frame 880",
+      "after": "880"
+    },
+    {
+      "path": "observations[0].frame_id",
+      "before": "Frame 880",
+      "after": "880"
+    },
+    {
+      "path": "observations[1].frame_id",
+      "before": "Frame 880",
+      "after": "880"
+    },
+    {
+      "path": "observations[2].frame_id",
+      "before": "Frame 1076",
+      "after": "1076"
+    },
+    {
+      "path": "observations[3].frame_id",
+      "before": "Frame 195",
+      "after": "195"
+    },
+    {
+      "path": "observations[4].frame_id",
+      "before": "Frame 1320",
+      "after": "1320"
+    },
+    {
+      "path": "observations[5].frame_id",
+      "before": "Frame 635",
+      "after": "635"
+    },
+    {
+      "path": "observations[6].frame_id",
+      "before": "Frame 0",
+      "after": "0"
+    },
+    {
+      "path": "observations[7].frame_id",
+      "before": "Frame 1516",
+      "after": "1516"
+    }
+  ],
+  "analysis_status": "unresolved",
+  "aggregation": {
+    "scope": {
+      "anchor_id": "6",
+      "reference_frame_id": "880",
+      "interpretation": "chairs surrounding the round wooden table labeled '6' in Frame 880",
+      "ambiguous": false
+    },
+    "coverage": {
+      "complete": false,
+      "unresolved": [
+        "only two chairs (IDs 3 and 4) are clearly visible surrounding table ID 6; other potential seating positions around the round table are occluded or not captured in any frame",
+        "no frames show full 360-degree view of table 6; possible additional chairs may be hidden behind chairs 3/4 or outside field of view"
+      ]
+    },
+    "complete_claim": false,
+    "raw_observations": [
+      {
+        "object_id": "3",
+        "frame_id": "Frame 880",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "wooden chair with slatted back, positioned adjacent to round table ID 6, clearly surrounding it",
+        "unresolved": []
+      },
+      {
+        "object_id": "4",
+        "frame_id": "Frame 880",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "wooden chair with slatted back, positioned on opposite side of table ID 6 from chair 3, clearly surrounding it",
+        "unresolved": []
+      },
+      {
+        "object_id": "4",
+        "frame_id": "Frame 1076",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "same wooden chair ID 4 as in Frame 880, visible beside table ID 6, confirming its position around the table",
+        "unresolved": []
+      },
+      {
+        "object_id": null,
+        "frame_id": "Frame 195",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "long rectangular table (ID 10) with no clearly visible chairs; possible chair legs or structure not identifiable as chair",
+        "unresolved": [
+          "no readable chair IDs; cannot confirm chair presence"
+        ]
+      },
+      {
+        "object_id": null,
+        "frame_id": "Frame 1320",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "rectangular table ID 10 with no visible chairs; only table and wall visible",
+        "unresolved": [
+          "no chairs visible; cannot assess surrounding"
+        ]
+      },
+      {
+        "object_id": null,
+        "frame_id": "Frame 635",
+        "category": "not_chair",
+        "in_scope": "no",
+        "evidence": "doorway and trash cans; no table or chairs visible",
+        "unresolved": []
+      },
+      {
+        "object_id": null,
+        "frame_id": "Frame 0",
+        "category": "not_chair",
+        "in_scope": "no",
+        "evidence": "wall with posters and hallway entrance; no table or chairs visible",
+        "unresolved": []
+      },
+      {
+        "object_id": null,
+        "frame_id": "Frame 1516",
+        "category": "not_chair",
+        "in_scope": "no",
+        "evidence": "bulletin board and cabinet; no table or chairs visible",
+        "unresolved": []
+      }
+    ],
+    "normalized_observations": [
+      {
+        "object_id": "3",
+        "frame_id": "880",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "wooden chair with slatted back, positioned adjacent to round table ID 6, clearly surrounding it",
+        "unresolved": [],
+        "observation_index": 0
+      },
+      {
+        "object_id": "4",
+        "frame_id": "880",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "wooden chair with slatted back, positioned on opposite side of table ID 6 from chair 3, clearly surrounding it",
+        "unresolved": [],
+        "observation_index": 1
+      },
+      {
+        "object_id": "4",
+        "frame_id": "1076",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "same wooden chair ID 4 as in Frame 880, visible beside table ID 6, confirming its position around the table",
+        "unresolved": [],
+        "observation_index": 2
+      },
+      {
+        "object_id": null,
+        "frame_id": "195",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "long rectangular table (ID 10) with no clearly visible chairs; possible chair legs or structure not identifiable as chair",
+        "unresolved": [
+          "no readable chair IDs; cannot confirm chair presence"
+        ],
+        "observation_index": 3
+      },
+      {
+        "object_id": null,
+        "frame_id": "1320",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "rectangular table ID 10 with no visible chairs; only table and wall visible",
+        "unresolved": [
+          "no chairs visible; cannot assess surrounding"
+        ],
+        "observation_index": 4
+      },
+      {
+        "object_id": null,
+        "frame_id": "635",
+        "category": "not_chair",
+        "in_scope": "no",
+        "evidence": "doorway and trash cans; no table or chairs visible",
+        "unresolved": [],
+        "observation_index": 5
+      },
+      {
+        "object_id": null,
+        "frame_id": "0",
+        "category": "not_chair",
+        "in_scope": "no",
+        "evidence": "wall with posters and hallway entrance; no table or chairs visible",
+        "unresolved": [],
+        "observation_index": 6
+      },
+      {
+        "object_id": null,
+        "frame_id": "1516",
+        "category": "not_chair",
+        "in_scope": "no",
+        "evidence": "bulletin board and cabinet; no table or chairs visible",
+        "unresolved": [],
+        "observation_index": 7
+      }
+    ],
+    "groups": [
+      {
+        "object_id": "3",
+        "frames": [
+          "880"
+        ],
+        "observation_indices": [
+          0
+        ],
+        "decision": "confirmed",
+        "reasons": []
+      },
+      {
+        "object_id": "4",
+        "frames": [
+          "880",
+          "1076"
+        ],
+        "observation_indices": [
+          1,
+          2
+        ],
+        "decision": "confirmed",
+        "reasons": []
+      }
+    ],
+    "confirmed_ids": [
+      "3",
+      "4"
+    ],
+    "confirmed_count": 2,
+    "excluded_ids": [],
+    "excluded_unknown_observations": [
+      {
+        "object_id": null,
+        "frame_id": "635",
+        "category": "not_chair",
+        "in_scope": "no",
+        "evidence": "doorway and trash cans; no table or chairs visible",
+        "unresolved": [],
+        "observation_index": 5
+      },
+      {
+        "object_id": null,
+        "frame_id": "0",
+        "category": "not_chair",
+        "in_scope": "no",
+        "evidence": "wall with posters and hallway entrance; no table or chairs visible",
+        "unresolved": [],
+        "observation_index": 6
+      },
+      {
+        "object_id": null,
+        "frame_id": "1516",
+        "category": "not_chair",
+        "in_scope": "no",
+        "evidence": "bulletin board and cabinet; no table or chairs visible",
+        "unresolved": [],
+        "observation_index": 7
+      }
+    ],
+    "unresolved_items": [
+      {
+        "kind": "unreadable_id",
+        "observation_indices": [
+          3
+        ],
+        "details": {
+          "object_id": null,
+          "frame_id": "195",
+          "category": "uncertain",
+          "in_scope": "uncertain",
+          "evidence": "long rectangular table (ID 10) with no clearly visible chairs; possible chair legs or structure not identifiable as chair",
+          "unresolved": [
+            "no readable chair IDs; cannot confirm chair presence"
+          ],
+          "observation_index": 3
+        }
+      },
+      {
+        "kind": "unreadable_id",
+        "observation_indices": [
+          4
+        ],
+        "details": {
+          "object_id": null,
+          "frame_id": "1320",
+          "category": "uncertain",
+          "in_scope": "uncertain",
+          "evidence": "rectangular table ID 10 with no visible chairs; only table and wall visible",
+          "unresolved": [
+            "no chairs visible; cannot assess surrounding"
+          ],
+          "observation_index": 4
+        }
+      },
+      {
+        "kind": "coverage_unresolved",
+        "details": [
+          "only two chairs (IDs 3 and 4) are clearly visible surrounding table ID 6; other potential seating positions around the round table are occluded or not captured in any frame",
+          "no frames show full 360-degree view of table 6; possible additional chairs may be hidden behind chairs 3/4 or outside field of view"
+        ]
+      }
+    ],
+    "unresolved_count": 3,
+    "raw_observation_count": 8,
+    "duplicate_observation_count": 0,
+    "unique_readable_ids": 2,
+    "resolved_total": null,
+    "interpretation_note": "Confirmed means consistent model-supplied records, not independently verified objects. Complete coverage is a model claim. An unresolved confirmed_count is not a final total."
+  },
+  "prediction": null,
+  "exact_match": null,
+  "absolute_error": null
+}

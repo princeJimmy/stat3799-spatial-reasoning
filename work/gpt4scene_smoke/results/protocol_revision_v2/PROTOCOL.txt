@@ -1,0 +1,71 @@
+对象证据协议 v2：有限范围离线修订
+版本：object_evidence_v2.0
+
+目的与边界
+本次只验证记录是否足够明确、可追溯、内部一致。未对旧实验重新评分，未产生真人标注，未发起模型 API 调用。
+accepted_evidence_record = 可检查的证据记录通过协议；不等于真实物体/编号归属被程序证明。
+rejected = 当前行所声明的特定命题被排除；输出 claim、reasons 指明排除的究竟是什么。
+undetermined = 记录合法但证据不足或有冲突；保留已经成立的其他阶段，不把“未知”当“错误”。
+invalid_row = 字段、引用或不适用分支不合法；不是视觉判断，也不能当成拒绝一条视觉证据。
+本轮始终 scene_count=null、id_merge_allowed=false。单帧记录通过不授权跨帧 ID 合并计数。
+
+四层记录分离
+1. markers：可见数字。requested_digits 为待核编号，read_digits 只有清楚可见时才非空；bbox 为数字范围。
+   visibility=absent 时，read_digits=null、bbox=null，evidence 仍需说明全帧中没找到该编号的观察依据。
+   visibility=unclear 时，read_digits=null；允许标出疑似数字区域，禁止输出猜测数字当成已读清。
+2. candidates：物理候选。每个候选有自己的 candidate_key、bbox、visible_parts、category 与 category_evidence。
+   候选局部编号不是作者实例 ID。必须保留“清楚椅子，但不知道对应哪一个作者 ID”的合法状态。
+   bbox 都是完整原图坐标归一化 xyxy：0<=x1<x2<=1、0<=y1<y2<=1；不得把小裁剪坐标混进来。
+3. observations.binding：数字与候选的映射。supported/unsupported/unknown/not_applicable，与类别独立。
+   自填 supported、OCR 可读、数字落在候选 bbox 内或“紧挨着”都不能单独通过映射检查。
+   supported 要引用独立登记表中同原图 SHA256、同作者编号、同候选 bbox 的一致支持。
+4. observations.scope：该物理候选是否满足题意。与数字和类别分别保存；关系题明确 anchor_candidate 和 reference_frame。
+   空间关系不确定不会抹掉已经支持的绑定或椅子类别。它只是使该行的完整纳入判断保持未决。
+
+不适用分支
+待核 ID absent：candidate_ref=null；binding={status:not_applicable,reason:null,support_refs:[]}；scope 四字段中 status=not_applicable，其余全 null。
+此分支合法拒绝“此编号存在于此帧”的断言，不意味着帧内没有椅子，不否定别的候选。
+ID 可见但找不到其物理候选：candidate_ref=null；binding=unknown 并说明原因；scope=not_applicable。
+物理候选确定不是椅子：scope=not_applicable，不要求虚构范围解释；若编号映射未建立，仍不能据此否定该 ID 对应的类别。
+候选类别 unknown：scope=unknown，并保留具体疑点；不能宣布 in_scope。
+candidate_inventory 行可以没有任何 ID：target_id=null、marker_ref=null、binding=not_applicable；独立保存其可见物体范围和类别证据。
+未填写真人记录不是 absent 或 rejected。它还没有形成一次观察，应留在待办 packet，不转换成已评估记录。
+
+外置登记表的信任边界
+登记表绝不能放进 VLM 可自行生成的响应对象。由维护者核对来源后单独登记；当前真实登记表为空。
+真实支持必须有源文件路径及 SHA256，curator_confirmed=true；程序核对哈希和对应范围，不能验证人类身份或语义诚实性。
+human_full_frame_region_review：需真实人工完成全帧候选区域和编号归属检查，human_confirmed=true。模型目视不能伪装成真人。
+author_instance_projection：需有可追溯实例区域文件、同帧图像与 ID、候选范围、相机对齐与遮挡检查，并由维护者确认链条。
+仅作者提供的 3D 中心、2D 投影点、红色数字或中心落点不满足此门槛。投影点没有自动的可见表面归属能力。
+登记表 capabilities 目前只允许 [binding]。它不认证椅子类别、空间关系或全场景完整性。
+category_evidence 与 scope.evidence 是可检查的视觉主张，仍需人核查；程序能检查其存在和一致性，不能证明其视觉真实性。
+合成支持只有 document.synthetic=true 且显式 --allow-synthetic 时可用，不能混入真实输入。
+
+逐行隔离与冲突
+标记、候选、登记表条目有坏字段时，只有引用该条目的行成为 invalid_row；其他行继续处理。
+同一 row_key 重复只污染对应行。坏帧/协议根结构导致 invalid_document，因为所有行的来源失去定义。
+同一 ID 对应多个候选、多个 ID 对应同一候选区域、同一 ID 有相反存在性观察、重复断言范围冲突：所有涉及行保持 undetermined。
+完全重复的同一断言只标记重复，绝不变成另一个物体。本程序不计算数量。
+已命名为不同候选但 bbox 完全相同的两条绑定也被视为有身份冲突风险；重叠 bbox 不能自动证明相同或不同物体，仍需核查。
+
+不确定性
+concrete_relevant：具体、影响当前观察纳入的疑点，阻止 accepted_evidence_record，记录 stage 和 detail。
+out_of_scope：声明与目标范围无关的疑点，不单独阻止该条可见记录；声明是否确实无关仍需核查。
+unsupported_offscreen：没有具体视觉依据的画外可能性，只能放在 coverage 阶段；不单独阻止可见记录，亦不证明全场景完整。
+这不是整题作答或拒答规则。本修订不将“仅可见对象”与旧全场景参考数量混用，不输出新计数得分。
+
+固定测试
+fixed_synthetic_fixtures.json 包含 19 个事先写定的合成分支例子，名称和字段均标注 synthetic。
+它们没有使用真实场景坐标、真人判断或参考总数；测试成功只代表协议分支符合预期，不表示视觉准确率提高。
+另有边界测试检查来源哈希、登记表能力、真实/合成隔离、逐行故障隔离、重复和依赖冲突。
+
+运行（在 work/gpt4scene_smoke）
+python3 -m unittest -v test_object_protocol_v2
+python3 object_protocol_v2.py results/protocol_revision_v2/synthetic_example.json --registry results/protocol_revision_v2/synthetic_registry.json --allow-synthetic
+真实观察可用：python3 object_protocol_v2.py NEW_OBSERVATIONS.json --registry CURATED_REGISTRY.json --output VALIDATION.json
+未有人工或可靠区域证据前，不应通过填写 supported 或伪造登记表让真实 ID 绑定获准。
+
+暂缓事项
+不实现付费模型请求，不重新解释旧模型结果，不创建全场景数量，不推进跨帧计数目标。
+先让真人给关键原图中的局部物理候选画框并判断编号归属；人无法确认时继续 unknown。
+获得可靠实例区域后，才另行预注册“原图 vs 原图+对象区域”对照，验证是否减少错绑定同时保留清楚椅子。

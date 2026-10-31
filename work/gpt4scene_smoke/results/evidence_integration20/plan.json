@@ -1,0 +1,70 @@
+{
+  "experiment": "evidence_integration20",
+  "protocol_version": "shared_initial_original_vs_global_review_v1",
+  "frozen_at": "2026-10-23T16:12:31.830155+00:00",
+  "manifest_path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/evidence_integration20/inference_manifest.json",
+  "manifest_sha256": "392742297e87cc6a73b7ccfbc80872f71a156554e3fb7ffadaa33501cb8267c7",
+  "model": "qwen3-vl-plus",
+  "endpoint": "https://ws-rbkiesb391tkplft.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "generation": {
+    "max_tokens": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false
+  },
+  "max_new_attempts": 60,
+  "question_count": 20,
+  "arms": [
+    "A",
+    "C",
+    "D"
+  ],
+  "pricing": {
+    "currency": "CNY",
+    "input_per_million": 1.0,
+    "output_per_million": 10.0,
+    "tiers": [
+      {
+        "max_input_tokens": 32000,
+        "input_per_million": 1.0,
+        "output_per_million": 10.0
+      },
+      {
+        "max_input_tokens": 128000,
+        "input_per_million": 1.5,
+        "output_per_million": 15.0
+      },
+      {
+        "max_input_tokens": 256000,
+        "input_per_million": 3.0,
+        "output_per_million": 30.0
+      }
+    ],
+    "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "checked_date": "2026-10-24",
+    "region": "Beijing, mainland China",
+    "caveat": "Uncached nominal list-price estimate; actual bills, quotas and discounts unknown."
+  },
+  "initial_instruction": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.",
+  "original_review_instruction": "Review a previous answer to a counting question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nIf any additional images are supplied, each is a clearer original of its labelled montage\nframe, NOT a new viewpoint. Use all supplied visual evidence. Object numbers are auxiliary\ncues, not counts. Do not count one physical object twice. Check the stated inspection target.\nThe previous answer is a hypothesis: keep it if supported, change it if the evidence warrants\nit, and use UNKNOWN if the count cannot be determined. Do not presume that a change helps.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"note\":\"one short observation supporting the final answer or uncertainty\"}.\nDo not output a chain of thought.",
+  "integration_instruction": "Review a counting answer about ONE indoor scene.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Reconcile ALL views.\nState the count unit, reference object (anchor), and scope. The previous answer\nAND its interpretation are hypotheses; revise either when evidence supports it.\nAn object missing or cropped in ONE clearer frame is NOT evidence to remove it\nfrom the global count. Before decreasing, compare at least TWO montage frames\nand explain duplication, wrong category, wrong relation, or corrected scope.\nDecreases remain allowed. Object numbers are optional cues, not ground truth.\nCheck the inspection target. Keep or change the answer on evidence, or UNKNOWN.\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"N or UNKNOWN\",\"unit\":\"short phrase\",\"anchor\":\"short phrase or none\",\n\"scope\":\"short phrase\",\"changed\":false,\"changes\":[],\"global_frames\":[\"frame ID\"],\n\"global_note\":\"short observation across views\"}.\nchanged means final answer differs from previous answer. If changing, include\n1-3 changes: {\"op\":\"add|exclude|merge|reinterpret\",\"subject\":\"short phrase\",\n\"reason\":\"new_visible|duplicate|category_mismatch|relation_mismatch|scope_correction|partial_visibility|not_seen|uncertain\",\n\"frames\":[\"allowed frame IDs\"],\"evidence\":\"short visible observation\"}.\nUse allowed frame IDs only. For a decrease, cite at least TWO frames in\nglobal_frames AND in a supported removal change. Unchanged answers may use\nchanges:[]; global_frames must still cite at least one reviewed frame.\nKeep every phrase under 8 words and the entire JSON brief. No chain of thought;\nreport short observations only, not a step-by-step reasoning trace.",
+  "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+  "reference_source_path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/annotation/scanqa_val.json",
+  "reference_source_sha256": "066c4cd4a9c82dc2f73515c60163e407660ac9e982d953c88c8e510dd176aee4",
+  "reference_policy": "Numeric agreement with any explicitly parsed public reference count; all20 questions in main denominator, even unscorable refs/failures/UNKNOWN. Numeric conflicts are flagged and reported as separate predeclared strata, never resolved from model outputs. Consistent-reference stratum is supplementary; partially unparseable refs separately flagged.",
+  "development": {
+    "cases": 20,
+    "directory": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/keyframe20",
+    "new_paid_calls": 0,
+    "purpose": "Offline prompt/schema/negative fixtures and request fairness only; no D effect estimate on development cases."
+  },
+  "review_order": "Odd: A,C,D. Even: A,D,C. Reviews are independent forks of A.",
+  "metadata_policy": "Valid numeric final answers are scored even if D metadata or rule audit fails. Such failures are reported separately. Never fallback, clamp, or cherry-pick initial answers. Invalid/truncated/no-answer responses receive0. No automatic retries.",
+  "protocol": "A uses the original8-frame montage and selects1-2frames. C and D get the identical A JSON context, same montage, same selected original JPEGs, same generation and256 output cap. Only review instruction/output format changes. No BEV, new views, trigger or human labels.",
+  "limitations": [
+    "20-question exploratory test, 10 scenes with correlated questions.",
+    "Treatment includes evidence-integration instruction and structured short output together; no isolated claim about one clause or output length.",
+    "Frame references and deletion reasons are model claims, not verified visual truth.",
+    "Mutable model alias and service nondeterminism remain even at temperature0."
+  ]
+}

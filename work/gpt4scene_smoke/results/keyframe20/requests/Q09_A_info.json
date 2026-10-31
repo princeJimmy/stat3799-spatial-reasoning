@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0300_00:2925",
+  "payload_sha256": "a37a125e187e88e3cfdb2285a504d10e75bb59c87fc0d3db155a47f29c48b2b4",
+  "request_bytes": 198042,
+  "prompt": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"221\", \"498\", \"720\", \"997\", \"1219\", \"1496\", \"1718\"]\nQuestion: How many legs does the chair have? Answer the question using a single word or phrase.",
+  "images": [
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/keyframe20/assets/scene0300_00/frames_256.jpg",
+      "sha256": "b33bdbe36cad967139b4f44fb06052ecb95745dc2df3336fe5ee0ec74fbd6df5",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "f46cbca4038d669f264a4bf1c020651ba7deed4252b45817d78dd3b4ba1896f0"
+}

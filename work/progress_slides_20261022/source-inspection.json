@@ -1,0 +1,1378 @@
+[
+  {
+    "id": "sl/y90nupkv",
+    "index": 0,
+    "title": "GPT4Scene",
+    "elements": [
+      {
+        "id": "sh/65g3298r",
+        "kind": "textbox",
+        "text": "GPT4Scene",
+        "position": {
+          "left": 72,
+          "top": 132,
+          "width": 1100,
+          "height": 80
+        },
+        "style": {
+          "fontSize": 68,
+          "typeface": "Arial",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/547294r6",
+        "kind": "textbox",
+        "text": "Progress update",
+        "position": {
+          "left": 72,
+          "top": 229,
+          "width": 1100,
+          "height": 80
+        },
+        "style": {
+          "fontSize": 56,
+          "typeface": "Arial",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/k3yl0zql",
+        "kind": "textbox",
+        "text": "Pilot results and a plan for checking spatial counts",
+        "position": {
+          "left": 76,
+          "top": 354,
+          "width": 1110,
+          "height": 90
+        },
+        "style": {
+          "fontSize": 31,
+          "typeface": "Arial",
+          "color": "#BFE3E6",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/7qp4be9c",
+        "kind": "textbox",
+        "text": "Zijie Wang\nSTAT3799\n17 October 2026",
+        "position": {
+          "left": 76,
+          "top": 518,
+          "width": 1000,
+          "height": 116
+        },
+        "style": {
+          "fontSize": 25,
+          "typeface": "Arial",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n这次汇报记录从单样例真实推理到十道题配对实验的进展，以及接下来针对空间计数的开发计划。已完成的是基于GPT4Scene数据的方法改编和小规模实验，尚未完成论文完整评测复现。\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\nStatus as supplied by the student on 17 October 2026."
+    }
+  },
+  {
+    "id": "sl/hwbqtkby",
+    "index": 1,
+    "title": "The API inference workflow now runs",
+    "elements": [
+      {
+        "id": "sh/nu58f2hs",
+        "kind": "textbox",
+        "text": "The API inference workflow now runs",
+        "position": {
+          "left": 64,
+          "top": 42,
+          "width": 1152,
+          "height": 68
+        },
+        "style": {
+          "fontSize": 43,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/9072xkry",
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  17 Oct 2026",
+        "position": {
+          "left": 64,
+          "top": 679,
+          "width": 1000,
+          "height": 22
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ozy1ofad",
+        "kind": "textbox",
+        "text": "02",
+        "position": {
+          "left": 1155,
+          "top": 674,
+          "width": 60,
+          "height": 28
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/b29kza94",
+        "kind": "textbox",
+        "text": "Existing GPT4Scene images",
+        "position": {
+          "left": 64,
+          "top": 158,
+          "width": 500,
+          "height": 42
+        },
+        "style": {
+          "fontSize": 30,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/a10jqpsj",
+        "kind": "textbox",
+        "text": "Marked frames and precomputed BEV maps",
+        "position": {
+          "left": 64,
+          "top": 207,
+          "width": 510,
+          "height": 74
+        },
+        "style": {
+          "fontSize": 26,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/x4r21kru",
+        "kind": "textbox",
+        "text": "Qwen3-VL-Plus API",
+        "position": {
+          "left": 64,
+          "top": 305,
+          "width": 500,
+          "height": 42
+        },
+        "style": {
+          "fontSize": 30,
+          "typeface": "Arial",
+          "color": "#087F8C",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/w3i1sfa9",
+        "kind": "textbox",
+        "text": "Beijing region. Local image preparation,\nanswer scoring and per-call logs.",
+        "position": {
+          "left": 64,
+          "top": 354,
+          "width": 525,
+          "height": 91
+        },
+        "style": {
+          "fontSize": 26,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/r65knqtk",
+        "kind": "textbox",
+        "text": "No local model training or 3D reconstruction",
+        "position": {
+          "left": 64,
+          "top": 489,
+          "width": 530,
+          "height": 88
+        },
+        "style": {
+          "fontSize": 28,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "im/nix0be18",
+        "kind": "image",
+        "position": {
+          "left": 624,
+          "top": 164.32,
+          "width": 590,
+          "height": 320.35
+        }
+      },
+      {
+        "id": "sh/ove9o7yd",
+        "kind": "textbox",
+        "text": "First successful question",
+        "position": {
+          "left": 624,
+          "top": 511,
+          "width": 590,
+          "height": 32
+        },
+        "style": {
+          "fontSize": 23,
+          "typeface": "Arial",
+          "color": "#526772",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/9wnqhczy",
+        "kind": "textbox",
+        "text": "“What color is the chair in the kitchen?”",
+        "position": {
+          "left": 624,
+          "top": 551,
+          "width": 590,
+          "height": 66
+        },
+        "style": {
+          "fontSize": 28,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/mtwrmxg7",
+        "kind": "textbox",
+        "text": "Model: brown     Reference: brown / dark brown",
+        "position": {
+          "left": 624,
+          "top": 619,
+          "width": 590,
+          "height": 32
+        },
+        "style": {
+          "fontSize": 22,
+          "typeface": "Arial",
+          "color": "#087F8C",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\nAPI已经恢复访问，样例数据、输入准备、接口适配、真实回答和评分日志均已完成。第一个样例正确回答厨房椅子的颜色。图中是该样例实际使用的标记帧拼图，首次成功推理也使用了BEV。此前用香港身份信息进行支付验证时多次触发风控，学生报告切换回国内北京节点后恢复访问。\n个人电脑只承担下载、图像处理和记录，模型计算由API服务完成。\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\nImage: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/scanqa_scene0011_00_q0/frames.jpg\nFirst result: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/scanqa_scene0011_00_q0/predictions.jsonl"
+    }
+  },
+  {
+    "id": "sl/ofy9wn61",
+    "index": 2,
+    "title": "Paired pilot: identical frames, with or without BEV",
+    "elements": [
+      {
+        "id": "sh/n2l4fq98",
+        "kind": "textbox",
+        "text": "Paired pilot: identical frames, with or without BEV",
+        "position": {
+          "left": 64,
+          "top": 42,
+          "width": 1152,
+          "height": 68
+        },
+        "style": {
+          "fontSize": 43,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/cza94vmx",
+        "kind": "textbox",
+        "text": "10 ScanQA questions across 3 scenes: 3 color, 3 count, 4 spatial",
+        "position": {
+          "left": 64,
+          "top": 112,
+          "width": 1152,
+          "height": 48
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/d0jax03i",
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  17 Oct 2026",
+        "position": {
+          "left": 64,
+          "top": 679,
+          "width": 1000,
+          "height": 22
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/298ryl4v",
+        "kind": "textbox",
+        "text": "03",
+        "position": {
+          "left": 1155,
+          "top": 674,
+          "width": 60,
+          "height": 28
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/3ah8rqlg",
+        "kind": "textbox",
+        "text": "A  Marked-frame montage",
+        "position": {
+          "left": 64,
+          "top": 175,
+          "width": 750,
+          "height": 38
+        },
+        "style": {
+          "fontSize": 29,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "im/twvmpszq",
+        "kind": "image",
+        "position": {
+          "left": 64,
+          "top": 224.31,
+          "width": 765,
+          "height": 415.37
+        }
+      },
+      {
+        "id": "sh/pcjqtg36",
+        "kind": "textbox",
+        "text": "B  Same montage + BEV",
+        "position": {
+          "left": 860,
+          "top": 175,
+          "width": 360,
+          "height": 38
+        },
+        "style": {
+          "fontSize": 29,
+          "typeface": "Arial",
+          "color": "#087F8C",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "im/rqxozmh4",
+        "kind": "image",
+        "position": {
+          "left": 913.21,
+          "top": 220,
+          "width": 215.58,
+          "height": 416
+        }
+      },
+      {
+        "id": "sh/n6ls3alk",
+        "kind": "textbox",
+        "text": "8 marked frames per scene. One response per condition. Reference answers stay outside the request.",
+        "position": {
+          "left": 64,
+          "top": 640,
+          "width": 1150,
+          "height": 28
+        },
+        "style": {
+          "fontSize": 21,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n每道题使用同一个模型。A输入一张8帧标记拼图，B在相同拼图后加入BEV及必要说明。这一差异包括BEV图像和对应说明，不能只归因于BEV像素。三个场景为scene0011_00、scene0251_00、scene0353_00，问题为有目的选取，属于探索性样本。每条件只运行一次，Q01_B复用历史结果。设置：max_tokens=256，enable_thinking=false，temperature/top_p/seed未设置，模型别名未锁定版本。未向模型发送参考答案。\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\nImages: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/scenes/scene0353_00/frames.jpg\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/scenes/scene0353_00/bev.jpg"
+    }
+  },
+  {
+    "id": "sl/jyx0ra1s",
+    "index": 3,
+    "title": "The pilot shows no BEV gain on these 10 questions",
+    "elements": [
+      {
+        "id": "sh/5cva1cfq",
+        "kind": "textbox",
+        "text": "The pilot shows no BEV gain on these 10 questions",
+        "position": {
+          "left": 64,
+          "top": 42,
+          "width": 1152,
+          "height": 68
+        },
+        "style": {
+          "fontSize": 43,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/1cj2d8b6",
+        "kind": "textbox",
+        "text": "Normalized exact match, one response per question and condition",
+        "position": {
+          "left": 64,
+          "top": 112,
+          "width": 1152,
+          "height": 48
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/0ba143al",
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  17 Oct 2026",
+        "position": {
+          "left": 64,
+          "top": 679,
+          "width": 1000,
+          "height": 22
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/rm1k7yt4",
+        "kind": "textbox",
+        "text": "04",
+        "position": {
+          "left": 1155,
+          "top": 674,
+          "width": 60,
+          "height": 28
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "ch/u5wjux4b",
+        "kind": "chart",
+        "position": {
+          "left": 64,
+          "top": 191,
+          "width": 654,
+          "height": 370
+        }
+      },
+      {
+        "id": "sh/doj29oba",
+        "kind": "textbox",
+        "text": "Correct answers out of 10",
+        "position": {
+          "left": 92,
+          "top": 158,
+          "width": 600,
+          "height": 30
+        },
+        "style": {
+          "fontSize": 22,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/sna103ap",
+        "kind": "textbox",
+        "text": "+55.1%",
+        "position": {
+          "left": 780,
+          "top": 171,
+          "width": 400,
+          "height": 75
+        },
+        "style": {
+          "fontSize": 58,
+          "typeface": "Arial",
+          "color": "#087F8C",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/3ihk3et8",
+        "kind": "textbox",
+        "text": "input tokens after adding BEV",
+        "position": {
+          "left": 780,
+          "top": 249,
+          "width": 420,
+          "height": 62
+        },
+        "style": {
+          "fontSize": 27,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "tb/vylcj6do",
+        "kind": "table",
+        "text": "Paired change\tQuestions\nWrong to correct\t0\nCorrect to wrong\t1\nSame answer\t9",
+        "position": {
+          "left": 780,
+          "top": 349,
+          "width": 433,
+          "height": 215
+        }
+      },
+      {
+        "id": "sh/kbm987y5",
+        "kind": "textbox",
+        "text": "A small, purposive sample with a single run per condition cannot establish BEV’s general effect.",
+        "position": {
+          "left": 64,
+          "top": 598,
+          "width": 1150,
+          "height": 63
+        },
+        "style": {
+          "fontSize": 27,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\nA为4/10，B为3/10。加入BEV后总输入tokens增加约55.1%，0题从错变对、1题从对变错、9题答案相同。此处Same answer是实际最终回答相同，不是仅指正误标签相同。小样本、同场景内相关性、单次运行和未锁定的模型别名限制结论，不能据此推断BEV一般无效。\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\nChart data: 4 and 3 correct answers out of 10. Token increase calculated from the sums of prompt_tokens in report.rows."
+    }
+  },
+  {
+    "id": "sl/i107q5of",
+    "index": 4,
+    "title": "All three counting questions failed in both conditions",
+    "elements": [
+      {
+        "id": "sh/m5kbi1oj",
+        "kind": "textbox",
+        "text": "All three counting questions failed in both conditions",
+        "position": {
+          "left": 64,
+          "top": 42,
+          "width": 1152,
+          "height": 68
+        },
+        "style": {
+          "fontSize": 43,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/dgbulwnm",
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  17 Oct 2026",
+        "position": {
+          "left": 64,
+          "top": 679,
+          "width": 1000,
+          "height": 22
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/cf2tcr61",
+        "kind": "textbox",
+        "text": "05",
+        "position": {
+          "left": 1155,
+          "top": 674,
+          "width": 60,
+          "height": 28
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "tb/m94nadsn",
+        "kind": "table",
+        "text": "Question target\tReference\tA / B\tDifference\nBrown chairs left of the brown table\t4\t2 / 2\tUnder by 2\nChairs surrounding the table\t2\t3 / 3\tOver by 1\nChairs in the room\t3\t2 / 2\tUnder by 1",
+        "position": {
+          "left": 64,
+          "top": 159,
+          "width": 1152,
+          "height": 251
+        }
+      },
+      {
+        "id": "sh/yhkbe1o7",
+        "kind": "textbox",
+        "text": "Possible causes to inspect",
+        "position": {
+          "left": 64,
+          "top": 443,
+          "width": 1100,
+          "height": 37
+        },
+        "style": {
+          "fontSize": 29,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/l4bupwny",
+        "kind": "textbox",
+        "text": "Missing objects, duplicate objects across frames, or an incorrect\nreference object, viewpoint or spatial region.",
+        "position": {
+          "left": 64,
+          "top": 489,
+          "width": 1152,
+          "height": 79
+        },
+        "style": {
+          "fontSize": 27,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/032tgr6d",
+        "kind": "textbox",
+        "text": "Scoring caveat",
+        "position": {
+          "left": 64,
+          "top": 590,
+          "width": 208,
+          "height": 32
+        },
+        "style": {
+          "fontSize": 25,
+          "typeface": "Arial",
+          "color": "#087F8C",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/n6dcr65o",
+        "kind": "textbox",
+        "text": "“right” vs “right side” fails exact match. Keep the fixed metric\nand report a separate semantic review.",
+        "position": {
+          "left": 291,
+          "top": 585,
+          "width": 920,
+          "height": 65
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "alignment": "left"
+        }
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n三道计数题分别为qid70、2719、3424。两组均错，少计两题、多计一题。这里只依据公开参考答案描述数字差异，不能仅凭最终答案断定实际错误机制。模型需要提供对象和证据帧才能进一步检查。\nqid3435两组均答right，而参考是right side/to right of it，所以严格EM为0。离线记录标为语义相同，但该复核由助手事后完成，尚未经学生人工确认。后续保留固定的精确匹配主指标，语义复核单列，不静默改分。\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\nQualitative review: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/reviews.json"
+    }
+  },
+  {
+    "id": "sl/x8f69ofe",
+    "index": 5,
+    "title": "The run is inexpensive and leaves a per-call record",
+    "elements": [
+      {
+        "id": "sh/pc76hkr2",
+        "kind": "textbox",
+        "text": "The run is inexpensive and leaves a per-call record",
+        "position": {
+          "left": 64,
+          "top": 42,
+          "width": 1152,
+          "height": 68
+        },
+        "style": {
+          "fontSize": 43,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/yhg7epsj",
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  17 Oct 2026",
+        "position": {
+          "left": 64,
+          "top": 679,
+          "width": 1000,
+          "height": 22
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/zi98nu94",
+        "kind": "textbox",
+        "text": "06",
+        "position": {
+          "left": 1155,
+          "top": 674,
+          "width": 60,
+          "height": 28
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "tb/5gzmp4vu",
+        "kind": "table",
+        "text": "Execution record\tPilot value\nSuccessful new API calls\t19 / 19\nReused historical response\t1\nTotal evaluated condition cells\t20\nEstimated cost of new calls\tCNY 0.015176\nRounded estimate\tAbout CNY 0.0152",
+        "position": {
+          "left": 64,
+          "top": 158,
+          "width": 724,
+          "height": 367
+        }
+      },
+      {
+        "id": "sh/98rqt4r6",
+        "kind": "textbox",
+        "text": "Saved for each question",
+        "position": {
+          "left": 842,
+          "top": 168,
+          "width": 366,
+          "height": 72
+        },
+        "style": {
+          "fontSize": 30,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ml07i9sv",
+        "kind": "textbox",
+        "text": "Model answer and score\n\nInput / output token usage\n\nRequest latency and status",
+        "position": {
+          "left": 842,
+          "top": 269,
+          "width": 366,
+          "height": 260
+        },
+        "style": {
+          "fontSize": 26,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/7m98ru9g",
+        "kind": "textbox",
+        "text": "Cost uses the experiment’s nominal rates: CNY 1 / million input tokens and CNY 10 / million output tokens.",
+        "position": {
+          "left": 64,
+          "top": 565,
+          "width": 1152,
+          "height": 65
+        },
+        "style": {
+          "fontSize": 23,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/oryp8fah",
+        "kind": "textbox",
+        "text": "Actual billing, free quota and discounts remain unchecked.",
+        "position": {
+          "left": 64,
+          "top": 635,
+          "width": 1152,
+          "height": 30
+        },
+        "style": {
+          "fontSize": 23,
+          "typeface": "Arial",
+          "color": "#A56520",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n新增调用19次全部成功，另复用1条历史回答，所以两组共20个评测单元。新增调用标价估算为0.015176元，约0.0152元。该估算未核对真实账单，不代表已实际扣费。计价假设为北京地域、输入<=32K、非缓存标价，输入每百万tokens1元、输出10元。A/B成本比较可以计入历史回答原始费用，新增花费则将复用单元设为0。逐题答案、规范化评分、用量和延迟都保留。\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\nPricing assumptions are stored in plan.json and comparison.json, checked 17 Oct 2026.\nPricing source recorded in the experiment: https://help.aliyun.com/zh/model-studio/model-pricing\nCall ledger: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/ledger.json"
+    }
+  },
+  {
+    "id": "sl/gnmp4jqx",
+    "index": 6,
+    "title": "Planned counting workflow",
+    "elements": [
+      {
+        "id": "sh/eh0ba1sr",
+        "kind": "textbox",
+        "text": "Planned counting workflow",
+        "position": {
+          "left": 64,
+          "top": 42,
+          "width": 1152,
+          "height": 68
+        },
+        "style": {
+          "fontSize": 43,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/cb2tkvap",
+        "kind": "textbox",
+        "text": "Enumeration and frame-review modules are not implemented yet",
+        "position": {
+          "left": 64,
+          "top": 112,
+          "width": 1152,
+          "height": 48
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/dcbud0ra",
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  17 Oct 2026",
+        "position": {
+          "left": 64,
+          "top": 679,
+          "width": 1000,
+          "height": 22
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ydkbm5sv",
+        "kind": "textbox",
+        "text": "07",
+        "position": {
+          "left": 1155,
+          "top": 674,
+          "width": 60,
+          "height": 28
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "tb/uhkrmhcn",
+        "kind": "table",
+        "text": "Condition\tWhat the system does\nDirect answer\tUse the current short-answer baseline\nObject evidence\tList object IDs and evidence frames, then deduplicate and count in Python\nTargeted frame review\tReopen 1–2 original marked frames when IDs, object decisions or references are unclear",
+        "position": {
+          "left": 64,
+          "top": 175,
+          "width": 1152,
+          "height": 285
+        }
+      },
+      {
+        "id": "sh/kzmdova1",
+        "kind": "textbox",
+        "text": "Planned evidence table",
+        "position": {
+          "left": 64,
+          "top": 493,
+          "width": 1152,
+          "height": 34
+        },
+        "style": {
+          "fontSize": 28,
+          "typeface": "Arial",
+          "color": "#087F8C",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "tb/wj29o7ut",
+        "kind": "table",
+        "text": "Object\tID\tEvidence frame\tDecision\tReason\nObject label\tObject ID\tFrame IDs\tInclude / exclude\nor uncertain\tWhy it meets\nthe question",
+        "position": {
+          "left": 64,
+          "top": 545,
+          "width": 1152,
+          "height": 112
+        }
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n下一步计划先对现有三道计数题保留直接回答基线，再做对象证据枚举，让模型列出对象ID、出现帧和是否符合题意，由Python合并重复ID后计数。遇到编号不清、对象判断冲突或参照物不明确时，自动从本地原始标记帧选择1至2张复核。表格只是计划中的输出字段定义，不是已经生成的模型证据。Object ID表示场景内对象ID。去重前应检查同一个对象ID跨帧是否一致。\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\n"
+    }
+  },
+  {
+    "id": "sl/fu1gfa1s",
+    "index": 7,
+    "title": "First checkpoint: three counting questions",
+    "elements": [
+      {
+        "id": "sh/o7ydoret",
+        "kind": "textbox",
+        "text": "First checkpoint: three counting questions",
+        "position": {
+          "left": 64,
+          "top": 42,
+          "width": 1152,
+          "height": 68
+        },
+        "style": {
+          "fontSize": 43,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/18byd4zy",
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  17 Oct 2026",
+        "position": {
+          "left": 64,
+          "top": 679,
+          "width": 1000,
+          "height": 22
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/g72x4zyd",
+        "kind": "textbox",
+        "text": "08",
+        "position": {
+          "left": 1155,
+          "top": 674,
+          "width": 60,
+          "height": 28
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/ri9g7uhw",
+        "kind": "textbox",
+        "text": "3 questions",
+        "position": {
+          "left": 64,
+          "top": 165,
+          "width": 520,
+          "height": 80
+        },
+        "style": {
+          "fontSize": 60,
+          "typeface": "Arial",
+          "color": "#087F8C",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/6h0fypgb",
+        "kind": "textbox",
+        "text": "Current development and diagnostic set",
+        "position": {
+          "left": 64,
+          "top": 253,
+          "width": 545,
+          "height": 72
+        },
+        "style": {
+          "fontSize": 28,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/tkby9kzm",
+        "kind": "textbox",
+        "text": "Up to 6 new calls",
+        "position": {
+          "left": 678,
+          "top": 165,
+          "width": 537,
+          "height": 80
+        },
+        "style": {
+          "fontSize": 60,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/sjix0zy1",
+        "kind": "textbox",
+        "text": "Initial budget for checking the workflow",
+        "position": {
+          "left": 678,
+          "top": 253,
+          "width": 537,
+          "height": 72
+        },
+        "style": {
+          "fontSize": 28,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "tb/u9sb2p0r",
+        "kind": "table",
+        "text": "Step\tExpected record\nEnumerate candidate objects\tIDs, evidence frames and inclusion decisions\nCompute the count in Python\tDeduplicated included IDs and final count\nCheck ambiguous evidence\tSelected original frames and revised decisions",
+        "position": {
+          "left": 64,
+          "top": 340,
+          "width": 1152,
+          "height": 246
+        }
+      },
+      {
+        "id": "sh/id0fu50z",
+        "kind": "textbox",
+        "text": "Original marked frames are available. This checkpoint tests the implementation and helps locate errors.",
+        "position": {
+          "left": 64,
+          "top": 632,
+          "width": 1152,
+          "height": 32
+        },
+        "style": {
+          "fontSize": 23,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n第一阶段只用现有三道计数题开发，最多增加六次API调用，目标是检查流程和定位错误，不用于提出泛化性能结论。相关原始图片已确认可用。当前枚举和复核模块尚未实现。交付物是对象证据表、Python去重计数记录和必要时的复核记录。\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\n"
+    }
+  },
+  {
+    "id": "sl/udsvah03",
+    "index": 8,
+    "title": "Evaluation on new scenes",
+    "elements": [
+      {
+        "id": "sh/ofq5svm5",
+        "kind": "textbox",
+        "text": "Evaluation on new scenes",
+        "position": {
+          "left": 64,
+          "top": 42,
+          "width": 1152,
+          "height": 68
+        },
+        "style": {
+          "fontSize": 43,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/1cfmhgne",
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  17 Oct 2026",
+        "position": {
+          "left": 64,
+          "top": 679,
+          "width": 1000,
+          "height": 22
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/0b65obm9",
+        "kind": "textbox",
+        "text": "09",
+        "position": {
+          "left": 1155,
+          "top": 674,
+          "width": 60,
+          "height": 28
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/nex4jq5k",
+        "kind": "textbox",
+        "text": "Can explicit object evidence and a small review budget improve\nspatial counting without training the model?",
+        "position": {
+          "left": 64,
+          "top": 154,
+          "width": 1152,
+          "height": 95
+        },
+        "style": {
+          "fontSize": 32,
+          "typeface": "Arial",
+          "color": "#087F8C",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "tb/f6lgj6p8",
+        "kind": "table",
+        "text": "Comparison\tPurpose\nDirect answer\tMeasure the current baseline\nObject enumeration + Python count\tTest explicit object evidence and deduplication\nEnumeration + reread the same montage\tControl for an additional model check\nEnumeration + selected original frames\tTest whether clearer targeted evidence helps",
+        "position": {
+          "left": 64,
+          "top": 263,
+          "width": 1152,
+          "height": 292
+        }
+      },
+      {
+        "id": "sh/9gzml0nq",
+        "kind": "textbox",
+        "text": "Develop on the current cases, then freeze rules and evaluate on different scenes.\nReport accuracy, paired corrections and uncertainty, latency, and the cost of every call.",
+        "position": {
+          "left": 64,
+          "top": 605,
+          "width": 1152,
+          "height": 65
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n这页均为后续计划。当前题目作为开发诊断集，规则在开发集上确定后，到不同场景测试。额外加入只重新看一次原拼图的对照，区分再次检查本身与清晰原始帧带来的作用。评估准确率、纠错和引入的新错误、配对差异及不确定性，完整记录所有调用的tokens、延迟和费用。已有20个回答不能验证枚举或视觉复核方案有效。核心研究问题是不训练模型，显式整理对象证据并有限复核，能否低成本改善空间计数并提高答案可检查性。\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\n"
+    }
+  },
+  {
+    "id": "sl/m90b6t0r",
+    "index": 9,
+    "title": "Appendix: question-level pilot results",
+    "elements": [
+      {
+        "id": "sh/l036l83y",
+        "kind": "textbox",
+        "text": "Appendix: question-level pilot results",
+        "position": {
+          "left": 64,
+          "top": 42,
+          "width": 1152,
+          "height": 68
+        },
+        "style": {
+          "fontSize": 43,
+          "typeface": "Arial",
+          "color": "#132B3A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/xc3mho32",
+        "kind": "textbox",
+        "text": "A = marked-frame montage. B = the same montage plus BEV.",
+        "position": {
+          "left": 64,
+          "top": 112,
+          "width": 1152,
+          "height": 48
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/cbu58j2h",
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  17 Oct 2026",
+        "position": {
+          "left": 64,
+          "top": 679,
+          "width": 1000,
+          "height": 22
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/zelojyl8",
+        "kind": "textbox",
+        "text": "10",
+        "position": {
+          "left": 1155,
+          "top": 674,
+          "width": 60,
+          "height": 28
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Arial",
+          "color": "#526772",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "tb/nypc3i5c",
+        "kind": "table",
+        "text": "Q\tTarget\tReference\tA\tB\tEM A/B\nQ01\tChair color\tbrown / dark brown\tbrown\tbrown\t1/1\nQ02\tBrown chairs left of table\t4\t2\t2\t0/0\nQ03\tObject by table under TV\ttrash can\tchair\tchair\t0/0\nQ04\tCabinet color\twhite\twhite\tbrown\t1/0\nQ05\tChairs surrounding table\t2\t3\t3\t0/0\nQ06\tObject left of half-round table\ttrash can\tchair\tchair\t0/0\nQ07\tBed-sheet color\tblue\tblue\tblue\t1/1\nQ08\tChairs in the room\t3\t2\t2\t0/0\nQ09\tObject above calendar\tshelf\tshelf\tshelf\t1/1\nQ10\tPrinter relative to bed\tright side\tright\tright\t0/0",
+        "position": {
+          "left": 64,
+          "top": 169,
+          "width": 1152,
+          "height": 449
+        }
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n本页保留十道题的最终回答与精确匹配得分，便于追踪后续修改。Q01–03: scene0011_00，Q04–06: scene0251_00，Q07–10: scene0353_00。Q01_B复用首条成功回答。目标列为简短标签，部分参考答案采用简写，完整题目和参考答案如下。\nQ1, qid 0, scene0011_00: What color is the chair in the kitchen? Answer the question using a single word or phrase.\nReference: dark brown / brown\nA: brown; B: brown\n\nQ2, qid 70, scene0011_00: How many brown chairs are on the left of the brown table? Answer the question using a single word or phrase.\nReference: 4 / 4\nA: 2; B: 2\n\nQ3, qid 64, scene0011_00: What is next to the table beneath the tv? Answer the question using a single word or phrase.\nReference: trash can / trash can\nA: chair; B: chair\n\nQ4, qid 2713, scene0251_00: What is the color of the cabinet standing at the corner? Answer the question using a single word or phrase.\nReference: white cabinet / white\nA: white; B: brown\n\nQ5, qid 2719, scene0251_00: How many chairs surround the table? Answer the question using a single word or phrase.\nReference: 2 chairs / 2\nA: 3; B: 3\n\nQ6, qid 2741, scene0251_00: What is on the left of the table? Answer the question using a single word or phrase.\nReference: trash can / trash can\nA: chair; B: chair\n\nQ7, qid 3417, scene0353_00: What color are the bed sheets on the top of the bunk bed? Answer the question using a single word or phrase.\nReference: blue / blue\nA: blue; B: blue\n\nQ8, qid 3424, scene0353_00: How many chairs are in the room? Answer the question using a single word or phrase.\nReference: 3 / 3 chairs\nA: 2; B: 2\n\nQ9, qid 3425, scene0353_00: What is directly above the calendar? Answer the question using a single word or phrase.\nReference: shelf / shelf\nA: shelf; B: shelf\n\nQ10, qid 3435, scene0353_00: To what side of the bed is the wardrobe cabinet located? Answer the question using a single word or phrase.\nReference: right side / to right of it\nA: right; B: right\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\n"
+    }
+  }
+]

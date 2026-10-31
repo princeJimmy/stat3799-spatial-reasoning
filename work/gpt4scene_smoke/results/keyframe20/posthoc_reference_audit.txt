@@ -1,0 +1,12 @@
+事后参考格式诊断（不替代冻结的主结果）
+Extract exactly one explicit digit or English zero..twenty count token per reference; accept agreement with any extracted reference count. No extraction when a reference contains zero or multiple count tokens. No UNKNOWN matches. All20 remain in denominator.
+
+条件 | 参考数字匹配/20 | 匹配率 | 仅因格式额外匹配的题目
+A | 10/20 | 50.0% | ['Q07', 'Q08', 'Q10']
+B | 10/20 | 50.0% | ['Q07', 'Q08', 'Q10']
+C | 9/20 | 45.0% | ['Q07', 'Q08', 'Q10']
+
+参考答案含不同显式数量的题目：Q02, Q03, Q04, Q05, Q13
+这些参考分歧没有由程序裁定，主评分和本诊断均保留公开参考集合；它们不等于单一可靠真值。
+本诊断在查看主结果后增加，不应当作预注册的主要准确率，也不解决计数范围或对象对应问题。
+主结果仍为A/B/C=35%/35%/30%；数字格式诊断为50%/50%/45%，C纠正1题、改错2题的方向不变。

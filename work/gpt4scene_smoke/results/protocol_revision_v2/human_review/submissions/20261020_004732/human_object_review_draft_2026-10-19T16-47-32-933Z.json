@@ -1,0 +1,203 @@
+{
+  "schema_version": "human_object_review_v2",
+  "manifest_sha256": "dda603ec17a32d94b3a14d12b6c88372d30d2b3c9d412a1bc1319e498cae8710",
+  "status": "pending_human_review",
+  "reviewer": {
+    "participant_id": "reviewer_self",
+    "prior_exposure": "seen_prior_results",
+    "human_confirmation": true
+  },
+  "review_mode": "independent_human_review_with_prior_exposure",
+  "created_at": "2026-10-19T16:42:23.318Z",
+  "updated_at": "2026-10-19T16:47:32.929Z",
+  "completed_at": null,
+  "audit_log": [
+    {
+      "event": "prior_exposure_default",
+      "value": "seen_prior_results",
+      "source": "User stated they will annotate and have seen previous results; no object judgment was supplied.",
+      "at": null
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "H01",
+      "image_sha256": "3de8dbc75c070baab52537102388e7c00b00a1debcf1ccb467ad305ff0ac7f41",
+      "candidates": [
+        {
+          "local_id": "C1",
+          "visible_bbox": [
+            979,
+            324,
+            1276,
+            463
+          ],
+          "category": "chair",
+          "free_label": "椅子的蓝色坐垫",
+          "visible_evidence": "2在椅子上面",
+          "category_uncertainty_reason": "",
+          "scope_status": "not_assessed",
+          "scope_reason": "本轮未核验空间条件"
+        },
+        {
+          "local_id": "C2",
+          "visible_bbox": [
+            1017,
+            132,
+            1092,
+            181
+          ],
+          "category": "not_chair",
+          "free_label": "",
+          "visible_evidence": "在桌子的边上",
+          "category_uncertainty_reason": "",
+          "scope_status": "not_assessed",
+          "scope_reason": "本轮未核验空间条件"
+        },
+        {
+          "local_id": "C3",
+          "visible_bbox": [
+            535,
+            455,
+            613,
+            514
+          ],
+          "category": "not_chair",
+          "free_label": "",
+          "visible_evidence": "桌子表面",
+          "category_uncertainty_reason": "",
+          "scope_status": "not_assessed",
+          "scope_reason": "本轮未核验空间条件"
+        },
+        {
+          "local_id": "C4",
+          "visible_bbox": [
+            181,
+            353,
+            284,
+            418
+          ],
+          "category": "not_chair",
+          "free_label": "",
+          "visible_evidence": "是桌子上一本摊开的书上吗",
+          "category_uncertainty_reason": "",
+          "scope_status": "not_assessed",
+          "scope_reason": "本轮未核验空间条件"
+        },
+        {
+          "local_id": "C5",
+          "visible_bbox": [
+            281,
+            94,
+            363,
+            161
+          ],
+          "category": "not_chair",
+          "free_label": "",
+          "visible_evidence": "在桌子上的某个物体",
+          "category_uncertainty_reason": "",
+          "scope_status": "not_assessed",
+          "scope_reason": "本轮未核验空间条件"
+        }
+      ],
+      "no_localizable_candidate": false,
+      "no_candidate_reason": "",
+      "targets": [
+        {
+          "target_id": 2,
+          "digit_visibility": "visible",
+          "marker_bbox": null,
+          "digit_evidence": "",
+          "binding_status": "clear",
+          "candidate_ids": [
+            "C1"
+          ],
+          "binding_evidence": "椅子的坐垫部分",
+          "binding_uncertainty_reason": ""
+        },
+        {
+          "target_id": 26,
+          "digit_visibility": "visible",
+          "marker_bbox": null,
+          "digit_evidence": "桌子的边",
+          "binding_status": "clear",
+          "candidate_ids": [
+            "C2"
+          ],
+          "binding_evidence": "",
+          "binding_uncertainty_reason": ""
+        }
+      ],
+      "reviewed": false,
+      "notes": ""
+    },
+    {
+      "case_id": "H02",
+      "image_sha256": "ec828fa448e39382f21b33d05934217053644ed2e2071df2c06c4f90b861e551",
+      "candidates": [],
+      "no_localizable_candidate": false,
+      "no_candidate_reason": "",
+      "targets": [
+        {
+          "target_id": 59,
+          "digit_visibility": "unanswered",
+          "marker_bbox": null,
+          "digit_evidence": "",
+          "binding_status": "unanswered",
+          "candidate_ids": [],
+          "binding_evidence": "",
+          "binding_uncertainty_reason": ""
+        }
+      ],
+      "reviewed": false,
+      "notes": ""
+    },
+    {
+      "case_id": "H03",
+      "image_sha256": "d63ba11eac51fa48c35d489e35fb4c3442a1b142f07fd902485a31665956af73",
+      "candidates": [],
+      "no_localizable_candidate": false,
+      "no_candidate_reason": "",
+      "targets": [
+        {
+          "target_id": 23,
+          "digit_visibility": "unanswered",
+          "marker_bbox": null,
+          "digit_evidence": "",
+          "binding_status": "unanswered",
+          "candidate_ids": [],
+          "binding_evidence": "",
+          "binding_uncertainty_reason": ""
+        }
+      ],
+      "reviewed": false,
+      "notes": ""
+    },
+    {
+      "case_id": "H04",
+      "image_sha256": "84ef172dd6dea8003cd333d63963113a839cc951801f652589f2139235c4c28d",
+      "candidates": [],
+      "no_localizable_candidate": false,
+      "no_candidate_reason": "",
+      "targets": [
+        {
+          "target_id": 23,
+          "digit_visibility": "unanswered",
+          "marker_bbox": null,
+          "digit_evidence": "",
+          "binding_status": "unanswered",
+          "candidate_ids": [],
+          "binding_evidence": "",
+          "binding_uncertainty_reason": ""
+        }
+      ],
+      "reviewed": false,
+      "notes": ""
+    }
+  ],
+  "limitations": [
+    "Self-reported human annotation is not authenticated identity.",
+    "Prior exposure to previous results prevents claiming a fully blind review.",
+    "User-drawn bounding boxes are visible-region rectangles, not author-provided instance masks."
+  ]
+}

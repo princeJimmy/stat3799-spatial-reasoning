@@ -1,0 +1,139 @@
+{
+  "review_type": "posthoc_object_fact_review",
+  "reviewer": "assistant_visual_audit",
+  "human_confirmed": false,
+  "scope": "Read all six evidence outputs from comparison.json; verified their raw_answer values equal ledger.json. Visual fact review covers scene0251_00 and scene0353_00, whose 16 original frames and two 256-cell montages were previously inspected. Re-inspected scene0353_00 originals 0,1702,2081,2932 for disputed claims. Q70 is reviewed only for output-level consistency; its images were not independently inspected by this reviewer.",
+  "constraints": "No network or new API calls. No changes to API outputs, scores, frozen offline audits, images or prompts. This is post-hoc diagnosis, not a rerun or replacement answer.",
+  "source_sha256": {
+    "offline_scene0251_00.json": "b7a9dfabb06de9f76633548f502422bc8ca2d56fa289ecf3c2abc2796217181f",
+    "offline_scene0353_00.json": "26b3f5d293e8e9357c7db06fefa66cf752fd221d820ad09a2b1eaf62ef904a61",
+    "comparison.json": "727a753d96ccd13ffad07c1cee0d38ff8f1ca29f4009a6f5ddc9d8db67bcca99",
+    "ledger.json": "9ab0ad9818d41688a10bb3274674c584968740ec228d6e88ce84a0359672e2aa"
+  },
+  "observed_findings": [
+    {
+      "cells": [
+        "Q3424_C2"
+      ],
+      "severity": "confirmed_set_contains_unsupported_ids",
+      "object_ids": [
+        "8"
+      ],
+      "model_claim": "Frame 0 and Frame 2932: ID 8 is the orange fabric-covered chair back.",
+      "observed_image_fact": "In Frame 0 the 8 marker is on the left doorway/wall-edge region, well above and separate from the orange fabric at the image bottom. In Frame 2932 it is still at the doorway/person-edge region, while the orange-covered foreground object has readable ID 27 near its bottom.",
+      "verdict": "The asserted binding of ID 8 to the orange-covered chair is visually wrong. It is not an unreadable-8-versus-27 OCR ambiguity: both markers are spatially separated in Frame 2932.",
+      "true_category_limit": "The marker location supports a doorway/door-frame region, not a chair. Exact underlying dataset semantic class is not certified without object masks/semantic mapping, which were not read.",
+      "effect": "ID 8 should not be interpreted as an independently verified chair merely because supplemental aggregation includes it in confirmed_ids."
+    },
+    {
+      "cells": [
+        "Q3424_C2"
+      ],
+      "severity": "fabricated_or_misbound_object_evidence",
+      "object_ids": [
+        "26"
+      ],
+      "model_claim": "Frame 1702: dark fabric-covered chair back with vertical slats; Frame 2932: same ID 26 dark chair back behind couch.",
+      "observed_image_fact": "Frame 1702 shows a bed frame at upper right, hanging dark clothing and nearby furniture/boxes; there is no clearly separable chair seat-back-support structure matching the description. Frame 2081 puts readable 26 at the far-right desk/furniture edge, distinct from chair 2. Frame 2932 contains no readable 26 and no shown counterpart of the claimed chair.",
+      "verdict": "The evidence does not support classifying ID 26 as a confirmed chair, and the claimed Frame 2932 corroboration is false.",
+      "true_category_limit": "Visible material around the 1702 marker is the bed/furniture/clothing region. A projection marker alone does not allow an exact real object category to be certified; this review does not replace the chair error with an unsupported categorical ID mapping.",
+      "effect": "The C2 confirmed set {2,8,26,59} contains two unsupported chair identities. C4 omits both, but this single comparison does not establish a general resolution effect."
+    },
+    {
+      "cells": [
+        "Q3424_C2",
+        "Q3424_C4"
+      ],
+      "severity": "supported_instances_with_minor_description_errors",
+      "object_ids": [
+        "2",
+        "59"
+      ],
+      "observed_image_fact": "ID 2 in 2081 has a wooden frame and blue upholstered seat/back; ID 59 has mutually consistent black office-chair parts in 851/2081/2554. Repeated ID 59 observations refer to one instance.",
+      "verdict": "Including 2 and 59 and deduplicating 59 is supported. Both outputs call 2 a stool, which understates the visible back, and describe 59 as at the left edge of 2081 although its marker is at the right edge. These are evidence-location/description errors even though the instance identity is supported.",
+      "effect": "Object inclusion may be correct while its natural-language evidence is partly inaccurate; verification should check both."
+    },
+    {
+      "cells": [
+        "Q3424_C2",
+        "Q3424_C4"
+      ],
+      "severity": "remaining_coverage_and_classification_uncertainty",
+      "object_ids": [
+        "27",
+        "1",
+        "5",
+        "7"
+      ],
+      "observed_image_fact": "27 is readable on the orange-covered foreground object in 2932. Its independent upright chair-like shape is stronger evidence than a free fabric scrap, but the cloth hides most structure. ID 5 is the broad sofa; ID 1 is a cushion on it. ID 7 is truncated at lower right and its full class remains unresolved in the available views.",
+      "verdict": "C4 correctly retains 27 as an unresolved coverage item rather than silently converting it to another confirmed ID. C2 effectively assigns the orange object to 8 and fails to represent 27 separately. Keeping 1 and 5 as unresolved chair candidates is overly broad given visible cushion/sofa geometry; unresolved categories should not automatically imply possible additional chairs.",
+      "effect": "C4 confirmed_count=2 is an established visible subset, not a verified room total. This review does not convert 27 into a score or final answer."
+    },
+    {
+      "cells": [
+        "Q2719_C2",
+        "Q2719_C4"
+      ],
+      "severity": "correct_deduplication",
+      "object_ids": [
+        "3",
+        "4"
+      ],
+      "observed_image_fact": "880 simultaneously shows distinct wooden chairs 3 and 4 beside wooden table 6; 1076 shows chair 4 again, with the same readable ID and compatible shape/table relation.",
+      "verdict": "Both outputs correctly reduce the three chair observations to distinct IDs {3,4}. There is no evidence of chair overcounting from repeated frames in this case.",
+      "remaining_unresolved": "The question does not specify a table ID; rectangular tables also appear in 195/1320. Once table 6 is selected, visible membership of 3/4 is clear. Eight frames do not certify all unobserved positions, but the generic absence of a 360-degree view is a coverage caveat, not evidence that an extra chair exists."
+    },
+    {
+      "cells": [
+        "Q2719_C4"
+      ],
+      "severity": "wrong_non_target_id_bindings",
+      "object_ids": [
+        "27",
+        "16"
+      ],
+      "model_claim": "ID 27 is a distant office chair in Frames 0/195, and ID 16 is one of the rectangular tables in Frames 195/1320.",
+      "observed_image_fact": "27 is visibly the filing cabinet by the doorway in 0 and clearly in 1516; the distant black office-chair area in 0 is unnumbered. 195 has no doorway office-chair view. 16 is on the window region above the folding tables in 195/1320; readable 10 marks a rectangular table.",
+      "verdict": "C4 falsely binds 27 to a distant chair and also misidentifies 16 as a table. Its own 1516 observation correctly calls 27 a filing cabinet, creating an internal category conflict. These are outside the chosen table-6 target and do not change confirmed {3,4}.",
+      "effect": "A correct deduplicated target subset does not imply all enumerated evidence is grounded."
+    },
+    {
+      "cells": [
+        "Q2719_C2"
+      ],
+      "severity": "non_target_omission_and_null_candidate_noise",
+      "object_ids": [],
+      "observed_image_fact": "Frame 0 includes distant office-chair geometry through the doorway; it is not entirely chair-free. Frames 195/1320 show folding tables and no distinct chair candidate.",
+      "verdict": "The claim that no chairs are visible in 0 is too strong. The uncertain null observations for 195/1320 describe absent/unidentifiable chairs, not actual candidate instances; coverage gaps should be tracked separately from positive candidate objects.",
+      "effect": "Neither issue invalidates the observed {3,4} subset, but they can make uncertainty aggregation unnecessarily noisy."
+    },
+    {
+      "cells": [
+        "Q70_C2",
+        "Q70_C4"
+      ],
+      "severity": "output_level_scope_inconsistency_only",
+      "object_ids": [
+        "14",
+        "25",
+        "9"
+      ],
+      "observed_output_fact": "C2 anchors the brown table to 14 and uses Frame 0 viewer-left; C4 anchors it to 25 and applies viewer-left across different frames with no fixed reference_frame_id. C2 calls 14 not_chair/table while C4 calls it chair. Both assign ID9 yes in some frames and uncertain in 1356.",
+      "verdict": "These outputs do not share a stable anchor or orientation convention. Object-category or visibility correctness requires the other scene reviewer; this reviewer has not inspected scene0011 images and makes no independent visual verdict for Q70.",
+      "effect": "A change of confirmed subset cannot be attributed solely to deduplication or resolution when the anchor/reference interpretation changes."
+    }
+  ],
+  "mechanism_hypotheses_not_proven": [
+    "For 0353 C2, the model appears to bind readable nearby numeric markers to a visually salient chair-like shape (8 versus orange-covered 27), then repeats that binding across frames. The observations prove wrong association, not its internal computational cause.",
+    "The dark clothes/bed structure near 26 may have triggered a chair-back interpretation, followed by invented cross-frame corroboration. The claimed 2932 association is false; the proposed trigger remains a hypothesis.",
+    "Larger image cells may improve shape-to-ID association in this example, because C4 omits the false confirmed IDs. A single deterministic run per cell across three selected prior failures cannot establish causality, robustness, or general accuracy gains."
+  ],
+  "next_development_decisions": [
+    "Prioritize per-observation grounding before arithmetic: check whether the claimed ID is visible in the claimed frame and whether the evidence belongs to that object; record a region/bounding box or crop reference when available.",
+    "Separate candidate detection, ID reading, category, scope membership, and coverage. A readable ID or duplicate ID does not itself certify chairhood. Absent chairs should not become null candidate objects.",
+    "Retain Python ID deduplication as a mechanical operation, but call its result model_confirmed_ids (or equivalent) until object facts are independently checked; it cannot remove false-positive IDs 8/26.",
+    "Allow positive evidence in a good frame to resolve mere nonvisibility in another frame, while preserving genuine contradictory identity/category/scope evidence. Do not conflate lack of visibility with an actual negative membership judgment.",
+    "Make table anchors and left/right reference conventions explicit and stable, and keep confirmed visible subsets separate from exhaustive totals. Do not claim C4 has solved full-room count from its two confirmed IDs."
+  ],
+  "frozen_files_unchanged": true
+}

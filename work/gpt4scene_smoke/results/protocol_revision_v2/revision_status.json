@@ -1,0 +1,69 @@
+{
+  "updated_at": "2026-10-20T00:53:00.778071+08:00",
+  "status": "human_draft_received_needs_completion_and_evidence_review",
+  "protocol": {
+    "version": "object_evidence_v2.0",
+    "fixed_synthetic_cases_passed": 19,
+    "fixed_synthetic_cases_total": 19,
+    "unit_tests_total": 96,
+    "unit_tests_passed": 96,
+    "tests_command": "python3 -m unittest discover -p 'test_*.py' -q",
+    "tests_verify_visual_accuracy": false,
+    "scene_count": null,
+    "id_merge_allowed": false
+  },
+  "human_review": {
+    "status": "partial_draft_received",
+    "reviewer": "user_self",
+    "prior_exposure": "seen_prior_results",
+    "review_mode": "independent_human_review_with_prior_exposure",
+    "full_frames": 4,
+    "target_observations": 5,
+    "received_completed_reviews": 0,
+    "ui_checked": true,
+    "ui_checks": [
+      "original image shown",
+      "empty required fields rejected",
+      "frame navigation works",
+      "no browser console errors"
+    ],
+    "ui_url": "http://127.0.0.1:8765/human_review.html",
+    "visual_decisions_prefilled": false,
+    "source_images_byte_identical": true,
+    "received_drafts": 1,
+    "latest_submission": "human_review/submissions/20261020_004732",
+    "latest_submission_sha256": "61cc74df5b3f70d72de496e48d0942985e84144278f0ba38707983ddea215d2a",
+    "frames_with_any_user_observation": 1,
+    "frames_marked_reviewed": 0,
+    "completion_validation_issues": 24
+  },
+  "metadata": {
+    "status": "partial_metadata_available_region_chain_incomplete",
+    "prediction_attributes_bytes": 1248362,
+    "projection_region_experiment_ready": false,
+    "measured_successful_download_bytes": 9197848,
+    "full_large_archives_downloaded": false,
+    "predicted_categories_exposed_in_human_packet": false
+  },
+  "api_calls": 0,
+  "new_model_api_cost": 0,
+  "old_results_rescored": false,
+  "previous_files_sha256_unchanged": {
+    "object_verify.py": true,
+    "analyze_object_verify.py": true,
+    "results/object_verify15/plan.json": true,
+    "results/object_verify15/ledger.json": true,
+    "results/object_verify15/reference_frozen.json": true,
+    "results/object_verify15/analysis.json": true,
+    "results/object_verify15/blind_a.json": true,
+    "results/object_verify15/blind_b.json": true
+  },
+  "next_required_input": "User revises physical versus digit regions, checks binding support, completes remaining frames, and exports a complete review. Preserve uncertainty and original draft.",
+  "decision": "Limit current acceptance to inspectable single-frame object evidence; defer cross-frame counting and reliable-region comparison until supporting evidence is available.",
+  "latest_offline_tests": {
+    "total": 99,
+    "passed": 99,
+    "new_regression_tests": 3,
+    "visual_accuracy_claimed": false
+  }
+}

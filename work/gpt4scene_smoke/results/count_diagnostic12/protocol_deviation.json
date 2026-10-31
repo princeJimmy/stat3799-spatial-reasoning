@@ -1,0 +1,9 @@
+{
+  "recorded_at": "2026-10-19T15:48:51.709767+00:00",
+  "rule": "frame_label_prefix_v1",
+  "trigger": "First evidence output Q3424_C4 used literal visible labels such as Frame 2081 rather than bare numeric frame IDs.",
+  "scope": "Supplemental diagnostic only, applied uniformly to all six evidence outputs. Strict predictions and scores remain unchanged.",
+  "normalization": "Only observations[*].frame_id and scope.reference_frame_id values fully matching Frame ([0-9]+), and only when the captured digit string is one of the frozen eight frames, lose the literal Frame prefix.",
+  "preserved": "Raw API response, object_id, anchor_id, category, membership, evidence, unresolved fields, all images/prompts/model/settings and reference scores unchanged. No additional API calls.",
+  "limitations": "Post-hoc syntax accommodation; must not be claimed as a prespecified method improvement."
+}

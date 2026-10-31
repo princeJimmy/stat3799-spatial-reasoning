@@ -1,0 +1,67 @@
+{
+  "protocol_version": "object_evidence_v2.0",
+  "synthetic": true,
+  "frame": {
+    "frame_id": "SYNTHETIC_FRAME",
+    "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "width": 1000,
+    "height": 800
+  },
+  "question_scope": "visible_in_frame",
+  "markers": [
+    {
+      "marker_key": "m11",
+      "requested_digits": "11",
+      "visibility": "visible",
+      "read_digits": "11",
+      "bbox": [
+        0.11,
+        0.11,
+        0.15,
+        0.15
+      ],
+      "evidence": "SYNTHETIC readable label fixture."
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_key": "cA",
+      "bbox": [
+        0.1,
+        0.1,
+        0.4,
+        0.8
+      ],
+      "visible_parts": [
+        "seat",
+        "back",
+        "legs"
+      ],
+      "category": "chair",
+      "category_evidence": "SYNTHETIC visible seat/back/legs fixture, not image annotation."
+    }
+  ],
+  "observations": [
+    {
+      "row_key": "rA",
+      "kind": "id_assertion",
+      "target_id": "11",
+      "marker_ref": "m11",
+      "candidate_ref": "cA",
+      "binding": {
+        "status": "supported",
+        "reason": "SYNTHETIC independently registered region check.",
+        "support_refs": [
+          "sA"
+        ]
+      },
+      "scope": {
+        "status": "in_scope",
+        "evidence": "SYNTHETIC candidate visible in supplied frame.",
+        "anchor_candidate": null,
+        "reference_frame": null
+      },
+      "uncertainties": []
+    }
+  ]
+}

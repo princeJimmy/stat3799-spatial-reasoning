@@ -1,0 +1,850 @@
+[
+  {
+    "cell_id": "Q01_A",
+    "number": 1,
+    "arm": "A",
+    "sample_id": "scanqa:val:scene0011_00:0",
+    "condition": "frames",
+    "cache_key": "04888f7ef1edc0672e08b6de419852b769f2e2f6ba5fe9fef3a1952ffa794c58",
+    "request_bytes": 226262,
+    "payload_sha256": "1fcaee4065b79c20eff64671f23031f8b9ba7ffc8e4b6744f5bc55587f93e808",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "brown",
+    "normalized_em": 1,
+    "usage": {
+      "prompt_tokens": 620,
+      "completion_tokens": 2,
+      "total_tokens": 622,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 546,
+        "text_tokens": 74,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 1.249,
+    "started_at": "2026-10-16T17:42:36.756376+00:00",
+    "http_status": 200,
+    "request_id": "2e9dca3a-5bf8-993a-aad5-a7a804a66ac5",
+    "response_id": "chatcmpl-2e9dca3a-5bf8-993a-aad5-a7a804a66ac5",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "brown",
+    "ref_normalized": [
+      "brown",
+      "dark brown"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:38.006385+00:00"
+  },
+  {
+    "cell_id": "Q01_B",
+    "number": 1,
+    "arm": "B",
+    "sample_id": "scanqa:val:scene0011_00:0",
+    "condition": "frames_bev",
+    "cache_key": "1b3137651d3fb01dfe6ca332d36648a9cff91459baba172fa30d08ba93b8abbe",
+    "request_bytes": 394404,
+    "payload_sha256": "0f16f09ff47bde9f0ea6b8dd0da8963c7efc7b909eab8e527cf2ac7812593ac8",
+    "reuse_source": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/scanqa_scene0011_00_q0/predictions.jsonl",
+    "provider": "qwen",
+    "model": "qwen3-vl-plus",
+    "endpoint": "https://ws-rbkiesb391tkplft.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "image_count": 2,
+    "prompt_version": "prepared_global_local_short_answer_v1",
+    "reference_answers_in_request": false,
+    "api_called": true,
+    "elapsed_seconds": 1.101,
+    "dataset": "scanqa",
+    "split": "val",
+    "scene_id": "scene0011_00",
+    "qid": 0,
+    "prompt": "What color is the chair in the kitchen? Answer the question using a single word or phrase.",
+    "ref_captions": [
+      "dark brown",
+      "brown"
+    ],
+    "image_paths": [
+      "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/scanqa_scene0011_00_q0/frames.jpg",
+      "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/scanqa_scene0011_00_q0/bev.jpg"
+    ],
+    "status": "ok",
+    "pred": "brown",
+    "usage": {
+      "prompt_tokens": 1046,
+      "completion_tokens": 2,
+      "total_tokens": 1048,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 956,
+        "text_tokens": 90,
+        "cached_tokens": 0
+      }
+    },
+    "response_id": "chatcmpl-96c60efe-7380-99c4-b64b-8e591a27fccd",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "brown",
+    "ref_normalized": [
+      "brown",
+      "dark brown"
+    ],
+    "normalized_em": 1,
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "reused": true,
+    "new_api_attempt": false,
+    "original_time_note": "Historical response; elapsed time is original latency, not cache lookup time."
+  },
+  {
+    "cell_id": "Q02_B",
+    "number": 2,
+    "arm": "B",
+    "sample_id": "scanqa:val:scene0011_00:70",
+    "condition": "frames_bev",
+    "cache_key": "08c7968001c54dffb7b5be5e99163476a66a2af0b7fde980816744716582d232",
+    "request_bytes": 394422,
+    "payload_sha256": "b2dd7188f60cc7b7997c6db7badde097d0ac2c03e49dd8be452d83534427c77f",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "2",
+    "normalized_em": 0,
+    "usage": {
+      "prompt_tokens": 1050,
+      "completion_tokens": 2,
+      "total_tokens": 1052,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 956,
+        "text_tokens": 94,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 1.13,
+    "started_at": "2026-10-16T17:42:38.011044+00:00",
+    "http_status": 200,
+    "request_id": "600fbeda-e5e8-9a30-a7a6-23feece72892",
+    "response_id": "chatcmpl-600fbeda-e5e8-9a30-a7a6-23feece72892",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "two",
+    "ref_normalized": [
+      "four"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:39.143012+00:00"
+  },
+  {
+    "cell_id": "Q02_A",
+    "number": 2,
+    "arm": "A",
+    "sample_id": "scanqa:val:scene0011_00:70",
+    "condition": "frames",
+    "cache_key": "9903ebc7204f56ca32380271d7393166605a99ad2307afe63c8e1cf686ea9250",
+    "request_bytes": 226280,
+    "payload_sha256": "dda790902a02c058a1c295f800b7d835a068043175c60b718e23f6c010b637ef",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "2",
+    "normalized_em": 0,
+    "usage": {
+      "prompt_tokens": 624,
+      "completion_tokens": 2,
+      "total_tokens": 626,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 546,
+        "text_tokens": 78,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 1.785,
+    "started_at": "2026-10-16T17:42:39.150085+00:00",
+    "http_status": 200,
+    "request_id": "45f63784-0f77-94f5-8858-a1925fc8aaf6",
+    "response_id": "chatcmpl-45f63784-0f77-94f5-8858-a1925fc8aaf6",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "two",
+    "ref_normalized": [
+      "four"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:40.937517+00:00"
+  },
+  {
+    "cell_id": "Q03_A",
+    "number": 3,
+    "arm": "A",
+    "sample_id": "scanqa:val:scene0011_00:64",
+    "condition": "frames",
+    "cache_key": "2e80b64cac1533d86c3820042b16f4e854c5730e5c2af5a43080bd62935c7f93",
+    "request_bytes": 226264,
+    "payload_sha256": "afaecc7d4dff38739eb8f6d4eeffa784f9a6c80c55b69cd11a94c301434543c9",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "chair",
+    "normalized_em": 0,
+    "usage": {
+      "prompt_tokens": 621,
+      "completion_tokens": 2,
+      "total_tokens": 623,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 546,
+        "text_tokens": 75,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 1.63,
+    "started_at": "2026-10-16T17:42:40.939282+00:00",
+    "http_status": 200,
+    "request_id": "91dc0b2d-1cf3-923a-9cbc-d2e23ad3009c",
+    "response_id": "chatcmpl-91dc0b2d-1cf3-923a-9cbc-d2e23ad3009c",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "chair",
+    "ref_normalized": [
+      "trash can"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:42.570141+00:00"
+  },
+  {
+    "cell_id": "Q03_B",
+    "number": 3,
+    "arm": "B",
+    "sample_id": "scanqa:val:scene0011_00:64",
+    "condition": "frames_bev",
+    "cache_key": "ab1001ae7b8df07cd16cac8bee94e5a8569db0275715c4dd6413df25ca43e479",
+    "request_bytes": 394406,
+    "payload_sha256": "74b31bf7e72256b8b4335a38765d89063e3391e7d38fd1728457b53911f75cc9",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "chair",
+    "normalized_em": 0,
+    "usage": {
+      "prompt_tokens": 1047,
+      "completion_tokens": 2,
+      "total_tokens": 1049,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 956,
+        "text_tokens": 91,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 1.194,
+    "started_at": "2026-10-16T17:42:42.575489+00:00",
+    "http_status": 200,
+    "request_id": "0a023ce1-a101-9820-bc78-36d7a72759be",
+    "response_id": "chatcmpl-0a023ce1-a101-9820-bc78-36d7a72759be",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "chair",
+    "ref_normalized": [
+      "trash can"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:43.770752+00:00"
+  },
+  {
+    "cell_id": "Q04_B",
+    "number": 4,
+    "arm": "B",
+    "sample_id": "scanqa:val:scene0251_00:2713",
+    "condition": "frames_bev",
+    "cache_key": "c976a75bb0eb4c15ccd0e5b792e205e3b1e8867f899b783e0959979def008dbf",
+    "request_bytes": 349973,
+    "payload_sha256": "2b51a4a542d20b76a992e39f04b6f3b706d83ae5d45ab94a69b308ff2218de82",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "brown",
+    "normalized_em": 0,
+    "usage": {
+      "prompt_tokens": 929,
+      "completion_tokens": 2,
+      "total_tokens": 931,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 836,
+        "text_tokens": 93,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 1.109,
+    "started_at": "2026-10-16T17:42:43.773073+00:00",
+    "http_status": 200,
+    "request_id": "cd068647-0bb2-99ac-94ea-98fa7828d400",
+    "response_id": "chatcmpl-cd068647-0bb2-99ac-94ea-98fa7828d400",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "brown",
+    "ref_normalized": [
+      "white",
+      "white cabinet"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:44.883074+00:00"
+  },
+  {
+    "cell_id": "Q04_A",
+    "number": 4,
+    "arm": "A",
+    "sample_id": "scanqa:val:scene0251_00:2713",
+    "condition": "frames",
+    "cache_key": "f19858845d31df7d95c2bd3de2b2bb2aa31d9736a21c8430fc3905a3dbfc4b64",
+    "request_bytes": 236051,
+    "payload_sha256": "839cb5a3a76562dfaa92ff932a1b469ec2c5f6d073b29f5673cae8544f3e3faf",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "white",
+    "normalized_em": 1,
+    "usage": {
+      "prompt_tokens": 623,
+      "completion_tokens": 2,
+      "total_tokens": 625,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 546,
+        "text_tokens": 77,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 1.221,
+    "started_at": "2026-10-16T17:42:44.885789+00:00",
+    "http_status": 200,
+    "request_id": "1c4ebaf5-107f-96c4-85a1-a810ad61d1b7",
+    "response_id": "chatcmpl-1c4ebaf5-107f-96c4-85a1-a810ad61d1b7",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "white",
+    "ref_normalized": [
+      "white",
+      "white cabinet"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:46.108372+00:00"
+  },
+  {
+    "cell_id": "Q05_A",
+    "number": 5,
+    "arm": "A",
+    "sample_id": "scanqa:val:scene0251_00:2719",
+    "condition": "frames",
+    "cache_key": "fc160442bacc845abe0ae4a3a8e12f2ffa9f198080d0a9fd4398c1f4610fee04",
+    "request_bytes": 236030,
+    "payload_sha256": "14e8e0379c9b8485c07dd10022628f755d055f38235922776a1846720e375af1",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "3",
+    "normalized_em": 0,
+    "usage": {
+      "prompt_tokens": 618,
+      "completion_tokens": 2,
+      "total_tokens": 620,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 546,
+        "text_tokens": 72,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 1.474,
+    "started_at": "2026-10-16T17:42:46.111165+00:00",
+    "http_status": 200,
+    "request_id": "c834e5b6-91e8-9f28-9f0f-8d998310fbbc",
+    "response_id": "chatcmpl-c834e5b6-91e8-9f28-9f0f-8d998310fbbc",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "three",
+    "ref_normalized": [
+      "two",
+      "two chairs"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:47.586907+00:00"
+  },
+  {
+    "cell_id": "Q05_B",
+    "number": 5,
+    "arm": "B",
+    "sample_id": "scanqa:val:scene0251_00:2719",
+    "condition": "frames_bev",
+    "cache_key": "b4f8d0451e9ce5515bdf90c55d58cc6edb7f9bb6367422fff6ec15476d852462",
+    "request_bytes": 349952,
+    "payload_sha256": "4607bd8fcd66cc6b3569c4c43c0d2326f098273259769613308d723bfaf4c47d",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "3",
+    "normalized_em": 0,
+    "usage": {
+      "prompt_tokens": 924,
+      "completion_tokens": 2,
+      "total_tokens": 926,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 836,
+        "text_tokens": 88,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 2.367,
+    "started_at": "2026-10-16T17:42:47.592783+00:00",
+    "http_status": 200,
+    "request_id": "3c979e53-b4ae-922a-a7c8-b9baa1deab1e",
+    "response_id": "chatcmpl-3c979e53-b4ae-922a-a7c8-b9baa1deab1e",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "three",
+    "ref_normalized": [
+      "two",
+      "two chairs"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:49.962072+00:00"
+  },
+  {
+    "cell_id": "Q06_B",
+    "number": 6,
+    "arm": "B",
+    "sample_id": "scanqa:val:scene0251_00:2741",
+    "condition": "frames_bev",
+    "cache_key": "ddbfd402e26bad84488a7c7e19df0d97ec75d4973bdc8d7ae8640cad7e22f581",
+    "request_bytes": 349950,
+    "payload_sha256": "eec014541717317e54d885667add4a9f9fb1b606583bd7d90d488688436afe58",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "chair",
+    "normalized_em": 0,
+    "usage": {
+      "prompt_tokens": 926,
+      "completion_tokens": 2,
+      "total_tokens": 928,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 836,
+        "text_tokens": 90,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 2.08,
+    "started_at": "2026-10-16T17:42:49.968713+00:00",
+    "http_status": 200,
+    "request_id": "247aa9d6-0564-99d5-9f24-82869a570572",
+    "response_id": "chatcmpl-247aa9d6-0564-99d5-9f24-82869a570572",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "chair",
+    "ref_normalized": [
+      "trash can"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:52.051077+00:00"
+  },
+  {
+    "cell_id": "Q06_A",
+    "number": 6,
+    "arm": "A",
+    "sample_id": "scanqa:val:scene0251_00:2741",
+    "condition": "frames",
+    "cache_key": "3f76966497318a5f88872a5c57bc352bad27809927f94c78d597e820fe30f6ea",
+    "request_bytes": 236028,
+    "payload_sha256": "c905705ae82e8f50f89a97b05862469e829956cf92a78ebe90dfc2fe3db26bf1",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "chair",
+    "normalized_em": 0,
+    "usage": {
+      "prompt_tokens": 620,
+      "completion_tokens": 2,
+      "total_tokens": 622,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 546,
+        "text_tokens": 74,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 1.141,
+    "started_at": "2026-10-16T17:42:52.055962+00:00",
+    "http_status": 200,
+    "request_id": "f7d6a01d-3e5f-95a6-9112-036f222fe4f1",
+    "response_id": "chatcmpl-f7d6a01d-3e5f-95a6-9112-036f222fe4f1",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "chair",
+    "ref_normalized": [
+      "trash can"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:53.198908+00:00"
+  },
+  {
+    "cell_id": "Q07_A",
+    "number": 7,
+    "arm": "A",
+    "sample_id": "scanqa:val:scene0353_00:3417",
+    "condition": "frames",
+    "cache_key": "dc1c8ffa7fd6065666c5f6fa849ed8bb5358770b8fec2eaa4ce1c8da1738538f",
+    "request_bytes": 217020,
+    "payload_sha256": "4f6f75f82372154982e415c1b8db75328d9ca31c1d74f8d6a459aa084a100c84",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "blue",
+    "normalized_em": 1,
+    "usage": {
+      "prompt_tokens": 625,
+      "completion_tokens": 2,
+      "total_tokens": 627,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 546,
+        "text_tokens": 79,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 1.528,
+    "started_at": "2026-10-16T17:42:53.202968+00:00",
+    "http_status": 200,
+    "request_id": "f0c805fd-c856-9409-bf65-21602f539eee",
+    "response_id": "chatcmpl-f0c805fd-c856-9409-bf65-21602f539eee",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "blue",
+    "ref_normalized": [
+      "blue"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:54.732702+00:00"
+  },
+  {
+    "cell_id": "Q07_B",
+    "number": 7,
+    "arm": "B",
+    "sample_id": "scanqa:val:scene0353_00:3417",
+    "condition": "frames_bev",
+    "cache_key": "f0a51ebd042aeffacc723c11432fdadf3a861ccc69eb52ed99436135021e15e4",
+    "request_bytes": 392194,
+    "payload_sha256": "4379274fc8ada648960f4c6524ac98586fc16d25858edf7095c8acad5bfd85af",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "blue",
+    "normalized_em": 1,
+    "usage": {
+      "prompt_tokens": 931,
+      "completion_tokens": 2,
+      "total_tokens": 933,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 836,
+        "text_tokens": 95,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 1.216,
+    "started_at": "2026-10-16T17:42:54.740946+00:00",
+    "http_status": 200,
+    "request_id": "a16b8e27-4842-9160-a311-474bc488bf4c",
+    "response_id": "chatcmpl-a16b8e27-4842-9160-a311-474bc488bf4c",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "blue",
+    "ref_normalized": [
+      "blue"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:55.960127+00:00"
+  },
+  {
+    "cell_id": "Q08_B",
+    "number": 8,
+    "arm": "B",
+    "sample_id": "scanqa:val:scene0353_00:3424",
+    "condition": "frames_bev",
+    "cache_key": "3f7de9cab23631a22e0c029546b189af01284fa66f05635883626b996e278966",
+    "request_bytes": 392169,
+    "payload_sha256": "8c38c6b86a74d1cae07543a34c00ab1024c8da5e7fc98ae964863ff078ddbec0",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "2",
+    "normalized_em": 0,
+    "usage": {
+      "prompt_tokens": 925,
+      "completion_tokens": 2,
+      "total_tokens": 927,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 836,
+        "text_tokens": 89,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 1.181,
+    "started_at": "2026-10-16T17:42:55.962600+00:00",
+    "http_status": 200,
+    "request_id": "c80bcef8-33d4-966d-a3a8-7b2e3fdb9284",
+    "response_id": "chatcmpl-c80bcef8-33d4-966d-a3a8-7b2e3fdb9284",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "two",
+    "ref_normalized": [
+      "three",
+      "three chairs"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:57.144495+00:00"
+  },
+  {
+    "cell_id": "Q08_A",
+    "number": 8,
+    "arm": "A",
+    "sample_id": "scanqa:val:scene0353_00:3424",
+    "condition": "frames",
+    "cache_key": "4128516af711d45cdcbe9dda535ed8dd0f5b9d6eab15d769dac3af866700883b",
+    "request_bytes": 216995,
+    "payload_sha256": "52e417190b71252f8782dd6808c2240de7ce7be8aa322631adff0eabc11715b1",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "2",
+    "normalized_em": 0,
+    "usage": {
+      "prompt_tokens": 619,
+      "completion_tokens": 2,
+      "total_tokens": 621,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 546,
+        "text_tokens": 73,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 0.992,
+    "started_at": "2026-10-16T17:42:57.147573+00:00",
+    "http_status": 200,
+    "request_id": "10fca2e0-952d-9480-b393-16a76b6e6d2d",
+    "response_id": "chatcmpl-10fca2e0-952d-9480-b393-16a76b6e6d2d",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "two",
+    "ref_normalized": [
+      "three",
+      "three chairs"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:58.140567+00:00"
+  },
+  {
+    "cell_id": "Q09_A",
+    "number": 9,
+    "arm": "A",
+    "sample_id": "scanqa:val:scene0353_00:3425",
+    "condition": "frames",
+    "cache_key": "aeac1238a82d9bb0dfd3011f70373b55edaf1c0d78268866adb0eb277e4998ce",
+    "request_bytes": 216999,
+    "payload_sha256": "323ddd4fbb1559922c07e95fc4d58660a1db1fe47cbbf7896b785efef9a1bb70",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "shelf",
+    "normalized_em": 1,
+    "usage": {
+      "prompt_tokens": 618,
+      "completion_tokens": 2,
+      "total_tokens": 620,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 546,
+        "text_tokens": 72,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 1.029,
+    "started_at": "2026-10-16T17:42:58.147561+00:00",
+    "http_status": 200,
+    "request_id": "d4e93054-860a-908a-8d23-b776d90531c3",
+    "response_id": "chatcmpl-d4e93054-860a-908a-8d23-b776d90531c3",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "shelf",
+    "ref_normalized": [
+      "shelf"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:42:59.179542+00:00"
+  },
+  {
+    "cell_id": "Q09_B",
+    "number": 9,
+    "arm": "B",
+    "sample_id": "scanqa:val:scene0353_00:3425",
+    "condition": "frames_bev",
+    "cache_key": "acfcfbf03dc7a58dbda02d646ec3d783a5fab63afcc5ce1799bd68fc71aa3344",
+    "request_bytes": 392173,
+    "payload_sha256": "a7bed8222f709113a43c9cacb96626164cbffe4f0e7723a8897a31a4a810d4c0",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "shelf",
+    "normalized_em": 1,
+    "usage": {
+      "prompt_tokens": 924,
+      "completion_tokens": 2,
+      "total_tokens": 926,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 836,
+        "text_tokens": 88,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 3.247,
+    "started_at": "2026-10-16T17:42:59.186873+00:00",
+    "http_status": 200,
+    "request_id": "20c9632a-3cc2-9ca5-91a2-cfbfa08dbcdd",
+    "response_id": "chatcmpl-20c9632a-3cc2-9ca5-91a2-cfbfa08dbcdd",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "shelf",
+    "ref_normalized": [
+      "shelf"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:43:02.438073+00:00"
+  },
+  {
+    "cell_id": "Q10_B",
+    "number": 10,
+    "arm": "B",
+    "sample_id": "scanqa:val:scene0353_00:3435",
+    "condition": "frames_bev",
+    "cache_key": "1c346397dbfa81d1acbaf0f7a7e825f5b8b487fd5d2ee8a90707a0d96a1f3970",
+    "request_bytes": 392193,
+    "payload_sha256": "1839657450dd70f65cc567ba72d2f3d7c3b07f9bb3816f608a9ebfeef4b7ced1",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "right",
+    "normalized_em": 0,
+    "usage": {
+      "prompt_tokens": 929,
+      "completion_tokens": 2,
+      "total_tokens": 931,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 836,
+        "text_tokens": 93,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 2.276,
+    "started_at": "2026-10-16T17:43:02.442796+00:00",
+    "http_status": 200,
+    "request_id": "254b937b-201b-9dda-bd4c-a001e9063c05",
+    "response_id": "chatcmpl-254b937b-201b-9dda-bd4c-a001e9063c05",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "right",
+    "ref_normalized": [
+      "right side",
+      "to right of it"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:43:04.720637+00:00"
+  },
+  {
+    "cell_id": "Q10_A",
+    "number": 10,
+    "arm": "A",
+    "sample_id": "scanqa:val:scene0353_00:3435",
+    "condition": "frames",
+    "cache_key": "949cde9ddc701ea662b65cc9c3e7e4bd37452120f199d9d5f0465d2f99345e9c",
+    "request_bytes": 217019,
+    "payload_sha256": "1bab29de560811fe09ebef2e17cf240bee13a0cf83d7c580ae93e657eb5bf47d",
+    "status": "ok",
+    "reused": false,
+    "new_api_attempt": true,
+    "pred": "right",
+    "normalized_em": 0,
+    "usage": {
+      "prompt_tokens": 623,
+      "completion_tokens": 2,
+      "total_tokens": 625,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 546,
+        "text_tokens": 77,
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_seconds": 1.104,
+    "started_at": "2026-10-16T17:43:04.727142+00:00",
+    "http_status": 200,
+    "request_id": "91b521bf-1739-9244-b59e-ad43fc4f943c",
+    "response_id": "chatcmpl-91b521bf-1739-9244-b59e-ad43fc4f943c",
+    "finish_reason": "stop",
+    "returned_model": "qwen3-vl-plus",
+    "pred_normalized": "right",
+    "ref_normalized": [
+      "right side",
+      "to right of it"
+    ],
+    "scoring_version": "strict_nfkc_casefold_number_article_v1",
+    "finished_at": "2026-10-16T17:43:05.833493+00:00"
+  }
+]

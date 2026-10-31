@@ -1,0 +1,603 @@
+[
+  {
+    "id": "sl/y90nupkv",
+    "index": 0,
+    "title": "GPT4Scene",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "GPT4Scene"
+      },
+      {
+        "kind": "textbox",
+        "text": "Progress update"
+      },
+      {
+        "kind": "textbox",
+        "text": "Counting diagnostics and object evidence verification"
+      },
+      {
+        "kind": "textbox",
+        "text": "Zijie Wang\nSTAT3799\n22 October 2026"
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n本次更新保留10月17日的配对实验记录，并补入随后两轮真实诊断实验、对象证据协议修订、作者元数据核查和人工复核进度。截止2026年10月22日，近期新增27次模型调用。对象核验模块尚未通过完整验收，人工复核只有第一帧的部分草稿，尚未完成。\n\nSources:\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/count_diagnostic12/comparison.json\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/analysis.json\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/FINDINGS.txt\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/revision_status.json\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/PROTOCOL.txt\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/metadata_findings.txt\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/human_review/submissions/20261020_004732/feedback.txt\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/human_review/manifest.json"
+    }
+  },
+  {
+    "id": "sl/hwbqtkby",
+    "index": 1,
+    "title": "The API inference workflow now runs",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "The API inference workflow now runs"
+      },
+      {
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  22 Oct 2026"
+      },
+      {
+        "kind": "textbox",
+        "text": "02"
+      },
+      {
+        "kind": "textbox",
+        "text": "Existing GPT4Scene images"
+      },
+      {
+        "kind": "textbox",
+        "text": "Marked frames and precomputed BEV maps"
+      },
+      {
+        "kind": "textbox",
+        "text": "Qwen3-VL-Plus API"
+      },
+      {
+        "kind": "textbox",
+        "text": "Beijing region. Local image preparation,\nanswer scoring and per-call logs."
+      },
+      {
+        "kind": "textbox",
+        "text": "No local model training or 3D reconstruction"
+      },
+      {
+        "kind": "image"
+      },
+      {
+        "kind": "textbox",
+        "text": "First successful question"
+      },
+      {
+        "kind": "textbox",
+        "text": "“What color is the chair in the kitchen?”"
+      },
+      {
+        "kind": "textbox",
+        "text": "Model: brown     Reference: brown / dark brown"
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\nAPI已经恢复访问，样例数据、输入准备、接口适配、真实回答和评分日志均已完成。第一个样例正确回答厨房椅子的颜色。图中是该样例实际使用的标记帧拼图，首次成功推理也使用了BEV。此前用香港身份信息进行支付验证时多次触发风控，学生报告切换回国内北京节点后恢复访问。\n个人电脑只承担下载、图像处理和记录，模型计算由API服务完成。\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\nImage: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/scanqa_scene0011_00_q0/frames.jpg\nFirst result: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/scanqa_scene0011_00_q0/predictions.jsonl"
+    }
+  },
+  {
+    "id": "sl/ofy9wn61",
+    "index": 2,
+    "title": "Paired pilot: identical frames, with or without BEV",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "Paired pilot: identical frames, with or without BEV"
+      },
+      {
+        "kind": "textbox",
+        "text": "10 ScanQA questions across 3 scenes: 3 color, 3 count, 4 spatial"
+      },
+      {
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  22 Oct 2026"
+      },
+      {
+        "kind": "textbox",
+        "text": "03"
+      },
+      {
+        "kind": "textbox",
+        "text": "A  Marked-frame montage"
+      },
+      {
+        "kind": "image"
+      },
+      {
+        "kind": "textbox",
+        "text": "B  Same montage + BEV"
+      },
+      {
+        "kind": "image"
+      },
+      {
+        "kind": "textbox",
+        "text": "8 marked frames per scene. One response per condition. Reference answers stay outside the request."
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n每道题使用同一个模型。A输入一张8帧标记拼图，B在相同拼图后加入BEV及必要说明。这一差异包括BEV图像和对应说明，不能只归因于BEV像素。三个场景为scene0011_00、scene0251_00、scene0353_00，问题为有目的选取，属于探索性样本。每条件只运行一次，Q01_B复用历史结果。设置：max_tokens=256，enable_thinking=false，temperature/top_p/seed未设置，模型别名未锁定版本。未向模型发送参考答案。\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\nImages: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/scenes/scene0353_00/frames.jpg\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/scenes/scene0353_00/bev.jpg"
+    }
+  },
+  {
+    "id": "sl/jyx0ra1s",
+    "index": 3,
+    "title": "The pilot shows no BEV gain on these 10 questions",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "The pilot shows no BEV gain on these 10 questions"
+      },
+      {
+        "kind": "textbox",
+        "text": "Normalized exact match, one response per question and condition"
+      },
+      {
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  22 Oct 2026"
+      },
+      {
+        "kind": "textbox",
+        "text": "04"
+      },
+      {
+        "kind": "chart"
+      },
+      {
+        "kind": "textbox",
+        "text": "Correct answers out of 10"
+      },
+      {
+        "kind": "textbox",
+        "text": "+55.1%"
+      },
+      {
+        "kind": "textbox",
+        "text": "input tokens after adding BEV"
+      },
+      {
+        "kind": "table",
+        "text": "Paired change\tQuestions\nWrong to correct\t0\nCorrect to wrong\t1\nSame answer\t9"
+      },
+      {
+        "kind": "textbox",
+        "text": "A small, purposive sample with a single run per condition cannot establish BEV’s general effect."
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\nA为4/10，B为3/10。加入BEV后总输入tokens增加约55.1%，0题从错变对、1题从对变错、9题答案相同。此处Same answer是实际最终回答相同，不是仅指正误标签相同。小样本、同场景内相关性、单次运行和未锁定的模型别名限制结论，不能据此推断BEV一般无效。\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\nChart data: 4 and 3 correct answers out of 10. Token increase calculated from the sums of prompt_tokens in report.rows."
+    }
+  },
+  {
+    "id": "sl/i107q5of",
+    "index": 4,
+    "title": "Paired pilot: all three counting questions failed",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "Paired pilot: all three counting questions failed"
+      },
+      {
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  22 Oct 2026"
+      },
+      {
+        "kind": "textbox",
+        "text": "05"
+      },
+      {
+        "kind": "table",
+        "text": "Question target\tReference\tA / B\tDifference\nBrown chairs left of the brown table\t4\t2 / 2\tUnder by 2\nChairs surrounding the table\t2\t3 / 3\tOver by 1\nChairs in the room\t3\t2 / 2\tUnder by 1"
+      },
+      {
+        "kind": "textbox",
+        "text": "Possible causes to inspect"
+      },
+      {
+        "kind": "textbox",
+        "text": "Missing objects, duplicate objects across frames, or an incorrect\nreference object, viewpoint or spatial region."
+      },
+      {
+        "kind": "textbox",
+        "text": "Scoring caveat"
+      },
+      {
+        "kind": "textbox",
+        "text": "“right” vs “right side” fails exact match. Keep the fixed metric\nand report a separate semantic review."
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n三道计数题分别为qid70、2719、3424。两组均错，少计两题、多计一题。这里只依据公开参考答案描述数字差异，不能仅凭最终答案断定实际错误机制。模型需要提供对象和证据帧才能进一步检查。\nqid3435两组均答right，而参考是right side/to right of it，所以严格EM为0。离线记录标为语义相同，但该复核由助手事后完成，尚未经学生人工确认。后续保留固定的精确匹配主指标，语义复核单列，不静默改分。\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\nQualitative review: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/reviews.json"
+    }
+  },
+  {
+    "id": "sl/x8f69ofe",
+    "index": 5,
+    "title": "Paired pilot: cost and saved records",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "Paired pilot: cost and saved records"
+      },
+      {
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  22 Oct 2026"
+      },
+      {
+        "kind": "textbox",
+        "text": "06"
+      },
+      {
+        "kind": "table",
+        "text": "Execution record\tPilot value\nSuccessful new API calls\t19 / 19\nReused historical response\t1\nTotal evaluated condition cells\t20\nEstimated cost of new calls\tCNY 0.015176\nRounded estimate\tAbout CNY 0.0152"
+      },
+      {
+        "kind": "textbox",
+        "text": "Saved for each question"
+      },
+      {
+        "kind": "textbox",
+        "text": "Model answer and score\n\nInput / output token usage\n\nRequest latency and status"
+      },
+      {
+        "kind": "textbox",
+        "text": "Cost uses the experiment’s nominal rates: CNY 1 / million input tokens and CNY 10 / million output tokens."
+      },
+      {
+        "kind": "textbox",
+        "text": "Actual billing, free quota and discounts remain unchecked."
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n新增调用19次全部成功，另复用1条历史回答，所以两组共20个评测单元。新增调用标价估算为0.015176元，约0.0152元。该估算未核对真实账单，不代表已实际扣费。计价假设为北京地域、输入<=32K、非缓存标价，输入每百万tokens1元、输出10元。A/B成本比较可以计入历史回答原始费用，新增花费则将复用单元设为0。逐题答案、规范化评分、用量和延迟都保留。\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\nPricing assumptions are stored in plan.json and comparison.json, checked 17 Oct 2026.\nPricing source recorded in the experiment: https://help.aliyun.com/zh/model-studio/model-pricing\nCall ledger: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/ledger.json"
+    }
+  },
+  {
+    "id": "sl/gnmp4jqx",
+    "index": 6,
+    "title": "Counting diagnostic: resolution and evidence",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "Counting diagnostic: resolution and evidence"
+      },
+      {
+        "kind": "textbox",
+        "text": "3 development questions, 12 fresh calls, the same 8 frames in every condition"
+      },
+      {
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  22 Oct 2026"
+      },
+      {
+        "kind": "textbox",
+        "text": "07"
+      },
+      {
+        "kind": "table",
+        "text": "Cell size\tResponse\tOutcome across 3 questions\tCost (CNY)\n256 px\tDirect\t3 UNKNOWN\t0.002242\n256 px\tEvidence + merge\t3 unresolved after format normalization\t0.037689\n512 px\tDirect\tTable-side answer 2 correct, 2 UNKNOWN\t0.007330\n512 px\tEvidence + merge\t3 unresolved after format normalization\t0.041027"
+      },
+      {
+        "kind": "textbox",
+        "text": "All 12 calls completed. Total estimated cost: CNY 0.088288"
+      },
+      {
+        "kind": "textbox",
+        "text": "Evidence replies used a Frame prefix. Original failures and the supplemental parsing remain separate."
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n本轮允许UNKNOWN，与上一轮强制短答的口径不同，不能直接比较准确率。四条件使用同8帧与相同排列，从原图分别生成256和512单格拼图。max_tokens=4096，temperature=0，enable_thinking=false，每格一次新调用。高清直接回答仅桌边题给出2且匹配参考。六个枚举回答均使用Frame前缀，严格解析失败；补充解析只去掉冻结帧标签的固定前缀，没有改对象判断或追加请求。补充解析后六项仍覆盖不完整。Direct仅需返回整数即可评分，而Evidence还经过覆盖与未决门槛。结果暴露对象绑定和参照问题，尚未证明枚举有效。费用按冻结的输入1元/百万、输出10元/百万估算，实际账单未知。\n\nSources:\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/count_diagnostic12/comparison.json\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/count_diagnostic12/protocol_deviation.json\nStatus reviewed for the 22 October 2026 update. Local run records are the source of experimental numbers."
+    }
+  },
+  {
+    "id": "sl/fu1gfa1s",
+    "index": 7,
+    "title": "Object verification is still unreliable",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "Object verification is still unreliable"
+      },
+      {
+        "kind": "textbox",
+        "text": "12 specified-ID checks and 3 independent scans of full original frames"
+      },
+      {
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  22 Oct 2026"
+      },
+      {
+        "kind": "textbox",
+        "text": "08"
+      },
+      {
+        "kind": "table",
+        "text": "Check\tObserved result\nClear-chair controls\t3/4 retained. ID 59 remains unresolved.\nTwo historical wrong frames\t1/2 passed rejection. The other reply failed evidence fields.\nUncertain ID association\tID 26 received a confident chair binding without clear support.\nIndependent frame scans\t0/3 meet field rules. Omission recovery remains unmeasured."
+      },
+      {
+        "kind": "textbox",
+        "text": "15/15 API responses completed. Estimated cost: CNY 0.066266"
+      },
+      {
+        "kind": "textbox",
+        "text": "Two fresh-context assistant reviews provide provisional references. Human confirmation is pending."
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n使用完整原图，隐藏旧分类、解释和参考数量。清楚椅子2、3、4保留，59未决。四条正式保留里包含V06：卧室2081帧ID26，不能将保留4解释为4个正确对象。两份助手审查均将这个映射留为未决，尚无人工真值，所以报告不受支持的确定升级风险。历史错帧中一条正确表示不存在且字段有效，另一条也回答不存在但下游证据为空，仍按冻结规则无效。三次扫描的JSON均可解析，但绑定不明时仍输出确定object_id等字段组合违规。未决不当作正确纠错，0个有效扫描不等于没有遗漏。本轮未产生场景总数。\n\nSources:\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/analysis.json\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/FINDINGS.txt\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/object_verify.py\nStatus reviewed for the 22 October 2026 update. Local run records are the source of experimental numbers."
+    }
+  },
+  {
+    "id": "sl/udsvah03",
+    "index": 8,
+    "title": "ID 26 exposes an object-association risk",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "ID 26 exposes an object-association risk"
+      },
+      {
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  22 Oct 2026"
+      },
+      {
+        "kind": "textbox",
+        "text": "09"
+      },
+      {
+        "kind": "image"
+      },
+      {
+        "kind": "textbox",
+        "text": "Same frame, two labels"
+      },
+      {
+        "kind": "textbox",
+        "text": "ID 2 sits within a clearly visible chair. ID 26 lies near the desk edge."
+      },
+      {
+        "kind": "textbox",
+        "text": "The verifier links 26 to that nearby chair, citing proximity as its main support."
+      },
+      {
+        "kind": "textbox",
+        "text": "Both assistant references leave this association unresolved."
+      },
+      {
+        "kind": "textbox",
+        "text": "scene0353_00, frame 2081, full original marked image"
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n图为未经新增标注或裁剪的完整原图。数字2处于蓝色坐垫区域，数字26在桌边附近。模型V06自行写明26位于桌面附近，却因邻近ID2座面/靠背而确认它是椅子，且通过全部字段规则。这说明合法JSON、自洽解释和再次调用本身不能独立保证对应关系。原图中的数字是投影标记，其落点不自动代表所属物体的可见表面。两份盲审对此映射保持未决，尚未获得人工真值；不在此宣布26的真实类别。需要物体边界、可信投影对应、其他视角或人工可检查依据。\n\nSources:\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2081.jpg\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/analysis.json\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/reference_frozen.json\nStatus reviewed for the 22 October 2026 update. Local run records are the source of experimental numbers."
+    }
+  },
+  {
+    "id": "sl/m90b6t0r",
+    "index": 9,
+    "title": "Protocol v2 separates four types of evidence",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "Protocol v2 separates four types of evidence"
+      },
+      {
+        "kind": "textbox",
+        "text": "Implemented offline. Each stage keeps its own evidence and uncertainty."
+      },
+      {
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  22 Oct 2026"
+      },
+      {
+        "kind": "textbox",
+        "text": "10"
+      },
+      {
+        "kind": "table",
+        "text": "Record\tMeaning\nVisible number\tRead digits and a separate number box\nPhysical candidate\tVisible object region, parts and supported category\nNumber-to-object binding\tTraceable support for assigning a number to a physical candidate\nSpatial condition\tA separate target, direction or room-membership assessment"
+      },
+      {
+        "kind": "textbox",
+        "text": "19 fixed synthetic cases passed. Latest offline test record: 99/99."
+      },
+      {
+        "kind": "textbox",
+        "text": "Real binding-support registry is empty. This revision added 0 VLM API calls."
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\nobject_protocol_v2.py已实现四层记录分离、合法不适用分支、逐行故障隔离和依赖冲突处理。编号可读、落在候选框内、靠近物体，都不能单独授权绑定。supported需要外置可追溯支持登记，模型不能自行创建可信来源。当前真实支持登记表为空，scene_count=null，id_merge_allowed=false。原96项测试后因人工草稿完整性提示问题增加3项回归，最新记录99项通过。19个固定合成分支也全部通过。这只验证协议处理逻辑，不表示视觉准确率改善，未对旧实验重评分。\n\nSources:\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/PROTOCOL.txt\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/revision_status.json\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/object_protocol_v2.py\nStatus reviewed for the 22 October 2026 update. Local run records are the source of experimental numbers."
+    }
+  },
+  {
+    "id": "sl/jetc3ut0",
+    "index": 10,
+    "title": "Metadata availability and image correspondence",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "Metadata availability and image correspondence"
+      },
+      {
+        "kind": "textbox",
+        "text": "Author prediction attributes retrieved and inspected on CPU"
+      },
+      {
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  22 Oct 2026"
+      },
+      {
+        "kind": "textbox",
+        "text": "11"
+      },
+      {
+        "kind": "table",
+        "text": "Available\tWhat it supports\tStill missing\n1.25 MB instance attributes\tPredicted class, 3D center and size\tVerified JPEG number-to-instance mapping\nAuthor evaluation code\tInstance-index tracing\tVisible per-frame masks and projection checks\nImage archives checked\tMarked JPG inputs\tLinked geometry, calibration and occlusion evidence"
+      },
+      {
+        "kind": "textbox",
+        "text": "3D attributes do not establish visible pixel ownership."
+      },
+      {
+        "kind": "textbox",
+        "text": "Region-assisted comparison remains pending. Large reconstruction packages were not downloaded."
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n已下载并在CPU安全解析1,248,362字节预测属性文件，含312场景，哈希与作者及上游一致。记录了类别列表长度和locs截断长度不一致的结构问题。预测类别与3D框不是人工真值；具体类别保存在NOT_BLIND侧车，不提供给尚在标注的使用者。已通过HTTP Range读取图片ZIP中心目录，发现的文件均是JPG，没有mask/pose/depth/intrinsics旁车。没有下载约576MB的mask包、约19.3GB的图像深度位姿包或约6.1GB几何包。仍缺实例点mask、同点序几何、对应帧标定/变换、遮挡处理和JPEG编号渲染对应验证。本轮元数据及协议工作没有新增VLM调用。\n\nSources:\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/metadata_findings.txt\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/metadata_audit.json\nhttps://arxiv.org/html/2501.01428v2#S4.SS1\nStatus reviewed for the 22 October 2026 update. Local run records are the source of experimental numbers."
+    }
+  },
+  {
+    "id": "sl/8f2psfyx",
+    "index": 11,
+    "title": "Human review: one partial frame received",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "Human review: one partial frame received"
+      },
+      {
+        "kind": "textbox",
+        "text": "4 original frames and 5 target numbers. Latest submission: 20 October."
+      },
+      {
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  22 Oct 2026"
+      },
+      {
+        "kind": "textbox",
+        "text": "12"
+      },
+      {
+        "kind": "table",
+        "text": "Frame\tTarget number(s)\tCurrent status\nH01: bedroom 2081\t2, 26\tPartial. Revise object boxes and number boxes.\nH02: bedroom 2554\t59\tNot yet filled\nH03: kitchen 1657\t23\tNot yet filled\nH04: kitchen 2033\t23\tNot yet filled"
+      },
+      {
+        "kind": "textbox",
+        "text": "1 partial draft received. No frame is marked complete."
+      },
+      {
+        "kind": "textbox",
+        "text": "24 completion issues include missing fields and unfilled frames."
+      },
+      {
+        "kind": "textbox",
+        "text": "Prior exposure to model results and feedback limits blinding."
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n使用离线页面展示4张原始JPEG，含5个待核编号。已接收学生本人填写的一份草稿，逐字节保存原文件和哈希，没有替学生改分类、坐标和归属。只有H01有5个候选的部分内容；H02-H04未填，四帧reviewed均false，因此没有完成记录或人工核验成功率。C2-C5主要框了红色数字，需要区分物理候选范围和数字框。ID2缺数字框与可见性依据，ID26缺数字框与绑定依据。24条是完成性缺项，不是24个视觉错误。使用者已看过先前结果及本反馈，所以称有先前接触的人工复核，不称完全盲核。空间条件可保持本轮未核验。\n\nSources:\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/revision_status.json\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/human_review/submissions/20261020_004732/feedback.txt\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/human_review/manifest.json\nStatus reviewed for the 22 October 2026 update. Local run records are the source of experimental numbers."
+    }
+  },
+  {
+    "id": "sl/hgzapcr6",
+    "index": 12,
+    "title": "Next checkpoint: four completed frame reviews",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "Next checkpoint: four completed frame reviews"
+      },
+      {
+        "kind": "textbox",
+        "text": "A completed review can retain uncertain associations"
+      },
+      {
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  22 Oct 2026"
+      },
+      {
+        "kind": "textbox",
+        "text": "13"
+      },
+      {
+        "kind": "table",
+        "text": "Step\tRequired record\nRevise H01\tSeparate physical regions from number boxes. Add missing ID 2/26 evidence.\nComplete H02-H04\tReview ID 59 and both ID 23 frames. Preserve uncertainty with reasons.\nExport and inspect\tCheck completeness, image identity and the basis for each association.\nCurate supported records\tAdmit traceable evidence only. Keep unsupported associations unresolved."
+      },
+      {
+        "kind": "textbox",
+        "text": "Spatial conditions may remain “not assessed” in this checkpoint."
+      },
+      {
+        "kind": "textbox",
+        "text": "Completeness and software checks do not establish visual truth."
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n当前最优先是由本人补齐已有记录。物体框覆盖可辨认的物体或可见部分，数字单独画框，不推断不可见完整轮廓。数字落在桌面或坐垫上的位置说明不能独立证明作者实例编号归属。无法确认时选择有歧义或无法建立并写原因，这也是有效完成。逐帧复核后导出完成JSON，再检查来源与依据。保持旧草稿与修订版，不自动把字段齐全升级为可信绑定，不据此生成全场景数量。\n\nSources:\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/human_review/submissions/20261020_004732/feedback.txt\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/PROTOCOL.txt\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/human_review/instructions.txt\nStatus reviewed for the 22 October 2026 update. Local run records are the source of experimental numbers."
+    }
+  },
+  {
+    "id": "sl/6lsnupw7",
+    "index": 13,
+    "title": "Research question and evaluation gates",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "Research question and evaluation gates"
+      },
+      {
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  22 Oct 2026"
+      },
+      {
+        "kind": "textbox",
+        "text": "14"
+      },
+      {
+        "kind": "textbox",
+        "text": "Can object-level evidence checks reduce unsupported bindings\nwhile retaining clear objects at a low API cost?"
+      },
+      {
+        "kind": "table",
+        "text": "Stage\tRequired evidence\tMeasurements\nCurrent development\tReviewed single-frame candidates\tCorrect retention, unsupported promotion and unresolved cases\nRegion comparison, if feasible\tValidated object-region correspondence\tOriginal image vs image with reliable region support\nNew-scene evaluation\tFrozen protocol and separate scenes\tErrors, coverage, latency and all-call cost"
+      },
+      {
+        "kind": "textbox",
+        "text": "Generalization and counting gains remain untested."
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n近期新增两轮实验共27次真实调用，标价估算合计0.154554元，不包括10月17日的配对实验。协议v2和人工界面阶段新增模型调用为0。当前研究验收范围收窄到可定位的单帧对象证据。先检查正确候选保留、无依据肯定、未决和接口失败。只有得到可核验区域后才开展原图与区域辅助对照。若人也无法稳定建立ID归属，保持该映射未决，并以可定位物理候选为近期对象。方法和协议冻结后，再在不同场景评估，包含所有失败/未决，记录完整成本。目前没有可信的补漏成功率、新场景效果或最终计数提升。\n\nSources:\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/count_diagnostic12/comparison.json\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/object_verify15/analysis.json\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/revision_status.json\n/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/metadata_findings.txt\nStatus reviewed for the 22 October 2026 update. Local run records are the source of experimental numbers."
+    }
+  },
+  {
+    "id": "sl/vaxsvy10",
+    "index": 14,
+    "title": "Appendix: question-level pilot results",
+    "elements": [
+      {
+        "kind": "textbox",
+        "text": "Appendix: question-level pilot results"
+      },
+      {
+        "kind": "textbox",
+        "text": "A = marked-frame montage. B = the same montage plus BEV."
+      },
+      {
+        "kind": "textbox",
+        "text": "STAT3799  /  Zijie Wang  /  22 Oct 2026"
+      },
+      {
+        "kind": "textbox",
+        "text": "15"
+      },
+      {
+        "kind": "table",
+        "text": "Q\tTarget\tReference\tA\tB\tEM A/B\nQ01\tChair color\tbrown / dark brown\tbrown\tbrown\t1/1\nQ02\tBrown chairs left of table\t4\t2\t2\t0/0\nQ03\tObject by table under TV\ttrash can\tchair\tchair\t0/0\nQ04\tCabinet color\twhite\twhite\tbrown\t1/0\nQ05\tChairs surrounding table\t2\t3\t3\t0/0\nQ06\tObject left of half-round table\ttrash can\tchair\tchair\t0/0\nQ07\tBed-sheet color\tblue\tblue\tblue\t1/1\nQ08\tChairs in the room\t3\t2\t2\t0/0\nQ09\tObject above calendar\tshelf\tshelf\tshelf\t1/1\nQ10\tWardrobe relative to bed\tright side\tright\tright\t0/0"
+      }
+    ],
+    "notes": {
+      "text": "中文讲解\n本页保留十道题的最终回答与精确匹配得分，便于追踪后续修改。Q01–03: scene0011_00，Q04–06: scene0251_00，Q07–10: scene0353_00。Q01_B复用首条成功回答。目标列为简短标签，部分参考答案采用简写，完整题目和参考答案如下。\nQ1, qid 0, scene0011_00: What color is the chair in the kitchen? Answer the question using a single word or phrase.\nReference: dark brown / brown\nA: brown; B: brown\n\nQ2, qid 70, scene0011_00: How many brown chairs are on the left of the brown table? Answer the question using a single word or phrase.\nReference: 4 / 4\nA: 2; B: 2\n\nQ3, qid 64, scene0011_00: What is next to the table beneath the tv? Answer the question using a single word or phrase.\nReference: trash can / trash can\nA: chair; B: chair\n\nQ4, qid 2713, scene0251_00: What is the color of the cabinet standing at the corner? Answer the question using a single word or phrase.\nReference: white cabinet / white\nA: white; B: brown\n\nQ5, qid 2719, scene0251_00: How many chairs surround the table? Answer the question using a single word or phrase.\nReference: 2 chairs / 2\nA: 3; B: 3\n\nQ6, qid 2741, scene0251_00: What is on the left of the table? Answer the question using a single word or phrase.\nReference: trash can / trash can\nA: chair; B: chair\n\nQ7, qid 3417, scene0353_00: What color are the bed sheets on the top of the bunk bed? Answer the question using a single word or phrase.\nReference: blue / blue\nA: blue; B: blue\n\nQ8, qid 3424, scene0353_00: How many chairs are in the room? Answer the question using a single word or phrase.\nReference: 3 / 3 chairs\nA: 2; B: 2\n\nQ9, qid 3425, scene0353_00: What is directly above the calendar? Answer the question using a single word or phrase.\nReference: shelf / shelf\nA: shelf; B: shelf\n\nQ10, qid 3435, scene0353_00: To what side of the bed is the wardrobe cabinet located? Answer the question using a single word or phrase.\nReference: right side / to right of it\nA: right; B: right\n\nSources: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/comparison.json\nExperiment protocol: /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/plan.json\nMethod reference: https://arxiv.org/abs/2501.01428\nPublic preprocessed images and annotations: https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation\n"
+    }
+  }
+]

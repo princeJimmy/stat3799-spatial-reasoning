@@ -1,0 +1,72 @@
+{
+  "source": "comparison.json",
+  "row_count": 12,
+  "offline_objects": 21,
+  "model_evidence_records": 131,
+  "summary": {
+    "C1": {
+      "label": "256格·直接计数",
+      "n": 3,
+      "api_ok": 3,
+      "resolved": 0,
+      "correct": 0,
+      "correct_over_all": 0,
+      "unresolved_or_invalid": 3,
+      "mae_resolved_only": null,
+      "estimated_cny": 0.002242,
+      "input_tokens": 2182,
+      "output_tokens": 6,
+      "image_tokens": 1638
+    },
+    "C2": {
+      "label": "256格·枚举后合并",
+      "n": 3,
+      "api_ok": 3,
+      "resolved": 0,
+      "correct": 0,
+      "correct_over_all": 0,
+      "unresolved_or_invalid": 3,
+      "mae_resolved_only": null,
+      "estimated_cny": 0.037689,
+      "input_tokens": 3139,
+      "output_tokens": 3455,
+      "image_tokens": 1638
+    },
+    "C3": {
+      "label": "512格·直接计数",
+      "n": 3,
+      "api_ok": 3,
+      "resolved": 1,
+      "correct": 1,
+      "correct_over_all": 0.3333333333333333,
+      "unresolved_or_invalid": 2,
+      "mae_resolved_only": 0,
+      "estimated_cny": 0.00733,
+      "input_tokens": 7270,
+      "output_tokens": 6,
+      "image_tokens": 6726
+    },
+    "C4": {
+      "label": "512格·枚举后合并",
+      "n": 3,
+      "api_ok": 3,
+      "resolved": 0,
+      "correct": 0,
+      "correct_over_all": 0,
+      "unresolved_or_invalid": 3,
+      "mae_resolved_only": null,
+      "estimated_cny": 0.041027,
+      "input_tokens": 8227,
+      "output_tokens": 3280,
+      "image_tokens": 6726
+    }
+  },
+  "total_estimated_cny": 0.088288,
+  "formula_error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
+  "price_change_test": "passed",
+  "blank_zero_usage_test": "passed",
+  "unresolved_answer_test": "passed",
+  "export_reread": "passed",
+  "calculation_engine": "artifact-tool",
+  "native_excel_engine": "not run"
+}

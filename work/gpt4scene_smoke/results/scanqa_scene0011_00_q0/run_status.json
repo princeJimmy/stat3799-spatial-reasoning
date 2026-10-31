@@ -1,0 +1,52 @@
+{
+  "sample_id": "scanqa:val:scene0011_00:0",
+  "provider": "qwen",
+  "model": "qwen3-vl-plus",
+  "condition": "frames_bev",
+  "endpoint": "https://ws-rbkiesb391tkplft.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "image_count": 2,
+  "request_bytes": 394404,
+  "cache_key": "1b3137651d3fb01dfe6ca332d36648a9cff91459baba172fa30d08ba93b8abbe",
+  "prompt_version": "prepared_global_local_short_answer_v1",
+  "reference_answers_in_request": false,
+  "api_called": true,
+  "elapsed_seconds": 1.101,
+  "dataset": "scanqa",
+  "split": "val",
+  "scene_id": "scene0011_00",
+  "qid": 0,
+  "prompt": "What color is the chair in the kitchen? Answer the question using a single word or phrase.",
+  "ref_captions": [
+    "dark brown",
+    "brown"
+  ],
+  "image_paths": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/scanqa_scene0011_00_q0/frames.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/scanqa_scene0011_00_q0/bev.jpg"
+  ],
+  "status": "ok",
+  "pred": "brown",
+  "usage": {
+    "prompt_tokens": 1046,
+    "completion_tokens": 2,
+    "total_tokens": 1048,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 956,
+      "text_tokens": 90,
+      "cached_tokens": 0
+    }
+  },
+  "response_id": "chatcmpl-96c60efe-7380-99c4-b64b-8e591a27fccd",
+  "finish_reason": "stop",
+  "returned_model": "qwen3-vl-plus",
+  "pred_normalized": "brown",
+  "ref_normalized": [
+    "brown",
+    "dark brown"
+  ],
+  "normalized_em": 1,
+  "scoring_version": "strict_nfkc_casefold_number_article_v1"
+}

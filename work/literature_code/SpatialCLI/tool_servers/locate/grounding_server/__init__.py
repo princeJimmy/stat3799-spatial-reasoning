@@ -1,0 +1,2 @@
+"""LocateAnything REST server package."""
+

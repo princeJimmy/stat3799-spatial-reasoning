@@ -1,0 +1,140 @@
+tools:
+  - class_name: verl.tools.mobot_tools.MoBotLocateTool
+    config: {type: native, url: 'http://127.0.0.1:9028/v1/grounding/locate', timeout: 1800}
+    tool_schema:
+      type: function
+      function:
+        name: query_locate
+        description: >-
+          Locate every visible instance matching a short language description. Use this when exact object
+          positions, centers, boxes, counts, or left/right order depend on reliable grounding. Query a concrete
+          visual category and attributes only. For 'closest', 'farthest', 'leftmost', or 'second' questions, do not
+          put that relation in the query: locate all instances of the base category, then compare their returned
+          centers or query their depths. All benchmark geometry and tool coordinates use the same normalized 0-999
+          image space. The tool returns bbox_2d and point_2d in that space; pass point_2d directly to query_depth
+          when needed. It may return zero, one, or several instances; do not assume the first instance is the only
+          one. Prefer this tool for answers that require explicit path points, object markers, or boxes. Answer
+          simple categorical left/right yes-no questions directly when visually clear. It cannot infer five-point
+          grasp-finger geometry or projected 3D cuboid corners from a 2D box, so do not treat its center or box
+          corners as those answers. Tools are optional. In a multi-image or sampled-video task, omit image_indices
+          to use all images, or provide one or more 1-based image/frame numbers to select a subset.
+        parameters:
+          type: object
+          properties:
+            query:
+              type: string
+              description: 'Concrete visual category/attributes, without positional or depth superlatives.'
+            image_indices:
+              type: array
+              items: {type: integer, minimum: 1}
+              minItems: 1
+              uniqueItems: true
+              description: >-
+                Optional 1-based image/frame numbers. Omit to use the only image in a single-image task or all
+                images jointly in a multi-image task.
+          required: [query]
+
+  - class_name: verl.tools.mobot_tools.MoBotSegmentTool
+    config: {type: native, url: 'http://127.0.0.1:9079/v1/segment', timeout: 1800}
+    tool_schema:
+      type: function
+      function:
+        name: query_segment
+        description: >-
+          Segment every visible instance matching a short language description. Use this for exact object
+          boundaries, occupied regions, shapes, containment, overlap, or placement areas; use query_locate instead
+          when centers, counts, or simple left/right order are sufficient. Pass a concrete visual category/attributes
+          only, without closest/leftmost/second relations, and do not pass a box. All benchmark geometry and tool
+          coordinates use the same normalized 0-999 image space. Each returned instance contains bbox_2d, point_2d,
+          and polygon_2d in that space. The point is the mask bounding-box center and is easiest to use for paths or
+          object markers. polygon_2d is a list because one mask may have disconnected parts. Prefer this tool for
+          object markers, occupied regions, and boundary-sensitive coordinate tasks. Do not use a mask center or
+          polygon as five-point grasp-finger geometry or projected 3D cuboid corners. Answer categorical yes-no and
+          relative-depth questions directly unless an exact boundary is genuinely required. Tools are optional. In
+          a multi-image or sampled-video task, omit image_indices to use all images, or provide one or more 1-based
+          image/frame numbers to select a subset.
+        parameters:
+          type: object
+          properties:
+            query: {type: string, description: 'Short description of the target instances.'}
+            image_indices:
+              type: array
+              items: {type: integer, minimum: 1}
+              minItems: 1
+              uniqueItems: true
+              description: >-
+                Optional 1-based image/frame numbers. Omit to use the only image in a single-image task or all
+                images jointly in a multi-image task.
+          required: [query]
+
+  - class_name: verl.tools.mobot_tools.MoBotDepthTool
+    config: {type: native, url: 'http://127.0.0.1:9059/v1/depth/metric-points', timeout: 1800}
+    tool_schema:
+      type: function
+      function:
+        name: query_depth
+        description: >-
+          Query depth at one or more image points. Pass every point needed for a closer/farther, front/behind, or
+          distance comparison in one call. Point coordinates are normalized to 0-999 and the number of points is
+          unrestricted. For named objects, first use query_locate to obtain their center points, then query all
+          centers together. Each result contains depth_m, an estimated camera-axis distance in meters; larger means
+          farther. Monocular depth estimates can be noisy: answer directly when the relative depth is already
+          visually clear, and call this tool only when depth is essential and genuinely ambiguous. In a multi-image
+          or sampled-video task, omit image_indices to use all images, or provide one or more 1-based image/frame
+          numbers to select a subset.
+        parameters:
+          type: object
+          properties:
+            points:
+              type: array
+              minItems: 1
+              description: 'One or more [x, y] points in normalized 0-999 coordinates.'
+              items:
+                type: array
+                items: {type: number}
+                minItems: 2
+                maxItems: 2
+            image_indices:
+              type: array
+              items: {type: integer, minimum: 1}
+              minItems: 1
+              uniqueItems: true
+              description: >-
+                Optional 1-based image/frame numbers. Omit to use the only image in a single-image task or all
+                images jointly in a multi-image task.
+          required: [points]
+
+  - class_name: verl.tools.mobot_tools.MoBotPoseTool
+    config: {type: native, url: 'http://127.0.0.1:9099/v1/pose', timeout: 1800}
+    tool_schema:
+      type: function
+      function:
+        name: query_pose
+        description: >-
+          Query a named object's facing direction in one image, or camera motion across images. For an object, pass
+          only a short visible description. The result returns visible_side (the object's side facing the camera)
+          and facing_direction_camera, where front means deeper into the image, back means toward the camera, and
+          left/right are the viewer's image sides. For viewpoint change, pass exactly query='camera motion'. Each
+          result describes to_image relative to from_image. Use position only for questions about the camera's
+          shooting location or movement; use view_rotation only for questions about where the view turns. direction
+          directly matches ordinary words such as forward-right, left, up, or clockwise. position.axes uses signed
+          right-handed coordinates where +X=right, +Y=up, and -Z=forward. view_rotation.axes is the signed camera-pose
+          rotation and should be used directly only when answer choices explicitly mention positive/negative X/Y/Z
+          axes; for ordinary turn words use view_rotation.direction. same-position means no reliable translation.
+          Omit image_indices for image 2 relative to image 1; reverse them only when the question explicitly asks for
+          image 1 relative to image 2. Use object mode only for object orientation and camera-motion mode only for
+          actual viewpoint change; otherwise answer directly. In a multi-image or sampled-video task, omit
+          image_indices to use all images, or provide one or more 1-based image/frame numbers to select a subset.
+        parameters:
+          type: object
+          properties:
+            query: {type: string, description: "Object description, or 'camera motion'."}
+            image_indices:
+              type: array
+              items: {type: integer, minimum: 1}
+              minItems: 1
+              uniqueItems: true
+              description: >-
+                Optional 1-based image/frame numbers. Omit to use the only image in a single-image task or all
+                images jointly in a multi-image task.
+          required: [query]

@@ -1,0 +1,46 @@
+零新增调用：修改接受开发回放
+默认保留A；以下候选均在已有结果被看过之后开发，不是独立评估，不自动部署。
+规则函数只接收白名单运行时信号，不接收题号、场景、参考数量或正确性。完整20题和14题参考分层均保留；固定7案例包仅供错误覆盖。
+
+规则 | 全20题正确 | 无已解析数量冲突14题正确 | 接受修改 | 纠正/改错 | 完整流程 | 历史估算元
+始终保留A | 7/20 | 6/14 | 0 | 0/0 | A | 0.022933
+始终采用D | 7/20 | 5/14 | 11 | 4/4 | A+D | 0.091741
+字段检查通过才接受 | 7/20 | 5/14 | 9 | 3/3 | A+D | 0.091741
+声明规则检查通过才接受 | 9/20 | 7/14 | 7 | 4/2 | A+D | 0.091741
+字段与声明规则均通过 | 8/20 | 6/14 | 6 | 3/2 | A+D | 0.091741
+C与D答案一致才接受 | 5/20 | 5/14 | 6 | 1/3 | A+C+D | 0.146099
+仅接受有新增可见声明的数值增加 | 9/20 | 8/14 | 3 | 2/0 | A+D | 0.091741
+拒绝全部数值减数（偏差对照） | 11/20 | 8/14 | 6 | 4/0 | A+D | 0.091741
+
+选择性接受不会退还已经调用D的费用。C/D一致性规则还需要额外的C调用。当前离线回放新增调用0、费用0。
+
+固定7案例（历史两题D缺失，不得填造正确修改）：
+案例 | 用途 | A→D | 方向 | 操作/理由 | 引用帧 | 字段/声明检查 | 参考数量 | D匹配
+evidence_integration20_Q11 | incorrect_merge | 2→1 | decrease | merge/same physical board viewed from different angles | ['0', '1426'] | False/False | [2] | False
+evidence_integration20_Q12 | incorrect_merge | 2→1 | decrease | exclude/duplicate | ['0', '1426'] | True/True | [2] | False
+evidence_integration20_Q16 | incorrect_exclusion | 2→1 | decrease | exclude/not_seen | ['0', '3097'] | True/False | [2] | False
+evidence_integration20_Q07 | corrected_undercount | 1→2 | increase | add/new_visible; reinterpret/pairing confirmed across views | ['0', '1023'] | False/True | [2] | True
+evidence_integration20_Q15 | corrected_undercount | 1→2 | increase | add/new_visible; exclude/relation_mismatch | ['2237', '3097'] | True/True | [2] | True
+paired10_Q05 | known_overcount_without_D | 3→None | not_observed | 无D提案 | 未形成D引用 | 不可回放 | [2] | None
+keyframe20_Q17 | known_overcount_without_D | 4→None | not_observed | 无D提案 | 未形成D引用 | 不可回放 | [3] | None
+
+所有改变答案的逐题选择：
+题号 | A→D | 方向 | A/D是否正确 | 各规则是否接受修改
+Q02 | 1→0 | decrease | False/False | ['take_D', 'metadata', 'agree_CD']
+Q07 | 1→2 | increase | False/True | ['take_D', 'policy', 'agree_CD', 'increase_new_visible', 'no_decrease_control']
+Q09 | UNKNOWN→0 | from_unknown | False/False | ['take_D', 'metadata', 'no_decrease_control']
+Q11 | 2→1 | decrease | True/False | ['take_D']
+Q12 | 2→1 | decrease | True/False | ['take_D', 'metadata', 'policy', 'metadata_policy', 'agree_CD']
+Q13 | 0→1 | increase | False/False | ['take_D', 'metadata', 'policy', 'metadata_policy', 'agree_CD', 'increase_new_visible', 'no_decrease_control']
+Q14 | 2→1 | decrease | True/False | ['take_D', 'metadata', 'policy', 'metadata_policy', 'agree_CD']
+Q15 | 1→2 | increase | False/True | ['take_D', 'metadata', 'policy', 'metadata_policy', 'increase_new_visible', 'no_decrease_control']
+Q16 | 2→1 | decrease | True/False | ['take_D', 'metadata', 'agree_CD']
+Q19 | UNKNOWN→2 | from_unknown | False/True | ['take_D', 'metadata', 'policy', 'metadata_policy', 'no_decrease_control']
+Q20 | UNKNOWN→3 | from_unknown | False/True | ['take_D', 'metadata', 'policy', 'metadata_policy', 'no_decrease_control']
+
+结构性减数能力：
+允许减数的代码分支不等于已验证有益减数。历史两题均缺D提案，真实有益减数提案数量为0；拒绝全部减数或仅接受增加的候选必然无法接受任何有益减数。
+
+重点反例：Q12/Q14字段与声明合规仍错误减数；Q07字段异常却纠正；Q15同时含add与exclude，不宜用‘全部操作只能add’来筛选；C/D一致会共同接受错误修改。
+
+完整结果含一致/冲突/不可解析参考分层、逐题选择、纠正与破坏题号，见replay_results.json。该回放不提供新场景泛化证据。

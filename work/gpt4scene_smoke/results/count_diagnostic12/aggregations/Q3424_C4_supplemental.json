@@ -1,0 +1,430 @@
+{
+  "rule": "frame_label_prefix_v1",
+  "changes": [
+    {
+      "path": "observations[0].frame_id",
+      "before": "Frame 2081",
+      "after": "2081"
+    },
+    {
+      "path": "observations[1].frame_id",
+      "before": "Frame 851",
+      "after": "851"
+    },
+    {
+      "path": "observations[2].frame_id",
+      "before": "Frame 2554",
+      "after": "2554"
+    },
+    {
+      "path": "observations[3].frame_id",
+      "before": "Frame 2081",
+      "after": "2081"
+    },
+    {
+      "path": "observations[4].frame_id",
+      "before": "Frame 0",
+      "after": "0"
+    },
+    {
+      "path": "observations[5].frame_id",
+      "before": "Frame 1702",
+      "after": "1702"
+    },
+    {
+      "path": "observations[6].frame_id",
+      "before": "Frame 2932",
+      "after": "2932"
+    },
+    {
+      "path": "observations[7].frame_id",
+      "before": "Frame 0",
+      "after": "0"
+    },
+    {
+      "path": "observations[8].frame_id",
+      "before": "Frame 2932",
+      "after": "2932"
+    },
+    {
+      "path": "observations[9].frame_id",
+      "before": "Frame 2932",
+      "after": "2932"
+    }
+  ],
+  "analysis_status": "unresolved",
+  "aggregation": {
+    "scope": {
+      "anchor_id": null,
+      "reference_frame_id": null,
+      "interpretation": "count all chairs visible across any frame in the indoor scene",
+      "ambiguous": false
+    },
+    "coverage": {
+      "complete": false,
+      "unresolved": [
+        "no view shows full room layout; possible chairs hidden behind furniture (e.g., behind desk, under bed, or in doorway area in Frame 1229/2932)",
+        "orange cloth-covered object (ID 27) in Frame 2932 may conceal a chair but no structural evidence visible",
+        "only two distinct chairs (IDs 2 and 59) are unambiguously identifiable across frames"
+      ]
+    },
+    "complete_claim": false,
+    "raw_observations": [
+      {
+        "object_id": "2",
+        "frame_id": "Frame 2081",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "wooden stool with blue cushion, positioned under desk, clearly a chair-like seat",
+        "unresolved": []
+      },
+      {
+        "object_id": "59",
+        "frame_id": "Frame 851",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "black office-style chair with wheels, partially visible behind desk",
+        "unresolved": []
+      },
+      {
+        "object_id": "59",
+        "frame_id": "Frame 2554",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "same black wheeled office chair, now more visible under desk, consistent ID and appearance",
+        "unresolved": []
+      },
+      {
+        "object_id": "59",
+        "frame_id": "Frame 2081",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "black wheeled chair (ID 59) visible at left edge of frame, same as in Frames 851 and 2554",
+        "unresolved": []
+      },
+      {
+        "object_id": "5",
+        "frame_id": "Frame 0",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "dark object labeled 5 on couch; appears to be a pillow or cushion, not clearly a chair",
+        "unresolved": [
+          "object 5 is part of sofa, not a separate chair"
+        ]
+      },
+      {
+        "object_id": "5",
+        "frame_id": "Frame 1702",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "same dark object 5 on couch, still ambiguous whether it's a separate seat or part of sofa",
+        "unresolved": [
+          "object 5 is part of sofa, not a separate chair"
+        ]
+      },
+      {
+        "object_id": "5",
+        "frame_id": "Frame 2932",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "object 5 again on couch; no evidence it is a standalone chair",
+        "unresolved": [
+          "object 5 is part of sofa, not a separate chair"
+        ]
+      },
+      {
+        "object_id": "1",
+        "frame_id": "Frame 0",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "small dark object labeled 1 on couch, likely a pillow or throw, not a chair",
+        "unresolved": [
+          "object 1 is on sofa, not a separate chair"
+        ]
+      },
+      {
+        "object_id": "1",
+        "frame_id": "Frame 2932",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "same object 1 on couch, no chair features visible",
+        "unresolved": [
+          "object 1 is on sofa, not a separate chair"
+        ]
+      },
+      {
+        "object_id": "7",
+        "frame_id": "Frame 2932",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "object 7 on far right of couch; appears to be part of sofa arm or cushion, not a chair",
+        "unresolved": [
+          "object 7 is part of sofa, not a separate chair"
+        ]
+      }
+    ],
+    "normalized_observations": [
+      {
+        "object_id": "2",
+        "frame_id": "2081",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "wooden stool with blue cushion, positioned under desk, clearly a chair-like seat",
+        "unresolved": [],
+        "observation_index": 0
+      },
+      {
+        "object_id": "59",
+        "frame_id": "851",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "black office-style chair with wheels, partially visible behind desk",
+        "unresolved": [],
+        "observation_index": 1
+      },
+      {
+        "object_id": "59",
+        "frame_id": "2554",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "same black wheeled office chair, now more visible under desk, consistent ID and appearance",
+        "unresolved": [],
+        "observation_index": 2
+      },
+      {
+        "object_id": "59",
+        "frame_id": "2081",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "black wheeled chair (ID 59) visible at left edge of frame, same as in Frames 851 and 2554",
+        "unresolved": [],
+        "observation_index": 3
+      },
+      {
+        "object_id": "5",
+        "frame_id": "0",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "dark object labeled 5 on couch; appears to be a pillow or cushion, not clearly a chair",
+        "unresolved": [
+          "object 5 is part of sofa, not a separate chair"
+        ],
+        "observation_index": 4
+      },
+      {
+        "object_id": "5",
+        "frame_id": "1702",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "same dark object 5 on couch, still ambiguous whether it's a separate seat or part of sofa",
+        "unresolved": [
+          "object 5 is part of sofa, not a separate chair"
+        ],
+        "observation_index": 5
+      },
+      {
+        "object_id": "5",
+        "frame_id": "2932",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "object 5 again on couch; no evidence it is a standalone chair",
+        "unresolved": [
+          "object 5 is part of sofa, not a separate chair"
+        ],
+        "observation_index": 6
+      },
+      {
+        "object_id": "1",
+        "frame_id": "0",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "small dark object labeled 1 on couch, likely a pillow or throw, not a chair",
+        "unresolved": [
+          "object 1 is on sofa, not a separate chair"
+        ],
+        "observation_index": 7
+      },
+      {
+        "object_id": "1",
+        "frame_id": "2932",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "same object 1 on couch, no chair features visible",
+        "unresolved": [
+          "object 1 is on sofa, not a separate chair"
+        ],
+        "observation_index": 8
+      },
+      {
+        "object_id": "7",
+        "frame_id": "2932",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "object 7 on far right of couch; appears to be part of sofa arm or cushion, not a chair",
+        "unresolved": [
+          "object 7 is part of sofa, not a separate chair"
+        ],
+        "observation_index": 9
+      }
+    ],
+    "groups": [
+      {
+        "object_id": "2",
+        "frames": [
+          "2081"
+        ],
+        "observation_indices": [
+          0
+        ],
+        "decision": "confirmed",
+        "reasons": []
+      },
+      {
+        "object_id": "59",
+        "frames": [
+          "851",
+          "2081",
+          "2554"
+        ],
+        "observation_indices": [
+          1,
+          2,
+          3
+        ],
+        "decision": "confirmed",
+        "reasons": []
+      },
+      {
+        "object_id": "5",
+        "frames": [
+          "0",
+          "1702",
+          "2932"
+        ],
+        "observation_indices": [
+          4,
+          5,
+          6
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "object_id": "1",
+        "frames": [
+          "0",
+          "2932"
+        ],
+        "observation_indices": [
+          7,
+          8
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "object_id": "7",
+        "frames": [
+          "2932"
+        ],
+        "observation_indices": [
+          9
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      }
+    ],
+    "confirmed_ids": [
+      "2",
+      "59"
+    ],
+    "confirmed_count": 2,
+    "excluded_ids": [],
+    "excluded_unknown_observations": [],
+    "unresolved_items": [
+      {
+        "kind": "object_conflict",
+        "object_id": "5",
+        "frames": [
+          "0",
+          "1702",
+          "2932"
+        ],
+        "observation_indices": [
+          4,
+          5,
+          6
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "kind": "object_conflict",
+        "object_id": "1",
+        "frames": [
+          "0",
+          "2932"
+        ],
+        "observation_indices": [
+          7,
+          8
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "kind": "object_conflict",
+        "object_id": "7",
+        "frames": [
+          "2932"
+        ],
+        "observation_indices": [
+          9
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "kind": "coverage_unresolved",
+        "details": [
+          "no view shows full room layout; possible chairs hidden behind furniture (e.g., behind desk, under bed, or in doorway area in Frame 1229/2932)",
+          "orange cloth-covered object (ID 27) in Frame 2932 may conceal a chair but no structural evidence visible",
+          "only two distinct chairs (IDs 2 and 59) are unambiguously identifiable across frames"
+        ]
+      }
+    ],
+    "unresolved_count": 4,
+    "raw_observation_count": 10,
+    "duplicate_observation_count": 0,
+    "unique_readable_ids": 5,
+    "resolved_total": null,
+    "interpretation_note": "Confirmed means consistent model-supplied records, not independently verified objects. Complete coverage is a model claim. An unresolved confirmed_count is not a final total."
+  },
+  "prediction": null,
+  "exact_match": null,
+  "absolute_error": null
+}

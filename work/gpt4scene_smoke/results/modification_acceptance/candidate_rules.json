@@ -1,0 +1,104 @@
+{
+  "version": "modification_acceptance_development_v1",
+  "created_at": "2026-10-23T17:41:22.343264+00:00",
+  "status": "posthoc_development_candidates_not_preregistered_test",
+  "prior_outputs_and_scores_already_known": true,
+  "rules": [
+    {
+      "id": "keep_A",
+      "name": "始终保留A",
+      "requires": [
+        "A"
+      ],
+      "condition": "No revised answer is used.",
+      "allows_numeric_decrease": false,
+      "role": "default_baseline"
+    },
+    {
+      "id": "take_D",
+      "name": "始终采用D",
+      "requires": [
+        "A",
+        "D"
+      ],
+      "condition": "Use D verbatim, including UNKNOWN or failed output; no fallback.",
+      "allows_numeric_decrease": true,
+      "role": "review_baseline"
+    },
+    {
+      "id": "metadata",
+      "name": "字段检查通过才接受",
+      "requires": [
+        "A",
+        "D"
+      ],
+      "condition": "Usable changed D and metadata_valid.",
+      "allows_numeric_decrease": true,
+      "role": "candidate"
+    },
+    {
+      "id": "policy",
+      "name": "声明规则检查通过才接受",
+      "requires": [
+        "A",
+        "D"
+      ],
+      "condition": "Usable changed D and policy_valid.",
+      "allows_numeric_decrease": true,
+      "role": "candidate"
+    },
+    {
+      "id": "metadata_policy",
+      "name": "字段与声明规则均通过",
+      "requires": [
+        "A",
+        "D"
+      ],
+      "condition": "Usable changed D and both metadata_valid/policy_valid.",
+      "allows_numeric_decrease": true,
+      "role": "candidate"
+    },
+    {
+      "id": "agree_CD",
+      "name": "C与D答案一致才接受",
+      "requires": [
+        "A",
+        "C",
+        "D"
+      ],
+      "condition": "Usable changed D and C answer from a separate call equals D; correlated same-model agreement is not truth.",
+      "allows_numeric_decrease": true,
+      "role": "extra_call_diagnostic"
+    },
+    {
+      "id": "increase_new_visible",
+      "name": "仅接受有新增可见声明的数值增加",
+      "requires": [
+        "A",
+        "D"
+      ],
+      "condition": "Known numeric A, D>A, and at least one add/new_visible declaration; other changes may coexist. Reject UNKNOWN conversions and all decreases.",
+      "allows_numeric_decrease": false,
+      "role": "narrow_undercount_candidate"
+    },
+    {
+      "id": "no_decrease_control",
+      "name": "拒绝全部数值减数（偏差对照）",
+      "requires": [
+        "A",
+        "D"
+      ],
+      "condition": "Accept numeric increases or UNKNOWN-to-number, reject all numeric decreases and number-to-UNKNOWN. Not a validated general rule.",
+      "allows_numeric_decrease": false,
+      "role": "sample_bias_control"
+    }
+  ],
+  "case_id_or_scene_rules_forbidden": true,
+  "reference_fields_forbidden_in_selectors": true,
+  "production_default": "keep_A",
+  "fresh_evaluation_done": false,
+  "source_sha256": {
+    "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/modification_acceptance.py",
+    "sha256": "9df1fab741f93c29c07ae8d46566726a64768e3553d9de8fb7a933dae5605ddb"
+  }
+}

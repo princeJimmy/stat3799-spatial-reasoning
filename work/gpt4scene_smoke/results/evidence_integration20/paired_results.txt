@@ -1,0 +1,79 @@
+全局证据整合复核：新20题/10场景，A共享初答、C原复核、D新复核
+评分：explicit_nonnegative_cardinal_any_reference_v2
+C/D初答、选帧、图像、模型和256输出上限相同；比较提示及简短结构化输出这一整套方法。
+总分母20；UNKNOWN/请求失败/无有效答案均计错，不回退初答。参考数量冲突保留在主结果并单列。
+
+组别 | 正确/20 | 准确率 | UNKNOWN | 无效输出 | 请求失败 | 阻塞
+A | 7/20 | 35.0% | 4 | 0 | 0 | 0
+C | 4/20 | 20.0% | 4 | 0 | 0 | 0
+D | 7/20 | 35.0% | 1 | 0 | 0 | 0
+
+配对变化：
+C_vs_A：纠正1，改错4；答案改变7；初始正确7题中的破坏比例57.1%。
+D_vs_A：纠正4，改错4；答案改变11；初始正确7题中的破坏比例57.1%。
+D_vs_C：纠正4，改错1；答案改变6；初始正确4题中的破坏比例25.0%。
+
+参考数量分层（预先固定；不按模型结果筛题）：
+consistent，N=14，题号=['Q02', 'Q03', 'Q04', 'Q05', 'Q06', 'Q07', 'Q08', 'Q09', 'Q11', 'Q12', 'Q13', 'Q15', 'Q16', 'Q17']，A:6/14；C:4/14；D:5/14
+conflicting，N=6，题号=['Q01', 'Q10', 'Q14', 'Q18', 'Q19', 'Q20']，A:1/6；C:0/6；D:2/6
+unscorable，N=0，题号=[]，A:0/0；C:0/0；D:0/0
+部分参考不可解析题号：['Q09', 'Q16']
+
+逐题对照：
+题号 | 场景 | 参考数量 | 分层 | A | C | D | A选帧 | D声明检查
+Q01 | scene0095_00 | [6, 10] | conflicting | 3 × [ok] | 3 × [ok] | 3 × [ok] | ['0', '1155'] | metadata=True, policy=True
+Q02 | scene0095_00 | [2] | consistent | 1 × [ok] | 0 × [ok] | 0 × [ok] | ['1627'] | metadata=True, policy=False
+Q03 | scene0050_00 | [2] | consistent | 0 × [ok] | 0 × [ok] | 0 × [ok] | ['0'] | metadata=True, policy=True
+Q04 | scene0050_00 | [2] | consistent | 0 × [ok] | 0 × [ok] | 0 × [ok] | ['3248'] | metadata=True, policy=True
+Q05 | scene0144_00 | [1] | consistent | 1 ✓ [ok] | 1 ✓ [ok] | 1 ✓ [ok] | ['0'] | metadata=True, policy=True
+Q06 | scene0144_00 | [2] | consistent | 2 ✓ [ok] | 0 × [ok] | 2 ✓ [ok] | ['0', '1413'] | metadata=True, policy=True
+Q07 | scene0046_00 | [2] | consistent | 1 × [ok] | 2 ✓ [ok] | 2 ✓ [ok] | ['1023'] | metadata=False, policy=True
+Q08 | scene0046_00 | [4] | consistent | 4 ✓ [ok] | 4 ✓ [ok] | 4 ✓ [ok] | ['0'] | metadata=True, policy=True
+Q09 | scene0354_00 | [2] | consistent | UNKNOWN × [ok] | UNKNOWN × [ok] | 0 × [ok] | ['0', '642'] | metadata=True, policy=False
+Q10 | scene0354_00 | [3, 4] | conflicting | 2 × [ok] | 2 × [ok] | 2 × [ok] | ['321', '642'] | metadata=True, policy=True
+Q11 | scene0030_00 | [2] | consistent | 2 ✓ [ok] | 2 ✓ [ok] | 1 × [ok] | ['0', '1426'] | metadata=False, policy=False
+Q12 | scene0030_00 | [2] | consistent | 2 ✓ [ok] | 1 × [ok] | 1 × [ok] | ['0', '1426'] | metadata=True, policy=True
+Q13 | scene0343_00 | [2] | consistent | 0 × [ok] | 1 × [ok] | 1 × [ok] | ['0'] | metadata=True, policy=True
+Q14 | scene0343_00 | [2, 3] | conflicting | 2 ✓ [ok] | 1 × [ok] | 1 × [ok] | ['704'] | metadata=True, policy=True
+Q15 | scene0222_00 | [2] | consistent | 1 × [ok] | 1 × [ok] | 2 ✓ [ok] | ['2237'] | metadata=True, policy=True
+Q16 | scene0222_00 | [2] | consistent | 2 ✓ [ok] | 1 × [ok] | 1 × [ok] | ['0', '3097'] | metadata=True, policy=False
+Q17 | scene0412_00 | [2] | consistent | UNKNOWN × [ok] | UNKNOWN × [ok] | UNKNOWN × [ok] | ['675', '2026'] | metadata=True, policy=True
+Q18 | scene0412_00 | [3, 4] | conflicting | 1 × [ok] | 1 × [ok] | 1 × [ok] | ['300'] | metadata=True, policy=True
+Q19 | scene0207_00 | [2, 3] | conflicting | UNKNOWN × [ok] | UNKNOWN × [ok] | 2 ✓ [ok] | ['1135'] | metadata=True, policy=True
+Q20 | scene0207_00 | [3, 5] | conflicting | UNKNOWN × [ok] | UNKNOWN × [ok] | 3 ✓ [ok] | ['1387'] | metadata=True, policy=True
+
+D声明检查（不是视觉真值认证）：
+{"usable_D_outputs": 20, "metadata_valid": 18, "metadata_invalid": 2, "declared_policy_violations": 4, "decreases": 5, "decrease_case_ids": ["Q02", "Q11", "Q12", "Q14", "Q16"], "metadata_issue_counts": {"changes[1].reason:invalid_reason": 1, "changes[0].reason:invalid_reason": 1}, "policy_violation_counts": {"changes[0]:absence_or_crop_is_not_global_removal_evidence": 3, "decrease:requires_two_global_frames": 1, "decrease:requires_cross_view_supported_removal": 3}, "visual_truth_verified": false, "fallback_applied": false, "note": "Audits test declarations and consistency only; valid answers remain scored when audit fails."}
+
+完整流程资源：
+流程 | 调用数 | tokens | 累计请求秒数 | 估算元
+A | 20 | 16264 | 148.998 | 0.022933
+A+C | 40 | 61523 | 368.063 | 0.077291
+A+D | 40 | 66478 | 384.327 | 0.091741
+实际A+C+D | 60 | 111737 | 603.392 | 0.146099
+A+C和A+D各含一次A；实际A+C+D只将A计一次。费用为未缓存目录价估算，不是账单。
+
+逐题完整流程：
+题号 | A+C tokens | A+C 秒 | A+C 元 | A+D tokens | A+D 秒 | A+D 元
+Q01 | 4217 | 25.968 | 0.005720 | 4433 | 26.191 | 0.006125
+Q02 | 2898 | 14.744 | 0.003636 | 3141 | 15.705 | 0.004311
+Q03 | 2878 | 14.620 | 0.003418 | 3115 | 14.232 | 0.004033
+Q04 | 2891 | 18.100 | 0.003557 | 3099 | 17.885 | 0.003882
+Q05 | 2006 | 19.326 | 0.002780 | 2246 | 13.579 | 0.003425
+Q06 | 2304 | 14.007 | 0.003069 | 2509 | 17.821 | 0.003364
+Q07 | 2893 | 12.360 | 0.003586 | 3199 | 20.190 | 0.004891
+Q08 | 2862 | 24.644 | 0.003366 | 3105 | 21.153 | 0.004041
+Q09 | 2286 | 11.652 | 0.002889 | 2545 | 13.933 | 0.003724
+Q10 | 2313 | 13.799 | 0.003114 | 2529 | 13.485 | 0.003519
+Q11 | 4148 | 16.937 | 0.005165 | 4390 | 29.868 | 0.005830
+Q12 | 4160 | 22.719 | 0.005177 | 4417 | 22.812 | 0.005992
+Q13 | 2865 | 16.514 | 0.003414 | 3122 | 19.752 | 0.004229
+Q14 | 2901 | 18.574 | 0.003648 | 3172 | 16.543 | 0.004603
+Q15 | 2913 | 21.636 | 0.003642 | 3230 | 19.388 | 0.005057
+Q16 | 4127 | 22.103 | 0.005018 | 4385 | 19.739 | 0.005843
+Q17 | 4105 | 18.874 | 0.004843 | 4321 | 19.419 | 0.005248
+Q18 | 2926 | 20.596 | 0.003718 | 3156 | 18.059 | 0.004263
+Q19 | 2889 | 24.286 | 0.003573 | 3172 | 21.420 | 0.004648
+Q20 | 2941 | 16.604 | 0.003958 | 3192 | 23.153 | 0.004713
+
+字段通过或理由符合规则不能证明视觉判断正确。20题仅供探索，需更多新场景确认。

@@ -1,0 +1,28 @@
+{
+  "arm": "D",
+  "sample_id": "scanqa:val:scene0343_00:3250",
+  "payload_sha256": "5d755ccf595ef553415dff8007592d9838373ff992923a746ba5dbcdb57b485a",
+  "request_bytes": 442512,
+  "prompt": "Review a counting answer about ONE indoor scene.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Reconcile ALL views.\nState the count unit, reference object (anchor), and scope. The previous answer\nAND its interpretation are hypotheses; revise either when evidence supports it.\nAn object missing or cropped in ONE clearer frame is NOT evidence to remove it\nfrom the global count. Before decreasing, compare at least TWO montage frames\nand explain duplication, wrong category, wrong relation, or corrected scope.\nDecreases remain allowed. Object numbers are optional cues, not ground truth.\nCheck the inspection target. Keep or change the answer on evidence, or UNKNOWN.\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"N or UNKNOWN\",\"unit\":\"short phrase\",\"anchor\":\"short phrase or none\",\n\"scope\":\"short phrase\",\"changed\":false,\"changes\":[],\"global_frames\":[\"frame ID\"],\n\"global_note\":\"short observation across views\"}.\nchanged means final answer differs from previous answer. If changing, include\n1-3 changes: {\"op\":\"add|exclude|merge|reinterpret\",\"subject\":\"short phrase\",\n\"reason\":\"new_visible|duplicate|category_mismatch|relation_mismatch|scope_correction|partial_visibility|not_seen|uncertain\",\n\"frames\":[\"allowed frame IDs\"],\"evidence\":\"short visible observation\"}.\nUse allowed frame IDs only. For a decrease, cite at least TWO frames in\nglobal_frames AND in a supported removal change. Unchanged answers may use\nchanges:[]; global_frames must still cite at least one reviewed frame.\nKeep every phrase under 8 words and the entire JSON brief. No chain of thought;\nreport short observations only, not a step-by-step reasoning trace.\nAllowed frame IDs: [\"0\", \"156\", \"352\", \"508\", \"704\", \"860\", \"1056\", \"1212\"]\nQuestion: How many drawers does the light brown table have? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"2\", \"check\": \"verify if the light brown table in Frame 704 has two drawers or one drawer with a false front\", \"selected_frame_ids\": [\"704\"]}",
+  "images": [
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/evidence_integration20/assets/scene0343_00/frames_256.jpg",
+      "sha256": "5b9f3ddc4fe2eaacc0dffcf9d6650dcb2e2c9057c9b2c540b448cb85cbaef78f",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0343_00/704.jpg",
+      "sha256": "ae41aca0d6d805a157765fc9fbf127bb107afa1a345e6ebaedab5dd608c820d0",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "89c7acaf7e20caf0ccd08ea4b73b13b25635ebda38356b4ef8980dbf1bd77d79",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "80bf3109ef57ee930416912b372b479a64993d0a8ec4a05fd5d50bf69700d36f"
+}

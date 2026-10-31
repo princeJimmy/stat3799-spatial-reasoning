@@ -1,0 +1,359 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocol_version",
+    "synthetic",
+    "frame",
+    "question_scope",
+    "markers",
+    "candidates",
+    "observations"
+  ],
+  "properties": {
+    "protocol_version": {
+      "const": "object_evidence_v2.0"
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "frame": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "frame_id",
+        "image_sha256",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "frame_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "image_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "question_scope": {
+      "enum": [
+        "visible_in_frame",
+        "relation_to_anchor"
+      ]
+    },
+    "markers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "marker_key",
+          "requested_digits",
+          "visibility",
+          "read_digits",
+          "bbox",
+          "evidence"
+        ],
+        "properties": {
+          "marker_key": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+          },
+          "requested_digits": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)$"
+          },
+          "visibility": {
+            "enum": [
+              "visible",
+              "absent",
+              "unclear"
+            ]
+          },
+          "read_digits": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]*)$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "bbox": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "minItems": 4,
+                "maxItems": 4
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "candidate_key",
+          "bbox",
+          "visible_parts",
+          "category",
+          "category_evidence"
+        ],
+        "properties": {
+          "candidate_key": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+          },
+          "bbox": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "visible_parts": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "category": {
+            "enum": [
+              "chair",
+              "not_chair",
+              "unknown"
+            ]
+          },
+          "category_evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "row_key",
+          "kind",
+          "target_id",
+          "marker_ref",
+          "candidate_ref",
+          "binding",
+          "scope",
+          "uncertainties"
+        ],
+        "properties": {
+          "row_key": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+          },
+          "kind": {
+            "enum": [
+              "id_assertion",
+              "candidate_inventory"
+            ]
+          },
+          "target_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]*)$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "marker_ref": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "candidate_ref": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "binding": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "reason",
+              "support_refs"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "supported",
+                  "unsupported",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "reason": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "support_refs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+                },
+                "uniqueItems": true
+              }
+            }
+          },
+          "scope": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "evidence",
+              "anchor_candidate",
+              "reference_frame"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "in_scope",
+                  "out_of_scope",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "evidence": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "anchor_candidate": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "reference_frame": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          },
+          "uncertainties": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "stage",
+                "detail"
+              ],
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "concrete_relevant",
+                    "out_of_scope",
+                    "unsupported_offscreen"
+                  ]
+                },
+                "stage": {
+                  "enum": [
+                    "marker",
+                    "binding",
+                    "category",
+                    "scope",
+                    "coverage"
+                  ]
+                },
+                "detail": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gpt4scene:object-evidence-v2:structural",
+  "title": "Object evidence v2 structural schema",
+  "description": "Use object_protocol_v2.validate_document for cross-field, dependency, source-provenance and row-isolation semantics. A whole-document JSON Schema rejection must not be substituted for row-wise semantic validation."
+}

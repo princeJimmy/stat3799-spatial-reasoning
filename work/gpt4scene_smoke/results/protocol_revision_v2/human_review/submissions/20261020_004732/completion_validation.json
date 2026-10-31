@@ -1,0 +1,131 @@
+{
+  "valid": false,
+  "status": "pending_human_review",
+  "completed_review": false,
+  "human_identity_authenticated": false,
+  "visual_truth_validated": false,
+  "prior_exposure": "seen_prior_results",
+  "issues": [
+    {
+      "path": "status",
+      "code": "not_complete",
+      "message": "This is a draft, not a completed human review."
+    },
+    {
+      "path": "cases[0].reviewed",
+      "code": "required",
+      "message": "Each completed frame needs a reviewer confirmation."
+    },
+    {
+      "path": "cases[0].targets[0].marker_bbox",
+      "code": "required",
+      "message": "A readable digit needs a localized digit rectangle."
+    },
+    {
+      "path": "cases[0].targets[0].digit_evidence",
+      "code": "required",
+      "message": "Digit visibility requires evidence."
+    },
+    {
+      "path": "cases[0].targets[1].marker_bbox",
+      "code": "required",
+      "message": "A readable digit needs a localized digit rectangle."
+    },
+    {
+      "path": "cases[0].targets[1].binding_evidence",
+      "code": "required",
+      "message": "Binding/ambiguity requires checkable evidence."
+    },
+    {
+      "path": "cases[1].reviewed",
+      "code": "required",
+      "message": "Each completed frame needs a reviewer confirmation."
+    },
+    {
+      "path": "cases[1].candidates",
+      "code": "required",
+      "message": "Locate candidates or explicitly document why none can be localized."
+    },
+    {
+      "path": "cases[1].targets[0].digit_visibility",
+      "code": "enum",
+      "message": "Choose digit visibility; unanswered is draft-only."
+    },
+    {
+      "path": "cases[1].targets[0].binding_status",
+      "code": "enum",
+      "message": "Choose binding status; unanswered is draft-only."
+    },
+    {
+      "path": "cases[1].targets[0].digit_evidence",
+      "code": "required",
+      "message": "Digit visibility requires evidence."
+    },
+    {
+      "path": "cases[1].targets[0].binding_uncertainty_reason",
+      "code": "required",
+      "message": "Undecided/non-applicable bindings require a reason."
+    },
+    {
+      "path": "cases[2].reviewed",
+      "code": "required",
+      "message": "Each completed frame needs a reviewer confirmation."
+    },
+    {
+      "path": "cases[2].candidates",
+      "code": "required",
+      "message": "Locate candidates or explicitly document why none can be localized."
+    },
+    {
+      "path": "cases[2].targets[0].digit_visibility",
+      "code": "enum",
+      "message": "Choose digit visibility; unanswered is draft-only."
+    },
+    {
+      "path": "cases[2].targets[0].binding_status",
+      "code": "enum",
+      "message": "Choose binding status; unanswered is draft-only."
+    },
+    {
+      "path": "cases[2].targets[0].digit_evidence",
+      "code": "required",
+      "message": "Digit visibility requires evidence."
+    },
+    {
+      "path": "cases[2].targets[0].binding_uncertainty_reason",
+      "code": "required",
+      "message": "Undecided/non-applicable bindings require a reason."
+    },
+    {
+      "path": "cases[3].reviewed",
+      "code": "required",
+      "message": "Each completed frame needs a reviewer confirmation."
+    },
+    {
+      "path": "cases[3].candidates",
+      "code": "required",
+      "message": "Locate candidates or explicitly document why none can be localized."
+    },
+    {
+      "path": "cases[3].targets[0].digit_visibility",
+      "code": "enum",
+      "message": "Choose digit visibility; unanswered is draft-only."
+    },
+    {
+      "path": "cases[3].targets[0].binding_status",
+      "code": "enum",
+      "message": "Choose binding status; unanswered is draft-only."
+    },
+    {
+      "path": "cases[3].targets[0].digit_evidence",
+      "code": "required",
+      "message": "Digit visibility requires evidence."
+    },
+    {
+      "path": "cases[3].targets[0].binding_uncertainty_reason",
+      "code": "required",
+      "message": "Undecided/non-applicable bindings require a reason."
+    }
+  ],
+  "notice": "Schema and image integrity only. A human checkbox is self-report, not authenticated identity or visual truth."
+}

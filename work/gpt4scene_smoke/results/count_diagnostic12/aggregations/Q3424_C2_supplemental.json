@@ -1,0 +1,606 @@
+{
+  "rule": "frame_label_prefix_v1",
+  "changes": [
+    {
+      "path": "observations[0].frame_id",
+      "before": "Frame 2081",
+      "after": "2081"
+    },
+    {
+      "path": "observations[1].frame_id",
+      "before": "Frame 2081",
+      "after": "2081"
+    },
+    {
+      "path": "observations[2].frame_id",
+      "before": "Frame 2554",
+      "after": "2554"
+    },
+    {
+      "path": "observations[3].frame_id",
+      "before": "Frame 0",
+      "after": "0"
+    },
+    {
+      "path": "observations[4].frame_id",
+      "before": "Frame 2932",
+      "after": "2932"
+    },
+    {
+      "path": "observations[5].frame_id",
+      "before": "Frame 1702",
+      "after": "1702"
+    },
+    {
+      "path": "observations[6].frame_id",
+      "before": "Frame 2932",
+      "after": "2932"
+    },
+    {
+      "path": "observations[7].frame_id",
+      "before": "Frame 0",
+      "after": "0"
+    },
+    {
+      "path": "observations[8].frame_id",
+      "before": "Frame 2932",
+      "after": "2932"
+    },
+    {
+      "path": "observations[9].frame_id",
+      "before": "Frame 0",
+      "after": "0"
+    },
+    {
+      "path": "observations[10].frame_id",
+      "before": "Frame 2932",
+      "after": "2932"
+    },
+    {
+      "path": "observations[11].frame_id",
+      "before": "Frame 2932",
+      "after": "2932"
+    },
+    {
+      "path": "observations[12].frame_id",
+      "before": "Frame 2554",
+      "after": "2554"
+    },
+    {
+      "path": "observations[13].frame_id",
+      "before": "Frame 1702",
+      "after": "1702"
+    }
+  ],
+  "analysis_status": "unresolved",
+  "aggregation": {
+    "scope": {
+      "anchor_id": null,
+      "reference_frame_id": null,
+      "interpretation": "count all chairs visible across any frame in the indoor scene",
+      "ambiguous": false
+    },
+    "coverage": {
+      "complete": false,
+      "unresolved": [
+        "chairs may exist outside field of view in any frame",
+        "couch-integrated cushions (IDs 1,5,7) cannot be confirmed as separate chairs",
+        "no full 360° coverage; e.g., area behind bunk bed (Frame 851/1229) not fully visible for additional chairs"
+      ]
+    },
+    "complete_claim": false,
+    "raw_observations": [
+      {
+        "object_id": "2",
+        "frame_id": "Frame 2081",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "wooden stool-like object with four legs and flat seat, positioned under desk; labeled '2'",
+        "unresolved": []
+      },
+      {
+        "object_id": "59",
+        "frame_id": "Frame 2081",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "black upholstered chair with armrests, partially visible left of desk; labeled '59'",
+        "unresolved": []
+      },
+      {
+        "object_id": "59",
+        "frame_id": "Frame 2554",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "same black upholstered chair (ID 59) seen from different angle, near floor clutter; consistent position with Frame 2081",
+        "unresolved": []
+      },
+      {
+        "object_id": "8",
+        "frame_id": "Frame 0",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "orange fabric-covered chair back visible on far left; labeled '8'",
+        "unresolved": []
+      },
+      {
+        "object_id": "8",
+        "frame_id": "Frame 2932",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "same orange chair back (ID 8) visible on left side, draped with orange cloth; consistent with Frame 0",
+        "unresolved": []
+      },
+      {
+        "object_id": "26",
+        "frame_id": "Frame 1702",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "dark fabric-covered chair back with vertical slats, next to shelf; labeled '26'",
+        "unresolved": []
+      },
+      {
+        "object_id": "26",
+        "frame_id": "Frame 2932",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "same dark chair back (ID 26) visible behind couch on right side; consistent with Frame 1702",
+        "unresolved": []
+      },
+      {
+        "object_id": "1",
+        "frame_id": "Frame 0",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "black cushioned object labeled '1' on sofa; appears part of couch, not separate chair",
+        "unresolved": [
+          "may be sofa cushion, not independent chair"
+        ]
+      },
+      {
+        "object_id": "1",
+        "frame_id": "Frame 2932",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "same black cushioned object (ID 1) on couch; no clear separation from sofa structure",
+        "unresolved": [
+          "may be sofa cushion, not independent chair"
+        ]
+      },
+      {
+        "object_id": "5",
+        "frame_id": "Frame 0",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "black cushioned object labeled '5' on same sofa as ID 1; likely part of couch",
+        "unresolved": [
+          "likely sofa component, not independent chair"
+        ]
+      },
+      {
+        "object_id": "5",
+        "frame_id": "Frame 2932",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "same black cushioned object (ID 5) on couch; no evidence of独立 base or legs",
+        "unresolved": [
+          "likely sofa component, not independent chair"
+        ]
+      },
+      {
+        "object_id": "7",
+        "frame_id": "Frame 2932",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "black object labeled '7' on right end of couch; appears integrated with sofa",
+        "unresolved": [
+          "appears part of sofa, not separate chair"
+        ]
+      },
+      {
+        "object_id": "10",
+        "frame_id": "Frame 2554",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "blue object labeled '10' on floor near chair 59; shape ambiguous, possibly bag or clothing",
+        "unresolved": [
+          "not clearly a chair; no seat/back/legs visible"
+        ]
+      },
+      {
+        "object_id": "16",
+        "frame_id": "Frame 1702",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "dark vertical object labeled '16' beside chair 26; appears to be clothing or strap, not chair",
+        "unresolved": [
+          "no chair features visible"
+        ]
+      }
+    ],
+    "normalized_observations": [
+      {
+        "object_id": "2",
+        "frame_id": "2081",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "wooden stool-like object with four legs and flat seat, positioned under desk; labeled '2'",
+        "unresolved": [],
+        "observation_index": 0
+      },
+      {
+        "object_id": "59",
+        "frame_id": "2081",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "black upholstered chair with armrests, partially visible left of desk; labeled '59'",
+        "unresolved": [],
+        "observation_index": 1
+      },
+      {
+        "object_id": "59",
+        "frame_id": "2554",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "same black upholstered chair (ID 59) seen from different angle, near floor clutter; consistent position with Frame 2081",
+        "unresolved": [],
+        "observation_index": 2
+      },
+      {
+        "object_id": "8",
+        "frame_id": "0",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "orange fabric-covered chair back visible on far left; labeled '8'",
+        "unresolved": [],
+        "observation_index": 3
+      },
+      {
+        "object_id": "8",
+        "frame_id": "2932",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "same orange chair back (ID 8) visible on left side, draped with orange cloth; consistent with Frame 0",
+        "unresolved": [],
+        "observation_index": 4
+      },
+      {
+        "object_id": "26",
+        "frame_id": "1702",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "dark fabric-covered chair back with vertical slats, next to shelf; labeled '26'",
+        "unresolved": [],
+        "observation_index": 5
+      },
+      {
+        "object_id": "26",
+        "frame_id": "2932",
+        "category": "chair",
+        "in_scope": "yes",
+        "evidence": "same dark chair back (ID 26) visible behind couch on right side; consistent with Frame 1702",
+        "unresolved": [],
+        "observation_index": 6
+      },
+      {
+        "object_id": "1",
+        "frame_id": "0",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "black cushioned object labeled '1' on sofa; appears part of couch, not separate chair",
+        "unresolved": [
+          "may be sofa cushion, not independent chair"
+        ],
+        "observation_index": 7
+      },
+      {
+        "object_id": "1",
+        "frame_id": "2932",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "same black cushioned object (ID 1) on couch; no clear separation from sofa structure",
+        "unresolved": [
+          "may be sofa cushion, not independent chair"
+        ],
+        "observation_index": 8
+      },
+      {
+        "object_id": "5",
+        "frame_id": "0",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "black cushioned object labeled '5' on same sofa as ID 1; likely part of couch",
+        "unresolved": [
+          "likely sofa component, not independent chair"
+        ],
+        "observation_index": 9
+      },
+      {
+        "object_id": "5",
+        "frame_id": "2932",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "same black cushioned object (ID 5) on couch; no evidence of独立 base or legs",
+        "unresolved": [
+          "likely sofa component, not independent chair"
+        ],
+        "observation_index": 10
+      },
+      {
+        "object_id": "7",
+        "frame_id": "2932",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "black object labeled '7' on right end of couch; appears integrated with sofa",
+        "unresolved": [
+          "appears part of sofa, not separate chair"
+        ],
+        "observation_index": 11
+      },
+      {
+        "object_id": "10",
+        "frame_id": "2554",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "blue object labeled '10' on floor near chair 59; shape ambiguous, possibly bag or clothing",
+        "unresolved": [
+          "not clearly a chair; no seat/back/legs visible"
+        ],
+        "observation_index": 12
+      },
+      {
+        "object_id": "16",
+        "frame_id": "1702",
+        "category": "uncertain",
+        "in_scope": "uncertain",
+        "evidence": "dark vertical object labeled '16' beside chair 26; appears to be clothing or strap, not chair",
+        "unresolved": [
+          "no chair features visible"
+        ],
+        "observation_index": 13
+      }
+    ],
+    "groups": [
+      {
+        "object_id": "2",
+        "frames": [
+          "2081"
+        ],
+        "observation_indices": [
+          0
+        ],
+        "decision": "confirmed",
+        "reasons": []
+      },
+      {
+        "object_id": "59",
+        "frames": [
+          "2081",
+          "2554"
+        ],
+        "observation_indices": [
+          1,
+          2
+        ],
+        "decision": "confirmed",
+        "reasons": []
+      },
+      {
+        "object_id": "8",
+        "frames": [
+          "0",
+          "2932"
+        ],
+        "observation_indices": [
+          3,
+          4
+        ],
+        "decision": "confirmed",
+        "reasons": []
+      },
+      {
+        "object_id": "26",
+        "frames": [
+          "1702",
+          "2932"
+        ],
+        "observation_indices": [
+          5,
+          6
+        ],
+        "decision": "confirmed",
+        "reasons": []
+      },
+      {
+        "object_id": "1",
+        "frames": [
+          "0",
+          "2932"
+        ],
+        "observation_indices": [
+          7,
+          8
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "object_id": "5",
+        "frames": [
+          "0",
+          "2932"
+        ],
+        "observation_indices": [
+          9,
+          10
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "object_id": "7",
+        "frames": [
+          "2932"
+        ],
+        "observation_indices": [
+          11
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "object_id": "10",
+        "frames": [
+          "2554"
+        ],
+        "observation_indices": [
+          12
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "object_id": "16",
+        "frames": [
+          "1702"
+        ],
+        "observation_indices": [
+          13
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      }
+    ],
+    "confirmed_ids": [
+      "2",
+      "8",
+      "26",
+      "59"
+    ],
+    "confirmed_count": 4,
+    "excluded_ids": [],
+    "excluded_unknown_observations": [],
+    "unresolved_items": [
+      {
+        "kind": "object_conflict",
+        "object_id": "1",
+        "frames": [
+          "0",
+          "2932"
+        ],
+        "observation_indices": [
+          7,
+          8
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "kind": "object_conflict",
+        "object_id": "5",
+        "frames": [
+          "0",
+          "2932"
+        ],
+        "observation_indices": [
+          9,
+          10
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "kind": "object_conflict",
+        "object_id": "7",
+        "frames": [
+          "2932"
+        ],
+        "observation_indices": [
+          11
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "kind": "object_conflict",
+        "object_id": "10",
+        "frames": [
+          "2554"
+        ],
+        "observation_indices": [
+          12
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "kind": "object_conflict",
+        "object_id": "16",
+        "frames": [
+          "1702"
+        ],
+        "observation_indices": [
+          13
+        ],
+        "decision": "unresolved",
+        "reasons": [
+          "category_conflict_or_uncertainty",
+          "membership_conflict_or_uncertainty",
+          "explicit_unresolved_issue"
+        ]
+      },
+      {
+        "kind": "coverage_unresolved",
+        "details": [
+          "chairs may exist outside field of view in any frame",
+          "couch-integrated cushions (IDs 1,5,7) cannot be confirmed as separate chairs",
+          "no full 360° coverage; e.g., area behind bunk bed (Frame 851/1229) not fully visible for additional chairs"
+        ]
+      }
+    ],
+    "unresolved_count": 6,
+    "raw_observation_count": 14,
+    "duplicate_observation_count": 0,
+    "unique_readable_ids": 9,
+    "resolved_total": null,
+    "interpretation_note": "Confirmed means consistent model-supplied records, not independently verified objects. Complete coverage is a model claim. An unresolved confirmed_count is not a final total."
+  },
+  "prediction": null,
+  "exact_match": null,
+  "absolute_error": null
+}

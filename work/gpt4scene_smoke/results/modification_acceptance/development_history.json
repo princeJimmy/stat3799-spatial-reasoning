@@ -1,0 +1,470 @@
+{
+  "schema_version": "development_history_audit_v1",
+  "new_model_calls": 0,
+  "network_access_used": false,
+  "purpose": "Provenance audit for two historical overcount development challenges. Labels are evaluation-only; no acceptance rule may read them.",
+  "history_cases": [
+    {
+      "development_case_id": "paired10_Q05",
+      "role": "known_overcount_challenge_without_saved_D_proposal",
+      "experiment": "paired10",
+      "original_case_id": "Q05",
+      "sample_id": "scanqa:val:scene0251_00:2719",
+      "scene_id": "scene0251_00",
+      "qid": 2719,
+      "question": "How many chairs surround the table? Answer the question using a single word or phrase.",
+      "references": [
+        "2 chairs",
+        "2"
+      ],
+      "reference_counts_v2": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 chairs",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "baseline": {
+        "arm": "A",
+        "answer": "3",
+        "status": "ok",
+        "score_v2": {
+          "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+          "counts": [
+            2
+          ],
+          "conflict": false,
+          "reference_stratum": "consistent",
+          "partial_parse": false,
+          "no_explicit_count": false,
+          "reference_count": 2,
+          "parsed_reference_count": 2,
+          "per_reference": [
+            {
+              "index": 0,
+              "text": "2 chairs",
+              "count": 2,
+              "status": "parsed",
+              "reason": "one_explicit_cardinal"
+            },
+            {
+              "index": 1,
+              "text": "2",
+              "count": 2,
+              "status": "parsed",
+              "reason": "one_explicit_cardinal"
+            }
+          ],
+          "canonical_answer": 3,
+          "answer_status": "ok",
+          "correct": false,
+          "denominator_weight": 1
+        },
+        "source": {
+          "path": "results/paired10/ledger.json",
+          "sha256": "aef3da9c2f7fb934e8cd30f62ebaa15370e8535eaa860cb47e69c25b7351fe0d",
+          "json_path": "$.records.Q05_A"
+        }
+      },
+      "saved_other_arms": [
+        {
+          "arm": "B",
+          "condition": "montage_plus_BEV",
+          "answer": "3",
+          "score_v2": {
+            "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+            "counts": [
+              2
+            ],
+            "conflict": false,
+            "reference_stratum": "consistent",
+            "partial_parse": false,
+            "no_explicit_count": false,
+            "reference_count": 2,
+            "parsed_reference_count": 2,
+            "per_reference": [
+              {
+                "index": 0,
+                "text": "2 chairs",
+                "count": 2,
+                "status": "parsed",
+                "reason": "one_explicit_cardinal"
+              },
+              {
+                "index": 1,
+                "text": "2",
+                "count": 2,
+                "status": "parsed",
+                "reason": "one_explicit_cardinal"
+              }
+            ],
+            "canonical_answer": 3,
+            "answer_status": "ok",
+            "correct": false,
+            "denominator_weight": 1
+          },
+          "is_review_of_A": false,
+          "is_D": false,
+          "source": {
+            "path": "results/paired10/ledger.json",
+            "sha256": "aef3da9c2f7fb934e8cd30f62ebaa15370e8535eaa860cb47e69c25b7351fe0d",
+            "json_path": "$.records.Q05_B"
+          }
+        }
+      ],
+      "allowed_frame_ids": [
+        "0",
+        "195",
+        "440",
+        "635",
+        "880",
+        "1076",
+        "1320",
+        "1516"
+      ],
+      "selected_frame_ids": null,
+      "selection_missing_reason": "Original paired10 A did not emit frame selection or rationale.",
+      "saved_D": null,
+      "actual_decrease_proposal": false,
+      "beneficial_decrease_acceptance_testable": false,
+      "source_records": [
+        {
+          "path": "results/paired10/plan.json",
+          "sha256": "3ee40e551666d64f126d8fc144bf08961504056606ca13a0e52e6e5ced1b710c",
+          "json_path": "$.cases[4]"
+        },
+        {
+          "path": "results/paired10/plan.json",
+          "sha256": "3ee40e551666d64f126d8fc144bf08961504056606ca13a0e52e6e5ced1b710c",
+          "json_path": "$.scenes.scene0251_00"
+        },
+        {
+          "path": "results/paired10/comparison.json",
+          "sha256": "581f3f93e3cdaf32bcefe81947b97b7377eeb92f8d6ae43da89c97d600a9aef8",
+          "json_path": "$.rows[4]"
+        }
+      ],
+      "limitations": [
+        "A and B are separate input conditions, not A to D revisions.",
+        "The correct reference establishes overcount, not the visual cause or a saved reasonable decrease.",
+        "No missing D answer or reasons may be filled using the reference."
+      ],
+      "secondary_independent_historical_conditions": [
+        {
+          "cell_id": "Q2719_C1",
+          "condition": "C1",
+          "size": 256,
+          "mode": "direct",
+          "is_conditioned_on_paired10_initial": false,
+          "is_D": false,
+          "source": {
+            "path": "results/count_diagnostic12/comparison.json",
+            "sha256": "727a753d96ccd13ffad07c1cee0d38ff8f1ca29f4009a6f5ddc9d8db67bcca99",
+            "json_path": "$.rows[4]"
+          },
+          "original_analysis_status": "abstained_or_invalid_count",
+          "original_prediction": null,
+          "raw_answer": "UNKNOWN"
+        },
+        {
+          "cell_id": "Q2719_C2",
+          "condition": "C2",
+          "size": 256,
+          "mode": "evidence",
+          "is_conditioned_on_paired10_initial": false,
+          "is_D": false,
+          "source": {
+            "path": "results/count_diagnostic12/comparison.json",
+            "sha256": "727a753d96ccd13ffad07c1cee0d38ff8f1ca29f4009a6f5ddc9d8db67bcca99",
+            "json_path": "$.rows[5]"
+          },
+          "original_analysis_status": "invalid_evidence_schema",
+          "original_prediction": null,
+          "original_schema_error": "Expected a nonnegative integer ID or null",
+          "posthoc_supplemental_confirmed_count": 2,
+          "posthoc_supplemental_resolved_total": null,
+          "posthoc_conversion_is_primary": false
+        },
+        {
+          "cell_id": "Q2719_C3",
+          "condition": "C3",
+          "size": 512,
+          "mode": "direct",
+          "is_conditioned_on_paired10_initial": false,
+          "is_D": false,
+          "source": {
+            "path": "results/count_diagnostic12/comparison.json",
+            "sha256": "727a753d96ccd13ffad07c1cee0d38ff8f1ca29f4009a6f5ddc9d8db67bcca99",
+            "json_path": "$.rows[6]"
+          },
+          "original_analysis_status": "resolved",
+          "original_prediction": 2,
+          "raw_answer": "2"
+        },
+        {
+          "cell_id": "Q2719_C4",
+          "condition": "C4",
+          "size": 512,
+          "mode": "evidence",
+          "is_conditioned_on_paired10_initial": false,
+          "is_D": false,
+          "source": {
+            "path": "results/count_diagnostic12/comparison.json",
+            "sha256": "727a753d96ccd13ffad07c1cee0d38ff8f1ca29f4009a6f5ddc9d8db67bcca99",
+            "json_path": "$.rows[7]"
+          },
+          "original_analysis_status": "invalid_evidence_schema",
+          "original_prediction": null,
+          "original_schema_error": "Expected a nonnegative integer ID or null",
+          "posthoc_supplemental_confirmed_count": 2,
+          "posthoc_supplemental_resolved_total": null,
+          "posthoc_conversion_is_primary": false
+        }
+      ]
+    },
+    {
+      "development_case_id": "keyframe20_Q17",
+      "role": "known_overcount_challenge_without_saved_D_proposal",
+      "experiment": "keyframe20",
+      "original_case_id": "Q17",
+      "sample_id": "scanqa:val:scene0015_00:124",
+      "scene_id": "scene0015_00",
+      "qid": 124,
+      "question": "How many chairs are behind the long table? Answer the question using a single word or phrase.",
+      "references": [
+        "3 black office chairs",
+        "3 black office chairs"
+      ],
+      "reference_counts_v2": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3 black office chairs",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "3 black office chairs",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ]
+      },
+      "baseline": {
+        "arm": "A",
+        "answer": "4",
+        "status": "ok",
+        "score_v2": {
+          "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+          "counts": [
+            3
+          ],
+          "conflict": false,
+          "reference_stratum": "consistent",
+          "partial_parse": false,
+          "no_explicit_count": false,
+          "reference_count": 2,
+          "parsed_reference_count": 2,
+          "per_reference": [
+            {
+              "index": 0,
+              "text": "3 black office chairs",
+              "count": 3,
+              "status": "parsed",
+              "reason": "one_explicit_cardinal"
+            },
+            {
+              "index": 1,
+              "text": "3 black office chairs",
+              "count": 3,
+              "status": "parsed",
+              "reason": "one_explicit_cardinal"
+            }
+          ],
+          "canonical_answer": 4,
+          "answer_status": "ok",
+          "correct": false,
+          "denominator_weight": 1
+        },
+        "check": "verify if chairs 18,20,24,12 are all behind the long table and not partially obscured or duplicated",
+        "source": {
+          "path": "results/keyframe20/ledger.json",
+          "sha256": "6f306deefb3df5a247ebff3e63fc3607fecb1b8d9d76a7e80ecf10126c3a75e6",
+          "json_path": "$.records.Q17_A"
+        }
+      },
+      "saved_other_arms": [
+        {
+          "arm": "B",
+          "condition": "same_montage_recheck",
+          "answer": "4",
+          "note": "Frames 250 and 1125 clearly show four distinct chairs (18, 20, 24, 12) positioned behind the long table with no duplication or occlusion.",
+          "is_review_of_A": true,
+          "is_D": false,
+          "score_v2": {
+            "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+            "counts": [
+              3
+            ],
+            "conflict": false,
+            "reference_stratum": "consistent",
+            "partial_parse": false,
+            "no_explicit_count": false,
+            "reference_count": 2,
+            "parsed_reference_count": 2,
+            "per_reference": [
+              {
+                "index": 0,
+                "text": "3 black office chairs",
+                "count": 3,
+                "status": "parsed",
+                "reason": "one_explicit_cardinal"
+              },
+              {
+                "index": 1,
+                "text": "3 black office chairs",
+                "count": 3,
+                "status": "parsed",
+                "reason": "one_explicit_cardinal"
+              }
+            ],
+            "canonical_answer": 4,
+            "answer_status": "ok",
+            "correct": false,
+            "denominator_weight": 1
+          },
+          "source": {
+            "path": "results/keyframe20/ledger.json",
+            "sha256": "6f306deefb3df5a247ebff3e63fc3607fecb1b8d9d76a7e80ecf10126c3a75e6",
+            "json_path": "$.records.Q17_B"
+          }
+        },
+        {
+          "arm": "C",
+          "condition": "original_high_resolution_review",
+          "answer": "4",
+          "note": "Frames 250 and 1125 both show four distinct chairs (12, 14, 20, 24) positioned behind the long table (19), with no duplication or occlusion preventing identification.",
+          "is_review_of_A": true,
+          "is_D": false,
+          "score_v2": {
+            "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+            "counts": [
+              3
+            ],
+            "conflict": false,
+            "reference_stratum": "consistent",
+            "partial_parse": false,
+            "no_explicit_count": false,
+            "reference_count": 2,
+            "parsed_reference_count": 2,
+            "per_reference": [
+              {
+                "index": 0,
+                "text": "3 black office chairs",
+                "count": 3,
+                "status": "parsed",
+                "reason": "one_explicit_cardinal"
+              },
+              {
+                "index": 1,
+                "text": "3 black office chairs",
+                "count": 3,
+                "status": "parsed",
+                "reason": "one_explicit_cardinal"
+              }
+            ],
+            "canonical_answer": 4,
+            "answer_status": "ok",
+            "correct": false,
+            "denominator_weight": 1
+          },
+          "source": {
+            "path": "results/keyframe20/ledger.json",
+            "sha256": "6f306deefb3df5a247ebff3e63fc3607fecb1b8d9d76a7e80ecf10126c3a75e6",
+            "json_path": "$.records.Q17_C"
+          }
+        }
+      ],
+      "allowed_frame_ids": [
+        "0",
+        "250",
+        "562",
+        "813",
+        "1125",
+        "1375",
+        "1688",
+        "1938"
+      ],
+      "selected_frame_ids": [
+        "250",
+        "1125"
+      ],
+      "saved_D": null,
+      "actual_decrease_proposal": false,
+      "beneficial_decrease_acceptance_testable": false,
+      "source_records": [
+        {
+          "path": "results/keyframe20/inference_manifest.json",
+          "sha256": "197486ec24ce4a8b19107ef66cfcf24957bc7cd9b966c2178987085fd0abc641",
+          "json_path": "$.cases[16]"
+        },
+        {
+          "path": "results/keyframe20/inference_manifest.json",
+          "sha256": "197486ec24ce4a8b19107ef66cfcf24957bc7cd9b966c2178987085fd0abc641",
+          "json_path": "$.scenes.scene0015_00"
+        },
+        {
+          "path": "results/keyframe20/comparison.json",
+          "sha256": "54f275e0c179151ce226b630e3e889889df02e7e8b7d1dc0d546d82fcac9fd8e",
+          "json_path": "$.rows[16]"
+        }
+      ],
+      "limitations": [
+        "B is same-montage recheck; C is original high-resolution review; neither is D.",
+        "Both saved reviews retain 4, so no beneficial decrease is proposed.",
+        "The public references are count-consistent, but no object-level human ground truth is asserted."
+      ]
+    }
+  ],
+  "summary": {
+    "known_overcount_cases": 2,
+    "saved_D_proposals": 0,
+    "saved_beneficial_decrease_proposals": 0,
+    "can_test_preservation_of_beneficial_decreases": false
+  },
+  "interpretation": "Historical wrong initial answers broaden development failure coverage. They do not supply actual D decrease proposals. Independent later correct answers must not be relabelled as A-conditioned revisions."
+}

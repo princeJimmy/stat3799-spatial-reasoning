@@ -1,0 +1,30 @@
+对象级核验实验：12 条指定 ID 核验 + 3 次独立关键帧扫描
+
+首选打开 object_verification.xlsx 查看结果。
+详细可追溯数据为 analysis.json；每次调用原始返回、用量与耗时保存在 ledger.json。
+plan.json 固定了图像 SHA256、请求 SHA256、提示、模型、生成设置、15 次上限和判定规则。
+requests/ 保存实际请求正文（完整单帧 Base64，无 API 密钥）。
+
+盲核来源：blind_a.json、blind_b.json 是两个新上下文助手对完整原图的独立目视记录；
+reference_frozen.json 在 API 调用前锁定了共同判断与分歧。它们不是人工真值，
+两份助手判断一致也不能保证真实正确。V07 的类别及范围分歧保留，不用 API 回答裁决。
+baseline_private.json 仅供事后比较旧候选表，未送入本轮模型和盲核上下文。
+
+重要读法：
+1. “保留”只表示编号、绑定与椅子类别通过该核验；题目范围另行判断。
+2. “未决”不能当作正确拒绝错误证据；“排除”也需区分确证错误与参照仍模糊。
+3. 完整关键帧里的新记录不一定是新物理对象；请看其他帧是否已有同一 ID。
+4. 椅子识别正确但方向/桌子范围未决，不能算已修复计数。
+5. 本轮没有完整场景数量预测，没有新的场景计数准确率，也没有改判上一轮结果。
+6. 费用是公开未缓存单价估算；实际扣费、优惠或免费额度请以阿里云账单为准。
+
+在项目目录执行以下命令只检查或重新汇总，不调用 API：
+  python3 object_verify.py validate
+  python3 analyze_object_verify.py summarize
+  python3 -m unittest discover -p 'test_*.py' -q
+
+原调用入口（已执行过的单元不会重复发送；中断或失败同样不自动重试）：
+  env -u DASHSCOPE_API_KEY -u VLM_API_KEY -u VLM_MODEL -u VLM_API_URL python3 object_verify.py run --env-file .env.mainland
+
+不要删除或修改 ledger.json 来“重试”；下一批实验应建立新的冻结目录与预算。
+不要向聊天或报告复制 .env.mainland 中的密钥。

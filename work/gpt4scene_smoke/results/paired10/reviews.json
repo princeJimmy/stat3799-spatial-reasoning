@@ -1,0 +1,12 @@
+{
+  "0": {"classification":"两组匹配参考", "observation":"均回答brown，匹配参考；B复用历史成功结果。", "semantic_A":1,"semantic_B":1,"reviewer":"assistant_offline_review","human_confirmed":false},
+  "70": {"classification":"数量不一致：少计", "observation":"两组均回答2，参考为4，少2把。短答无法确定是漏计、目标区域选择还是左右参考系理解导致。", "semantic_A":0,"semantic_B":0,"reviewer":"assistant_offline_review","human_confirmed":false},
+  "64": {"classification":"对象类别不一致", "observation":"两组均回答chair，参考为trash can。需定位电视下方桌子旁的物体；无法从短答区分桌子定位与邻近对象选择错误。", "semantic_A":0,"semantic_B":0,"reviewer":"assistant_offline_review","human_confirmed":false},
+  "2713": {"classification":"B颜色不一致；本次唯一退步", "observation":"A回答white匹配参考，B回答brown。末帧左侧可见部分白色柜体，但无法确定B实际指向哪个对象。单次配对不能确认变化机制或排除采样波动。", "semantic_A":1,"semantic_B":0,"reviewer":"assistant_offline_review","human_confirmed":false},
+  "2719": {"classification":"数量不一致：多计", "observation":"两组均回答3，参考为2，多1把。半圆桌旁的同一把椅子出现在不同帧；可检查跨视角重复计数，但尚不能认定为实际原因。", "semantic_A":0,"semantic_B":0,"reviewer":"assistant_offline_review","human_confirmed":false},
+  "2741": {"classification":"对象类别不一致", "observation":"两组均回答chair，参考为trash can。场景有半圆桌和长桌，目标桌子及左右观察方向可能有歧义；模型实际采用的对象和参考系未知。", "semantic_A":0,"semantic_B":0,"reviewer":"assistant_offline_review","human_confirmed":false},
+  "3417": {"classification":"两组匹配参考", "observation":"均回答blue，匹配参考；预览可见上层床铺蓝色床单。", "semantic_A":1,"semantic_B":1,"reviewer":"assistant_offline_review","human_confirmed":false},
+  "3424": {"classification":"数量不一致：少计", "observation":"两组均回答2，参考为3，少1把。预览中有蓝色坐垫木椅、黑色转椅和挂橙色衣物的椅子；不能确定模型具体漏掉哪把。", "semantic_A":0,"semantic_B":0,"reviewer":"assistant_offline_review","human_confirmed":false},
+  "3425": {"classification":"两组匹配参考", "observation":"均回答shelf，匹配参考；预览可见日历上方的搁板。", "semantic_A":1,"semantic_B":1,"reviewer":"assistant_offline_review","human_confirmed":false},
+  "3435": {"classification":"同义短答被严格EM漏记", "observation":"两组right与参考right side / to right of it语义一致。严格EM=0源于表述不匹配，不能标为空间方向错误。离线语义复核为事后补充，未经用户人工确认。", "semantic_A":1,"semantic_B":1,"reviewer":"assistant_offline_review","human_confirmed":false}
+}

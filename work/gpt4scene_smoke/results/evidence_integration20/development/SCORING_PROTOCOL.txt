@@ -1,0 +1,16 @@
+Prospective count scoring protocol v2
+
+Version: explicit_nonnegative_cardinal_any_reference_v2
+Status: Rules and synthetic tests fixed before reading the new evaluation references or starting new inference.
+
+Main measure: numeric membership in ANY explicit public reference count. No vote, majority choice, or manual correction resolves disagreement. Every fixed question remains in every arm denominator; UNKNOWN, invalid output, request failure, and unscorable reference sets receive zero. No fallback to the initial answer.
+
+Model answer format: an ASCII nonnegative integer, optionally surrounded by whitespace; UNKNOWN is retained as unknown. Noun phrases and English number words in model answer output are invalid because the prompt specifies digits only. Parsed answers may be passed as an integer, excluding bool.
+
+Reference syntax: Exactly one explicit cardinal expression per reference. ASCII unsigned integer literals, English zero through ninety-nine, and one through nine hundred with an optional nonzero one-through-ninety-nine remainder are supported. Examples: 2 bookshelves -> 2; twenty-one chairs -> 21; one hundred and two -> 102. Thousands in words are unsupported and rejected rather than read as one. English compounds may contain spaces or a hyphen.
+
+Reject signed values, decimal/fractional/percentage/grouped numbers, ranges, alternatives or multiple cardinal expressions, malformed compounds, detected approximate quantities and ordinal/ID syntax. Never infer 1 from an indefinite article or singular noun; never infer 0 from none/no or counts from plural nouns. This fixed syntax parser does not resolve semantic counting units, each-side/total interpretation, target identity, relation scope, or visual truth.
+
+Reference reporting: counts is the sorted set of parsed public counts; conflict means at least two distinct parsed counts. consistent means exactly one parsed distinct count, and applies only among parseable references. unscorable means no parsed count. partial_parse independently flags a mixture of parsed and unparseable references, and every unparseable reference retains its failure reason. Report all-question main score plus consistent, conflicting and unscorable strata. Partial-reference cases must be visible and may additionally be reported as a separate diagnostic. The consistent stratum does not claim that unparseable references agree.
+
+Leakage control: This scoring module has no inference, credentials, network, question selection, or image handling. The experiment runner must finish every planned inference cell before opening reference annotations. Selection of new questions must not depend on reference counts or scoreability. Legacy comparison is used only AFTER these rules and synthetic tests are fixed, for compatibility diagnosis; its original metrics and files remain unchanged.

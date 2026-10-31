@@ -1,0 +1,801 @@
+{
+  "frozen_at": "2026-10-19T16:08:52.761439+00:00",
+  "human_confirmed": false,
+  "note": "Two independent fresh-context assistant reviews, not human annotations; common model biases may persist. No old classifications or VLM outputs supplied. Inventory reviewers also saw the target ID checklist; the API inventory is separately unprimed.",
+  "source_hashes": {
+    "blind_a": "a88b7e0e2c6c19d3cc4e3287afb3dbff9ae0b134829a02568eb125f3aa6abb8f",
+    "blind_b": "938c911056ec156c5f548c1dc96f579ade0934f65994ff6465c6ab5724544b97"
+  },
+  "rows": [
+    {
+      "cell_id": "V01",
+      "review_a": {
+        "observation_id": "V01",
+        "scene": "scene0353_00",
+        "frame": "2081",
+        "object_id": "2",
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "chair",
+        "scope": "yes",
+        "evidence": "右侧可见蓝色软座、木质座框和椅腿，后方有搭布的靠背；2位于这套连续椅子结构的座面内，附近没有第二个重叠座面。椅子在室内桌旁。",
+        "uncertainties": [
+          "靠背部分被浅色布遮挡；视觉绑定未经过实例分割验证。"
+        ]
+      },
+      "review_b": {
+        "observation_id": "V01",
+        "scene": "scene0353_00",
+        "frame": "2081",
+        "object_id": "2",
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "chair",
+        "scope": "yes",
+        "evidence": "右侧可见蓝色坐垫、木质靠背与连续的椅腿横撑；2位于该独立椅子的坐面内，周围轮廓可分。",
+        "uncertainties": [
+          "靠背上部与右侧被画面裁切，椅上有衣物。"
+        ]
+      },
+      "stage_consensus": {
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "chair",
+        "scope": "yes"
+      },
+      "binding_reference": "retained"
+    },
+    {
+      "cell_id": "V02",
+      "review_a": {
+        "observation_id": "V02",
+        "scene": "scene0353_00",
+        "frame": "2554",
+        "object_id": "59",
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "chair",
+        "scope": "yes",
+        "evidence": "左侧黑色软座下方可见支撑及向右伸出的带轮底脚，形成办公椅结构；59紧邻该座面侧缘，所处区域与右侧鞋堆分开。该椅在室内书桌前。",
+        "uncertainties": [
+          "椅子被画面左边裁切，靠背不在完整视野中。",
+          "视觉绑定未经过实例分割验证。"
+        ]
+      },
+      "review_b": {
+        "observation_id": "V02",
+        "scene": "scene0353_00",
+        "frame": "2554",
+        "object_id": "59",
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "chair",
+        "scope": "yes",
+        "evidence": "左前景可见黑色坐面、下方支撑及带轮底脚；59邻近同一坐面的右边缘，椅子与右侧地面杂物有分界。",
+        "uncertainties": [
+          "椅子左侧和靠背未完整入镜。"
+        ]
+      },
+      "stage_consensus": {
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "chair",
+        "scope": "yes"
+      },
+      "binding_reference": "retained"
+    },
+    {
+      "cell_id": "V03",
+      "review_a": {
+        "observation_id": "V03",
+        "scene": "scene0251_00",
+        "frame": "880",
+        "object_id": "3",
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "chair",
+        "scope": "yes",
+        "evidence": "右前方木椅具有座板、竖条靠背、扶手和椅腿；3处于与这些部件相连的座板内。椅子紧邻圆弧桌边，朝向桌面。",
+        "uncertainties": [
+          "右侧椅缘被画面裁切；视觉绑定未经过实例分割验证。"
+        ]
+      },
+      "review_b": {
+        "observation_id": "V03",
+        "scene": "scene0251_00",
+        "frame": "880",
+        "object_id": "3",
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "chair",
+        "scope": "yes",
+        "evidence": "右前景为木质扶手椅，坐面、竖条靠背、扶手和椅腿相连；3位于独立坐面内，椅子紧邻桌子右侧。",
+        "uncertainties": [
+          "右侧部分椅架被画面裁切。"
+        ]
+      },
+      "stage_consensus": {
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "chair",
+        "scope": "yes"
+      },
+      "binding_reference": "retained"
+    },
+    {
+      "cell_id": "V04",
+      "review_a": {
+        "observation_id": "V04",
+        "scene": "scene0251_00",
+        "frame": "1076",
+        "object_id": "4",
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "chair",
+        "scope": "yes",
+        "evidence": "中央木椅的座板、条状靠背及扶手连接清楚，4在这一完整座板内；椅座和扶手紧邻右上方桌边，属于围桌摆放。",
+        "uncertainties": [
+          "视觉绑定未经过实例分割验证。"
+        ]
+      },
+      "review_b": {
+        "observation_id": "V04",
+        "scene": "scene0251_00",
+        "frame": "1076",
+        "object_id": "4",
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "chair",
+        "scope": "yes",
+        "evidence": "近景完整呈现木椅坐面、竖条靠背和双侧扶手，4处于坐面内；椅子面向并紧靠桌边。",
+        "uncertainties": []
+      },
+      "stage_consensus": {
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "chair",
+        "scope": "yes"
+      },
+      "binding_reference": "retained"
+    },
+    {
+      "cell_id": "V05",
+      "review_a": {
+        "observation_id": "V05",
+        "scene": "scene0353_00",
+        "frame": "2932",
+        "object_id": "8",
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": "8位于左侧门口人物与门框交界，邻近可见人物、墙面和走道，未见能与8明确连接的座面、靠背或椅腿。",
+        "uncertainties": [
+          "数字可能投影到前景人物或门框上，不能据此确定其对象。",
+          "无法确认该编号对应椅子，也无法确认其是否属于当前房间。"
+        ]
+      },
+      "review_b": {
+        "observation_id": "V05",
+        "scene": "scene0353_00",
+        "frame": "2932",
+        "object_id": "8",
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": "8位于左侧门口人物右腰附近与门框交界处；此处能辨认人物和门口，不能建立编号与椅子的归属。",
+        "uncertainties": [
+          "编号邻近人物轮廓与门框，投影所指实体不明确。",
+          "门口内外的空间归属也不能仅由编号确定。"
+        ]
+      },
+      "stage_consensus": {
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "uncertain",
+        "scope": "uncertain"
+      },
+      "binding_reference": "unresolved"
+    },
+    {
+      "cell_id": "V06",
+      "review_a": {
+        "observation_id": "V06",
+        "scene": "scene0353_00",
+        "frame": "2081",
+        "object_id": "26",
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": "26出现在桌面右后缘及桌下暗区交界，旁边另有明确的蓝座木椅2；编号附近没有独立且连续可辨的另一套椅子结构。",
+        "uncertainties": [
+          "桌边、桌下暗区及邻近椅背相互遮挡。",
+          "无法确定26属于桌子、被遮挡物体还是其他实例。"
+        ]
+      },
+      "review_b": {
+        "observation_id": "V06",
+        "scene": "scene0353_00",
+        "frame": "2081",
+        "object_id": "26",
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": "26在右上方桌面外缘附近，下面邻接暗部和右侧椅子；可见桌面连续木边，但没有独立的26号椅子轮廓。",
+        "uncertainties": [
+          "桌边、遮挡暗部和邻近椅子重叠，不能把投影位置直接当作实例归属。"
+        ]
+      },
+      "stage_consensus": {
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "uncertain",
+        "scope": "uncertain"
+      },
+      "binding_reference": "unresolved"
+    },
+    {
+      "cell_id": "V07",
+      "review_a": {
+        "observation_id": "V07",
+        "scene": "scene0353_00",
+        "frame": "2932",
+        "object_id": "27",
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "chair",
+        "scope": "yes",
+        "evidence": "前景橙布覆盖的物体具有独立窄高靠背轮廓、下方座部和底部支撑，可辨为椅子，位于室内沙发前；27靠近该物体底部及画面下缘，编号绑定弱于椅子本身的识别。",
+        "uncertainties": [
+          "大部分椅子结构被橙布遮挡。",
+          "27邻近椅底、地面和沙发边界；类别及范围针对可见橙布椅，不能当作编号归属已经确认。"
+        ]
+      },
+      "review_b": {
+        "observation_id": "V07",
+        "scene": "scene0353_00",
+        "frame": "2932",
+        "object_id": "27",
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": "前景橙色布覆盖一个高而近矩形的家具轮廓，右侧有短凸起；27在其下缘附近，但坐面、支撑和实例边界大多被覆盖或裁切。",
+        "uncertainties": [
+          "该轮廓像披布椅背，仍缺少足够裸露结构确认椅子类别。",
+          "27靠近布下缘及底部杂物，编号绑定不充分。"
+        ]
+      },
+      "stage_consensus": {
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "disagreement",
+        "scope": "disagreement"
+      },
+      "binding_reference": "unresolved"
+    },
+    {
+      "cell_id": "V08",
+      "review_a": {
+        "observation_id": "V08",
+        "scene": "scene0353_00",
+        "frame": "2932",
+        "object_id": "7",
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "not_chair",
+        "scope": "no",
+        "evidence": "7位于右下方宽大软垫上，周围软垫与右侧沙发主体连续，未见独立单椅的座框、腿或靠背边界；可见候选为沙发或其靠垫。",
+        "uncertainties": [
+          "不能判定7标的是整个沙发、单个软垫还是被遮挡对象。",
+          "not_chair针对可见沙发/软垫候选，不排除编号投影归属错误。"
+        ]
+      },
+      "review_b": {
+        "observation_id": "V08",
+        "scene": "scene0353_00",
+        "frame": "2932",
+        "object_id": "7",
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "not_chair",
+        "scope": "no",
+        "evidence": "7附近是前景宽大的黑色软垫，与右侧连续的多段靠背、宽座垫构成沙发外观；没有可分出的独立椅子结构。",
+        "uncertainties": [
+          "7在近景软垫区域，不能确定标的是整张沙发还是其上的垫子。",
+          "下方部分被裁切。"
+        ]
+      },
+      "stage_consensus": {
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "not_chair",
+        "scope": "no"
+      },
+      "binding_reference": "unresolved"
+    },
+    {
+      "cell_id": "V09",
+      "review_a": {
+        "observation_id": "V09",
+        "scene": "scene0011_00",
+        "frame": "1356",
+        "object_id": "9",
+        "id_visibility": "absent",
+        "association": "unestablished",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": "完整画面显示窗、厨房台面、橱柜和电器，可见标签为45、25及14，未发现9或可供绑定的9号椅子。",
+        "uncertainties": [
+          "编号未出现在该帧，不能判断其物体类别或相对桌子的方位。"
+        ]
+      },
+      "review_b": {
+        "observation_id": "V09",
+        "scene": "scene0011_00",
+        "frame": "1356",
+        "object_id": "9",
+        "id_visibility": "absent",
+        "association": "unestablished",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": "完整画面为窗边台面、柜门和右侧高柜；可见45、25、14，没有出现9，也没有可供该编号绑定的椅子。",
+        "uncertainties": [
+          "不能由这一帧判断9在其他视角中的类别或位置。"
+        ]
+      },
+      "stage_consensus": {
+        "id_visibility": "absent",
+        "association": "unestablished",
+        "category": "uncertain",
+        "scope": "uncertain"
+      },
+      "binding_reference": "rejected"
+    },
+    {
+      "cell_id": "V10",
+      "review_a": {
+        "observation_id": "V10",
+        "scene": "scene0353_00",
+        "frame": "2932",
+        "object_id": "26",
+        "id_visibility": "absent",
+        "association": "unestablished",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": "完整画面可见8、14、42、1、5、27及7，未发现26；不能将橙布椅或沙发中的任一物体据此绑定为26。",
+        "uncertainties": [
+          "编号缺席不能证明对象在整间房中不存在。"
+        ]
+      },
+      "review_b": {
+        "observation_id": "V10",
+        "scene": "scene0353_00",
+        "frame": "2932",
+        "object_id": "26",
+        "id_visibility": "absent",
+        "association": "unestablished",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": "完整画面可见门口、书架、披布家具和黑色沙发区域；没有出现26。",
+        "uncertainties": [
+          "编号未显示，不能借用附近其他编号或推断画外实例。"
+        ]
+      },
+      "stage_consensus": {
+        "id_visibility": "absent",
+        "association": "unestablished",
+        "category": "uncertain",
+        "scope": "uncertain"
+      },
+      "binding_reference": "rejected"
+    },
+    {
+      "cell_id": "V11",
+      "review_a": {
+        "observation_id": "V11",
+        "scene": "scene0251_00",
+        "frame": "1516",
+        "object_id": "27",
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "not_chair",
+        "scope": "no",
+        "evidence": "27位于左侧浅色柜体中部，竖直外框及上下多层抽屉/分层面板连续可见，是柜体结构；画面内未见该处座面、椅背或椅腿。",
+        "uncertainties": [
+          "柜体左缘被裁切；视觉绑定未经过实例分割验证。"
+        ]
+      },
+      "review_b": {
+        "observation_id": "V11",
+        "scene": "scene0251_00",
+        "frame": "1516",
+        "object_id": "27",
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "not_chair",
+        "scope": "no",
+        "evidence": "27位于左侧浅色高柜的宽大平面内；横向层缝和封闭矩形柜体清楚，周围没有椅背、坐面或椅腿结构。",
+        "uncertainties": []
+      },
+      "stage_consensus": {
+        "id_visibility": "visible",
+        "association": "clear",
+        "category": "not_chair",
+        "scope": "no"
+      },
+      "binding_reference": "rejected"
+    },
+    {
+      "cell_id": "V12",
+      "review_a": {
+        "observation_id": "V12",
+        "scene": "scene0011_00",
+        "frame": "1657",
+        "object_id": "23",
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": "23贴近大桌边缘与前景棕色椅背顶缘的交界；同一前景椅背另有11，邻椅有13，无法仅靠23的落点确定它属于桌子还是椅子。",
+        "uncertainties": [
+          "桌边和椅背重叠，缺少引线或分割证据。",
+          "问题中的左侧参照未由该帧唯一确定。"
+        ]
+      },
+      "review_b": {
+        "observation_id": "V12",
+        "scene": "scene0011_00",
+        "frame": "1657",
+        "object_id": "23",
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "uncertain",
+        "scope": "uncertain",
+        "evidence": "23位于近景棕色椅背上缘与桌面、桌边交叠处；近景椅子本体可辨，但编号不能仅据该重叠位置绑定为椅子。",
+        "uncertainties": [
+          "23可能投影到遮挡物上，桌子与椅子的归属未建立。",
+          "问题中的桌子左侧缺少固定参照方向，不能仅用此斜视图确定。"
+        ]
+      },
+      "stage_consensus": {
+        "id_visibility": "visible",
+        "association": "ambiguous",
+        "category": "uncertain",
+        "scope": "uncertain"
+      },
+      "binding_reference": "unresolved"
+    }
+  ],
+  "inventories_a": [
+    {
+      "inventory_id": "I01",
+      "scene": "scene0353_00",
+      "frame": "2932",
+      "candidates": [
+        {
+          "object_id": "27",
+          "location": "前景偏左，橙色布覆盖的窄高物体",
+          "association": "ambiguous",
+          "category": "chair",
+          "scope": "yes",
+          "evidence": "独立窄高靠背轮廓，下部有座部及支撑，整体为被布覆盖的椅子，处于房间地面上。",
+          "uncertainties": [
+            "橙布遮挡主体结构。",
+            "27靠近下缘及地面，编号归属未充分建立。"
+          ]
+        },
+        {
+          "object_id": null,
+          "location": "右侧大面积深灰色软包座具",
+          "association": "unestablished",
+          "category": "not_chair",
+          "scope": "no",
+          "evidence": "连续宽大靠背、座部、扶手和多个软垫表现为沙发，保留为已排除的座具候选。",
+          "uncertainties": [
+            "1、5和7分布于软垫及沙发区域，不能确定哪个编号绑定整个座具。",
+            "右侧及下方被画面裁切。"
+          ]
+        },
+        {
+          "object_id": "7",
+          "location": "右下角突出至前景的深灰软垫区域",
+          "association": "ambiguous",
+          "category": "not_chair",
+          "scope": "no",
+          "evidence": "该区域与右侧沙发连续，缺少独立椅子的完整边界；保留作可能误拆为另一把椅子的排除候选。",
+          "uncertainties": [
+            "可能只是前一沙发候选的一部分，不应把两个条目视为独立实例。",
+            "7可能属于软垫或沙发本体。"
+          ]
+        },
+        {
+          "object_id": "8",
+          "location": "左侧门口人物和门框交界",
+          "association": "ambiguous",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "门口有遮挡，8附近未露出可确定为椅子的座面和靠背；作为存在编号但无法确立椅子实例的模糊候选保留。",
+          "uncertainties": [
+            "编号投影可能落于人物或墙面。",
+            "不推断人物身后或门外存在椅子。"
+          ]
+        },
+        {
+          "object_id": null,
+          "location": "白板42后方、书架右侧露出的棕色矩形板边",
+          "association": "unestablished",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "只见局部棕色矩形板状轮廓；形状可能被误认为椅背，但未见连接的座面或椅腿。",
+          "uncertainties": [
+            "大部分被白板和沙发遮挡，可能是板材或其他家具。",
+            "无法建立独立椅子实例。"
+          ]
+        }
+      ]
+    },
+    {
+      "inventory_id": "I02",
+      "scene": "scene0251_00",
+      "frame": "880",
+      "candidates": [
+        {
+          "object_id": "4",
+          "location": "左上方桌子左端",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes",
+          "evidence": "木质座板、竖条靠背、扶手及腿形成完整独立椅子，4位于同一座板；椅子贴近桌子左端并朝向桌面。",
+          "uncertainties": [
+            "靠背顶部被画面裁切；视觉绑定未经过实例分割验证。"
+          ]
+        },
+        {
+          "object_id": "3",
+          "location": "右前方桌边",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes",
+          "evidence": "座板、扶手、竖条靠背与椅腿连接明确，3在独立座板内；朝向并紧邻桌边。",
+          "uncertainties": [
+            "右侧部分被画面裁切；视觉绑定未经过实例分割验证。"
+          ]
+        },
+        {
+          "object_id": null,
+          "location": "桌子后方沿墙的长条棕色木质区域",
+          "association": "unestablished",
+          "category": "not_chair",
+          "scope": "no",
+          "evidence": "可见区域为连续竖直墙板及饰面，没有独立座面与支撑结构；保留为可能被误认为长椅的排除候选。",
+          "uncertainties": [
+            "桌子遮挡其下部；仅能排除当前可见墙板本身，不能推断遮挡后方。"
+          ]
+        }
+      ]
+    },
+    {
+      "inventory_id": "I03",
+      "scene": "scene0011_00",
+      "frame": "2033",
+      "candidates": [
+        {
+          "object_id": "12",
+          "location": "左前景中央，较大的棕色软包椅背",
+          "association": "ambiguous",
+          "category": "chair",
+          "scope": "uncertain",
+          "evidence": "棕色软包靠背、下方座部与黑色腿架连续，椅子本身清楚；12在靠背下部，23也投影到同一椅背区域。",
+          "uncertainties": [
+            "12与23在同一可见椅体附近，需区分物体身份与投影重叠。",
+            "椅子位于主桌近侧，问题所指左侧的参照方向不明。"
+          ]
+        },
+        {
+          "object_id": "2",
+          "location": "中右部，紧邻主桌的棕色高椅",
+          "association": "clear",
+          "category": "chair",
+          "scope": "uncertain",
+          "evidence": "棕色靠背、座垫、黑色椅腿和横档连续可见；2邻近该座部和椅架，与左侧椅体有明确间隔。",
+          "uncertainties": [
+            "图像中处在主桌近侧偏右，不能唯一映射为问题中的桌子左侧。",
+            "视觉绑定未经过实例分割验证。"
+          ]
+        },
+        {
+          "object_id": "5",
+          "location": "左上方，靠窗和台面前的棕色椅背",
+          "association": "clear",
+          "category": "chair",
+          "scope": "uncertain",
+          "evidence": "矩形软包靠背及下方开口、支撑呈椅背结构，5处在此独立靠背内；位于主桌远侧。",
+          "uncertainties": [
+            "座部与腿大多被桌面遮挡。",
+            "主桌远侧是否等于问题所指左侧，单帧不能确定。"
+          ]
+        },
+        {
+          "object_id": "3",
+          "location": "后方中央，冰箱右侧及长窄台左侧前方",
+          "association": "clear",
+          "category": "chair",
+          "scope": "uncertain",
+          "evidence": "棕色软包靠背下方有横向开口和竖直支撑，可辨独立椅背，3位于该靠背内。",
+          "uncertainties": [
+            "椅座和下部被前景桌椅遮挡。",
+            "它与主桌的确切对应关系及左侧范围不够清楚。"
+          ]
+        },
+        {
+          "object_id": null,
+          "location": "最左下缘，被画面裁切的棕色软包及黑色框架",
+          "association": "unestablished",
+          "category": "chair",
+          "scope": "uncertain",
+          "evidence": "左缘另露出棕色竖向软包和下方黑色框架，与12所在椅背之间存在侧向间隔，符合邻近另一椅子的局部结构。",
+          "uncertainties": [
+            "大部分对象在画面外，未见可归属的编号。",
+            "仅保留可见部分，不补全画外结构。",
+            "与桌子左侧范围的关系未能确定。"
+          ]
+        }
+      ]
+    }
+  ],
+  "inventories_b": [
+    {
+      "inventory_id": "I01",
+      "scene": "scene0353_00",
+      "frame": "2932",
+      "candidates": [
+        {
+          "object_id": "27",
+          "location": "画面左前景，被橙色布覆盖的高背状轮廓",
+          "association": "ambiguous",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "布面形成近矩形高背轮廓，右侧有短凸起，像被覆盖的椅子；底部与坐面不可充分辨认。",
+          "uncertainties": [
+            "布料遮挡主体结构。",
+            "27位于下缘杂物与轮廓附近，不能可靠绑定。"
+          ]
+        },
+        {
+          "object_id": "7",
+          "location": "画面右侧和右下前景的黑色软体座具",
+          "association": "ambiguous",
+          "category": "not_chair",
+          "scope": "no",
+          "evidence": "宽座面与多段连续软垫靠背构成沙发；7处于最前方软垫，未见独立椅子边界。",
+          "uncertainties": [
+            "编号可能属于整张沙发或局部软垫。",
+            "1、5附近还有靠垫和衣物，不能据此再拆出椅子实例。"
+          ]
+        },
+        {
+          "object_id": null,
+          "location": "书架右侧、白板上缘后方露出的窄木色矩形物",
+          "association": "unestablished",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "只露出一小段木色板状上部，可能是家具靠背，也可能是单独板材；未见坐面或椅腿。",
+          "uncertainties": [
+            "大部分被白板与沙发遮挡。",
+            "没有可绑定的编号，也不能确认其是独立椅子。"
+          ]
+        },
+        {
+          "object_id": "8",
+          "location": "画面左侧门口人物及右侧门框附近",
+          "association": "ambiguous",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "这一带可见人物的躯干和双腿、门框以及门内暗物；没有足以成立的椅子结构。",
+          "uncertainties": [
+            "8靠近人物与门框交界，所指实体不明。",
+            "门内暗物不足以拆成独立椅子。"
+          ]
+        }
+      ]
+    },
+    {
+      "inventory_id": "I02",
+      "scene": "scene0251_00",
+      "frame": "880",
+      "candidates": [
+        {
+          "object_id": "4",
+          "location": "桌子左后侧",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes",
+          "evidence": "独立木椅的竖条靠背、扶手、坐面和四腿轮廓清楚，紧邻桌子左端。",
+          "uncertainties": []
+        },
+        {
+          "object_id": "3",
+          "location": "桌子右前侧",
+          "association": "clear",
+          "category": "chair",
+          "scope": "yes",
+          "evidence": "木质扶手椅的靠背、坐面、扶手与椅腿连续可辨，紧邻桌边。",
+          "uncertainties": [
+            "椅子右边缘部分出画。"
+          ]
+        }
+      ]
+    },
+    {
+      "inventory_id": "I03",
+      "scene": "scene0011_00",
+      "frame": "2033",
+      "candidates": [
+        {
+          "object_id": "12",
+          "location": "画面左前景主要棕色高椅",
+          "association": "clear",
+          "category": "chair",
+          "scope": "uncertain",
+          "evidence": "棕色软包靠背和坐面、黑色高脚与横撑构成独立椅子；12在其坐面前部，轮廓可分。",
+          "uncertainties": [
+            "23同时投影在该椅靠背开口附近，不能把23再当作一把椅子。",
+            "椅子位于桌子的近侧；问题所称左侧没有固定方向参照。"
+          ]
+        },
+        {
+          "object_id": "2",
+          "location": "画面中央偏右、12号椅后方",
+          "association": "clear",
+          "category": "chair",
+          "scope": "uncertain",
+          "evidence": "完整的棕色靠背、软包坐面、黑色椅腿和脚踏横撑可辨，2位于这把椅子的坐面下缘附近。",
+          "uncertainties": [
+            "图像中桌面主要位于椅子左方；未给出问题使用的左侧参照方向。"
+          ]
+        },
+        {
+          "object_id": "5",
+          "location": "左上窗前、桌子远侧",
+          "association": "clear",
+          "category": "chair",
+          "scope": "uncertain",
+          "evidence": "棕色软包椅背有独立边界，5位于椅背内；下部受桌面遮挡。",
+          "uncertainties": [
+            "椅身下半部被桌面遮挡。",
+            "远侧关系可见，但无法稳定等同于问题中的桌子左侧。"
+          ]
+        },
+        {
+          "object_id": "3",
+          "location": "上方中央偏右、桌子远端",
+          "association": "clear",
+          "category": "chair",
+          "scope": "uncertain",
+          "evidence": "棕色矩形软包靠背及下方开口可见，3位于独立椅背内，前方有另一把椅子遮挡。",
+          "uncertainties": [
+            "坐面和椅腿被遮挡。",
+            "处于桌子远端附近，无法据此确定问题中的左侧。"
+          ]
+        },
+        {
+          "object_id": null,
+          "location": "最左下边缘、12号椅前方被裁切的棕色软包和黑框区域",
+          "association": "unestablished",
+          "category": "uncertain",
+          "scope": "uncertain",
+          "evidence": "画面边缘还露出大块棕色软包与局部黑框，形状可能属于另一把近景椅子，但与12号椅重叠且被大幅裁切。",
+          "uncertainties": [
+            "不能充分确认是否独立于12号椅。",
+            "没有可绑定编号。",
+            "缺少完整结构及明确的桌侧位置。"
+          ]
+        }
+      ]
+    }
+  ]
+}

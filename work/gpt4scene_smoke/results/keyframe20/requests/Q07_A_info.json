@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0256_00:2781",
+  "payload_sha256": "f9e8b6d3ba8bb997bcbccfdb93a38076c6544c0aeb0fc13f8e2f73817d347c47",
+  "request_bytes": 177174,
+  "prompt": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"197\", \"444\", \"641\", \"888\", \"1086\", \"1332\", \"1530\"]\nQuestion: How many supports are on either side of the large white table? Answer the question using a single word or phrase.",
+  "images": [
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/keyframe20/assets/scene0256_00/frames_256.jpg",
+      "sha256": "08b77b5d10db922038a0f469a4c33ceb97a9bb2675fc8e27bc36cc8f43695190",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "7c2f11b7150e8c68511a5d7acdf9a6e1b51d616c9e22b069c06870a16353e18d"
+}

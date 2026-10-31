@@ -1,0 +1,201 @@
+{
+  "scene_id": "scene0353_00",
+  "qid": 3424,
+  "question": "How many chairs are in the room?",
+  "reviewer": "assistant_visual_audit",
+  "human_confirmed": false,
+  "observations": [
+    {
+      "object_id": "2",
+      "frames": [
+        "2081.jpg"
+      ],
+      "object_description": "木质框架、深蓝色软垫座面与椅背的椅子，椅背上搭着浅色衣物。",
+      "id_readability_montage": {
+        "2081.jpg": "clear: 2"
+      },
+      "id_readability_original": {
+        "2081.jpg": "clear: 2"
+      },
+      "in_scope": "yes",
+      "visible_evidence": "2081 中座垫、木框和腿/横撑可辨，位于房间内书桌旁；不是黑色滚轮椅 ID 59 的同一结构。",
+      "unresolved": "椅背部分被衣物挡住，右侧略被画面截断，但椅子类别与独立实例可辨。"
+    },
+    {
+      "object_id": "59",
+      "frames": [
+        "851.jpg",
+        "2081.jpg",
+        "2554.jpg"
+      ],
+      "object_description": "黑色办公转椅，软垫椅座、扶手/支撑和滚轮底座的局部在不同角度可见。",
+      "id_readability_montage": {
+        "851.jpg": "clear: 59",
+        "2081.jpg": "readable: 59, near right edge",
+        "2554.jpg": "clear: 59"
+      },
+      "id_readability_original": {
+        "851.jpg": "clear: 59",
+        "2081.jpg": "readable: 59, clipped by right edge",
+        "2554.jpg": "clear: 59"
+      },
+      "in_scope": "yes",
+      "visible_evidence": "851 左下出现黑色软垫椅座/扶手；2554 左下可见同 ID 黑色座垫及伸出的带轮底座；2081 右缘同 ID 的黑色部分与木椅 ID 2 分离。",
+      "unresolved": "没有一帧给出完全无遮挡的整椅；三个可读 ID 59 的观测合并，不因角度或部分形状变化拆分。"
+    },
+    {
+      "object_id": "27",
+      "frames": [
+        "0.jpg",
+        "2932.jpg"
+      ],
+      "object_description": "前景被橙色毛巾覆盖椅背的椅子；2932 中毛巾下方露出深色座面/框架局部并显示 ID 27。",
+      "id_readability_montage": {
+        "0.jpg": "ID absent/cropped; orange-covered back visible at bottom",
+        "2932.jpg": "readable: 27, very near bottom edge"
+      },
+      "id_readability_original": {
+        "0.jpg": "ID absent/cropped",
+        "2932.jpg": "clear: 27, near bottom edge"
+      },
+      "in_scope": "yes",
+      "visible_evidence": "2932 前景有独立于右侧沙发的直立椅背轮廓，橙毛巾覆盖背部，底部有可读 27；0 下缘同色毛巾、相同书架/沙发邻接位置支持为重复局部。",
+      "unresolved": "椅子主体大部分被布覆盖，识别强于纯布料片但弱于 ID 2/59；0 的身份是由外观和固定背景匹配而来，非读取该帧 ID。1229 右下橙色碎片不足以独立识别椅子，未额外建立实例。"
+    },
+    {
+      "object_id": "5",
+      "frames": [
+        "0.jpg",
+        "378.jpg",
+        "1702.jpg",
+        "2932.jpg"
+      ],
+      "object_description": "靠墙的宽大深色软垫沙发，可见相邻的多个靠背/坐垫。",
+      "id_readability_montage": {
+        "0.jpg": "clear: 5",
+        "378.jpg": "readable: 5, partly cropped at bottom",
+        "1702.jpg": "clear: 5",
+        "2932.jpg": "clear: 5"
+      },
+      "id_readability_original": {
+        "0.jpg": "clear: 5",
+        "378.jpg": "clear: 5, partly cropped at bottom",
+        "1702.jpg": "clear: 5",
+        "2932.jpg": "clear: 5"
+      },
+      "in_scope": "no",
+      "visible_evidence": "1702 和 2932 显示宽大相连的沙发靠背与坐垫；将其记为排除项，避免把所有可坐家具等同为椅子。",
+      "unresolved": "若问题采用非常宽泛的 seating 口径会有类别定义差异；按普通 chairs 语义不将沙发纳入。"
+    },
+    {
+      "object_id": "7",
+      "frames": [
+        "2932.jpg"
+      ],
+      "object_description": "2932 右下角、沙发前/侧方的深色被截断物体；可读标号 7，但不足以识别完整物体类别。",
+      "id_readability_montage": {
+        "2932.jpg": "readable: 7"
+      },
+      "id_readability_original": {
+        "2932.jpg": "clear: 7"
+      },
+      "in_scope": "uncertain",
+      "visible_evidence": "只显示靠近画面下缘的深色表面和边缘，缺少可明确组合为独立椅子所需的椅背、座面和支撑整体。",
+      "unresolved": "不能仅因表面像软垫就新增一把椅子，也不能据当前画面认定该物体一定不是椅子；标号可读性与类别可判定性需分开。此项不计入已确认椅子集合。"
+    }
+  ],
+  "duplicates": [
+    {
+      "object_id": "59",
+      "frames": [
+        "851.jpg",
+        "2081.jpg",
+        "2554.jpg"
+      ],
+      "status": "confirmed_same_visible_id",
+      "basis": "各帧 ID 59 可读，黑色办公椅局部相容，不重复累加。"
+    },
+    {
+      "object_id": "27",
+      "frames": [
+        "0.jpg",
+        "2932.jpg"
+      ],
+      "status": "probable_same_object_by_appearance_and_context",
+      "basis": "橙毛巾、相对书架和沙发的布局相符；仅 2932 读取到标号。"
+    },
+    {
+      "object_id": "5",
+      "frames": [
+        "0.jpg",
+        "378.jpg",
+        "1702.jpg",
+        "2932.jpg"
+      ],
+      "status": "confirmed_same_visible_id_excluded_sofa",
+      "basis": "同一沙发的重复视角，既不拆成数把椅子，也不把各帧累加。"
+    }
+  ],
+  "scope_assessment": {
+    "room_boundary": "将门内的卧室/书桌/沙发空间作为 room；不扩展到门外过道或其他房间。",
+    "table_ambiguity": "题目无 around the table 限定，木椅 2、黑色转椅 59、橙布覆盖椅 27 可位于不同位置，均属于当前房间候选；不按某一张桌子筛选。",
+    "confirmed_visible_chair_ids": [
+      "2",
+      "59"
+    ],
+    "partly_occluded_chair_candidate_ids": [
+      "27"
+    ],
+    "unresolved_category_ids": [
+      "7"
+    ],
+    "excluded_seating_ids": [
+      "5"
+    ],
+    "frame_coverage": {
+      "0.jpg": "书架/沙发 ID 5；下缘橙布覆盖椅局部，未显示该椅 ID。",
+      "378.jpg": "墙面/架子；下缘沙发 ID 5，未见可独立确认的新椅子。",
+      "851.jpg": "床架下书桌，左下黑色椅 ID 59。",
+      "1229.jpg": "衣柜/门；右下仅橙布碎片，不单独建立椅实例。",
+      "1702.jpg": "墙面/床架与宽沙发 ID 5；未见可独立确认的新椅子。",
+      "2081.jpg": "木框软垫椅 ID 2，右缘黑色椅 ID 59。",
+      "2554.jpg": "桌下、鞋/地面，左下黑色椅 ID 59 及轮脚。",
+      "2932.jpg": "橙布覆盖椅 ID 27、沙发 ID 5、右下类别未决的 ID 7。"
+    }
+  },
+  "input_sufficiency_montage": {
+    "assessment": "可读 2、59、27，足以发现跨帧 ID 59 重复；但 27 被布覆盖，7 被画面截断，不能把小图上所有软垫/家具片段直接换算为椅子总数。",
+    "readable_chair_or_candidate_ids": [
+      "2",
+      "59",
+      "27"
+    ],
+    "supports_exhaustive_count": false
+  },
+  "input_sufficiency_original": {
+    "assessment": "原图改善 ID 2 与 59 的结构识别，并确认 27 的字形与独立前景位置；ID 7 的缺失结构不会由提高分辨率补回。八帧可形成已见椅子证据集合，但不足以排除画外/遮挡位置的额外椅子或消除所有类别歧义。",
+    "readable_chair_or_candidate_ids": [
+      "2",
+      "59",
+      "27"
+    ],
+    "supports_exhaustive_count": false,
+    "inspected_original_frames": [
+      "0.jpg",
+      "378.jpg",
+      "851.jpg",
+      "1229.jpg",
+      "1702.jpg",
+      "2081.jpg",
+      "2554.jpg",
+      "2932.jpg"
+    ]
+  },
+  "limitations": [
+    "仅离线查看 prepared.json 指定的八张二维标号原图及当前 frames.jpg；未查看 BEV、case、ledger、annotation、参考答案或历史模型输出，未联网、未读取 .env、未调用 VLM/API。",
+    "这是 assistant_visual_audit，未获真人逐项确认；视觉记录不是评测参考答案，也不进入 API 输入。",
+    "标号只按图中可读字形记录；它不自动证明物体类别，部分遮挡或画面外空间不能靠标号补全。",
+    "27 的类别受橙布遮挡；7 的物体类别未决。没有为凑出某个数量而纳入或排除未决对象。",
+    "同一椅子的不同可见部分不等于多个独立实例；宽沙发不按靠背/坐垫数拆成椅子。"
+  ]
+}

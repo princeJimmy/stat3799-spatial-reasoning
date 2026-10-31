@@ -1,0 +1,60 @@
+{
+  "experiment": "keyframe20",
+  "protocol_version": "keyframe20_abc_v1",
+  "frozen_at": "2026-10-23T14:20:29.887863+00:00",
+  "manifest_path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/keyframe20/inference_manifest.json",
+  "manifest_sha256": "197486ec24ce4a8b19107ef66cfcf24957bc7cd9b966c2178987085fd0abc641",
+  "model": "qwen3-vl-plus",
+  "endpoint": "https://ws-rbkiesb391tkplft.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "generation": {
+    "max_tokens": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false
+  },
+  "initial_instruction": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.",
+  "review_instruction": "Review a previous answer to a counting question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nIf any additional images are supplied, each is a clearer original of its labelled montage\nframe, NOT a new viewpoint. Use all supplied visual evidence. Object numbers are auxiliary\ncues, not counts. Do not count one physical object twice. Check the stated inspection target.\nThe previous answer is a hypothesis: keep it if supported, change it if the evidence warrants\nit, and use UNKNOWN if the count cannot be determined. Do not presume that a change helps.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"note\":\"one short observation supporting the final answer or uncertainty\"}.\nDo not output a chain of thought.",
+  "reference_source_path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/annotation/scanqa_val.json",
+  "reference_source_sha256": "066c4cd4a9c82dc2f73515c60163e407660ac9e982d953c88c8e510dd176aee4",
+  "reference_answers_available_to_inference": false,
+  "max_new_attempts": 60,
+  "question_count": 20,
+  "arms": [
+    "A",
+    "B",
+    "C"
+  ],
+  "pricing": {
+    "currency": "CNY",
+    "input_per_million": 1.0,
+    "output_per_million": 10.0,
+    "tiers": [
+      {
+        "max_input_tokens": 32000,
+        "input_per_million": 1.0,
+        "output_per_million": 10.0
+      },
+      {
+        "max_input_tokens": 128000,
+        "input_per_million": 1.5,
+        "output_per_million": 15.0
+      },
+      {
+        "max_input_tokens": 256000,
+        "input_per_million": 3.0,
+        "output_per_million": 30.0
+      }
+    ],
+    "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "checked_date": "2026-10-23",
+    "region": "Beijing, mainland China",
+    "caveat": "Uncached nominal list-price estimate; actual bills, quotas and discounts unknown."
+  },
+  "review_order": "Odd questions B then C; even questions C then B. Each forks from its A.",
+  "protocol": "A: one 8-frame montage and frame selection. B: same montage+initial context. C: same montage+same initial context plus selected full-resolution originals. Both reviews have identical instructions and generation. No BEV, no new viewpoints. All 20 questions reviewed if initial output permits; UNKNOWN and failures remain in denominator. No automatic retries or default fallback to A.",
+  "limitations": [
+    "Exploratory 20-question, 10-scene pilot; question selection is deterministic, not representative.",
+    "Model alias is not version-pinned; temperature zero does not guarantee deterministic service output.",
+    "C changes detail, image count and tokens together; this does not isolate learned selection versus random selection."
+  ]
+}

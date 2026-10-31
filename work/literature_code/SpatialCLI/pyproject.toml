@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spatialcli"
+version = "0.1.0"
+description = "SpatialCLI agent framework and spatial benchmark evaluation"
+requires-python = ">=3.10"
+dependencies = [
+  "pillow>=10",
+  "requests>=2.31",
+  "tqdm>=4.66",
+]
+
+[tool.setuptools.packages.find]
+include = ["agent_framework*", "cii_eval*"]
+
+[tool.setuptools.package-data]
+cii_eval = ["*.jinja"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

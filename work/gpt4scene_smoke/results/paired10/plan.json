@@ -1,0 +1,821 @@
+{
+  "experiment": "paired10",
+  "frozen_at": "2026-10-16T17:42:19.686819+00:00",
+  "provider": "qwen",
+  "model": "qwen3-vl-plus",
+  "endpoint": "https://ws-rbkiesb391tkplft.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "max_new_attempts": 19,
+  "max_condition_cells": 20,
+  "generation": {
+    "max_tokens": 256,
+    "enable_thinking": false,
+    "temperature_top_p_seed": "omitted, matching the successful pilot request"
+  },
+  "selection": "Purposive exploratory selection from public annotations, before new outputs; Q01 is a historical pilot anchor. 3 scenes; 3 color, 3 count, 4 spatial.",
+  "protocol": "A uses one 8-frame marked montage. B appends BEV to the identical image plus its necessary description. No GT sent. Each noncached cell has one opportunity, including errors; no retries. Model alias is not version-pinned.",
+  "scoring_version": "strict_nfkc_casefold_number_article_v1",
+  "pricing": {
+    "currency": "CNY",
+    "input_per_million": 1.0,
+    "output_per_million": 10.0,
+    "tier": "Beijing qwen3-vl-plus, input <= 32K, uncached list price",
+    "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "checked_date": "2026-10-17",
+    "caveat": "Nominal estimate only; actual bills/free quota/discounts unknown. Reused result costs zero new requests; original inference cost is shown for A/B comparison."
+  },
+  "sources": [
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/annotation/scanqa_val.json",
+      "sha256": "066c4cd4a9c82dc2f73515c60163e407660ac9e982d953c88c8e510dd176aee4"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/annotation/selected_images_mark_3D_val_32.json",
+      "sha256": "3f7f7ab26b943cc10debd96c313a6fb7cfa29351dca3e021c311bf1de795d3b3"
+    }
+  ],
+  "scenes": {
+    "scene0011_00": {
+      "sample_id": "scanqa:val:scene0011_00:0",
+      "prompt_version": "prepared_global_local_short_answer_v1",
+      "frame_count": 8,
+      "frame_size": 256,
+      "bev_max_size": 768,
+      "selected_original_paths": [
+        "data/images_3D/val/3D_BEV_mark_val/scene0011_00/scene0011_00_3D_with_text.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/301.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/678.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/979.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/1356.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/1657.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/2033.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/2335.jpg"
+      ],
+      "original_images": [
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_3D/val/3D_BEV_mark_val/scene0011_00/scene0011_00_3D_with_text.jpg",
+          "dimensions": [
+            703,
+            1001
+          ],
+          "bytes": 192866,
+          "sha256": "542f706ccbea15a5d2c9ddf1e3d8715d90f02c44bb98b8e61ca5e93895af12cb"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/0.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 207414,
+          "sha256": "c1cc78277525cc3ec5b80d0ab6e064294a42b703a10598cf628809fba99c5547"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/301.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 166340,
+          "sha256": "056724110916dbc55c639a472a6040252d8d75e38ebb7b0b754fcb28d7107773"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/678.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 183383,
+          "sha256": "9b387815ddf6dd657a20d434232de9c325ffd706760ffc9fce03ad205f4c8152"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/979.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 173847,
+          "sha256": "10f18bf1875824d316de61c102a0eba519ee82208d12e7ce4e881878644a6bec"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/1356.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 152506,
+          "sha256": "8d5915f8f5a56e4708fc08ec125428b3a8408e152572641c00cfb3cde484d0f9"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/1657.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 174762,
+          "sha256": "d63ba11eac51fa48c35d489e35fb4c3442a1b142f07fd902485a31665956af73"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/2033.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 199110,
+          "sha256": "84ef172dd6dea8003cd333d63963113a839cc951801f652589f2139235c4c28d"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/2335.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 176863,
+          "sha256": "95ffc47a2cfa9f154e42add4c86e011e318288469a8d73f6c1a215bbe03e8f69"
+        }
+      ],
+      "api_images": {
+        "frames": {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/scanqa_scene0011_00_q0/frames.jpg",
+          "dimensions": [
+            1024,
+            556
+          ],
+          "bytes": 169294,
+          "sha256": "5defbda232b7fafe3cf9b318ec1874bf21fdae129b3ba1637180d68b335aea24"
+        },
+        "bev": {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/scanqa_scene0011_00_q0/bev.jpg",
+          "dimensions": [
+            539,
+            768
+          ],
+          "bytes": 126008,
+          "sha256": "c7c03614ef8d8e73fca7f801ecd4932be53de55b00e534362a1701030cdea44e"
+        }
+      },
+      "scope": "preprocessed-images single-question smoke test; API not called"
+    },
+    "scene0251_00": {
+      "sample_id": "scanqa:val:scene0251_00:2713",
+      "prompt_version": "prepared_global_local_short_answer_v1",
+      "frame_count": 8,
+      "frame_size": 256,
+      "bev_max_size": 768,
+      "selected_original_paths": [
+        "data/images_3D/val/3D_BEV_mark_val/scene0251_00/scene0251_00_3D_with_text.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/195.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/440.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/635.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/880.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/1076.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/1320.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/1516.jpg"
+      ],
+      "original_images": [
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_3D/val/3D_BEV_mark_val/scene0251_00/scene0251_00_3D_with_text.jpg",
+          "dimensions": [
+            561,
+            1155
+          ],
+          "bytes": 169212,
+          "sha256": "7533bb7782effc3402d1644c8f65fff8ddf655495e50c82090029303edccd762"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/0.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 278435,
+          "sha256": "8bf625b7b671415b10bfc322f82ca249c7997108692db8ee6ea7b53db5e9da4e"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/195.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 285630,
+          "sha256": "99cd70985c3afc863149079650f0adb11bdb140fbb5a9bb837aa9082cd69acc2"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/440.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 281540,
+          "sha256": "d68a135f869d72773bf6151efe6e1865a740421dd07ef4fd2c6ffe0fc30603fd"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/635.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 191439,
+          "sha256": "eed4cd61ee8516372c4aaaf1aa485065bc9d7382a10b519b0a37993ed119b865"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/880.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 307978,
+          "sha256": "3ac95d4f77bf397ad8795935704e87594cf772cdc22c785ccdf015b6af6565ed"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/1076.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 260651,
+          "sha256": "0dd9919d83464a3d7f4d45b9b7d728626565f6f8f75b9c1b972d30b6c9eaac0a"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/1320.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 241833,
+          "sha256": "4f1669e27301e30af29ad37616f3c98e1f4ba37cccf5e7934e38f4ebb68646e8"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0251_00/1516.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 263609,
+          "sha256": "8d3ec8e8a560905f4368e09808c1a19bb49a711332471d984073a37d8da8db7d"
+        }
+      ],
+      "api_images": {
+        "frames": {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/scenes/scene0251_00/frames.jpg",
+          "dimensions": [
+            1024,
+            556
+          ],
+          "bytes": 176625,
+          "sha256": "7d4763204e1dc9c2d8b80c0f1fff2cc225a027d85db550d17773e8356885b4e2"
+        },
+        "bev": {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/scenes/scene0251_00/bev.jpg",
+          "dimensions": [
+            373,
+            768
+          ],
+          "bytes": 85344,
+          "sha256": "ee8fbaa1f3deea67da4af40cf78f0c8952f379ea74e19bd4ef0ff45fb1d1891a"
+        }
+      },
+      "scope": "preprocessed-images single-question smoke test; API not called"
+    },
+    "scene0353_00": {
+      "sample_id": "scanqa:val:scene0353_00:3417",
+      "prompt_version": "prepared_global_local_short_answer_v1",
+      "frame_count": 8,
+      "frame_size": 256,
+      "bev_max_size": 768,
+      "selected_original_paths": [
+        "data/images_3D/val/3D_BEV_mark_val/scene0353_00/scene0353_00_3D_with_text.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/378.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/851.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/1229.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/1702.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2081.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2554.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2932.jpg"
+      ],
+      "original_images": [
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_3D/val/3D_BEV_mark_val/scene0353_00/scene0353_00_3D_with_text.jpg",
+          "dimensions": [
+            484,
+            935
+          ],
+          "bytes": 182533,
+          "sha256": "5ad9152ddf57d859ae984021083b3bfceb70bb1fa58146d234b973817738e9de"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/0.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 220308,
+          "sha256": "2c754051e8da4972b267911c921f6f18955ed0ccf4e7216d99bf2449b76587a3"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/378.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 139638,
+          "sha256": "c6b9b9c870e26c4883a8e62a1b2de0118ba9f0fafc4280af6bc0c927e99701d4"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/851.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 201695,
+          "sha256": "601d447160c5fa3108f9e59103b223f3adfebb8459ef59e241c550014a06d586"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/1229.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 139061,
+          "sha256": "32f6990b1b5b3469ba744a937b52cf0a111b9b49706b1fd7b3108b076a6de89f"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/1702.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 156714,
+          "sha256": "d21e8e135f71e63c0813f30a2a9a5cef05e6ec90bdee0ae0b01fb8950f01d059"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2081.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 203937,
+          "sha256": "3de8dbc75c070baab52537102388e7c00b00a1debcf1ccb467ad305ff0ac7f41"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2554.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 142006,
+          "sha256": "ec828fa448e39382f21b33d05934217053644ed2e2071df2c06c4f90b861e551"
+        },
+        {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2932.jpg",
+          "dimensions": [
+            1296,
+            968
+          ],
+          "bytes": 180142,
+          "sha256": "c6963013732c5a3fe7a632b7e6335e815370cfc82496d5633b19e8f86cd727be"
+        }
+      ],
+      "api_images": {
+        "frames": {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/scenes/scene0353_00/frames.jpg",
+          "dimensions": [
+            1024,
+            556
+          ],
+          "bytes": 162349,
+          "sha256": "ac37d58ce8495fd0aff6585629ba20876a61ddc0dd5fbeefefcb887082f4cc7c"
+        },
+        "bev": {
+          "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/paired10/scenes/scene0353_00/bev.jpg",
+          "dimensions": [
+            398,
+            768
+          ],
+          "bytes": 131283,
+          "sha256": "5a05cbc0399a528f7e86da076514380bc819b5a39f74bc63c78c0d37cdc70b80"
+        }
+      },
+      "scope": "preprocessed-images single-question smoke test; API not called"
+    }
+  },
+  "cases": [
+    {
+      "scene_id": "scene0011_00",
+      "obj_id": 4,
+      "prompt": "What color is the chair in the kitchen? Answer the question using a single word or phrase.",
+      "ref_captions": [
+        "dark brown",
+        "brown"
+      ],
+      "qid": 0,
+      "sample_id": "scanqa:val:scene0011_00:0",
+      "dataset": "scanqa",
+      "split": "val",
+      "number": 1,
+      "category": "color",
+      "pilot_anchor": true
+    },
+    {
+      "scene_id": "scene0011_00",
+      "obj_id": 2,
+      "prompt": "How many brown chairs are on the left of the brown table? Answer the question using a single word or phrase.",
+      "ref_captions": [
+        "4",
+        "4"
+      ],
+      "qid": 70,
+      "sample_id": "scanqa:val:scene0011_00:70",
+      "dataset": "scanqa",
+      "split": "val",
+      "number": 2,
+      "category": "count",
+      "pilot_anchor": false
+    },
+    {
+      "scene_id": "scene0011_00",
+      "obj_id": 15,
+      "prompt": "What is next to the table beneath the tv? Answer the question using a single word or phrase.",
+      "ref_captions": [
+        "trash can",
+        "trash can"
+      ],
+      "qid": 64,
+      "sample_id": "scanqa:val:scene0011_00:64",
+      "dataset": "scanqa",
+      "split": "val",
+      "number": 3,
+      "category": "spatial",
+      "pilot_anchor": false
+    },
+    {
+      "scene_id": "scene0251_00",
+      "obj_id": 20,
+      "prompt": "What is the color of the cabinet standing at the corner? Answer the question using a single word or phrase.",
+      "ref_captions": [
+        "white cabinet",
+        "white"
+      ],
+      "qid": 2713,
+      "sample_id": "scanqa:val:scene0251_00:2713",
+      "dataset": "scanqa",
+      "split": "val",
+      "number": 4,
+      "category": "color",
+      "pilot_anchor": false
+    },
+    {
+      "scene_id": "scene0251_00",
+      "obj_id": 6,
+      "prompt": "How many chairs surround the table? Answer the question using a single word or phrase.",
+      "ref_captions": [
+        "2 chairs",
+        "2"
+      ],
+      "qid": 2719,
+      "sample_id": "scanqa:val:scene0251_00:2719",
+      "dataset": "scanqa",
+      "split": "val",
+      "number": 5,
+      "category": "count",
+      "pilot_anchor": false
+    },
+    {
+      "scene_id": "scene0251_00",
+      "obj_id": 8,
+      "prompt": "What is on the left of the table? Answer the question using a single word or phrase.",
+      "ref_captions": [
+        "trash can",
+        "trash can"
+      ],
+      "qid": 2741,
+      "sample_id": "scanqa:val:scene0251_00:2741",
+      "dataset": "scanqa",
+      "split": "val",
+      "number": 6,
+      "category": "spatial",
+      "pilot_anchor": false
+    },
+    {
+      "scene_id": "scene0353_00",
+      "obj_id": 2,
+      "prompt": "What color are the bed sheets on the top of the bunk bed? Answer the question using a single word or phrase.",
+      "ref_captions": [
+        "blue",
+        "blue"
+      ],
+      "qid": 3417,
+      "sample_id": "scanqa:val:scene0353_00:3417",
+      "dataset": "scanqa",
+      "split": "val",
+      "number": 7,
+      "category": "color",
+      "pilot_anchor": false
+    },
+    {
+      "scene_id": "scene0353_00",
+      "obj_id": 3,
+      "prompt": "How many chairs are in the room? Answer the question using a single word or phrase.",
+      "ref_captions": [
+        "3",
+        "3 chairs"
+      ],
+      "qid": 3424,
+      "sample_id": "scanqa:val:scene0353_00:3424",
+      "dataset": "scanqa",
+      "split": "val",
+      "number": 8,
+      "category": "count",
+      "pilot_anchor": false
+    },
+    {
+      "scene_id": "scene0353_00",
+      "obj_id": 7,
+      "prompt": "What is directly above the calendar? Answer the question using a single word or phrase.",
+      "ref_captions": [
+        "shelf",
+        "shelf"
+      ],
+      "qid": 3425,
+      "sample_id": "scanqa:val:scene0353_00:3425",
+      "dataset": "scanqa",
+      "split": "val",
+      "number": 9,
+      "category": "spatial",
+      "pilot_anchor": false
+    },
+    {
+      "scene_id": "scene0353_00",
+      "obj_id": 30,
+      "prompt": "To what side of the bed is the wardrobe cabinet located? Answer the question using a single word or phrase.",
+      "ref_captions": [
+        "right side",
+        "to right of it"
+      ],
+      "qid": 3435,
+      "sample_id": "scanqa:val:scene0353_00:3435",
+      "dataset": "scanqa",
+      "split": "val",
+      "number": 10,
+      "category": "spatial",
+      "pilot_anchor": false
+    }
+  ],
+  "cells": [
+    {
+      "cell_id": "Q01_A",
+      "number": 1,
+      "arm": "A",
+      "sample_id": "scanqa:val:scene0011_00:0",
+      "condition": "frames",
+      "cache_key": "04888f7ef1edc0672e08b6de419852b769f2e2f6ba5fe9fef3a1952ffa794c58",
+      "request_bytes": 226262,
+      "payload_sha256": "1fcaee4065b79c20eff64671f23031f8b9ba7ffc8e4b6744f5bc55587f93e808"
+    },
+    {
+      "cell_id": "Q01_B",
+      "number": 1,
+      "arm": "B",
+      "sample_id": "scanqa:val:scene0011_00:0",
+      "condition": "frames_bev",
+      "cache_key": "1b3137651d3fb01dfe6ca332d36648a9cff91459baba172fa30d08ba93b8abbe",
+      "request_bytes": 394404,
+      "payload_sha256": "0f16f09ff47bde9f0ea6b8dd0da8963c7efc7b909eab8e527cf2ac7812593ac8",
+      "reused_result": {
+        "sample_id": "scanqa:val:scene0011_00:0",
+        "provider": "qwen",
+        "model": "qwen3-vl-plus",
+        "condition": "frames_bev",
+        "endpoint": "https://ws-rbkiesb391tkplft.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+        "image_count": 2,
+        "request_bytes": 394404,
+        "cache_key": "1b3137651d3fb01dfe6ca332d36648a9cff91459baba172fa30d08ba93b8abbe",
+        "prompt_version": "prepared_global_local_short_answer_v1",
+        "reference_answers_in_request": false,
+        "api_called": true,
+        "elapsed_seconds": 1.101,
+        "dataset": "scanqa",
+        "split": "val",
+        "scene_id": "scene0011_00",
+        "qid": 0,
+        "prompt": "What color is the chair in the kitchen? Answer the question using a single word or phrase.",
+        "ref_captions": [
+          "dark brown",
+          "brown"
+        ],
+        "image_paths": [
+          "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/scanqa_scene0011_00_q0/frames.jpg",
+          "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/scanqa_scene0011_00_q0/bev.jpg"
+        ],
+        "status": "ok",
+        "pred": "brown",
+        "usage": {
+          "prompt_tokens": 1046,
+          "completion_tokens": 2,
+          "total_tokens": 1048,
+          "completion_tokens_details": {
+            "text_tokens": 2
+          },
+          "prompt_tokens_details": {
+            "image_tokens": 956,
+            "text_tokens": 90,
+            "cached_tokens": 0
+          }
+        },
+        "response_id": "chatcmpl-96c60efe-7380-99c4-b64b-8e591a27fccd",
+        "finish_reason": "stop",
+        "returned_model": "qwen3-vl-plus",
+        "pred_normalized": "brown",
+        "ref_normalized": [
+          "brown",
+          "dark brown"
+        ],
+        "normalized_em": 1,
+        "scoring_version": "strict_nfkc_casefold_number_article_v1"
+      },
+      "reuse_source": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/scanqa_scene0011_00_q0/predictions.jsonl"
+    },
+    {
+      "cell_id": "Q02_B",
+      "number": 2,
+      "arm": "B",
+      "sample_id": "scanqa:val:scene0011_00:70",
+      "condition": "frames_bev",
+      "cache_key": "08c7968001c54dffb7b5be5e99163476a66a2af0b7fde980816744716582d232",
+      "request_bytes": 394422,
+      "payload_sha256": "b2dd7188f60cc7b7997c6db7badde097d0ac2c03e49dd8be452d83534427c77f"
+    },
+    {
+      "cell_id": "Q02_A",
+      "number": 2,
+      "arm": "A",
+      "sample_id": "scanqa:val:scene0011_00:70",
+      "condition": "frames",
+      "cache_key": "9903ebc7204f56ca32380271d7393166605a99ad2307afe63c8e1cf686ea9250",
+      "request_bytes": 226280,
+      "payload_sha256": "dda790902a02c058a1c295f800b7d835a068043175c60b718e23f6c010b637ef"
+    },
+    {
+      "cell_id": "Q03_A",
+      "number": 3,
+      "arm": "A",
+      "sample_id": "scanqa:val:scene0011_00:64",
+      "condition": "frames",
+      "cache_key": "2e80b64cac1533d86c3820042b16f4e854c5730e5c2af5a43080bd62935c7f93",
+      "request_bytes": 226264,
+      "payload_sha256": "afaecc7d4dff38739eb8f6d4eeffa784f9a6c80c55b69cd11a94c301434543c9"
+    },
+    {
+      "cell_id": "Q03_B",
+      "number": 3,
+      "arm": "B",
+      "sample_id": "scanqa:val:scene0011_00:64",
+      "condition": "frames_bev",
+      "cache_key": "ab1001ae7b8df07cd16cac8bee94e5a8569db0275715c4dd6413df25ca43e479",
+      "request_bytes": 394406,
+      "payload_sha256": "74b31bf7e72256b8b4335a38765d89063e3391e7d38fd1728457b53911f75cc9"
+    },
+    {
+      "cell_id": "Q04_B",
+      "number": 4,
+      "arm": "B",
+      "sample_id": "scanqa:val:scene0251_00:2713",
+      "condition": "frames_bev",
+      "cache_key": "c976a75bb0eb4c15ccd0e5b792e205e3b1e8867f899b783e0959979def008dbf",
+      "request_bytes": 349973,
+      "payload_sha256": "2b51a4a542d20b76a992e39f04b6f3b706d83ae5d45ab94a69b308ff2218de82"
+    },
+    {
+      "cell_id": "Q04_A",
+      "number": 4,
+      "arm": "A",
+      "sample_id": "scanqa:val:scene0251_00:2713",
+      "condition": "frames",
+      "cache_key": "f19858845d31df7d95c2bd3de2b2bb2aa31d9736a21c8430fc3905a3dbfc4b64",
+      "request_bytes": 236051,
+      "payload_sha256": "839cb5a3a76562dfaa92ff932a1b469ec2c5f6d073b29f5673cae8544f3e3faf"
+    },
+    {
+      "cell_id": "Q05_A",
+      "number": 5,
+      "arm": "A",
+      "sample_id": "scanqa:val:scene0251_00:2719",
+      "condition": "frames",
+      "cache_key": "fc160442bacc845abe0ae4a3a8e12f2ffa9f198080d0a9fd4398c1f4610fee04",
+      "request_bytes": 236030,
+      "payload_sha256": "14e8e0379c9b8485c07dd10022628f755d055f38235922776a1846720e375af1"
+    },
+    {
+      "cell_id": "Q05_B",
+      "number": 5,
+      "arm": "B",
+      "sample_id": "scanqa:val:scene0251_00:2719",
+      "condition": "frames_bev",
+      "cache_key": "b4f8d0451e9ce5515bdf90c55d58cc6edb7f9bb6367422fff6ec15476d852462",
+      "request_bytes": 349952,
+      "payload_sha256": "4607bd8fcd66cc6b3569c4c43c0d2326f098273259769613308d723bfaf4c47d"
+    },
+    {
+      "cell_id": "Q06_B",
+      "number": 6,
+      "arm": "B",
+      "sample_id": "scanqa:val:scene0251_00:2741",
+      "condition": "frames_bev",
+      "cache_key": "ddbfd402e26bad84488a7c7e19df0d97ec75d4973bdc8d7ae8640cad7e22f581",
+      "request_bytes": 349950,
+      "payload_sha256": "eec014541717317e54d885667add4a9f9fb1b606583bd7d90d488688436afe58"
+    },
+    {
+      "cell_id": "Q06_A",
+      "number": 6,
+      "arm": "A",
+      "sample_id": "scanqa:val:scene0251_00:2741",
+      "condition": "frames",
+      "cache_key": "3f76966497318a5f88872a5c57bc352bad27809927f94c78d597e820fe30f6ea",
+      "request_bytes": 236028,
+      "payload_sha256": "c905705ae82e8f50f89a97b05862469e829956cf92a78ebe90dfc2fe3db26bf1"
+    },
+    {
+      "cell_id": "Q07_A",
+      "number": 7,
+      "arm": "A",
+      "sample_id": "scanqa:val:scene0353_00:3417",
+      "condition": "frames",
+      "cache_key": "dc1c8ffa7fd6065666c5f6fa849ed8bb5358770b8fec2eaa4ce1c8da1738538f",
+      "request_bytes": 217020,
+      "payload_sha256": "4f6f75f82372154982e415c1b8db75328d9ca31c1d74f8d6a459aa084a100c84"
+    },
+    {
+      "cell_id": "Q07_B",
+      "number": 7,
+      "arm": "B",
+      "sample_id": "scanqa:val:scene0353_00:3417",
+      "condition": "frames_bev",
+      "cache_key": "f0a51ebd042aeffacc723c11432fdadf3a861ccc69eb52ed99436135021e15e4",
+      "request_bytes": 392194,
+      "payload_sha256": "4379274fc8ada648960f4c6524ac98586fc16d25858edf7095c8acad5bfd85af"
+    },
+    {
+      "cell_id": "Q08_B",
+      "number": 8,
+      "arm": "B",
+      "sample_id": "scanqa:val:scene0353_00:3424",
+      "condition": "frames_bev",
+      "cache_key": "3f7de9cab23631a22e0c029546b189af01284fa66f05635883626b996e278966",
+      "request_bytes": 392169,
+      "payload_sha256": "8c38c6b86a74d1cae07543a34c00ab1024c8da5e7fc98ae964863ff078ddbec0"
+    },
+    {
+      "cell_id": "Q08_A",
+      "number": 8,
+      "arm": "A",
+      "sample_id": "scanqa:val:scene0353_00:3424",
+      "condition": "frames",
+      "cache_key": "4128516af711d45cdcbe9dda535ed8dd0f5b9d6eab15d769dac3af866700883b",
+      "request_bytes": 216995,
+      "payload_sha256": "52e417190b71252f8782dd6808c2240de7ce7be8aa322631adff0eabc11715b1"
+    },
+    {
+      "cell_id": "Q09_A",
+      "number": 9,
+      "arm": "A",
+      "sample_id": "scanqa:val:scene0353_00:3425",
+      "condition": "frames",
+      "cache_key": "aeac1238a82d9bb0dfd3011f70373b55edaf1c0d78268866adb0eb277e4998ce",
+      "request_bytes": 216999,
+      "payload_sha256": "323ddd4fbb1559922c07e95fc4d58660a1db1fe47cbbf7896b785efef9a1bb70"
+    },
+    {
+      "cell_id": "Q09_B",
+      "number": 9,
+      "arm": "B",
+      "sample_id": "scanqa:val:scene0353_00:3425",
+      "condition": "frames_bev",
+      "cache_key": "acfcfbf03dc7a58dbda02d646ec3d783a5fab63afcc5ce1799bd68fc71aa3344",
+      "request_bytes": 392173,
+      "payload_sha256": "a7bed8222f709113a43c9cacb96626164cbffe4f0e7723a8897a31a4a810d4c0"
+    },
+    {
+      "cell_id": "Q10_B",
+      "number": 10,
+      "arm": "B",
+      "sample_id": "scanqa:val:scene0353_00:3435",
+      "condition": "frames_bev",
+      "cache_key": "1c346397dbfa81d1acbaf0f7a7e825f5b8b487fd5d2ee8a90707a0d96a1f3970",
+      "request_bytes": 392193,
+      "payload_sha256": "1839657450dd70f65cc567ba72d2f3d7c3b07f9bb3816f608a9ebfeef4b7ced1"
+    },
+    {
+      "cell_id": "Q10_A",
+      "number": 10,
+      "arm": "A",
+      "sample_id": "scanqa:val:scene0353_00:3435",
+      "condition": "frames",
+      "cache_key": "949cde9ddc701ea662b65cc9c3e7e4bd37452120f199d9d5f0465d2f99345e9c",
+      "request_bytes": 217019,
+      "payload_sha256": "1bab29de560811fe09ebef2e17cf240bee13a0cf83d7c580ae93e657eb5bf47d"
+    }
+  ]
+}

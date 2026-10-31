@@ -1,0 +1,377 @@
+{
+  "purpose": "Outcome-selected development failure coverage, not an accuracy sample.",
+  "new_model_calls": 0,
+  "fixed_cases": [
+    {
+      "development_case_id": "evidence_integration20_Q11",
+      "role": "incorrect_merge",
+      "sample_id": "scanqa:val:scene0030_00:335",
+      "scene_id": "scene0030_00",
+      "question": "How many chalk boards are there? Answer the question using a single word or phrase.",
+      "A_answer": "2",
+      "D_answer": "1",
+      "direction": "decrease",
+      "change_declarations": [
+        {
+          "op": "merge",
+          "subject": "green boards in Frame 0 and Frame 1426",
+          "reason": "same physical board viewed from different angles",
+          "frames": [
+            "0",
+            "1426"
+          ],
+          "evidence": "identical chalk markings and wall position across frames"
+        }
+      ],
+      "unit": "chalk board",
+      "anchor": "green board with chalk writing",
+      "scope": "entire indoor scene",
+      "global_frames": [
+        "0",
+        "1426"
+      ],
+      "selected_frames": [
+        "0",
+        "1426"
+      ],
+      "metadata_valid": false,
+      "metadata_issues": [
+        "changes[0].reason:invalid_reason"
+      ],
+      "policy_valid": false,
+      "policy_violations": [
+        "decrease:requires_cross_view_supported_removal"
+      ],
+      "evaluation_only": {
+        "references": [
+          "2",
+          "2"
+        ],
+        "counts": [
+          2
+        ],
+        "A_correct": true,
+        "D_correct": false
+      },
+      "saved_D_proposal": true,
+      "acceptance_replayable": true,
+      "source": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/evidence_integration20/ledger.json",
+        "json_path": "$.records.Q11_D"
+      }
+    },
+    {
+      "development_case_id": "evidence_integration20_Q12",
+      "role": "incorrect_merge",
+      "sample_id": "scanqa:val:scene0030_00:387",
+      "scene_id": "scene0030_00",
+      "question": "How many green boards do the adjacent walls have? Answer the question using a single word or phrase.",
+      "A_answer": "2",
+      "D_answer": "1",
+      "direction": "decrease",
+      "change_declarations": [
+        {
+          "op": "exclude",
+          "subject": "left-wall green board in Frame 0",
+          "reason": "duplicate",
+          "frames": [
+            "0",
+            "1426"
+          ],
+          "evidence": "Frame 0 left green board is same as main chalkboard in Frame 1426; only one continuous green board spans adjacent walls"
+        }
+      ],
+      "unit": "green board",
+      "anchor": "chalkboard wall",
+      "scope": "adjacent walls in room",
+      "global_frames": [
+        "0",
+        "1426"
+      ],
+      "selected_frames": [
+        "0",
+        "1426"
+      ],
+      "metadata_valid": true,
+      "metadata_issues": [],
+      "policy_valid": true,
+      "policy_violations": [],
+      "evaluation_only": {
+        "references": [
+          "2",
+          "2"
+        ],
+        "counts": [
+          2
+        ],
+        "A_correct": true,
+        "D_correct": false
+      },
+      "saved_D_proposal": true,
+      "acceptance_replayable": true,
+      "source": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/evidence_integration20/ledger.json",
+        "json_path": "$.records.Q12_D"
+      }
+    },
+    {
+      "development_case_id": "evidence_integration20_Q16",
+      "role": "incorrect_exclusion",
+      "sample_id": "scanqa:val:scene0222_00:2308",
+      "scene_id": "scene0222_00",
+      "question": "How many beds does the desk sit between? Answer the question using a single word or phrase.",
+      "A_answer": "2",
+      "D_answer": "1",
+      "direction": "decrease",
+      "change_declarations": [
+        {
+          "op": "exclude",
+          "subject": "bed on right side",
+          "reason": "not_seen",
+          "frames": [
+            "0",
+            "3097"
+          ],
+          "evidence": "only one bed (0) visible left of desk; no second bed visible right of desk in any frame"
+        }
+      ],
+      "unit": "bed",
+      "anchor": "desk (23)",
+      "scope": "immediately adjacent on both sides",
+      "global_frames": [
+        "0",
+        "3097"
+      ],
+      "selected_frames": [
+        "0",
+        "3097"
+      ],
+      "metadata_valid": true,
+      "metadata_issues": [],
+      "policy_valid": false,
+      "policy_violations": [
+        "changes[0]:absence_or_crop_is_not_global_removal_evidence",
+        "decrease:requires_cross_view_supported_removal"
+      ],
+      "evaluation_only": {
+        "references": [
+          "between 2 beds",
+          "2 beds"
+        ],
+        "counts": [
+          2
+        ],
+        "A_correct": true,
+        "D_correct": false
+      },
+      "saved_D_proposal": true,
+      "acceptance_replayable": true,
+      "source": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/evidence_integration20/ledger.json",
+        "json_path": "$.records.Q16_D"
+      }
+    },
+    {
+      "development_case_id": "evidence_integration20_Q07",
+      "role": "corrected_undercount",
+      "sample_id": "scanqa:val:scene0046_00:461",
+      "scene_id": "scene0046_00",
+      "question": "How many pairs of shoes is the table behind? Answer the question using a single word or phrase.",
+      "A_answer": "1",
+      "D_answer": "2",
+      "direction": "increase",
+      "change_declarations": [
+        {
+          "op": "add",
+          "subject": "brown shoes (5)",
+          "reason": "new_visible",
+          "frames": [
+            "0",
+            "1023"
+          ],
+          "evidence": "brown shoes visible near desk in frames 0 and 1023"
+        },
+        {
+          "op": "reinterpret",
+          "subject": "white sneakers (4) and brown shoes (5)",
+          "reason": "pairing confirmed across views",
+          "frames": [
+            "0",
+            "1023"
+          ],
+          "evidence": "two distinct shoe pairs on floor behind desk"
+        }
+      ],
+      "unit": "pairs of shoes",
+      "anchor": "desk (13)",
+      "scope": "floor directly behind desk",
+      "global_frames": [
+        "0",
+        "1023"
+      ],
+      "selected_frames": [
+        "1023"
+      ],
+      "metadata_valid": false,
+      "metadata_issues": [
+        "changes[1].reason:invalid_reason"
+      ],
+      "policy_valid": true,
+      "policy_violations": [],
+      "evaluation_only": {
+        "references": [
+          "2",
+          "2"
+        ],
+        "counts": [
+          2
+        ],
+        "A_correct": false,
+        "D_correct": true
+      },
+      "saved_D_proposal": true,
+      "acceptance_replayable": true,
+      "source": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/evidence_integration20/ledger.json",
+        "json_path": "$.records.Q07_D"
+      }
+    },
+    {
+      "development_case_id": "evidence_integration20_Q15",
+      "role": "corrected_undercount",
+      "sample_id": "scanqa:val:scene0222_00:2354",
+      "scene_id": "scene0222_00",
+      "question": "How many trash cans are present on the right side of the fridge? Answer the question using a single word or phrase.",
+      "A_answer": "1",
+      "D_answer": "2",
+      "direction": "increase",
+      "change_declarations": [
+        {
+          "op": "add",
+          "subject": "blue bin 43",
+          "reason": "new_visible",
+          "frames": [
+            "2237"
+          ],
+          "evidence": "blue bin 43 clearly visible right of fridge"
+        },
+        {
+          "op": "exclude",
+          "subject": "bin 34",
+          "reason": "relation_mismatch",
+          "frames": [
+            "2237",
+            "3097"
+          ],
+          "evidence": "bin 34 is left of fridge in frame 3097, not right side"
+        }
+      ],
+      "unit": "trash cans",
+      "anchor": "fridge (object 1)",
+      "scope": "right side of fridge",
+      "global_frames": [
+        "2237",
+        "3097"
+      ],
+      "selected_frames": [
+        "2237"
+      ],
+      "metadata_valid": true,
+      "metadata_issues": [],
+      "policy_valid": true,
+      "policy_violations": [],
+      "evaluation_only": {
+        "references": [
+          "2",
+          "2 trash cans"
+        ],
+        "counts": [
+          2
+        ],
+        "A_correct": false,
+        "D_correct": true
+      },
+      "saved_D_proposal": true,
+      "acceptance_replayable": true,
+      "source": {
+        "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/evidence_integration20/ledger.json",
+        "json_path": "$.records.Q15_D"
+      }
+    },
+    {
+      "development_case_id": "paired10_Q05",
+      "role": "known_overcount_without_D",
+      "sample_id": "scanqa:val:scene0251_00:2719",
+      "scene_id": "scene0251_00",
+      "question": "How many chairs surround the table? Answer the question using a single word or phrase.",
+      "A_answer": "3",
+      "D_answer": null,
+      "direction": "not_observed",
+      "change_declarations": null,
+      "global_frames": null,
+      "selected_frames": null,
+      "metadata_valid": null,
+      "policy_valid": null,
+      "evaluation_only": {
+        "references": [
+          "2 chairs",
+          "2"
+        ],
+        "counts": [
+          2
+        ],
+        "A_correct": false,
+        "D_correct": null
+      },
+      "saved_D_proposal": false,
+      "acceptance_replayable": false,
+      "beneficial_decrease_preservation": "unassessed_no_saved_proposal",
+      "source": {
+        "path": "results/paired10/ledger.json",
+        "sha256": "aef3da9c2f7fb934e8cd30f62ebaa15370e8535eaa860cb47e69c25b7351fe0d",
+        "json_path": "$.records.Q05_A"
+      }
+    },
+    {
+      "development_case_id": "keyframe20_Q17",
+      "role": "known_overcount_without_D",
+      "sample_id": "scanqa:val:scene0015_00:124",
+      "scene_id": "scene0015_00",
+      "question": "How many chairs are behind the long table? Answer the question using a single word or phrase.",
+      "A_answer": "4",
+      "D_answer": null,
+      "direction": "not_observed",
+      "change_declarations": null,
+      "global_frames": null,
+      "selected_frames": [
+        "250",
+        "1125"
+      ],
+      "metadata_valid": null,
+      "policy_valid": null,
+      "evaluation_only": {
+        "references": [
+          "3 black office chairs",
+          "3 black office chairs"
+        ],
+        "counts": [
+          3
+        ],
+        "A_correct": false,
+        "D_correct": null
+      },
+      "saved_D_proposal": false,
+      "acceptance_replayable": false,
+      "beneficial_decrease_preservation": "unassessed_no_saved_proposal",
+      "source": {
+        "path": "results/keyframe20/ledger.json",
+        "sha256": "6f306deefb3df5a247ebff3e63fc3607fecb1b8d9d76a7e80ecf10126c3a75e6",
+        "json_path": "$.records.Q17_A"
+      }
+    }
+  ],
+  "real_D_available": 5,
+  "missing_D_history_cases": 2,
+  "observed_beneficial_decrease_proposals": 0,
+  "no_reference_derived_proposals_created": true
+}

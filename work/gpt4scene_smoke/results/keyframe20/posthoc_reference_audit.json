@@ -1,0 +1,669 @@
+{
+  "analysis_type": "posthoc_reference_format_sensitivity_only",
+  "primary_scores_unchanged": true,
+  "rule": "Extract exactly one explicit digit or English zero..twenty count token per reference; accept agreement with any extracted reference count. No extraction when a reference contains zero or multiple count tokens. No UNKNOWN matches. All20 remain in denominator.",
+  "limitations": "Number extraction does not resolve reference disagreement, each-side/total semantics, target identity or visual coverage. This was specified after primary scores were seen, so is supplementary only.",
+  "question_count": 20,
+  "reference_number_conflicts": [
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q13"
+  ],
+  "no_explicit_reference_count": [],
+  "arms": {
+    "A": {
+      "correct": 10,
+      "denominator": 20,
+      "accuracy": 0.5,
+      "format_only_additional_matches": [
+        "Q07",
+        "Q08",
+        "Q10"
+      ]
+    },
+    "B": {
+      "correct": 10,
+      "denominator": 20,
+      "accuracy": 0.5,
+      "format_only_additional_matches": [
+        "Q07",
+        "Q08",
+        "Q10"
+      ]
+    },
+    "C": {
+      "correct": 9,
+      "denominator": 20,
+      "accuracy": 0.45,
+      "format_only_additional_matches": [
+        "Q07",
+        "Q08",
+        "Q10"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "case_id": "Q01",
+      "references": [
+        "2",
+        "2"
+      ],
+      "per_reference_explicit_number": [
+        2,
+        2
+      ],
+      "allowed_reference_numbers": [
+        2
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "0",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "B": {
+        "answer": "0",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "C": {
+        "answer": "0",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      }
+    },
+    {
+      "case_id": "Q02",
+      "references": [
+        "2",
+        "1"
+      ],
+      "per_reference_explicit_number": [
+        2,
+        1
+      ],
+      "allowed_reference_numbers": [
+        1,
+        2
+      ],
+      "conflicting_reference_numbers": true,
+      "A": {
+        "answer": "2",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      },
+      "B": {
+        "answer": "2",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      },
+      "C": {
+        "answer": "2",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      }
+    },
+    {
+      "case_id": "Q03",
+      "references": [
+        "2",
+        "4"
+      ],
+      "per_reference_explicit_number": [
+        2,
+        4
+      ],
+      "allowed_reference_numbers": [
+        2,
+        4
+      ],
+      "conflicting_reference_numbers": true,
+      "A": {
+        "answer": "2",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      },
+      "B": {
+        "answer": "2",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      },
+      "C": {
+        "answer": "2",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      }
+    },
+    {
+      "case_id": "Q04",
+      "references": [
+        "3",
+        "5"
+      ],
+      "per_reference_explicit_number": [
+        3,
+        5
+      ],
+      "allowed_reference_numbers": [
+        3,
+        5
+      ],
+      "conflicting_reference_numbers": true,
+      "A": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "B": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "C": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      }
+    },
+    {
+      "case_id": "Q05",
+      "references": [
+        "2",
+        "6"
+      ],
+      "per_reference_explicit_number": [
+        2,
+        6
+      ],
+      "allowed_reference_numbers": [
+        2,
+        6
+      ],
+      "conflicting_reference_numbers": true,
+      "A": {
+        "answer": "4",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "B": {
+        "answer": "4",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "C": {
+        "answer": "4",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      }
+    },
+    {
+      "case_id": "Q06",
+      "references": [
+        "4",
+        "4 drawer file cabinet"
+      ],
+      "per_reference_explicit_number": [
+        4,
+        4
+      ],
+      "allowed_reference_numbers": [
+        4
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "4",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      },
+      "B": {
+        "answer": "4",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      },
+      "C": {
+        "answer": "4",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      }
+    },
+    {
+      "case_id": "Q07",
+      "references": [
+        "2 supports on each side",
+        "2 sawhorse supports"
+      ],
+      "per_reference_explicit_number": [
+        2,
+        2
+      ],
+      "allowed_reference_numbers": [
+        2
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": true
+      },
+      "B": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": true
+      },
+      "C": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": true
+      }
+    },
+    {
+      "case_id": "Q08",
+      "references": [
+        "2 boxes",
+        "small"
+      ],
+      "per_reference_explicit_number": [
+        2,
+        null
+      ],
+      "allowed_reference_numbers": [
+        2
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": true
+      },
+      "B": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": true
+      },
+      "C": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": true
+      }
+    },
+    {
+      "case_id": "Q09",
+      "references": [
+        "4",
+        "4"
+      ],
+      "per_reference_explicit_number": [
+        4,
+        4
+      ],
+      "allowed_reference_numbers": [
+        4
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "4",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      },
+      "B": {
+        "answer": "4",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      },
+      "C": {
+        "answer": "4",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      }
+    },
+    {
+      "case_id": "Q10",
+      "references": [
+        "2 bookshelves",
+        "2 bookshelves"
+      ],
+      "per_reference_explicit_number": [
+        2,
+        2
+      ],
+      "allowed_reference_numbers": [
+        2
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": true
+      },
+      "B": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": true
+      },
+      "C": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": true
+      }
+    },
+    {
+      "case_id": "Q11",
+      "references": [
+        "9 photos",
+        "9"
+      ],
+      "per_reference_explicit_number": [
+        9,
+        9
+      ],
+      "allowed_reference_numbers": [
+        9
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "UNKNOWN",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "B": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "C": {
+        "answer": "3",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      }
+    },
+    {
+      "case_id": "Q12",
+      "references": [
+        "8 pictures",
+        "8"
+      ],
+      "per_reference_explicit_number": [
+        8,
+        8
+      ],
+      "allowed_reference_numbers": [
+        8
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "B": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "C": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      }
+    },
+    {
+      "case_id": "Q13",
+      "references": [
+        "5",
+        "1"
+      ],
+      "per_reference_explicit_number": [
+        5,
+        1
+      ],
+      "allowed_reference_numbers": [
+        1,
+        5
+      ],
+      "conflicting_reference_numbers": true,
+      "A": {
+        "answer": "5",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      },
+      "B": {
+        "answer": "5",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      },
+      "C": {
+        "answer": "5",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      }
+    },
+    {
+      "case_id": "Q14",
+      "references": [
+        "3 monitors",
+        "3"
+      ],
+      "per_reference_explicit_number": [
+        3,
+        3
+      ],
+      "allowed_reference_numbers": [
+        3
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "B": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "C": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      }
+    },
+    {
+      "case_id": "Q15",
+      "references": [
+        "1 empty coke bottle",
+        "1"
+      ],
+      "per_reference_explicit_number": [
+        1,
+        1
+      ],
+      "allowed_reference_numbers": [
+        1
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "0",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "B": {
+        "answer": "0",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "C": {
+        "answer": "1",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      }
+    },
+    {
+      "case_id": "Q16",
+      "references": [
+        "4 of them",
+        "4"
+      ],
+      "per_reference_explicit_number": [
+        4,
+        4
+      ],
+      "allowed_reference_numbers": [
+        4
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "3",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "B": {
+        "answer": "3",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "C": {
+        "answer": "3",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      }
+    },
+    {
+      "case_id": "Q17",
+      "references": [
+        "3 black office chairs",
+        "3 black office chairs"
+      ],
+      "per_reference_explicit_number": [
+        3,
+        3
+      ],
+      "allowed_reference_numbers": [
+        3
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "4",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "B": {
+        "answer": "4",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "C": {
+        "answer": "4",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      }
+    },
+    {
+      "case_id": "Q18",
+      "references": [
+        "4",
+        "4"
+      ],
+      "per_reference_explicit_number": [
+        4,
+        4
+      ],
+      "allowed_reference_numbers": [
+        4
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "4",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      },
+      "B": {
+        "answer": "4",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      },
+      "C": {
+        "answer": "2",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      }
+    },
+    {
+      "case_id": "Q19",
+      "references": [
+        "4",
+        "4 chairs"
+      ],
+      "per_reference_explicit_number": [
+        4,
+        4
+      ],
+      "allowed_reference_numbers": [
+        4
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "4",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      },
+      "B": {
+        "answer": "4",
+        "primary_correct": true,
+        "posthoc_numeric_match": true
+      },
+      "C": {
+        "answer": "3",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      }
+    },
+    {
+      "case_id": "Q20",
+      "references": [
+        "4",
+        "4"
+      ],
+      "per_reference_explicit_number": [
+        4,
+        4
+      ],
+      "allowed_reference_numbers": [
+        4
+      ],
+      "conflicting_reference_numbers": false,
+      "A": {
+        "answer": "0",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "B": {
+        "answer": "0",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      },
+      "C": {
+        "answer": "0",
+        "primary_correct": false,
+        "posthoc_numeric_match": false
+      }
+    }
+  ],
+  "paired_changes": {
+    "B_vs_A": {
+      "corrected": 0,
+      "regressed": 0
+    },
+    "C_vs_A": {
+      "corrected": 1,
+      "regressed": 2
+    },
+    "C_vs_B": {
+      "corrected": 1,
+      "regressed": 2
+    }
+  },
+  "primary_comparison_sha256": "54f275e0c179151ce226b630e3e889889df02e7e8b7d1dc0d546d82fcac9fd8e"
+}

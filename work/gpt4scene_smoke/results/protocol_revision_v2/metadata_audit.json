@@ -1,0 +1,386 @@
+{
+  "checked_date": "2026-10-20",
+  "created_at_utc": "2026-10-19T16:40:46.665407+00:00",
+  "status": "partial_metadata_available_region_chain_incomplete",
+  "paid_vlm_api_calls": 0,
+  "large_archives_downloaded": false,
+  "ground_truth_labels_downloaded": false,
+  "target_prediction_indices": [
+    {
+      "scene_id": "scene0353_00",
+      "checked_indices": [
+        2,
+        26,
+        59
+      ],
+      "locs_shape": [
+        100,
+        6
+      ],
+      "objects_length": 150,
+      "finite_locs": true
+    },
+    {
+      "scene_id": "scene0011_00",
+      "checked_indices": [
+        23
+      ],
+      "locs_shape": [
+        100,
+        6
+      ],
+      "objects_length": 150,
+      "finite_locs": true
+    }
+  ],
+  "source_revisions": {
+    "author_git": "988e7f345f24197f61948752542fdc1f9fadc1b5",
+    "author_hf_annotations": "6e141f4a6fa8c1f42dd83fcd7d686786cc7ddfa3",
+    "upstream_chat_scene_git": "475e10698b405065bb2a56b70f74ae979c3207ee",
+    "upstream_projection_git": "de4ee94207bed9c15ce84095b6c9f31c885b1fbd"
+  },
+  "prediction_attribute_validation": {
+    "file": "metadata_sources/GPT4Scene-Val-Annotation_scannet_mask3d_val_attributes.pt",
+    "bytes": 1248362,
+    "sha256": "158c45db828ad3d047eedb07a7f25957a1bfd02c0d97e2e19391f0796ce92a71",
+    "hf_lfs_hash_verified": true,
+    "upstream_lfs_hash_identical": true,
+    "scene_count": 312,
+    "schema": [
+      "objects: predicted class names (150 entries in checked scenes)",
+      "locs: N x 6 float tensor, center xyz + size xyz (N=100 in checked scenes)"
+    ],
+    "schema_caveat": "objects and locs lengths differ: upstream truncates locs to max_inst_num but retains all class labels; only indices < locs.shape[0] can be paired with a box",
+    "load": {
+      "library": "torch",
+      "version": "2.11.0",
+      "map_location": "cpu",
+      "weights_only": true,
+      "added_safe_globals": []
+    },
+    "category_values_location": "author_prediction_sidecar_NOT_BLIND.json",
+    "category_values_are_ground_truth": false
+  },
+  "id_chain": {
+    "confirmed": "Official evaluator converts <OBJddd> to int then indexes prediction locs directly; zero-based prediction index. Upstream code preserves detector result-file line order; attribute code iterates the same instance list. No category sort/reindex in these stages.",
+    "not_confirmed": "GPT4Scene rendering program was not found. The equality between every rendered JPEG number and a particular prediction index has not been reconstructed from masks and rendering code. Any original detector ordering before the result text file also remains outside the checked chain.",
+    "paper_marker_definition": "Project each predicted instance point mask into the 2D frame, then use the center of its projected 2D bounding box. This is not generally equivalent to projecting a 3D bounding-box center.",
+    "not_sufficient": "A label drawn over a foreground object or a projected box center does not establish visible-pixel ownership under occlusion."
+  },
+  "code_release_search": {
+    "current_tree_complete": true,
+    "current_entries": 654,
+    "branches": [
+      "main"
+    ],
+    "historical_trees_checked": [
+      "5ecce451393f80f37475a1e2de34d32b014dadd7",
+      "673b4f2ccc4793739bed72516d93acfec01aedb1",
+      "ac34d5f07fd5e6c3cef0930f53319a28d4fa1e2b"
+    ],
+    "found_gpt4scene_marker_generation_code": false,
+    "scope_limit": "Checked current full tree, branch inventory and three historical trees; this is not a proof about unpublished files or every deleted revision. VLN-Ego-making generates navigation data, not these ScanNet markers."
+  },
+  "archive_directory_checks": [
+    {
+      "info": {
+        "zip64": true,
+        "entries": 45961,
+        "directory_bytes": 6685871,
+        "directory_offset": 7643166405,
+        "directory_sha256": "49e9d95e36e80904e47a48c4a3fd5672689e0eff0811c8f5ce52af32c45d7cff"
+      },
+      "extensions": {
+        ".jpg": 45248
+      },
+      "non_image_entries": [],
+      "source": "https://huggingface.co/datasets/alexzyqi/GPT4Scene-All/resolve/main/images_2D.zip"
+    },
+    {
+      "info": {
+        "zip64": false,
+        "entries": 1419,
+        "directory_bytes": 196611,
+        "directory_offset": 101512939,
+        "directory_sha256": "c097936f21b949b340b352fa56d9fb51845fbae417886516d5ebd859278b1886"
+      },
+      "extensions": {
+        ".jpg": 707
+      },
+      "non_image_entries": [],
+      "source": "https://huggingface.co/datasets/alexzyqi/GPT4Scene-All/resolve/main/images_3D.zip"
+    }
+  ],
+  "available_low_cost": [
+    {
+      "item": "Predicted 3D instance classes/centers/sizes",
+      "verified_bytes": 1248362,
+      "ready": true
+    },
+    {
+      "item": "Selected marked-image filenames, 143 scenes",
+      "verified_bytes": 365321,
+      "ready": true,
+      "not_region_coordinates": true
+    },
+    {
+      "item": "Original marked JPEG frames and BEV via Range",
+      "ready": true,
+      "not_masks": true
+    }
+  ],
+  "region_missing_dependencies": [
+    "Exact predicted point-index mask for the target instance, matched to author prediction order",
+    "Matching vertex coordinates and point order of the original reconstructed mesh",
+    "Per-frame camera pose and intrinsics with original image coordinates/resizing conventions",
+    "Scene axis-alignment transform if geometry and pose use different coordinates",
+    "Per-frame depth/visibility handling to exclude occluded projected points",
+    "Verified marker placement and 2D mask/bbox for the same original frame"
+  ],
+  "upstream_large_candidates": [
+    {
+      "repo": "ZzZZCHS/Chat-Scene",
+      "path": "data/mask3d_inst_seg.tar.gz",
+      "bytes": 576414811,
+      "downloaded": false,
+      "contains_by_documentation": "Per-scene predicted labels and vertex indices",
+      "per_scene_paths_in_public_hf_tree": false
+    },
+    {
+      "repo": "ZzZZCHS/processed_scannet",
+      "path": "scannet_2d.tar.gz",
+      "bytes": 19268986834,
+      "downloaded": false,
+      "contains_by_documentation": "Processed RGB/depth/pose/intrinsics input to projection",
+      "per_scene_paths_in_public_hf_tree": false
+    },
+    {
+      "repo": "ZzZZCHS/processed_scannet",
+      "path": "scans.tar.gz",
+      "bytes": 6146885071,
+      "downloaded": false,
+      "contains_by_code": "Processed vertex coordinates used by projection",
+      "per_scene_paths_in_public_hf_tree": false
+    }
+  ],
+  "tar_gz_limit": "Unlike ZIP, these are gzip-compressed tar archives with no published seek index or unbundled scene paths in the inspected repository inventories. HTTP Range alone does not expose a target tar member because decompression state and archive entry offsets are unknown. No attempt was made to download/decompress the large archives; target per-scene bytes remain unverified.",
+  "access_checks": [
+    {
+      "resource": "Legacy GPT4Scene-Val-Dataset HF API",
+      "http_status": 401,
+      "interpretation": "Not publicly readable via tested unauthenticated API; not proof of deletion."
+    },
+    {
+      "resource": "Chat-Scene old GDrive folder 1iwVFUkvveehvwGcAnJK3EwLxBt5ggR2c",
+      "http_status": 404,
+      "interpretation": "Legacy folder not readable through this request. Current upstream README supplies HF replacements."
+    },
+    {
+      "resource": "Upstream prepare_2d_scannet.py guessed raw path",
+      "http_status": 404,
+      "interpretation": "Not used as evidence; current README points to other preprocessing instructions."
+    }
+  ],
+  "ground_truth_boundary": {
+    "author_gt_file": "scannet_val_attributes.pt",
+    "downloaded": false,
+    "usage": "Evaluator compares predicted boxes to this separate GT file. GT semantic labels, object IDs, instance masks and answer-bearing captions must not be introduced as automatic inference inputs.",
+    "geometry_note": "Author issue says official BundleFusion reconstruction is used; geometry calibration/poses are distinct from GT semantic instance labels, but provenance must be disclosed."
+  },
+  "download_summary": {
+    "http_range_payload_bytes": 7013652,
+    "saved_http_response_bytes_excluding_generated_files": 2184196,
+    "measured_successful_payload_bytes": 9197848,
+    "failed_initial_small_text_transfer_upper_bound_bytes": 368540,
+    "budget_bytes": 20971520,
+    "notes": "Totals count successful local HTTP bodies plus ZIP ranges. Failed gzip-encoded tiny text reads are bounded separately. Web-tool retrieval bandwidth is not measured here. Full ZIP SHA256 was not recomputed; central directory hashes verified against prior fetch."
+  },
+  "feasibility_decision": {
+    "region_comparison_ready": false,
+    "recommended_scope": "Single-frame object evidence on clearly localizable physical candidates; keep uncertain label-to-object binding unresolved.",
+    "allow_next_region_experiment_only_if": "Obtain small per-scene masks/geometry/calibration/depth bundle; reproduce several known marker positions and establish occlusion-aware pixel support; keep independent human blind annotation separate.",
+    "do_not": "Do not substitute a predicted class label or 3D box-center projection for a reliable object region; do not use GT labels to fill the missing chain; do not claim author metadata proves the target object category or visible-pixel ownership."
+  },
+  "sources": {
+    "paper_marker_method": "https://arxiv.org/html/2501.01428v2#S4.SS1",
+    "author_repo": "https://github.com/Qi-Zhangyang/GPT4Scene-and-VLN-R1",
+    "author_evaluator": "https://github.com/Qi-Zhangyang/GPT4Scene-and-VLN-R1/blob/988e7f345f24197f61948752542fdc1f9fadc1b5/evaluate/utils/eval.py#L14-L61",
+    "author_config": "https://github.com/Qi-Zhangyang/GPT4Scene-and-VLN-R1/blob/988e7f345f24197f61948752542fdc1f9fadc1b5/evaluate/configs/eval_configs.py#L4-L19",
+    "author_download": "https://github.com/Qi-Zhangyang/GPT4Scene-and-VLN-R1/blob/988e7f345f24197f61948752542fdc1f9fadc1b5/download.py#L5-L35",
+    "author_attributes": "https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation/blob/6e141f4a6fa8c1f42dd83fcd7d686786cc7ddfa3/scannet_mask3d_val_attributes.pt",
+    "author_annotation_tree": "https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation/tree/main",
+    "author_images_tree": "https://huggingface.co/datasets/alexzyqi/GPT4Scene-All/tree/main",
+    "author_issue19": "https://github.com/Qi-Zhangyang/GPT4Scene-and-VLN-R1/issues/19#issuecomment-2796253703",
+    "author_reconstruction": "https://github.com/Qi-Zhangyang/GPT4Scene-and-VLN-R1/issues/6#issuecomment-2786564167",
+    "upstream_prepare_masks": "https://github.com/ZzZZCHS/Chat-Scene/blob/475e10698b405065bb2a56b70f74ae979c3207ee/preprocess/prepare_mask3d_data.py#L22-L45",
+    "upstream_prepare_attributes": "https://github.com/ZzZZCHS/Chat-Scene/blob/475e10698b405065bb2a56b70f74ae979c3207ee/preprocess/prepare_scannet_mask3d_attributes.py#L36-L52",
+    "upstream_projection": "https://github.com/ZzZZCHS/openscene/blob/de4ee94207bed9c15ce84095b6c9f31c885b1fbd/scripts/feature_fusion/scannet_videofeat.py#L101-L139",
+    "upstream_depth_filter": "https://github.com/ZzZZCHS/openscene/blob/de4ee94207bed9c15ce84095b6c9f31c885b1fbd/scripts/feature_fusion/fusion_util.py#L102-L137",
+    "upstream_preprocess": "https://github.com/ZzZZCHS/Chat-Scene/tree/dev/preprocess",
+    "upstream_masks": "https://huggingface.co/datasets/ZzZZCHS/Chat-Scene/blob/main/data/mask3d_inst_seg.tar.gz",
+    "upstream_rgb_depth_pose": "https://huggingface.co/datasets/ZzZZCHS/processed_scannet/blob/main/scannet_2d.tar.gz",
+    "upstream_geometry": "https://huggingface.co/datasets/ZzZZCHS/processed_scannet/blob/main/scans.tar.gz"
+  },
+  "downloaded_source_manifest": [
+    {
+      "path": "metadata_sources/5ecce451393f80f37475a1e2de34d32b014dadd7_tree.json",
+      "bytes": 5790,
+      "sha256": "c5a326c1f8e225d2c14601903319037a19f4a62e4d2640b50b30ce65d98d3128"
+    },
+    {
+      "path": "metadata_sources/673b4f2ccc4793739bed72516d93acfec01aedb1_tree.json",
+      "bytes": 38854,
+      "sha256": "d080c13c37fd6193bd9f200ec7061bd167678f976ab2d470a93ed75bc2f9557a"
+    },
+    {
+      "path": "metadata_sources/GPT4Scene-All_README.md",
+      "bytes": 1606,
+      "sha256": "5566f564ad1e4a06b7a83a8a60ac9e8b7419bbb73fb8e473e7e2f355ab3f84a0"
+    },
+    {
+      "path": "metadata_sources/GPT4Scene-All_tree.json",
+      "bytes": 1231,
+      "sha256": "ca2f3aac69bccb06a372624fbbd4bbadd4ccefecb33e2f1113051ebe9a8b558f"
+    },
+    {
+      "path": "metadata_sources/GPT4Scene-Val-Annotation_README.md",
+      "bytes": 1610,
+      "sha256": "6c5a263ce1f401388af509dcdd3c5c7c804177aaf6bd7cbc49139d8044a44e62"
+    },
+    {
+      "path": "metadata_sources/GPT4Scene-Val-Annotation_scannet_mask3d_val_attributes.pt",
+      "bytes": 1248362,
+      "sha256": "158c45db828ad3d047eedb07a7f25957a1bfd02c0d97e2e19391f0796ce92a71"
+    },
+    {
+      "path": "metadata_sources/GPT4Scene-Val-Annotation_selected_images_mark_3D_val_32.json",
+      "bytes": 365321,
+      "sha256": "3f7f7ab26b943cc10debd96c313a6fb7cfa29351dca3e021c311bf1de795d3b3"
+    },
+    {
+      "path": "metadata_sources/GPT4Scene-Val-Annotation_tree.json",
+      "bytes": 2368,
+      "sha256": "82521f9e3ca4d4357b739d8fee413cc13a696de9fb9784471241d606ecba5efa"
+    },
+    {
+      "path": "metadata_sources/ac34d5f07fd5e6c3cef0930f53319a28d4fa1e2b_tree.json",
+      "bytes": 45110,
+      "sha256": "696fe6f005e88898bc435f46e4fc998bacaa3b67902bdc255e1c1b05abfc19ba"
+    },
+    {
+      "path": "metadata_sources/author_hf_revision.json",
+      "bytes": 1726,
+      "sha256": "5af0161ce5c61cb1fc4ef17f718e7d14ce7252f9648982eb3fa8c45e310f4b78"
+    },
+    {
+      "path": "metadata_sources/author_old_dataset_tree.json",
+      "bytes": 41,
+      "sha256": "65842e3d84e6b7f62a470c85204e80b953bb8f944e9b69813130a9d7f3eaa1d8"
+    },
+    {
+      "path": "metadata_sources/chat_scene_commit.json",
+      "bytes": 8957,
+      "sha256": "c4d0c7255b24e34f243f6c16fe5ec35ed3cf2a8db6f5e43c1d7eea4ed362eca2"
+    },
+    {
+      "path": "metadata_sources/chat_scene_tree.json",
+      "bytes": 14670,
+      "sha256": "46811776d4cecd13d30af63eff4611728b92b4adfd929d65488a05cc31bd194d"
+    },
+    {
+      "path": "metadata_sources/gdrive_folder.html",
+      "bytes": 1655,
+      "sha256": "69c5ebec97123cb0932631f7825f89e33ad99b84408fdbd402e76044da43dbcc"
+    },
+    {
+      "path": "metadata_sources/github_branches.json",
+      "bytes": 215,
+      "sha256": "198b9a127bca5962e85f14c586697c24f12c81769ef570694fba077ad2fbb0ba"
+    },
+    {
+      "path": "metadata_sources/github_commits.json",
+      "bytes": 77366,
+      "sha256": "efdd8ed5dff48b3a62be614378fbb543e33fc7cb17b8e7e1f39ebd2054dfaaa8"
+    },
+    {
+      "path": "metadata_sources/github_issues.json",
+      "bytes": 125203,
+      "sha256": "c386a365acdd57a2fd5928063e8bf80a1db8e60b90160cc0ecd297ad2ad1dcb7"
+    },
+    {
+      "path": "metadata_sources/github_tree.json",
+      "bytes": 179752,
+      "sha256": "dde597f7449f73b9d1348a37ac80d67b09ae1f8fb0033577fa13778911f83d11"
+    },
+    {
+      "path": "metadata_sources/issue_19_comments.json",
+      "bytes": 5425,
+      "sha256": "5e6ab62aa9dce71ac0f9a5cdd3cf32bb31ed1a04ef26079f2001f268bce90eb4"
+    },
+    {
+      "path": "metadata_sources/issue_2_comments.json",
+      "bytes": 3675,
+      "sha256": "2aa78d73e1438d7a667179c6aff62d3c8dfc4a6bfcb5544a9d4e9f98bf14128a"
+    },
+    {
+      "path": "metadata_sources/issue_44_comments.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "metadata_sources/issue_4_comments.json",
+      "bytes": 1737,
+      "sha256": "c1cfe6319baa511e728eb55d9f3d1449db4725091e3c0da4bf590fb01647bc08"
+    },
+    {
+      "path": "metadata_sources/issue_5_comments.json",
+      "bytes": 1787,
+      "sha256": "f6b351dfead915873cc2d4528bd38d5b3ca4b09e4c2cfc14aa3896d958046127"
+    },
+    {
+      "path": "metadata_sources/issue_6_comments.json",
+      "bytes": 1927,
+      "sha256": "15ee6df1d588467d8b4b1b570de34ac0f3c6e30ac395b47826caf92a5ca1577a"
+    },
+    {
+      "path": "metadata_sources/issue_7_comments.json",
+      "bytes": 9278,
+      "sha256": "74ad3fe28791e68a6194d2e4796283fc9ae48ec2bc9d98f0f47f3d2f69e037b4"
+    },
+    {
+      "path": "metadata_sources/openscene_commit.json",
+      "bytes": 13654,
+      "sha256": "2e598d1fa1b194f126b3de1319e2d99bbfb5617e19694507f52b808146729509"
+    },
+    {
+      "path": "metadata_sources/processed_scannet_tree.json",
+      "bytes": 801,
+      "sha256": "46007d42b08a723670851da0063f66901dd42c8839a219ff27d7c72f40b3afcf"
+    },
+    {
+      "path": "metadata_sources/upstream_fusion_util.py",
+      "bytes": 7749,
+      "sha256": "774b27c88314c930155221db302f94ae84331efa58987cad4d86fa41d4fafe81"
+    },
+    {
+      "path": "metadata_sources/upstream_prepare_2d_scannet.py",
+      "bytes": 14,
+      "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+    },
+    {
+      "path": "metadata_sources/upstream_prepare_mask3d_data.py",
+      "bytes": 8217,
+      "sha256": "ac927a54c61ee2f2923948058ac74e322c48ca7cf36ee2449a09351c9a596b4e"
+    },
+    {
+      "path": "metadata_sources/upstream_prepare_scannet_mask3d_attributes.py",
+      "bytes": 1970,
+      "sha256": "cefbd467ebe5aba3ca6ac1cff69b133723c24b67d419747bc151183363e8b4c3"
+    },
+    {
+      "path": "metadata_sources/upstream_projection.py",
+      "bytes": 8123,
+      "sha256": "f2493a95f3d5a59763bdf65bc0d899a23b4e0c9bb96a619e323f2c8fdfc7a146"
+    }
+  ]
+}

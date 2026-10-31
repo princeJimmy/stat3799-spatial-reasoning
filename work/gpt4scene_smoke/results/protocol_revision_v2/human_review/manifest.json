@@ -1,0 +1,74 @@
+{
+  "schema_version": "human_object_review_manifest_v2",
+  "images": [
+    {
+      "case_id": "H01",
+      "scene_id": "scene0353_00",
+      "frame_id": 2081,
+      "image_path": "images/H01_scene0353_00_2081.jpg",
+      "sha256": "3de8dbc75c070baab52537102388e7c00b00a1debcf1ccb467ad305ff0ac7f41",
+      "bytes": 203937,
+      "width": 1296,
+      "height": 968,
+      "source_relative_path": "data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2081.jpg",
+      "target_ids": [
+        2,
+        26
+      ],
+      "question": "How many chairs are in the room?",
+      "question_zh": "房间里有多少把椅子？"
+    },
+    {
+      "case_id": "H02",
+      "scene_id": "scene0353_00",
+      "frame_id": 2554,
+      "image_path": "images/H02_scene0353_00_2554.jpg",
+      "sha256": "ec828fa448e39382f21b33d05934217053644ed2e2071df2c06c4f90b861e551",
+      "bytes": 142006,
+      "width": 1296,
+      "height": 968,
+      "source_relative_path": "data/images_2D/val/2D_image_mark_val_64imgs/scene0353_00/2554.jpg",
+      "target_ids": [
+        59
+      ],
+      "question": "How many chairs are in the room?",
+      "question_zh": "房间里有多少把椅子？"
+    },
+    {
+      "case_id": "H03",
+      "scene_id": "scene0011_00",
+      "frame_id": 1657,
+      "image_path": "images/H03_scene0011_00_1657.jpg",
+      "sha256": "d63ba11eac51fa48c35d489e35fb4c3442a1b142f07fd902485a31665956af73",
+      "bytes": 174762,
+      "width": 1296,
+      "height": 968,
+      "source_relative_path": "data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/1657.jpg",
+      "target_ids": [
+        23
+      ],
+      "question": "How many brown chairs are on the left of the brown table?",
+      "question_zh": "棕色桌子左边有多少把棕色椅子？"
+    },
+    {
+      "case_id": "H04",
+      "scene_id": "scene0011_00",
+      "frame_id": 2033,
+      "image_path": "images/H04_scene0011_00_2033.jpg",
+      "sha256": "84ef172dd6dea8003cd333d63963113a839cc951801f652589f2139235c4c28d",
+      "bytes": 199110,
+      "width": 1296,
+      "height": 968,
+      "source_relative_path": "data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/2033.jpg",
+      "target_ids": [
+        23
+      ],
+      "question": "How many brown chairs are on the left of the brown table?",
+      "question_zh": "棕色桌子左边有多少把棕色椅子？"
+    }
+  ],
+  "pixel_policy": "Exact original full-frame JPEG bytes; no added boxes, labels, masks or answers.",
+  "bbox_policy": "[x1,y1,x2,y2] original image pixels; visible physical region only, not a segmentation mask or inferred full extent.",
+  "selection_notice": "Target images and IDs are fixed before human annotation; selection is not a random sample.",
+  "reference_status": "No human object judgments exist in the blank packet."
+}
