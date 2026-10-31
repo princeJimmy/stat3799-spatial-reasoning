@@ -1,0 +1,36 @@
+{
+  "arm": "D",
+  "sample_id": "scanqa:val:scene0351_00:3352",
+  "payload_sha256": "8540ade1b0816471bf4513989573ecc22a7a3aaa0f9d56f37c290c769bed766d",
+  "request_bytes": 944592,
+  "prompt": "Review a counting answer about ONE indoor scene.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Reconcile ALL views.\nState the count unit, reference object (anchor), and scope. The previous answer\nAND its interpretation are hypotheses; revise either when evidence supports it.\nAn object missing or cropped in ONE clearer frame is NOT evidence to remove it\nfrom the global count. Before decreasing, compare at least TWO montage frames\nand explain duplication, wrong category, wrong relation, or corrected scope.\nDecreases remain allowed. Object numbers are optional cues, not ground truth.\nCheck the inspection target. Keep or change the answer on evidence, or UNKNOWN.\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"N or UNKNOWN\",\"unit\":\"short phrase\",\"anchor\":\"short phrase or none\",\n\"scope\":\"short phrase\",\"changed\":false,\"changes\":[],\"global_frames\":[\"frame ID\"],\n\"global_note\":\"short observation across views\"}.\nchanged means final answer differs from previous answer. If changing, include\n1-3 changes: {\"op\":\"add|exclude|merge|reinterpret\",\"subject\":\"short phrase\",\n\"reason\":\"new_visible|duplicate|category_mismatch|relation_mismatch|scope_correction|partial_visibility|not_seen|uncertain\",\n\"frames\":[\"allowed frame IDs\"],\"evidence\":\"short visible observation\"}.\nUse allowed frame IDs only. For a decrease, cite at least TWO frames in\nglobal_frames AND in a supported removal change. Unchanged answers may use\nchanges:[]; global_frames must still cite at least one reviewed frame.\nKeep every phrase under 8 words and the entire JSON brief. No chain of thought;\nreport short observations only, not a step-by-step reasoning trace.\nAllowed frame IDs: [\"0\", \"185\", \"417\", \"602\", \"834\", \"1020\", \"1252\", \"1437\"]\nQuestion: How many monitors are on the table? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"2\", \"check\": \"verify if object 17 and 21 are both monitors on the same table in Frame 0 vs Frame 602\", \"selected_frame_ids\": [\"0\", \"602\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0351_00/frames_256.jpg",
+      "sha256": "928ad73985f0d967a87112063cb47365b9dfeadc6528de555a0bbc1025565fd5",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0351_00/0.jpg",
+      "sha256": "1fee5e97cadcb42701fb619a61dccb29fa75cd39b1d12ba54db923246be4d917",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0351_00/602.jpg",
+      "sha256": "cd01c291f13318639bd040a10560d13e0d1da7cd7955ffc4982fbd2aa6511577",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "e7ee38a4d958498bdf95f98faf0249da19d9a473955c03f98269a11ef10487e9",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "461b2d6caf745d08c44eb3ebc119a1e00fb1c0db5e55757eb9eac9fff8ba0dbc"
+}

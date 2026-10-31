@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0231_00:2525",
+  "payload_sha256": "a9fb38dcd54d7ede78c7a9d25499819601bd8cce0f478a5b8380d8d133c926d9",
+  "request_bytes": 234626,
+  "prompt": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"563\", \"1268\", \"1831\", \"2536\", \"3099\", \"3804\", \"4367\"]\nQuestion: How many window panes are there in the kitchen? Answer the question using a single word or phrase.",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0231_00/frames_256.jpg",
+      "sha256": "873f92fac9a15118205ac364c5f65750ff04a638cbfeefec83fd9f2c4bf7b66f",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "dfce19d9f60bb2a44d89da0bb542d002b05ea44adda5cc5c972178a1acc8552a"
+}

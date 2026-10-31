@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0064_00:793",
+  "payload_sha256": "0420eb62880a839602798d53e7f1d572ce341e75062bd8b71fe668b6cf56f1ba",
+  "request_bytes": 241600,
+  "prompt": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"152\", \"344\", \"496\", \"688\", \"840\", \"1032\", \"1184\"]\nQuestion: How many armchairs are there? Answer the question using a single word or phrase.",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0064_00/frames_256.jpg",
+      "sha256": "7e792e9b98e3ff8a23bbc71eeee99475e69f559f79b05d05d13dabb38225ff0d",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "611400bbce3fb8a993cfd620077977eece864b574ff5e7193f78152e6c6f9512"
+}

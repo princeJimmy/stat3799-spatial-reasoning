@@ -1,0 +1,29 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0307_00:2967",
+  "payload_sha256": "009df1d9a22e5ba6d939398d7071b16797c21a78af9af67c2c0599defece9ae8",
+  "request_bytes": 590150,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"259\", \"584\", \"844\", \"1169\", \"1429\", \"1754\", \"2014\"]\nQuestion: How many tiers does the shelf on the right or a chair have? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"3\", \"check\": \"verify number of horizontal shelf levels in right-side shelving unit\", \"selected_frame_ids\": [\"1754\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0307_00/frames_256.jpg",
+      "sha256": "15d196c47297d765c812756ce02ef103704f2b9dad6b78409c97a8b1ee61c784",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0307_00/1754.jpg",
+      "sha256": "519ed4574290e47f1852da8219c3cef2b2def181aebe6368b849a64ba7e19596",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "19c5210accbf942b9b0a173bea8b45acc3da71d4f6362ec1d88d43d5066cf606",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "f8c437c1b039b4f731f31ae59290d2857ad02db5fee68fef3bd61c9e9a2e20f1",
+  "max_tokens": 640
+}

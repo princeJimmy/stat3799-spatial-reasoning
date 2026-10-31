@@ -1,0 +1,29 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0019_00:154",
+  "payload_sha256": "adcd5afdc280c680687e074e3a20718660743ff1ba6ae8f7204d65cdcf6e7dd1",
+  "request_bytes": 377184,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"73\", \"165\", \"238\", \"330\", \"403\", \"495\", \"568\"]\nQuestion: How many brown chairs are next to a black couch? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"0\", \"check\": \"verify if any brown chairs are adjacent to the black couch in Frame 73\", \"selected_frame_ids\": [\"73\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0019_00/frames_256.jpg",
+      "sha256": "88bef9893e364cf3d39cda37aba572da6264f5f2bcfb46d87519108afc8aaab3",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0019_00/73.jpg",
+      "sha256": "a73bab3adc1945d06eeaa00d0ec65857195c6c8d12c0f73ac07c8ad61d45ffb8",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "3ddea33262d0358fb3b5a87fe9d8d29cac779e4a040f80fbb300cd911d2ed423",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "b0095e26424c9fe60f6c2d52f207bd52b5be5bb1febb44e95116434ef9d65736",
+  "max_tokens": 640
+}

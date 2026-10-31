@@ -1,0 +1,29 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0246_00:2605",
+  "payload_sha256": "cd01ccfb907ea07238f4e3551f64b6d298c52a65ea1ae53ea526c9dfc5bd46ee",
+  "request_bytes": 366390,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"375\", \"844\", \"1220\", \"1689\", \"2065\", \"2534\", \"2910\"]\nQuestion: How many legs does the nightstand have? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"4\", \"check\": \"verify nightstand leg count under white dresser-like nightstand\", \"selected_frame_ids\": [\"2065\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0246_00/frames_256.jpg",
+      "sha256": "3c50e0428baa77a206a9595c8ab824ce2416a1081db50420df21b68e182f2580",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0246_00/2065.jpg",
+      "sha256": "0f004543431a621da03fba11cd3aeb8bd289fe3463614a8a4d1fec3b71accf52",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "2e2b0d7cd8fa93490fa609294c5616dead35447c2554c84fbd521172d1e0a5e7",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "08193b96927bd4049de85806c922cd90556a8ba4b31c39bb6a6e50cccba01989",
+  "max_tokens": 640
+}

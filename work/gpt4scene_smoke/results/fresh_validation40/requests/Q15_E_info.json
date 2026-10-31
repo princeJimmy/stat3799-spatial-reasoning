@@ -1,0 +1,37 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0203_00:1992",
+  "payload_sha256": "8735bef8a08bba582a915ec8e383abcd1bdaa384dec1e6fd770073bec3fc5516",
+  "request_bytes": 930982,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"185\", \"416\", \"601\", \"833\", \"1018\", \"1249\", \"1434\"]\nQuestion: How many backseat cushions does the couch have? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"2\", \"check\": \"verify if the two visible back cushions on the black couch are distinct physical cushions and not one cushion with a fold\", \"selected_frame_ids\": [\"601\", \"1434\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0203_00/frames_256.jpg",
+      "sha256": "ef813f2f1f8df4fe963c5af30e317fc16b528ec15808834e73142904aeb63249",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0203_00/601.jpg",
+      "sha256": "6a471987bf3add730b59bae671559b0aeff8d5ba5f1f0c183e35d1e061dcd8dc",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0203_00/1434.jpg",
+      "sha256": "03b02aa128bbb8377e35a4bf45fefaf5cf3dad90c8cfa1304ad98b79e48f3cff",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "099083c16ec9b1d595bfddc770593920ca4d7ac8effccaddfb25b85f96ac38f6",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "a58e4c01bd67ae04750c8ae14ed7c22138209a5ce81b6a40976df7865419c739",
+  "max_tokens": 640
+}

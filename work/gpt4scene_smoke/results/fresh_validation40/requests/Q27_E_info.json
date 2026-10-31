@@ -1,0 +1,29 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0088_00:1285",
+  "payload_sha256": "7881102062dd0d419939d25e81c56367cfbeca7f75f46661f5451fcaa8616568",
+  "request_bytes": 502342,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"138\", \"312\", \"451\", \"625\", \"764\", \"937\", \"1076\"]\nQuestion: How many chairs are on the right side of table? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"4\", \"check\": \"verify chairs on right side of table in Frame 312, especially near window\", \"selected_frame_ids\": [\"312\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0088_00/frames_256.jpg",
+      "sha256": "023c35f4970a3bfa7384f3821b4df0ec4e4ce88bb449869182a94dcf66cd9ee5",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0088_00/312.jpg",
+      "sha256": "a20b2e0b14f2592250eb0ade0526b6eddf19a75e6f271a97463a21838ddfc05a",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "2fd005464079494662e5d77ad0dc39d3f864391dcffa3c34faf6c6bfe6056bc0",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "64f2ecb4a82aa4c33b82a43d61a43c8325f1396ee6295a02b007ead6d958a572",
+  "max_tokens": 640
+}

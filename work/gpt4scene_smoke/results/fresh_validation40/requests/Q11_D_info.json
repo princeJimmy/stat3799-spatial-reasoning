@@ -1,0 +1,36 @@
+{
+  "arm": "D",
+  "sample_id": "scanqa:val:scene0019_00:212",
+  "payload_sha256": "f22c00e207144728b6e0fe1120a67f27f0c43742b0ecf5674fef83ede8069e3f",
+  "request_bytes": 716253,
+  "prompt": "Review a counting answer about ONE indoor scene.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Reconcile ALL views.\nState the count unit, reference object (anchor), and scope. The previous answer\nAND its interpretation are hypotheses; revise either when evidence supports it.\nAn object missing or cropped in ONE clearer frame is NOT evidence to remove it\nfrom the global count. Before decreasing, compare at least TWO montage frames\nand explain duplication, wrong category, wrong relation, or corrected scope.\nDecreases remain allowed. Object numbers are optional cues, not ground truth.\nCheck the inspection target. Keep or change the answer on evidence, or UNKNOWN.\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"N or UNKNOWN\",\"unit\":\"short phrase\",\"anchor\":\"short phrase or none\",\n\"scope\":\"short phrase\",\"changed\":false,\"changes\":[],\"global_frames\":[\"frame ID\"],\n\"global_note\":\"short observation across views\"}.\nchanged means final answer differs from previous answer. If changing, include\n1-3 changes: {\"op\":\"add|exclude|merge|reinterpret\",\"subject\":\"short phrase\",\n\"reason\":\"new_visible|duplicate|category_mismatch|relation_mismatch|scope_correction|partial_visibility|not_seen|uncertain\",\n\"frames\":[\"allowed frame IDs\"],\"evidence\":\"short visible observation\"}.\nUse allowed frame IDs only. For a decrease, cite at least TWO frames in\nglobal_frames AND in a supported removal change. Unchanged answers may use\nchanges:[]; global_frames must still cite at least one reviewed frame.\nKeep every phrase under 8 words and the entire JSON brief. No chain of thought;\nreport short observations only, not a step-by-step reasoning trace.\nAllowed frame IDs: [\"0\", \"73\", \"165\", \"238\", \"330\", \"403\", \"495\", \"568\"]\nQuestion: How many cushions are on the black sofa? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"2\", \"check\": \"verify if the black sofa has exactly two cushions or if any are hidden behind armrests\", \"selected_frame_ids\": [\"0\", \"568\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0019_00/frames_256.jpg",
+      "sha256": "88bef9893e364cf3d39cda37aba572da6264f5f2bcfb46d87519108afc8aaab3",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0019_00/0.jpg",
+      "sha256": "3cb21e2d4311a93c6369f3c3fb766b1c7a979cc30f6fadfac096f0c4ec8a86b7",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0019_00/568.jpg",
+      "sha256": "a332f90f9e610a2a2617c8aea86a10c3b886c3009e5f7f25d3c58f303253930d",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "144d6648b8778fbb5baa19dea6e875c00fa170c80720312c7974dae5000e52af",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "c8de9919f75594298f522237d9675294b6644fb627d7ff9bb7dd3af96a34e38b"
+}

@@ -1,0 +1,37 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0081_00:923",
+  "payload_sha256": "43b887f87c586f03b0056d16e069bacd4f755636ac7c8431c3948f685c1a5028",
+  "request_bytes": 842529,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"37\", \"84\", \"121\", \"168\", \"205\", \"252\", \"289\"]\nQuestion: How many wooden tables are on either side of the blue couch? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"2\", \"check\": \"verify if the round tables flanking the blue couch are wooden and distinct objects\", \"selected_frame_ids\": [\"0\", \"121\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0081_00/frames_256.jpg",
+      "sha256": "25003e65a49f4fb043a19d7c8a834a7a518eff759597f40333f1893248c5a15e",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0081_00/0.jpg",
+      "sha256": "f7276a1b807f203b3a8bc982925ced7ca6df05fdf07f97a9f450fd1d93baa35b",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0081_00/121.jpg",
+      "sha256": "1a5e494033071a67ce757e3629271d845e4268ac5b9741efceed396bdd5d3965",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "0d4c7018f9c6860fcee182c4b95936937438b895db75e9e80d51f6ab226f4bba",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "f9a0eb2c584db7fae4016fd0f22b418c5f4137defe95bdb9c8272f60c7e079f5",
+  "max_tokens": 640
+}

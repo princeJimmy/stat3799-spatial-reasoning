@@ -1,0 +1,81 @@
+fresh40 独立验证：40题 / 20个新场景（模型 qwen3-vl-plus）
+评分：explicit_nonnegative_cardinal_any_reference_v2；分母固定40，UNKNOWN/失败/阻塞计错。
+
+一、各组直接准确率
+组 | 正确/40 | UNKNOWN | 状态
+A | 19/40 | 1 | {'transport_error': 9, 'ok': 31}
+D | 13/40 | 0 | {'blocked_initial': 9, 'ok': 24, 'transport_error': 6, 'invalid_output': 1}
+E | 11/40 | 0 | {'blocked_initial': 9, 'transport_error': 3, 'ok': 26, 'invalid_or_truncated_response': 2}
+
+二、接受规则（决定先于读取参考答案；相对始终A）
+规则 | 正确/40 | 接受修改 | 纠正 | 改错 | 净 | 符号检验p
+keep_A | 19/40 | 0 | 0 | 0 | +0 | —
+take_D | 13/40 | 7 | 1 | 7 | -6 | 0.070
+policy | 17/40 | 7 | 1 | 3 | -2 | 0.625
+increase_new_visible | 18/40 | 5 | 1 | 2 | -1 | 1.000
+no_decrease_control | 18/40 | 6 | 1 | 2 | -1 | 1.000
+take_E | 11/40 | 8 | 0 | 8 | -8 | 0.008
+E_metadata | 18/40 | 5 | 0 | 1 | -1 | 1.000
+E_increase_only | 17/40 | 4 | 0 | 2 | -2 | 0.500
+DE_agree | 18/40 | 2 | 0 | 1 | -1 | 1.000
+
+三、预注册假设判定
+H1（方向1，increase_new_visible 净增>0 且改错≤1）：不支持
+H2（方向3，take_E 相对A净增>0）：不支持
+H2b（E 相对 D 的净差）：-2；E对D详情：{"corrected": 4, "regressed": 6, "net": -2, "both_correct": 7, "both_wrong": 23, "corrected_case_ids": ["Q07", "Q09", "Q23", "Q31"], "regressed_case_ids": ["Q02", "Q04", "Q08", "Q21", "Q33", "Q39"], "sign_test_two_sided_p": 0.75390625}
+
+四、按A的错误类型（仅在参考数量全部高于/低于A时归类）
+{"overcount": {"n": 2, "D_fixed": 0, "E_fixed": 0, "case_ids": ["Q10", "Q37"]}, "undercount": {"n": 8, "D_fixed": 0, "E_fixed": 0, "case_ids": ["Q12", "Q16", "Q17", "Q18", "Q25", "Q26", "Q29", "Q35"]}}
+A错误类型分布：{"other": 11, "correct": 19, "overcount": 2, "undercount": 8}
+
+五、参考分层
+{"consistent": {"n": 23, "A": 11, "D": 6, "E": 7, "keep_A": 11, "take_D": 6, "policy": 10, "increase_new_visible": 10, "no_decrease_control": 10, "take_E": 7, "E_metadata": 10, "E_increase_only": 10, "DE_agree": 10}, "conflicting": {"n": 17, "A": 8, "D": 7, "E": 4, "keep_A": 8, "take_D": 7, "policy": 7, "increase_new_visible": 8, "no_decrease_control": 8, "take_E": 4, "E_metadata": 8, "E_increase_only": 7, "DE_agree": 8}, "unscorable": {"n": 0, "A": 0, "D": 0, "E": 0, "keep_A": 0, "take_D": 0, "policy": 0, "increase_new_visible": 0, "no_decrease_control": 0, "take_E": 0, "E_metadata": 0, "E_increase_only": 0, "DE_agree": 0}}
+
+六、E实例清单声明检查（不是视觉真值）
+{"usable_E": 26, "metadata_valid": 21, "declared_ledger_mismatch": 3, "with_duplicate_rejections": 18, "issue_counts": {"answer:declared_count_differs_from_ledger": 3, "rejected[3].why:duplicate_of_unknown_instance": 1, "rejected[4].why:duplicate_of_unknown_instance": 1, "rejected[4].why:invalid_reason": 1, "rejected[5].frames:nonempty_frame_list_required": 1}, "direction_counts": {"unchanged": 18, "decrease": 3, "increase": 4, "from_unknown": 1}, "visual_truth_verified": false}
+
+七、逐题
+题号 | 场景 | 参考数量 | A | D | E | A错误类型 | E实例数/重复排除
+Q01 | scene0432_00 | [2] | None× | None× | None× | other | None/None
+Q02 | scene0432_00 | [2] | 2✓ | 2✓ | None× | correct | None/None
+Q03 | scene0435_00 | [0, 2] | None× | None× | None× | other | None/None
+Q04 | scene0435_00 | [2, 4] | 2✓ | 2✓ | None× | correct | None/None
+Q05 | scene0131_00 | [1, 2] | 1✓ | 1✓ | 1✓ | correct | 1/0
+Q06 | scene0131_00 | [5] | 5✓ | None× | 1× | correct | 1/6
+Q07 | scene0277_00 | [2] | 2✓ | None× | 2✓ | correct | 2/0
+Q08 | scene0277_00 | [1, 2] | 1✓ | 2✓ | None× | correct | None/None
+Q09 | scene0430_00 | [2] | 2✓ | None× | 2✓ | correct | 2/2
+Q10 | scene0430_00 | [2] | 4× | 4× | 6× | overcount | 6/0
+Q11 | scene0019_00 | [2] | 2✓ | 2✓ | 2✓ | correct | 2/1
+Q12 | scene0019_00 | [2, 3] | 0× | 0× | 0× | undercount | 0/2
+Q13 | scene0231_00 | [0, 2] | 2✓ | 2✓ | 2✓ | correct | 2/0
+Q14 | scene0231_00 | [2, 3] | None× | None× | None× | other | None/None
+Q15 | scene0203_00 | [2] | 2✓ | 2✓ | 2✓ | correct | 2/2
+Q16 | scene0203_00 | [5] | 4× | 4× | 4× | undercount | 4/2
+Q17 | scene0208_00 | [2] | 0× | 0× | 0× | undercount | 0/0
+Q18 | scene0208_00 | [5] | 4× | 4× | 4× | undercount | 4/0
+Q19 | scene0426_00 | [2] | 2✓ | 2✓ | 2✓ | correct | 2/2
+Q20 | scene0426_00 | [5, 6] | UNKNOWN× | 2× | 3× | other | 3/1
+Q21 | scene0246_00 | [4] | 4✓ | 4✓ | 1× | correct | 1/0
+Q22 | scene0246_00 | [1] | 1✓ | 2× | 2× | correct | 2/3
+Q23 | scene0196_00 | [4] | 4✓ | None× | 4✓ | correct | 4/3
+Q24 | scene0196_00 | [5] | None× | None× | None× | other | None/None
+Q25 | scene0351_00 | [10] | 7× | None× | None× | undercount | None/None
+Q26 | scene0351_00 | [4, 6] | 2× | 3× | 3× | undercount | 3/3
+Q27 | scene0088_00 | [3, 4] | 4✓ | 5× | None× | correct | None/None
+Q28 | scene0088_00 | [3, 4] | None× | None× | None× | other | None/None
+Q29 | scene0307_00 | [5] | 3× | 3× | 1× | undercount | 1/1
+Q30 | scene0307_00 | [4] | None× | None× | None× | other | None/None
+Q31 | scene0149_00 | [2, 5] | 2✓ | 1× | 2✓ | correct | 2/2
+Q32 | scene0149_00 | [2] | 2✓ | 2✓ | 2✓ | correct | 2/1
+Q33 | scene0355_00 | [4, 5] | 4✓ | 4✓ | 9× | correct | 9/1
+Q34 | scene0355_00 | [4, 5] | None× | None× | None× | other | None/None
+Q35 | scene0081_00 | [3] | 2× | None× | 2× | undercount | 2/0
+Q36 | scene0081_00 | [1, 2] | None× | None× | None× | other | None/None
+Q37 | scene0427_00 | [1] | 2× | None× | 2× | overcount | 2/3
+Q38 | scene0427_00 | [1, 2] | 1✓ | 1✓ | 1✓ | correct | 1/3
+Q39 | scene0064_00 | [2, 4] | 3× | 4✓ | 3× | other | 3/1
+Q40 | scene0064_00 | [2] | None× | None× | None× | other | None/None
+
+资源：102次调用，None tokens，估算 None 元（目录价，非账单）。
+40题仍是探索样本，同场景两题相关；声明合规不等于视觉判断正确。

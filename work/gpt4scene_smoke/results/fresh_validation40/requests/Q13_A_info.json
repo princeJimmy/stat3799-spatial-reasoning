@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0231_00:2534",
+  "payload_sha256": "844823c8b60eb53cce3d87752812a4780aa20cf53d1040f4f9d61b928de4fa50",
+  "request_bytes": 234616,
+  "prompt": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"563\", \"1268\", \"1831\", \"2536\", \"3099\", \"3804\", \"4367\"]\nQuestion: How many cups are by the rice cooker? Answer the question using a single word or phrase.",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0231_00/frames_256.jpg",
+      "sha256": "873f92fac9a15118205ac364c5f65750ff04a638cbfeefec83fd9f2c4bf7b66f",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "9a70e194855678bfba7bd401fb4a0caf875f3f4accac7eeda7c38a93786a6a04"
+}

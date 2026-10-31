@@ -1,0 +1,29 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0435_00:4655",
+  "payload_sha256": "db73a4b4805ceb8f0c08d86136b7d528f6b787c7d534a1de019c8a43ef6ce532",
+  "request_bytes": 401818,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"415\", \"934\", \"1350\", \"1869\", \"2285\", \"2804\", \"3220\"]\nQuestion: How many pillows on the left side of the bed that is located near the sofa chair? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"2\", \"check\": \"verify if pillows 8 and 74 are both on the left side of the bed near the sofa chair\", \"selected_frame_ids\": [\"934\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0435_00/frames_256.jpg",
+      "sha256": "3942c3bb6b9cd95183f10291084c6763f0dfd5febb22b852e54b617c4e5398f8",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0435_00/934.jpg",
+      "sha256": "46814296da7eac4877bb3fb95f7a72352da5ac90a7b9dea379c448a694e9d937",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "cc6bc9ad5b25ac23ded805b6aa052448e7dacdc66879d2b0afb19cbd0b178f9c",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "0ead35d4e3a0e8d3971534bff891ad4337d011869d5e57a1a22e379876772980",
+  "max_tokens": 640
+}

@@ -1,0 +1,37 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0231_00:2534",
+  "payload_sha256": "365015b7b29714a10a073ed3f3713d3e292934be964add956d19347c08d3879a",
+  "request_bytes": 938654,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"563\", \"1268\", \"1831\", \"2536\", \"3099\", \"3804\", \"4367\"]\nQuestion: How many cups are by the rice cooker? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"2\", \"check\": \"verify if cups 17 and 36 are both by the rice cooker in Frame 0, and check for additional cups near it in Frame 3804\", \"selected_frame_ids\": [\"0\", \"3804\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0231_00/frames_256.jpg",
+      "sha256": "873f92fac9a15118205ac364c5f65750ff04a638cbfeefec83fd9f2c4bf7b66f",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0231_00/0.jpg",
+      "sha256": "bcdc38206b16b97442923bb348d75cf51ad3a20ca68b34295a385181a06b8532",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0231_00/3804.jpg",
+      "sha256": "8f5cb0ffefcd5ed142887c0c275ea227d9cb41b07d94fb9189b029c2843b0f94",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "f029e1df7b00324ae6fbbc669c09337b630cc7a69798e40b920702716d12e76b",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "05f9e6f6c85a81f51f263651b3b782ce301eb7cf8c73012b7b772e69ff97806c",
+  "max_tokens": 640
+}

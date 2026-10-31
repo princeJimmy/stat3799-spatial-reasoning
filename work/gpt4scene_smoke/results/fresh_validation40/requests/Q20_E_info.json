@@ -1,0 +1,37 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0426_00:4267",
+  "payload_sha256": "ac01742374390c11c50a3f8ed5e31925d1d034ed6de42ffc46e1e9287defc9f7",
+  "request_bytes": 788054,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"292\", \"657\", \"949\", \"1314\", \"1606\", \"1971\", \"2263\"]\nQuestion: How many layers does the organizer shelf have? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"UNKNOWN\", \"check\": \"look for the organizer shelf and count its horizontal shelves\", \"selected_frame_ids\": [\"1314\", \"1606\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0426_00/frames_256.jpg",
+      "sha256": "a7a09891f22282578f7e65865056ce05c27d2056d9a067ecd9b39f3469b42bbb",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0426_00/1314.jpg",
+      "sha256": "27136670b1e6763f10f278fbc3dce26d285ca75a01bbad71646172f65c3bf11f",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0426_00/1606.jpg",
+      "sha256": "aa93f9b0683b32416642049571555628a57d1add6d48d49b04bfb38c65f8b309",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "ed496665ba42850def0fae0b156626e7493b50a379c70223ba05c95b3cf134a1",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "b3f579f61d4437501317a1076bfdf5eba9d8606d8197a4e343899322069223c8",
+  "max_tokens": 640
+}
