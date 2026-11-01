@@ -4,6 +4,8 @@
 
 **这次上传是完整备份，不是一次新的独立评估，也不表示已经完整复现所列论文。当前默认仍保留初答 A，未启用任何选择性接受修改的候选规则。**
 
+最近更新（2026-11-02）：`fresh_validation40` 与 `spatial40` 均已完成，结果、原始响应、评分和执行审计已保存。本次补齐两轮所用的 320 张原始标记帧及上次备份核验材料，文件清单见 [本次补传清单](output/github_sync_2026-11-02/UPLOAD_MANIFEST.json)。历史首次备份清单仍保留其原有时间和范围。
+
 ## 背景与研究问题
 
 项目围绕 Spatial AI：如何把多视角图像或视频中的物体语义、跨视角身份与空间证据，组织成可供语言模型查询和核查的表示。早期材料讨论物体记忆、主动观察、几何对齐、空间 SFT/RL 和语义 3D 表示；当前实际实验从作者公开的 GPT4Scene 预处理图像与标注出发，在个人电脑上完成输入处理与日志管理，通过远程视觉语言模型 API 推理。
@@ -16,6 +18,8 @@
 | --- | --- |
 | `outputs/` | 可交付的首次会议、研究提案与 2026-10-17 / 2026-10-22 进度汇报 PPTX；双语讲稿 ZIP 与 Overleaf `main.tex` |
 | `output/pdf/` | 历史 PDF 输出位置；源目录当前为空，不能据此认为备份含全部论文 PDF |
+| `output/github_backup_2026-10-31/` | 首次备份的清单、远端文件树、上传核验记录与仓库截图 |
+| `output/github_sync_2026-11-02/` | 本次补传文件的大小、SHA256 与对应实验 |
 | `work/stat3799_first_meeting/` | 首次会议及提案的构建/修改脚本、素材、候选 PPTX、预览与验证记录 |
 | `work/stat3799_speech/` | 讲稿检查脚本与历史预览 |
 | `work/progress_slides_20261017/` | 10 月 17 日进度汇报构建、导出、预览与验证材料 |
@@ -40,6 +44,8 @@
 | `keyframe_experiment.py`、`keyframe_analysis.py`、`keyframe_reference_audit.py` | 关键帧选择、复核、评分和参考审计 |
 | `evidence_integration_experiment.py`、`evidence_integration_analysis.py` | 全局证据整合 D 与基线 A/C 的比较 |
 | `modification_acceptance.py`、`modification_acceptance_details.py` | 使用已有输出的零新增调用接受规则回放与修改明细导出 |
+| `fresh_validation_*.py`、`ledger_protocol.py` | 新场景计数验证、冻结输入、实例清单与原始结果评分 |
+| `spatial_*.py` | 非计数空间关系实验的图像准备、冻结、推理与宽松/严格评分 |
 | `test_*.py` | 本项目测试；合成测试结果不能当作视觉准确率 |
 
 上述文件均在 `work/gpt4scene_smoke/`。第三方仓库内的训练/推理环境另按其原始文档处理，不能把本项目轻量回放环境视为它们的完整运行环境。
@@ -55,11 +61,11 @@
 | `protocol_revision_v2/` | 离线协议修订、合成分支测试、作者预测属性核查与人工复核界面；现有交付记录仍显示等待真实使用者填写，不能报告完成人工标注后的效果 |
 | `keyframe20/` | 20 题、10 场景、60 次调用：A 7/20，重复检查 B 7/20，高清关键帧复核 C 6/20；未观察到净准确率改善 |
 | `evidence_integration20/` | 另 20 题、10 个新场景：A 7/20、C 4/20、D 7/20。D 纠正 4 题也改错 4 题，未超过 A；14 题无已解析参考数量冲突层为 A 6/14、D 5/14 |
-| `modification_acceptance/` | 固定 7 案例与 8 条候选的事后开发回放，新增 API 调用为 0；当前默认 `keep_A`，没有新场景独立验证 |
-| `fresh_validation40/` | **已预注册、待运行**：剩余全部 20 个新场景 × 2 题。A/D 沿用原协议以独立检验接受规则（方向1），新增 E“实例清单重计数”，由程序从清单推出数量（方向3）。见 [PREREGISTRATION](work/gpt4scene_smoke/results/fresh_validation40/PREREGISTRATION.txt) |
-| `spatial40/` | **已预注册、待运行**：非计数空间关系题（next to / left of / above 等）40 题、20 个新场景。A 初答，R 普通复核，S 结构化空间复核（锚点、关系、视角）；宽松短语匹配为主、严格匹配为辅；网络失败预先允许重试一次。见 [PREREGISTRATION](work/gpt4scene_smoke/results/spatial40/PREREGISTRATION.txt) |
+| `modification_acceptance/` | 固定 7 案例与 8 条候选的事后开发回放，新增 API 调用为 0；该阶段未独立验证，后续验证见 `fresh_validation40/`；默认仍为 `keep_A` |
+| `fresh_validation40/` | **已完成**：40 题、20 个新场景。A/D/E 为 19/40、13/40、11/40；`increase_new_visible` 为 18/40，未超过 A，两项预注册假设均不支持。102 次请求，18 次传输失败，另有 18 格因初答失败阻塞，未重试；原分母与失败均保留。见 [逐题报告](work/gpt4scene_smoke/results/fresh_validation40/paired_results.txt) |
+| `spatial40/` | **已完成**：40 道非计数空间关系题、20 个新场景。A/R/S 宽松评分为 15/40、14/40、15/40，严格评分为 9/40、7/40、9/40；两项预注册假设均不支持。130 次请求尝试含 10 次自动重试，119 格 `ok`、Q31_R 网络失败；三组均返回的 39 题宽松评分均为 14/39。见 [逐题报告](work/gpt4scene_smoke/results/spatial40/paired_results.txt) |
 
-最新完整解释见 [修改接受回放 FINDINGS](work/gpt4scene_smoke/results/modification_acceptance/FINDINGS.txt) 与 [全局证据整合 FINDINGS](work/gpt4scene_smoke/results/evidence_integration20/FINDINGS.txt)。狭窄的“净数值增加且存在新增可见对象声明”候选在既有 20 题上为 9/20，但规则是在结果已知后开发，不能据此宣称泛化收益或已保护未见场景中的正确答案。历史真实过计数案例没有保存 D 修改提案，有益减数的接受能力仍未验证。
+最新解释见 [fresh40 结论](work/gpt4scene_smoke/results/fresh_validation40/FINDINGS.txt) 与 [spatial40 结论](work/gpt4scene_smoke/results/spatial40/FINDINGS.txt)；事后分析均单独标注。狭窄的“净数值增加且存在新增可见对象声明”候选在开发集为 9/20，在 fresh40 新场景为 18/40，低于保留初答的 19/40，开发收益未复现。spatial40 中 R 的宽松净减少 1 题来自网络失败，不能据此归因于成功返回的复核改错。默认仍保留初答 A。历史开发过程见 [修改接受回放](work/gpt4scene_smoke/results/modification_acceptance/FINDINGS.txt) 与 [全局证据整合](work/gpt4scene_smoke/results/evidence_integration20/FINDINGS.txt)。
 
 不同轮次的题目、输入、提示与评分版本并不完全相同，不能把各轮分数直接拼成一个统一准确率。数量参考冲突及部分不可解析标记保留；匹配一个冲突参考并没有解决真实数量分歧。历史费用是当时目录价估算与保存用量，不是本次上传或回放的新费用，也不代表当前价格或实际账单。
 

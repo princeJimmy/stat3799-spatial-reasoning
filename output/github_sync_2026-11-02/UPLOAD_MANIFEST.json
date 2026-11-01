@@ -1,0 +1,1986 @@
+{
+  "schema_version": 1,
+  "created_at_hong_kong": "2026-11-02T01:20:17.653552+08:00",
+  "base_commit": "56ec44485896d4845ee24b4e431025ef57c907af",
+  "branch": "fresh-validation40",
+  "scope": "Incremental upload of existing downloaded raw marked frames and prior backup verification records; existing frozen experiments and scores are unchanged.",
+  "original_frame_count": 320,
+  "original_frame_bytes": 61493248,
+  "prior_backup_record_count": 6,
+  "excluded": [
+    "real .env files and credentials",
+    "experiment lock files",
+    "dependency and build caches"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 286,
+      "sha256": "ef9b1db0595d8896b13123ef2ca4bbcc1ac425ad17442fd5308e3083efe9d7db",
+      "kind": "updated_repository_index_or_exclusion"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12169,
+      "sha256": "eed799a456a9b7aaf1dc2073b30c006e21d684f3b9806d626889687d5f11aa61",
+      "kind": "updated_repository_index_or_exclusion"
+    },
+    {
+      "path": "output/github_backup_2026-10-31/BACKUP_EXCLUSIONS.json",
+      "bytes": 7200,
+      "sha256": "f9184bfbd35de3e56b891794921e607637f111b3316efac7c027e243df49a47f",
+      "kind": "prior_backup_record"
+    },
+    {
+      "path": "output/github_backup_2026-10-31/BACKUP_MANIFEST.json",
+      "bytes": 1938640,
+      "sha256": "6a7c194409d0db38f7867a8ca5b2f75e1c7f062e7de1ec3965dd5381654272aa",
+      "kind": "prior_backup_record"
+    },
+    {
+      "path": "output/github_backup_2026-10-31/REMOTE_TREE.json",
+      "bytes": 3322121,
+      "sha256": "89427c23f20c56f3372b72e8049a2a73a1d343b6d62dd90a7bf58dcc02f83955",
+      "kind": "prior_backup_record"
+    },
+    {
+      "path": "output/github_backup_2026-10-31/THIRD_PARTY_SOURCES.json",
+      "bytes": 7143,
+      "sha256": "106b5e6f8e8654f9b2d547e193627db5775403d11ad8879fe3e6d366e106000b",
+      "kind": "prior_backup_record"
+    },
+    {
+      "path": "output/github_backup_2026-10-31/UPLOAD_STATUS.json",
+      "bytes": 1198,
+      "sha256": "946c778479287ae1a8b1563d5ea8ab81597e861fa937bcac03bb193b8d23b543",
+      "kind": "prior_backup_record"
+    },
+    {
+      "path": "output/github_backup_2026-10-31/github_repository.png",
+      "bytes": 85497,
+      "sha256": "fd749f243cd1e4bb826148a084193c4197bf10d7d78cf873e6613df4f3de77c7",
+      "kind": "prior_backup_record"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0019_00/0.jpg",
+      "bytes": 246876,
+      "sha256": "3cb21e2d4311a93c6369f3c3fb766b1c7a979cc30f6fadfac096f0c4ec8a86b7",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0019_00/165.jpg",
+      "bytes": 148066,
+      "sha256": "7346099f068871adc6e4a112eb1cf0b455b5011ecfc812d07e4849e62cd7713b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0019_00/238.jpg",
+      "bytes": 108008,
+      "sha256": "3ab14fd8b0aa190dc5037aab02ed2ecc18eca7869b68639deafe143d3e15b5cd",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0019_00/330.jpg",
+      "bytes": 144442,
+      "sha256": "572fcd5bac911b56d0162804e21670906472d218a3afd03e3f3bc9cf347e2af3",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0019_00/403.jpg",
+      "bytes": 207437,
+      "sha256": "7af089dd2fab963be86fae3359cf610131d608ef9fb010091843980785bf9b51",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0019_00/495.jpg",
+      "bytes": 191615,
+      "sha256": "8a6c39991a21ff47f3cbe7a293aa40355b0c43ad751419c66f28a711fc51a152",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0019_00/568.jpg",
+      "bytes": 153438,
+      "sha256": "a332f90f9e610a2a2617c8aea86a10c3b886c3009e5f7f25d3c58f303253930d",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0019_00/73.jpg",
+      "bytes": 146144,
+      "sha256": "a73bab3adc1945d06eeaa00d0ec65857195c6c8d12c0f73ac07c8ad61d45ffb8",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/0.jpg",
+      "bytes": 161765,
+      "sha256": "3af71a30e9d43360ee241594d62fcab1df6f1123fad3c1cf1d97c196959c14de",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/105.jpg",
+      "bytes": 137890,
+      "sha256": "d3dafc5399ad813f29111e786f400a045f2bcf2ef33f049896c0533c4aa2e253",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/237.jpg",
+      "bytes": 180427,
+      "sha256": "5eaeead228a01466442ac35de12861b76daa4abf23dfba23136a9662bce5c765",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/342.jpg",
+      "bytes": 145927,
+      "sha256": "6c630241632c7108cbd23f6986c451e5cc6db820949e9ae765319bf150425be0",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/474.jpg",
+      "bytes": 143946,
+      "sha256": "4849e015b30c6e1dd4cbe1ea973431456e4c484348e6d7ea97b457fb3a3708f4",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/579.jpg",
+      "bytes": 145952,
+      "sha256": "bab142524dce4c1851ffd3269e5def51953ba5504f7b9887b11f4535fd2fa28a",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/711.jpg",
+      "bytes": 149352,
+      "sha256": "7a7a33fc00b16cc1689c7ac0e580481b1a7cec4d2ff498b2e7d97cb775da0d4c",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/816.jpg",
+      "bytes": 113088,
+      "sha256": "548f967a508fc0a8cd5fd0d31792e19e4c92cdf72d37abf3ffcb499640b810c6",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0064_00/0.jpg",
+      "bytes": 290033,
+      "sha256": "1c547fa2b1da24420f77cad148cde23538fefc3a64cda694c17ee168ca6d1517",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0064_00/1032.jpg",
+      "bytes": 246817,
+      "sha256": "f4ffd8dfe9b38edc00a3ed03936d4784caa8acd5f80055088ac069cc814ca7c9",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0064_00/1184.jpg",
+      "bytes": 214305,
+      "sha256": "c57f6f4cfa6530cfbeb29b6029451d708447afc6e3d28fbf30f93a58b4600b6f",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0064_00/152.jpg",
+      "bytes": 210241,
+      "sha256": "f7085d59a7341d8bdd31d7abf294ca82c6289f3a661b3447d83c4c3b2fffa1a9",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0064_00/344.jpg",
+      "bytes": 151708,
+      "sha256": "841f2bcc4a2974cdc1034674b141a6e1c7a08a5c38f70ca9fdba6c109854f606",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0064_00/496.jpg",
+      "bytes": 168019,
+      "sha256": "8a2d72f6a3905057b3b91fbc263a0f23c683e69dfee3ef64bb6a2e628a2a69a5",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0064_00/688.jpg",
+      "bytes": 194754,
+      "sha256": "3968eb65bffd119bb28715dbbf52b891d20b5280104bdc1a2adc067c3d0a0839",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0064_00/840.jpg",
+      "bytes": 212698,
+      "sha256": "9768a2e90bebf50385e529d143f0e0fc9e37ca1d546c66edb2fa9ba6ffb382e8",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/0.jpg",
+      "bytes": 218640,
+      "sha256": "b769f9d3cc2954dbbe34111b8a3eedcd0688b7f3c71dba6b21e7ef6a1ac543d8",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/172.jpg",
+      "bytes": 98267,
+      "sha256": "30af6335b646264a8321a6a1d9a5159aa592c824991e75e056fa45b8cd1d42b8",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/248.jpg",
+      "bytes": 83742,
+      "sha256": "b20df167b3c03b9f6c70fc6611619c6c0ba603d9151804aa555573c330ecc0bf",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/344.jpg",
+      "bytes": 85711,
+      "sha256": "0000f1bf7ff54c43a82594c0a60d02dc11d28e6f4d6188ead429281515e6f686",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/421.jpg",
+      "bytes": 67105,
+      "sha256": "d995caa824129ba0e6c73d410a0c70ef74af1aca8fa93f677727e721c230b593",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/516.jpg",
+      "bytes": 49453,
+      "sha256": "44d58a8aba897a7d78bfcdf9d8fe7ab7bab57362f7e8b8045c688c91ad68db26",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/593.jpg",
+      "bytes": 163912,
+      "sha256": "19edd2e6194ac5abfa2519b896a39cdd9b14b4b7ea29727713d952ed7ff8f4a4",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/76.jpg",
+      "bytes": 136013,
+      "sha256": "000b9d74a2eeebf6acff15bf77c7145a59122fc178bfc50946da6550a07a3ace",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0081_00/0.jpg",
+      "bytes": 289546,
+      "sha256": "f7276a1b807f203b3a8bc982925ced7ca6df05fdf07f97a9f450fd1d93baa35b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0081_00/121.jpg",
+      "bytes": 186748,
+      "sha256": "1a5e494033071a67ce757e3629271d845e4268ac5b9741efceed396bdd5d3965",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0081_00/168.jpg",
+      "bytes": 176638,
+      "sha256": "b07443edbbd8d33373d25f565eef6de0f577e84a292f2345a40fe33576da8a0f",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0081_00/205.jpg",
+      "bytes": 209697,
+      "sha256": "1bae3e80474b429f622bdb1bcddeaff82059ff09b645cf9ba4ec4493f07790a5",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0081_00/252.jpg",
+      "bytes": 199014,
+      "sha256": "c22bbe34a31cd0443c5ef900d09382808372dc0700fff8750ab6bc85677d295b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0081_00/289.jpg",
+      "bytes": 184174,
+      "sha256": "239bfcba241f3e34084d71d67ad0c207cf4d315689d39a7700e29dd592ea5bc8",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0081_00/37.jpg",
+      "bytes": 203608,
+      "sha256": "e5e0a2d3b7714bb8d3edc0035c88f18e76e9d1ccdd4b4942af82973a15a0d7e2",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0081_00/84.jpg",
+      "bytes": 178201,
+      "sha256": "882ffd9b95b3f7cf46d8c72773ed507c6dce632a271d391d72eb70803bdb78db",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/0.jpg",
+      "bytes": 252667,
+      "sha256": "444a7dd63c417ab8b57b65f12354bd90646e6befbb9da48aead5f2b1cf2c8c19",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/1126.jpg",
+      "bytes": 160591,
+      "sha256": "3b464c372e8f55009220b137b461bb130d7fe367bd38b82edae2683b6d14d956",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/1376.jpg",
+      "bytes": 143268,
+      "sha256": "efc081d7cd0c4f15e1bc9ae9627b6d24fb4c6a4c9f625c0fcd19fbf0cf000671",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/1689.jpg",
+      "bytes": 123938,
+      "sha256": "7f236045471d9d18e739fad53eecf3379d448269f17188ed6dcb861ea628a690",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/1939.jpg",
+      "bytes": 157415,
+      "sha256": "727048e48056a9ac807669788686cbfb846f64f577597b953702dcf75097e478",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/250.jpg",
+      "bytes": 180424,
+      "sha256": "bd50d58d435a47dbaf6be18ab95f2f06ef496c5481678bc08d383d066f272e4d",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/563.jpg",
+      "bytes": 179726,
+      "sha256": "dd7cc2f3921ffa24553682ebdf40d504a164197f5cde466d70e45eaa0b9449b4",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/813.jpg",
+      "bytes": 181961,
+      "sha256": "47f615b993525e877d949b30f858d4efd42058fea9c63ea698dbe41e546f3386",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/0.jpg",
+      "bytes": 337115,
+      "sha256": "3ce21fc080fcf3463d83a37644a710d0ac9356cff836a807873bb6cce3e54edf",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/1223.jpg",
+      "bytes": 255515,
+      "sha256": "d28adb2f0b52988f19b8d169cfe5e5828eb086ff03ca30613f228b54d786d9ae",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/1404.jpg",
+      "bytes": 256105,
+      "sha256": "6f10dc9bcd7a19db126f167218022b8e7774a43cfa82d429a78df3bb9202b619",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/181.jpg",
+      "bytes": 319324,
+      "sha256": "700d641874abfb9142d22f2cdbcd38ac640befa6d2946aa004f14a3c30399241",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/407.jpg",
+      "bytes": 226164,
+      "sha256": "1f291eb23ef79351219bc96cff9b0fadd5079b71d76d994bff794565d3a74aea",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/588.jpg",
+      "bytes": 232533,
+      "sha256": "19cec141b27848038e6e18c07be9a8603a3ff4280285bbafc1ece87c1975c104",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/815.jpg",
+      "bytes": 270247,
+      "sha256": "d2f51272c80b6b9f502927bd067c370a8c8970f9480316430fed3932182fef15",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/996.jpg",
+      "bytes": 323164,
+      "sha256": "c92a8ac59bbf10085eee4a31ac1cb04bb260f1c7e11a9e6c08d29b5028f65c94",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0088_00/0.jpg",
+      "bytes": 267332,
+      "sha256": "ce16ce7a4222130c4841edc0f08552d8251bd907b5c96dd08658731ff2c9f6af",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0088_00/1076.jpg",
+      "bytes": 229106,
+      "sha256": "42b585dffdf8e9ee8806a83242df42874c72b0c811c25049b719a4a142e159d0",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0088_00/138.jpg",
+      "bytes": 189767,
+      "sha256": "5c855fb80ae4a1164498628f7335db247cb4f2223f8fc8f161cc5f2ea7e25fe9",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0088_00/312.jpg",
+      "bytes": 210261,
+      "sha256": "a20b2e0b14f2592250eb0ade0526b6eddf19a75e6f271a97463a21838ddfc05a",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0088_00/451.jpg",
+      "bytes": 181807,
+      "sha256": "6af3db8c656b72caeaa82a451988588c785c64d813e44bee5637b553cb3f4239",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0088_00/625.jpg",
+      "bytes": 144085,
+      "sha256": "577e8fc550f4d4c316fccfc098f640030d23b461d9c9bc089e38c233d93d5581",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0088_00/764.jpg",
+      "bytes": 237371,
+      "sha256": "ece45168cb2081d49678e1e340f15dbf98c8b6fdef29e4f5f1b7b3b55491a8f5",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0088_00/937.jpg",
+      "bytes": 182020,
+      "sha256": "325390082ab08eafb87ec9e4a7e3282cbd66106489bcee09295ab8f0d7306f82",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/0.jpg",
+      "bytes": 288687,
+      "sha256": "1eb1c41fad043d962324b81fe65d8daed05e90dacdce2c4201800e26f42f0a2e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/128.jpg",
+      "bytes": 176572,
+      "sha256": "3008dbcfaae327ad6882be28e7bcee748167fe9b70d3cfbc39d7cb0823d248b2",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/290.jpg",
+      "bytes": 182270,
+      "sha256": "99a0356c503051cabd8afb628f049574fdd0d102baadad79e15adbdee81cde02",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/418.jpg",
+      "bytes": 182287,
+      "sha256": "574263140b37f5ba8488dc6597500cb3aec0e7d729dac80a89a49440f76200d6",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/580.jpg",
+      "bytes": 174496,
+      "sha256": "6b49e8f2c6186162602cfb3b30b5dea71d2603e4569c17661252793210787ff3",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/708.jpg",
+      "bytes": 176408,
+      "sha256": "dc132520ed017a164730a9c1fd0932b674d971bf8b5092e488adf3eda8aba190",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/870.jpg",
+      "bytes": 138443,
+      "sha256": "346344d48eb3ec220ab51b91e9a51293f67bf92d1035e890b5f1070dbdf2a568",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/998.jpg",
+      "bytes": 165473,
+      "sha256": "426706580227320db83a01100c45e2071b2402b648146784ed683d8b132dbe1e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0131_00/0.jpg",
+      "bytes": 276315,
+      "sha256": "b114ef0a13c9bdc0a385aa91ac072ee0bb58db45ded3e1cc7b1a92bdcb4999c5",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0131_00/1060.jpg",
+      "bytes": 220712,
+      "sha256": "719930d25d5e06f25ba5f5f51a54a3273c14d12525d86c8d69984473f629a249",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0131_00/136.jpg",
+      "bytes": 148126,
+      "sha256": "90b5f7a4810ffab6a008ab9b04b3eb1703cba29316c2dabdfd83bab491f8bb96",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0131_00/308.jpg",
+      "bytes": 150000,
+      "sha256": "f3249f44817e3ff8e056cfaeadb6023182685755c112420fcd3a300e255d1679",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0131_00/444.jpg",
+      "bytes": 148888,
+      "sha256": "7e896f575d2f4adc72a3897d729d81bf3717d38e9fd464b256e4969d471fd508",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0131_00/616.jpg",
+      "bytes": 190833,
+      "sha256": "27281a97a92e0e1d518f071a0aa423b17c60b556e78aa2b61eadab6f1cc17208",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0131_00/752.jpg",
+      "bytes": 109533,
+      "sha256": "9619c6a198f95f9fc80c9bfb69e2ac99c08b9ff4409f93c017602fed23a4ba08",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0131_00/924.jpg",
+      "bytes": 187063,
+      "sha256": "1f0d544a18bad4f59a34ceb5d31ac787dccc5eb20e1dd5838512f2ea4fc63864",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/0.jpg",
+      "bytes": 253879,
+      "sha256": "a0742c1bd17c67ffa90a7001267529a5ec06884bdde7cc8165407ac937493cd3",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/1205.jpg",
+      "bytes": 125125,
+      "sha256": "f36259ab460d2a30bf15f4c7e0e653298c1e40fdbe90d168d02f7e522a66048a",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/1383.jpg",
+      "bytes": 183510,
+      "sha256": "f0b844c4e7ccb10649e8d7aa499b70c255fcbd3287bd77a0848aac2df6dbc444",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/178.jpg",
+      "bytes": 159270,
+      "sha256": "bb0e44e6d435adaebdd36387730e026ebc0dad73de4b4ba7a8e7d65f533fb016",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/401.jpg",
+      "bytes": 147660,
+      "sha256": "7598f0e72478c767844473bf3f57f9c4b49a24ca80d970bc3bda5cf62535846a",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/580.jpg",
+      "bytes": 118337,
+      "sha256": "36bad7f805ec265ebc4fe4db7dc546b8ddb85a0375fb2c154eb85cbb38dcfe58",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/803.jpg",
+      "bytes": 124446,
+      "sha256": "8a6ee4c9532952bd76199ab860530aa3f4e4dfde82dc766c80861bc254a8f610",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/981.jpg",
+      "bytes": 126778,
+      "sha256": "d45e44ea3570d8ca6adb08e47ac33868f35c8780bf049153b0cecf08a0faeadd",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0149_00/0.jpg",
+      "bytes": 234773,
+      "sha256": "aebf26ba9f478e73673b4268ed5c8c6076c887543bab06749594a9a94758762f",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0149_00/1206.jpg",
+      "bytes": 174097,
+      "sha256": "fe663ea08fc353978aebd9c9692d65a5b405b451d776bd182f3ac1b46745eab5",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0149_00/1385.jpg",
+      "bytes": 132211,
+      "sha256": "b8e75ad4cd92ba3ecf5f04dd04b2487d7080c56a17f7fa70afa6ee9ff4b25a1c",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0149_00/178.jpg",
+      "bytes": 172313,
+      "sha256": "44c495e85cdec5196d75d718c5ed44747417cf5b45b81233a2a9d1607cc436ca",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0149_00/402.jpg",
+      "bytes": 161300,
+      "sha256": "62dc46e8ef212ca8d349e45713923a828334010c3ce21876bd394b34cc8a63f0",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0149_00/581.jpg",
+      "bytes": 158422,
+      "sha256": "cfc60fbb876e778b22a541b923f80a697bba358faccc3dde24dca6c31d8f43bd",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0149_00/804.jpg",
+      "bytes": 156859,
+      "sha256": "f5316d3e79a26ecc40924854fa892408f52038116cf03e62dfdf571079a667a7",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0149_00/983.jpg",
+      "bytes": 184367,
+      "sha256": "f7c84f4bda6b3a075e9175e4e11f6f753d00584fcbcbf2621504f55e24db7755",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/0.jpg",
+      "bytes": 246236,
+      "sha256": "fdca5d1d2ff1d540fd1b7bd0a28dacee4a09c62dcfbc6abb36c151abb2357624",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/166.jpg",
+      "bytes": 151342,
+      "sha256": "0d28cd0904f870d1d28b2971306ffad186013a92249131ef999579b93b9420c4",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/239.jpg",
+      "bytes": 155654,
+      "sha256": "38f298dd0138d8a60dc3bcc161ed043c753df89ab639aa7f6ef79b9cce78554c",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/332.jpg",
+      "bytes": 189075,
+      "sha256": "38e3d8e69d883db77a2abbf5c02ce9f922ac0073e2241523de8a4b2cd6136ab1",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/405.jpg",
+      "bytes": 150819,
+      "sha256": "478ea6e5eecb682688639a8f7c7a874a94a081eccd4de6943c73ea1e13b1df15",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/497.jpg",
+      "bytes": 136122,
+      "sha256": "abba160db9ebcaf897a45ec248cbcd4e5285557a8b2f7fcf37405814d5b5c76f",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/571.jpg",
+      "bytes": 134620,
+      "sha256": "d9dc3bd8500d2b09fa149a89cf5309f3e524faa8f1585db54ae9e63d733b9d02",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/73.jpg",
+      "bytes": 147842,
+      "sha256": "dedc45e4cf81ced9233c2e4e733c6dc64b3963cf1a316361af52e8cd648400af",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/0.jpg",
+      "bytes": 268335,
+      "sha256": "afec6935ce49597436f8dec51ebfd9b6cffd0482373e3792dc250d99dd0893cf",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/1074.jpg",
+      "bytes": 170553,
+      "sha256": "da759da8cad4247177982681ceb5b9ac8f645e2cedaa5acf726a21dae1fc165b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/1313.jpg",
+      "bytes": 227716,
+      "sha256": "e3058b01c32955b1a2d094534cbfc2532bba711b5a6193773edc59306914eb96",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/1612.jpg",
+      "bytes": 199215,
+      "sha256": "f3e13597eb7ca3e8808dc269fe093bbe9ba75ba1069ebb8b063cff4fd2129662",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/1851.jpg",
+      "bytes": 195135,
+      "sha256": "3148a74d7c8f8bb9003ab00c7b38675f220ed6759d3651df7c76b38e58a65e73",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/238.jpg",
+      "bytes": 228818,
+      "sha256": "09c85c8d5205a5c939aaec143467d721c4a46b06ba6d322c006733a3cbf6b66e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/537.jpg",
+      "bytes": 226093,
+      "sha256": "d78a29b053626c17b9e9142777e3bfd474aa2dbfb3d671eeeb97fe0e7785ed8c",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/776.jpg",
+      "bytes": 234157,
+      "sha256": "a95cf0256f6a21be505805167d950cbb829a1f9829b2c946090b99db06f3304a",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/0.jpg",
+      "bytes": 210463,
+      "sha256": "6e6b6b19f342303f0b748e14b7cbed98b886010d2fa367fc03809087091fe021",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/1161.jpg",
+      "bytes": 164713,
+      "sha256": "f814cca24a2ae80ed87e7746f3efd5721664c587271088d28b56a3a7f726037f",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/1419.jpg",
+      "bytes": 165811,
+      "sha256": "a972b97f134ffad6e8686129a545f42399cd288c66123851df1381ba87e65dce",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/1742.jpg",
+      "bytes": 175415,
+      "sha256": "e1ef24d79e443250138535ba4527ad866746a54b452722e9a44896a101c0fc9e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/2000.jpg",
+      "bytes": 218267,
+      "sha256": "e3281779bc4bc74b09a0791cece462ba467618aed5cf461d716e3cde8dc2c5af",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/258.jpg",
+      "bytes": 176066,
+      "sha256": "10ab59b5a1e0d22cd4b04e1f22b1a0acf8b0ad97e79e8a0dcd96744e63ccec8c",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/580.jpg",
+      "bytes": 189853,
+      "sha256": "8939b64c6ed97e23341628783f547ed760cc3c380e9b31c9827475c44c7db583",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/839.jpg",
+      "bytes": 188998,
+      "sha256": "7ee4786c5e34862cf9249ac215e4e87104a5b447e17cd35031ff23fd6b1e017a",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/0.jpg",
+      "bytes": 283764,
+      "sha256": "4081e4e135dc7f6989bca28fca56e0b799b784b42f7fc7c25156d8531218bc21",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/204.jpg",
+      "bytes": 165679,
+      "sha256": "9efba7759f233d9947be3eb7bc5af01ea8c3f5cd5e877b85454b97d66e37acbd",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/294.jpg",
+      "bytes": 219048,
+      "sha256": "fff122d4a7a88678b1439efb16ec260539b2da02ac75d2c9fc671c48b2211e5f",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/408.jpg",
+      "bytes": 190135,
+      "sha256": "a5ecb1c03dc60a0b05f9a10f64bf47b18462c2218b53d689ec551e78a070232b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/498.jpg",
+      "bytes": 189191,
+      "sha256": "aeb171b789d0df6cc89e9dda9d897c97baecd0cd3199014a57633bb354f83923",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/612.jpg",
+      "bytes": 187570,
+      "sha256": "8a542d03690503658be6c1837bdbf683409eb09f3be41c0a649374d17539f00b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/702.jpg",
+      "bytes": 208719,
+      "sha256": "9cc4689fe76d2c9bccdf7b469a2c26a825315a510d989247da6a914b72033e48",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/90.jpg",
+      "bytes": 175561,
+      "sha256": "f98fa2763faa78ef04a53eb8bc754a85e0514191452a5d4780e1549f853e2d38",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0196_00/0.jpg",
+      "bytes": 280919,
+      "sha256": "995ef0d8d80a685502736cae12b34bf2172a88c42a2e3744af0d84ac1b2bc4bc",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0196_00/1096.jpg",
+      "bytes": 181857,
+      "sha256": "fabfddb81b85dbb7df82fb1cb4e278d4c809ad1a757fa2635f5421f9ab19b38d",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0196_00/1340.jpg",
+      "bytes": 247329,
+      "sha256": "782132d173ae44272a93311147e8cbf793f4193aec0d35198c69c6394a3b7fd6",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0196_00/1644.jpg",
+      "bytes": 165187,
+      "sha256": "79f08f87bcba287f7a11ece23547d7a4a51cffae097b8d89099ee5a15aee78a3",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0196_00/1888.jpg",
+      "bytes": 207406,
+      "sha256": "1737f22dc1867a8afee5d469b272494be93a2343e519a4bc55402af3c464e78e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0196_00/243.jpg",
+      "bytes": 187529,
+      "sha256": "2cefd8c9bd9dd1ac74f353dc6fe981cba57adbcf186b9fd508c030f9968f22d9",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0196_00/548.jpg",
+      "bytes": 247133,
+      "sha256": "5f7aa7c721cf4f5eacd5ffb46ea7502748fac80053958c63105d28baa686952b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0196_00/791.jpg",
+      "bytes": 195805,
+      "sha256": "45e63a61ed04182295655ba370d0e330b7648b6acd48c9e78455b1c2c35942a5",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0203_00/0.jpg",
+      "bytes": 382526,
+      "sha256": "cf5e98c960f781b5fec08f0d7d989c937f7ad621a03efa01e732f1c7b95e8327",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0203_00/1018.jpg",
+      "bytes": 196697,
+      "sha256": "03309bf76470c2b59bcece2a32dd9a60e8f30a46ac99319cb0d04921f650d2df",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0203_00/1249.jpg",
+      "bytes": 248682,
+      "sha256": "421ea6990e9a06cd7aff21e4171c8c9de82428942af86c599a81ec2fe444af36",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0203_00/1434.jpg",
+      "bytes": 256279,
+      "sha256": "03b02aa128bbb8377e35a4bf45fefaf5cf3dad90c8cfa1304ad98b79e48f3cff",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0203_00/185.jpg",
+      "bytes": 253857,
+      "sha256": "6ad0e0b67b6689dc7560e7817bd2397550dfa744bdc7450b0e065ad8ba788872",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0203_00/416.jpg",
+      "bytes": 223380,
+      "sha256": "e4528a9e447bb48abe72b014b980d7c7c802560acf48c1eaaee35357967afa86",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0203_00/601.jpg",
+      "bytes": 265802,
+      "sha256": "6a471987bf3add730b59bae671559b0aeff8d5ba5f1f0c183e35d1e061dcd8dc",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0203_00/833.jpg",
+      "bytes": 245807,
+      "sha256": "63bb05756e0215d41ff820f00b163605ceff9768fa5e3d78b61fcf1e60efd8e0",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0208_00/0.jpg",
+      "bytes": 376070,
+      "sha256": "7ead67a5fbfa0a549bc08a1cda69869ca06a9c2fd2409fec7e4a0c3d5b0ab597",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0208_00/1364.jpg",
+      "bytes": 247277,
+      "sha256": "4f81190897cfe3433f7721a9f3d5dc284924825b4ec0916413eaf0d6e011ea77",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0208_00/1667.jpg",
+      "bytes": 189809,
+      "sha256": "827357c15518e3ce575ccf4bf2f5050b0275351ccb45132cc84441539bbbfb75",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0208_00/2046.jpg",
+      "bytes": 254087,
+      "sha256": "5025fb09167e0d261466ad1102c5a294a702a4bceb217b887debd80814481421",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0208_00/2350.jpg",
+      "bytes": 253064,
+      "sha256": "edd2cfd7262b0ca69193c7b397f12b02dcd8a014231a4ca54078d3b58258af0e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0208_00/303.jpg",
+      "bytes": 166750,
+      "sha256": "50f49bcb7af8b48b5dfdf977cb452175da817687b0501fb03805be19111899b1",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0208_00/682.jpg",
+      "bytes": 262107,
+      "sha256": "6203bc1992ca3d757f2807ae0f5569cefb971bfe852f386cf9911a897a5a75e7",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0208_00/985.jpg",
+      "bytes": 213179,
+      "sha256": "a0dcc05575693d1548c63bcba5fed8f3db228090baf73f524250ee294d57dd1d",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/0.jpg",
+      "bytes": 327288,
+      "sha256": "cf40cd3e1052a06dfa9c8190286912ae0a9b5e10778afdbbe368ed5ca9ae3451",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/123.jpg",
+      "bytes": 252035,
+      "sha256": "df1eeb0a93c689244e24307ab69170d0c17497fb89e2c4d0d5df70672490c452",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/278.jpg",
+      "bytes": 214983,
+      "sha256": "9158926033c3b6212b0fd0201aff329da93d8b0c05573587861ab149392f75b4",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/402.jpg",
+      "bytes": 196418,
+      "sha256": "ad81bf10ce02006b8d71a3961810293ff5cc9bb78870ed66523e230d40e62b1c",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/557.jpg",
+      "bytes": 154768,
+      "sha256": "47d5786a7067fef01f1ff4506d71946085b3deb7358c57a9c11ef70a93aa9a0a",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/681.jpg",
+      "bytes": 228609,
+      "sha256": "50443dde16e26ea39afa1e7ce673420ecd82bb63f05de02751214198c4ea92b8",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/836.jpg",
+      "bytes": 277762,
+      "sha256": "ba33096c00b322d1e712dc2adafaeba00d50b9deabb388b0b0c5b7cbbd9c40ef",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/960.jpg",
+      "bytes": 241097,
+      "sha256": "e4180df603c55c20339fde0cd9fdcb71cbfe537493248cb922f640d99fb8ccb4",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0231_00/0.jpg",
+      "bytes": 326497,
+      "sha256": "bcdc38206b16b97442923bb348d75cf51ad3a20ca68b34295a385181a06b8532",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0231_00/1268.jpg",
+      "bytes": 220941,
+      "sha256": "113082024443c3c1b1a658a0f6c56413dffbb5c5bf22e0544312e841ba529eeb",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0231_00/1831.jpg",
+      "bytes": 121911,
+      "sha256": "2f6f07856f4aa1d5e2d5c6e1a6a60b8169dada1a0c8a7d2856f9eeabe4faf335",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0231_00/2536.jpg",
+      "bytes": 224135,
+      "sha256": "95c6b165647c287bd8a4f7bf2485685f0787dd5a2d6ce05d076f8227e2242ab8",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0231_00/3099.jpg",
+      "bytes": 214628,
+      "sha256": "060322160fe363c61dce702660213ceaa9050b860f6864893719f4e34bf08c95",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0231_00/3804.jpg",
+      "bytes": 200475,
+      "sha256": "8f5cb0ffefcd5ed142887c0c275ea227d9cb41b07d94fb9189b029c2843b0f94",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0231_00/4367.jpg",
+      "bytes": 167722,
+      "sha256": "8028c6d24f63caf28e7974b2cb37671fc7237deb8337fd00a7b511466c46d29e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0231_00/563.jpg",
+      "bytes": 115087,
+      "sha256": "dbd3a856710b69de40b43643730bd991ad64888ef34097a81bc264c88f55392b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0246_00/0.jpg",
+      "bytes": 237923,
+      "sha256": "2e36f22a7f0dcfed79ddaa2e268122e2fb4b8ad045b1f1d3e793809c89879335",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0246_00/1220.jpg",
+      "bytes": 106795,
+      "sha256": "2a10ffb1698a20e0442831a37fa179e6624298679bb9ff93a43a7cfeb36f2a9b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0246_00/1689.jpg",
+      "bytes": 120852,
+      "sha256": "5d3e651129660db4ad4e8719ffea6e083afb5582e5703fd1a1fbdbf1c1e2bd9a",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0246_00/2065.jpg",
+      "bytes": 131594,
+      "sha256": "0f004543431a621da03fba11cd3aeb8bd289fe3463614a8a4d1fec3b71accf52",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0246_00/2534.jpg",
+      "bytes": 144104,
+      "sha256": "724be990cb2436e1fcec47ff456a272922033df40bc80f32a3d996e352c2576b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0246_00/2910.jpg",
+      "bytes": 122369,
+      "sha256": "43d3937763bbe608a014adadbea78ab894a1f18c9d081463db65bfc6fcb7247c",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0246_00/375.jpg",
+      "bytes": 154102,
+      "sha256": "324cac2b7b5c544690b5f269a3792bf5240311e1df54c9d16a2a26403f828f2e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0246_00/844.jpg",
+      "bytes": 136093,
+      "sha256": "fd7f254a9b868fa7aa4ba745fbee9cc01b495281c50a5ce6e6263557ea366a60",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/0.jpg",
+      "bytes": 336975,
+      "sha256": "876a0fd4339d159bc3eb039a2ad3932a59f4f4983a218cc075a7e759adfdc5b2",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/1127.jpg",
+      "bytes": 227931,
+      "sha256": "7f02b957cef587d303bfbd3cbbaf5540761476eab73161f2e9138ebb85a29601",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/1561.jpg",
+      "bytes": 241185,
+      "sha256": "1e7c51bae319bfec40a0a049cb9506a9e5c354dd0fa339e44e83fd58181c97a7",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/1908.jpg",
+      "bytes": 234822,
+      "sha256": "2832fb8d755931522a395b4682febbebc9f27be0d34757d6d9f61366c33207ba",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/2342.jpg",
+      "bytes": 192994,
+      "sha256": "6f9d1615cc9bb922aa11f3077dac13898b9086041936539651967a4500ef5433",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/2689.jpg",
+      "bytes": 270419,
+      "sha256": "4f29d922d888732b01fe781993b094236fa8402964c16161ebf1439f70ef3972",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/347.jpg",
+      "bytes": 258250,
+      "sha256": "71431302f49db1e812c4613761c8f71a4ffe0583253adbcf4aa540433ae26d60",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/780.jpg",
+      "bytes": 258172,
+      "sha256": "7b564924e0a5f4c13ab5c814dc6ed6dc39a3e3dc0886b45b4e622be58107599a",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/0.jpg",
+      "bytes": 213617,
+      "sha256": "4b79b43294916a27d8712c0144a1a6de7684cf1639e0185e41bf85d4f433a28d",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/1148.jpg",
+      "bytes": 172358,
+      "sha256": "55488297c51cc201a421dbe9b492bbfd28410f9d3dce24de1ae145ee541b4809",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/1410.jpg",
+      "bytes": 163427,
+      "sha256": "f70216f22d5f3cad3bba4c083fc3ceddea664897defac056ca7c9ad5e68ad65e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/1618.jpg",
+      "bytes": 153999,
+      "sha256": "6a87cb51d8da07a2c65fd7409bea124a78c7b8b50dc139dbd5d82e94bf4f5091",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/208.jpg",
+      "bytes": 208926,
+      "sha256": "7ba7ec002806b6d86c2f80844e24808bfbbca2079c5b440b6a5d526f85a2feb2",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/470.jpg",
+      "bytes": 178224,
+      "sha256": "35581dd15bdaf5e23734dd79512893a514d596605b7d8224e03108bb297419d1",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/678.jpg",
+      "bytes": 181006,
+      "sha256": "de87a6a12f851b50807277cb3f17b9f91322bc63aaa15495bab5377aa62a2a73",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/940.jpg",
+      "bytes": 163210,
+      "sha256": "9b241757ddc3e28e2042089f985fcd592702e4599d8b60e8c4ae64e9985e0ab5",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0277_00/0.jpg",
+      "bytes": 169474,
+      "sha256": "cd03a7ac0305b7a64e4651e920b1ae9470c06efa78a1a7bb63defed2da7c054b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0277_00/1130.jpg",
+      "bytes": 193738,
+      "sha256": "8977ee9958f3630b8a72bb9c91501a64506de976bdee755def0cd4db9504dfc0",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0277_00/145.jpg",
+      "bytes": 112619,
+      "sha256": "2be40d475c9925101533f28e01a0fd9b4fc09f7dad24659c85bf97a968672330",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0277_00/328.jpg",
+      "bytes": 155704,
+      "sha256": "88662c4c270e10376dceaf2897cccf0d77703b348c886f1bb8264b3967612474",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0277_00/474.jpg",
+      "bytes": 142512,
+      "sha256": "762e7f0861704c7a320d064a62c3abe7e85feab78dfc47d60fa061b9b498d9fb",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0277_00/656.jpg",
+      "bytes": 118456,
+      "sha256": "c08d43d6af80fd9c5eadc5ce475db6af6640cc95471a3b4b966c7664dd3e2a9a",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0277_00/802.jpg",
+      "bytes": 138701,
+      "sha256": "8b9540de60ddee6ea7891c05c03e06c462c8f7d781532d1943554931b58f6ec9",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0277_00/984.jpg",
+      "bytes": 159654,
+      "sha256": "143786a43e7983e66bc66904a052eab9e9a075222085368ff1f0e06acc476154",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/0.jpg",
+      "bytes": 303685,
+      "sha256": "cd9969400bc940acad2e3a22d9e6debcdb73f27ed39907fde7a4f234b1bc9186",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/100.jpg",
+      "bytes": 211372,
+      "sha256": "ea2f6b162bf5849d6dca9dd8e68295a48a7aea176cd76a69c56234b83d341458",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/226.jpg",
+      "bytes": 148115,
+      "sha256": "e5ea7b339de4b317bb6b2fa2432a42a121925e60f7e55f5cee1488b28186520e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/326.jpg",
+      "bytes": 200788,
+      "sha256": "40a7297d8e6c472ddd3f3a47c45323286eb3098968e2debd9340526e1bc9132b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/452.jpg",
+      "bytes": 205578,
+      "sha256": "34c44e8a93e838154310c400ec22b3b312962d3e678f6b89c9ef57c09e6ff92e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/552.jpg",
+      "bytes": 183058,
+      "sha256": "efc10e2e50eba9025d2fa1b3977956513ba37bb5f28218f962efdf218e460bdf",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/678.jpg",
+      "bytes": 151005,
+      "sha256": "d00593db18ce55c7c6d5bdfeb7ff164c9116aff99e07d2068f5a0f591829869e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/778.jpg",
+      "bytes": 172130,
+      "sha256": "3e480bbd306f31e6014112e8acd14f15420589cba91844509d03b03c64476cfe",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0307_00/0.jpg",
+      "bytes": 391523,
+      "sha256": "77dbd487b06f528362a2695950822242e9215ecb3b4b579ced0a3d8917a6cc27",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0307_00/1169.jpg",
+      "bytes": 232410,
+      "sha256": "cd2c5f395cb4a1381b99a02174a93c757f44e25e67aad82fc887c995d276c3e7",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0307_00/1429.jpg",
+      "bytes": 258110,
+      "sha256": "73bd2a082fd7ee46beac1a5feffadf370c6a71be492be1758d5ef4f553a90550",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0307_00/1754.jpg",
+      "bytes": 254105,
+      "sha256": "519ed4574290e47f1852da8219c3cef2b2def181aebe6368b849a64ba7e19596",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0307_00/2014.jpg",
+      "bytes": 268308,
+      "sha256": "8faba61773c46ee6cb5f3d24ba2b579fcb6a009d43099faeeabebd7c46a20a86",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0307_00/259.jpg",
+      "bytes": 269839,
+      "sha256": "28081e008ff71d3493c212ed9cd05451b693882b7d0a802ece5e8426b6fb0b60",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0307_00/584.jpg",
+      "bytes": 202898,
+      "sha256": "bdf2d80fe49456d5c2e24e1260d3f9114dccf8405fb96cc9eb16f81c907660c1",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0307_00/844.jpg",
+      "bytes": 277553,
+      "sha256": "d308bc9e867d52beebd66fabc5eeb6331fbfd0a547f7c097e212635ece40abe2",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/0.jpg",
+      "bytes": 252111,
+      "sha256": "48a57637e3eb558f93c015eb801d398532f7ce5da6f21ac2afbed5f78ce5a154",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/219.jpg",
+      "bytes": 133972,
+      "sha256": "04a20a92255f586180da2edf44b87f7c70f2cbe59f66c568916fc2b521d9b767",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/317.jpg",
+      "bytes": 150337,
+      "sha256": "0d6aaab5b201bbb097eb12985f9cbcd6d824633bd5b3b125b14a7ab37ea010fa",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/439.jpg",
+      "bytes": 155673,
+      "sha256": "a627722ba1fe0de73b91554629be8034de228d1552c849ebba0133f16f4bf321",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/537.jpg",
+      "bytes": 200170,
+      "sha256": "c182c4932f18357618c2a3c1eba4f173987d73cc080a4dec1b59a4e405c9a433",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/659.jpg",
+      "bytes": 207125,
+      "sha256": "ef7223fd154464b1bd5148c989af1fe0f3d4b98c982fc28afa221839da4608e1",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/756.jpg",
+      "bytes": 150693,
+      "sha256": "bcf35a674fb19c2b06f4982610837692fa4ad93b4b35b1a551aa7a95da706e74",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/97.jpg",
+      "bytes": 207512,
+      "sha256": "10f49a18d2a2af8b05de7dcfa401938a9b7316056f7913ad826444d18dbc7742",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/0.jpg",
+      "bytes": 174273,
+      "sha256": "8c18d3e2950e2df4766965648d96e7764386481d076d9b41f59c3d23d2f8eaba",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/1208.jpg",
+      "bytes": 160855,
+      "sha256": "79840d225cdd9c7cd6d46e69eb09eb0bca10dc1d7663f7f204c7f85ce18f4430",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/1387.jpg",
+      "bytes": 139659,
+      "sha256": "4e592308dc28ce9d1ef82079de0c5d877babf0ffa3afa15215505f96ab228d7d",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/179.jpg",
+      "bytes": 158218,
+      "sha256": "2f0d16a2ad125cd0baedc8486ce5571fe78e84e21d026b47e633166e5a19e76c",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/402.jpg",
+      "bytes": 142558,
+      "sha256": "d9f248bec78b55d0061b08735dc3bbe51816d717c6bd535941ad1acaa962461c",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/581.jpg",
+      "bytes": 134020,
+      "sha256": "b5edb19872e5393744b0cd0ccd7174f0d986f53ab1ff314625708eafbf2e43d0",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/805.jpg",
+      "bytes": 69505,
+      "sha256": "657141cf0c09e9e8550b51c1675c1303108385dd95e8bbfe13bc9a8f79e9a439",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/984.jpg",
+      "bytes": 65938,
+      "sha256": "712c22190fe9323f4d7a3c4f36002d6480bca2307f1506149e27e6336fcdb262",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/0.jpg",
+      "bytes": 237139,
+      "sha256": "e79946a2b286c9690d3005c6845daeff8a13521c6399aa793727fa422f3a0434",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/1014.jpg",
+      "bytes": 178398,
+      "sha256": "f1f71a8c01a8c77b58798173c4d518e6a2be9d213bd330ee7694fa803eda8671",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/1165.jpg",
+      "bytes": 162107,
+      "sha256": "5f30d4b4a9b5ce6f24e13167c8de2cf75250e992e1e29c848080f0c5b405a056",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/150.jpg",
+      "bytes": 162993,
+      "sha256": "fc88534f0be0343fa6fd8bce1bf55b368be0082f310068bdbd543824f707830b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/338.jpg",
+      "bytes": 180865,
+      "sha256": "a2ac380934a9e0d0c8e42a7ddd50cfb735e42e900f4dcd1c4ca8d61bc08c8172",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/488.jpg",
+      "bytes": 173941,
+      "sha256": "e22686e28743c6c73396ae34c50ffe341527024206a57308fd1e64cad6193d85",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/676.jpg",
+      "bytes": 219893,
+      "sha256": "bb6631cbf126c21eada22a09f498de39524d2e57e61dfafcccc17339e17213ad",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/826.jpg",
+      "bytes": 197611,
+      "sha256": "b7678805c6f034b6d6e0ad7ae5bf5759f54938dfc09b77cce93096c5621e7f8f",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0351_00/0.jpg",
+      "bytes": 237845,
+      "sha256": "1fee5e97cadcb42701fb619a61dccb29fa75cd39b1d12ba54db923246be4d917",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0351_00/1020.jpg",
+      "bytes": 177908,
+      "sha256": "fbb754462da06867155ca129f048a4d63e5abfc0b620d03f8c7864674c5577e6",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0351_00/1252.jpg",
+      "bytes": 268190,
+      "sha256": "cd982fb86c6af7b0e05c45530ebf6f655e62a3a58aac7863f2a61fdad9d038e1",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0351_00/1437.jpg",
+      "bytes": 212075,
+      "sha256": "51a939834161fe826c979d9584366eec90b0dce8cf5c6ca21fbe6d3fe4183555",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0351_00/185.jpg",
+      "bytes": 247437,
+      "sha256": "fbd1b171b9d36a685881395f789638f42eba0ef3f68a37d0d9a53273553ac675",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0351_00/417.jpg",
+      "bytes": 127426,
+      "sha256": "ccf1a5f57139106bc1b7edaed0d991f7772d3c260b5db1b819195fa745e03f2c",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0351_00/602.jpg",
+      "bytes": 274554,
+      "sha256": "cd01c291f13318639bd040a10560d13e0d1da7cd7955ffc4982fbd2aa6511577",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0351_00/834.jpg",
+      "bytes": 204140,
+      "sha256": "f17ae91a4326dad72743ab24f483ef464c4dff6dd50a5a25ffad944bf757954c",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0355_00/0.jpg",
+      "bytes": 363224,
+      "sha256": "6910cb11ed38f41b7fc6e0614b26b58a2a763a16409d5735b3456d8726177f87",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0355_00/1121.jpg",
+      "bytes": 187966,
+      "sha256": "58fc6731c1462e3a71998a8803e837a3e8474f653a5c0ab92e63147121e5a17e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0355_00/144.jpg",
+      "bytes": 200285,
+      "sha256": "5d9ff38b280ddf14a2c30f351166281a36eb135328e635374231872b031843be",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0355_00/325.jpg",
+      "bytes": 218514,
+      "sha256": "e8bb1727e971ff3d093e27977e768f424ae93acb28d21783b934ad1790e4ec0c",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0355_00/470.jpg",
+      "bytes": 220876,
+      "sha256": "d134f0d62cd32dd940ac02d450a9035ce81d270925a8d16de4a81c2f4ffcee52",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0355_00/651.jpg",
+      "bytes": 228871,
+      "sha256": "3a5121e106f8cfb3345b94bbc74b5839ca5f08c033c7eed3f605f5cd506ef17f",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0355_00/796.jpg",
+      "bytes": 238942,
+      "sha256": "62d28754bb2c46712b3517f10e36986efb6b98a879af6ca9321a52f43115ff66",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0355_00/977.jpg",
+      "bytes": 232002,
+      "sha256": "3d97d0048764c48cccc711b6e92a9e0feef9140b01f361b4a9cba986f6a615d3",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/0.jpg",
+      "bytes": 199194,
+      "sha256": "961da857fbd9dac15cba77d45970b20c2a61c4438e949db08b235cccc1344628",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/1164.jpg",
+      "bytes": 152418,
+      "sha256": "4bc5699e1583f3df2ad3ff4481e5f7f5f883bee8a331493af8a43b60af355934",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/1337.jpg",
+      "bytes": 171629,
+      "sha256": "48589300a2a5f4078eb789c358033c26d058f3b06f11269e34fc0de7706c1d2b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/172.jpg",
+      "bytes": 148862,
+      "sha256": "2752f7b870bcbc1aaed2c23afda755f9219b035c8acc15162f8ad5714011a958",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/388.jpg",
+      "bytes": 158108,
+      "sha256": "71e7af8b3e5cc999057fd522eac7028a7a5b6e54cdd9bcd2dcc3a8cb4675cd90",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/560.jpg",
+      "bytes": 154047,
+      "sha256": "f5c08aa20b1db30161c18e23b90fe4b2c39aeaa829532a83dd9b0c4e3c854838",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/776.jpg",
+      "bytes": 175305,
+      "sha256": "613a5d9a3f8916dac8e16f15da67873121af747369b2114731cc0f0b67ddded4",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/949.jpg",
+      "bytes": 109705,
+      "sha256": "01890e33a94684bc7b6916f8160a1d8f5136cab7e115424ce4f6c9085afa862b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/0.jpg",
+      "bytes": 222338,
+      "sha256": "f96e88e26396fba2f5e0cc9ffbe6ab568d93e6dff859a07b0f7d2025ee3c48ea",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/1211.jpg",
+      "bytes": 125075,
+      "sha256": "517aa75587ad988c4dd2a99067cee7c8c2944c0a341be71561af1f715eae3dd7",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/1390.jpg",
+      "bytes": 154399,
+      "sha256": "bd8ca5d60e3bc17b62610de68ac6cb008536e0ecb93ac4a33170735259a75fe9",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/179.jpg",
+      "bytes": 142797,
+      "sha256": "09ab65121b04953f9fb0dbc3aed943340825e65780785ea3fe123e652c33ed85",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/403.jpg",
+      "bytes": 145962,
+      "sha256": "a659c4fe18046f80a7c8c4925bea905e06729f5750c75007ea2ca3812c8f6146",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/583.jpg",
+      "bytes": 172766,
+      "sha256": "3c7c58f30e5c63911299724d96237b745709dd581db8132bbdbb43d1b075c337",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/807.jpg",
+      "bytes": 141748,
+      "sha256": "53d6d4cc74d8be53ab337ee8e0f1806cf582fa7797cf2102ac74fe8768be0fab",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/986.jpg",
+      "bytes": 127311,
+      "sha256": "f157fe6723e5fc9d6101d82eb5dc24f87ccae3461e2ae7e4cdddf7c517020244",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0426_00/0.jpg",
+      "bytes": 352969,
+      "sha256": "b9e92efbaad39430f047f64edbebc35d63391e878334be5a80d01b052b4d2ff9",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0426_00/1314.jpg",
+      "bytes": 218076,
+      "sha256": "27136670b1e6763f10f278fbc3dce26d285ca75a01bbad71646172f65c3bf11f",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0426_00/1606.jpg",
+      "bytes": 215920,
+      "sha256": "aa93f9b0683b32416642049571555628a57d1add6d48d49b04bfb38c65f8b309",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0426_00/1971.jpg",
+      "bytes": 217646,
+      "sha256": "f71c6f35c25bbec26210a3507c70d1789980d5d20aa6fc789e31e54895e938b5",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0426_00/2263.jpg",
+      "bytes": 233438,
+      "sha256": "11752ea28c6064c9b4dbd46f81bb2bfeb41fa9a9883c266d4cc0244aba620cdf",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0426_00/292.jpg",
+      "bytes": 207442,
+      "sha256": "81acc99c2a5736d09b6bf648af2bf0dfc7ce572898c0bae74aed995922153ee5",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0426_00/657.jpg",
+      "bytes": 199974,
+      "sha256": "35aecd8dd8c46c570cda2bb5c17fc292877d3dd148495c9ed9debacfd3c59b93",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0426_00/949.jpg",
+      "bytes": 213830,
+      "sha256": "3acdc6105daaf521326665187889a6b47d4a891de58bc4194956e3a932e24d88",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0427_00/0.jpg",
+      "bytes": 333526,
+      "sha256": "13da6c3bacf167a63640169a4ea06c3845f4710fba35652b07214b7b54be74a9",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0427_00/1130.jpg",
+      "bytes": 149745,
+      "sha256": "af4bd798a12ba9e0e9ff625d63bde276d837f10f55e00bf41fd87e9f62113878",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0427_00/1298.jpg",
+      "bytes": 142603,
+      "sha256": "b6d54fbd7e835b26aca023ab9140f2407862faee61757bf48495583c2fcdd04c",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0427_00/167.jpg",
+      "bytes": 142567,
+      "sha256": "38e3cef29ae2fdf3772ef16fe079b2127cf2598c2d19765bf8ff10b9910ea6c8",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0427_00/376.jpg",
+      "bytes": 206300,
+      "sha256": "6097d0a0817c68f389744e846ff4fbc56172cab53e9d5ee86a9981121de5b256",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0427_00/544.jpg",
+      "bytes": 89792,
+      "sha256": "6b306e2b5ed2b522f664fd4deb9d4dc0d24f738ada5dd1c1118abd5cc4e8a6b6",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0427_00/753.jpg",
+      "bytes": 186518,
+      "sha256": "bcbb20aa0acf4ecb701f1e5c3ea7dd425d105c67ddfc7e2383b5399273407f4e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0427_00/921.jpg",
+      "bytes": 151551,
+      "sha256": "37741074f8b838ec8ccef0bdc3372c173014201b47d6de93cad27683cac3f19b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0430_00/0.jpg",
+      "bytes": 276015,
+      "sha256": "52d7c03a1821ef6495dd2a4ef9475eb222f8e8d1c2ee1ea3abc1297cf8ee5e77",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0430_00/1316.jpg",
+      "bytes": 167615,
+      "sha256": "9808d4365ca227ad72599339d7cc0bd414c20a6a121e15dab43980d156466e90",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0430_00/1609.jpg",
+      "bytes": 218128,
+      "sha256": "6738b1c8e799ab12536c02bb0fa03581843385ecb1995b0af3d9443bb648233e",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0430_00/1974.jpg",
+      "bytes": 174049,
+      "sha256": "f023a77eda5c01375a974ce0d6bcbc55218fa63c19e4c0f40af5baddeda8a4f1",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0430_00/2267.jpg",
+      "bytes": 165076,
+      "sha256": "af90ecd361967ce1d949cffb5240bb6101957a555d75c6988c96e340943aa34d",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0430_00/292.jpg",
+      "bytes": 186395,
+      "sha256": "a79045d76956695b90f50248a890e4e56f04fa18e5bd4c39d93534425105603f",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0430_00/658.jpg",
+      "bytes": 207793,
+      "sha256": "c36f1c73191a383068818431936460a15dfb42a6f2f9e4c9272efa6bfa44610f",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0430_00/950.jpg",
+      "bytes": 249216,
+      "sha256": "59022e5cf9dd75afa0cdd053118e87fb5ea36e013b6b55a03ae57d95f1f7228b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0432_00/0.jpg",
+      "bytes": 192460,
+      "sha256": "4b406d2ae0d74c1dc90d3c41e6ee5903c1cc59cd640eb5b7d94a8b77464aa9e5",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0432_00/148.jpg",
+      "bytes": 190439,
+      "sha256": "af37dd46cfc86f93819fb15f1bf7c5d765775cca4c38618a65707e830404b489",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0432_00/213.jpg",
+      "bytes": 151818,
+      "sha256": "951dc355f04a63f9c56201edcfb70affee321b90e25514edb872caf44f4fd0f2",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0432_00/296.jpg",
+      "bytes": 132155,
+      "sha256": "8ef33bc8f7b47f5c5ad3fd40e99d61c0b027883c1552a67b106b31bf0d91aabe",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0432_00/361.jpg",
+      "bytes": 124160,
+      "sha256": "9de9defd44630908e896602b37bbca5c82f0dccb760b3814472961c3c527a6b9",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0432_00/443.jpg",
+      "bytes": 135932,
+      "sha256": "c3a854e548bef7feb4b8a6212a020356399bea51817ecd03e960db28cf2267fe",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0432_00/509.jpg",
+      "bytes": 161430,
+      "sha256": "190ee6e0399da398c70fe904a55244248d10a1ba3bbcfb66e8b51f85b47ab420",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0432_00/65.jpg",
+      "bytes": 205984,
+      "sha256": "fd2475d6a4fb040a282aaddeda844b428b6eebf02ad9582cbc6c3c0865631439",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0435_00/0.jpg",
+      "bytes": 284402,
+      "sha256": "0f3bb90665d10cec5fb53664e23058aec0ad1a3e498a3cf17e702ccd042b8747",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0435_00/1350.jpg",
+      "bytes": 159752,
+      "sha256": "e80c64ef1c17542665d1a6c30021b21c90c7869e8faeddb1b35c74a39cf5360b",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0435_00/1869.jpg",
+      "bytes": 157800,
+      "sha256": "6243afc5d72d620573b129165468bd25f2405d9cd02ce8ade2c47a04220a69ea",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0435_00/2285.jpg",
+      "bytes": 181393,
+      "sha256": "c541761c74393fa47599e2e59cd58f7734d96ae2749c669b89a695a460a2b933",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0435_00/2804.jpg",
+      "bytes": 151862,
+      "sha256": "37b0ab37a35aae87f19c074ceecf4f8bae5fa10cd8b00ba1241014923993396a",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0435_00/3220.jpg",
+      "bytes": 124099,
+      "sha256": "36c1d2220b1307bb170bc0bb82961ed01e023920f7fbabc805d65ca6cd90c516",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0435_00/415.jpg",
+      "bytes": 183489,
+      "sha256": "37e8c5422d1c999c6a6135c42af5a5a2a16d768d742d3ac26fc557d7f99af3cb",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0435_00/934.jpg",
+      "bytes": 160331,
+      "sha256": "46814296da7eac4877bb3fb95f7a72352da5ac90a7b9dea379c448a694e9d937",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/0.jpg",
+      "bytes": 232839,
+      "sha256": "b6e21bc5500f3124efd54c1ab0a5612984d2d6d2730be74e052f2aef0ba91eaf",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/218.jpg",
+      "bytes": 144036,
+      "sha256": "eeb55884bd7095cab22791f1ba334e58d2ddb054a9bc1d970d9840251312bec7",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/315.jpg",
+      "bytes": 126841,
+      "sha256": "36fbd26e6722fc20655a315118e71f12b60c8115f0eb62b1f6913ef04d6ecd66",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/437.jpg",
+      "bytes": 167991,
+      "sha256": "6c6753ddd45ba2616ec3fb4e79afa72fb6aeaa4941d609b5d715575e5d41d5ce",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/534.jpg",
+      "bytes": 138921,
+      "sha256": "bd666fbc404bc3d3df57410df97d62b236124bebdae8814acd9130000db8b66d",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/655.jpg",
+      "bytes": 170223,
+      "sha256": "a21f5c674af5ffafcbd14d7ae5dac889ad108f6817a544fd1a8c6f6b01eb69ae",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/752.jpg",
+      "bytes": 169031,
+      "sha256": "86c3b35f5898fa5d12d261c71e47df422b1984d8e0371090aa65d78fb5129799",
+      "kind": "original_marked_frame"
+    },
+    {
+      "path": "work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/97.jpg",
+      "bytes": 132854,
+      "sha256": "e63f74873212095d291b78abefda34866be337f0ac0199ee0f585d433849375a",
+      "kind": "original_marked_frame"
+    }
+  ],
+  "protected_experiment_files_unchanged": true
+}
