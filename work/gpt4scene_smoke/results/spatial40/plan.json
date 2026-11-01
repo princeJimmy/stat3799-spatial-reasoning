@@ -1,0 +1,75 @@
+{
+  "experiment": "spatial40",
+  "protocol_version": "spatial40_A_R_S_v1",
+  "frozen_at": "2026-11-01T15:53:01.235429+00:00",
+  "manifest_path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/spatial40/inference_manifest.json",
+  "manifest_sha256": "a71488b942183c834c2cbf5369969b49bc0deb0d46da956e942b7f6f7bfb565e",
+  "preregistration_sha256": "814ec1c3b841fbb4311f3e8dcd03b1c928b1873adb509b4ab17fa7e7d84085c4",
+  "model": "qwen3-vl-plus",
+  "endpoint": "https://ws-rbkiesb391tkplft.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "generation": {
+    "max_tokens": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false
+  },
+  "arms": [
+    "A",
+    "R",
+    "S"
+  ],
+  "planned_calls": 120,
+  "max_new_attempts": 160,
+  "transport_retry": {
+    "retries_per_cell": 1,
+    "delay_seconds": 5,
+    "applies_to": "requests.RequestException only (timeout/connection); never HTTP status, bad JSON or truncation"
+  },
+  "timeout_seconds": [
+    15,
+    120
+  ],
+  "pricing": {
+    "currency": "CNY",
+    "input_per_million": 1.0,
+    "output_per_million": 10.0,
+    "tiers": [
+      {
+        "max_input_tokens": 32000,
+        "input_per_million": 1.0,
+        "output_per_million": 10.0
+      },
+      {
+        "max_input_tokens": 128000,
+        "input_per_million": 1.5,
+        "output_per_million": 15.0
+      },
+      {
+        "max_input_tokens": 256000,
+        "input_per_million": 3.0,
+        "output_per_million": 30.0
+      }
+    ],
+    "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "checked_date": "2026-11-01",
+    "region": "Beijing, mainland China",
+    "caveat": "Uncached nominal list-price estimate; actual bills, quotas and discounts unknown."
+  },
+  "instructions": {
+    "A": "You are answering a question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not answers. Answer as in a QA benchmark: a single\nword or short phrase (at most 6 words) naming the object, attribute or place asked for.\nUse UNKNOWN only if you cannot answer from these views.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"short phrase, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.",
+    "R": "Review a previous answer to a question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nEach additional image is a clearer original of its labelled montage frame, NOT a new viewpoint.\nUse all supplied visual evidence. Object numbers are auxiliary cues, not answers.\nCheck the stated inspection target. The previous answer is a hypothesis: keep it if\nsupported, change it if the evidence warrants it, and use UNKNOWN if it cannot be\ndetermined. Do not presume that a change helps.\nAnswer as a single word or short phrase (at most 6 words).\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"short phrase, or UNKNOWN\",\"note\":\"one short observation supporting the final answer\"}.\nDo not output a chain of thought.",
+    "S": "Review a previous answer to a spatial question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nEach additional image is a clearer original of its labelled montage frame, NOT a new viewpoint.\nFirst parse the question: the anchor object it refers to, the spatial relation (next to,\nleft of, above, between, in front of, ...), and what is asked (an object, attribute or place).\nFind the anchor in ALL views where it appears; if several objects could be the anchor, use the\none the question's description fits best. Then check which object or place stands in that\nrelation to the anchor. Left and right depend on viewpoint: use the viewpoint the question\nimplies, otherwise a view facing the anchor's front. One clearer frame is not the whole scene.\nThe previous answer is a hypothesis: keep it if supported, change it if the evidence warrants\nit, or use UNKNOWN. Answer as a single word or short phrase (at most 6 words).\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"short phrase or UNKNOWN\",\"anchor\":\"short phrase\",\"relation\":\"short phrase\",\n\"frames\":[\"frame IDs where anchor and answer are visible\"],\"changed\":false,\"note\":\"short observation\"}\nchanged means your answer differs from the previous answer. Use allowed frame IDs only.\nKeep every phrase under 8 words. No chain of thought."
+  },
+  "scoring_version": "spatial_phrase_lenient_tokenset_v1",
+  "reference_source_path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/annotation/scanqa_val.json",
+  "reference_source_sha256": "066c4cd4a9c82dc2f73515c60163e407660ac9e982d953c88c8e510dd176aee4",
+  "review_order": "Odd case: A,R,S. Even case: A,S,R. R and S are independent forks of A.",
+  "source_sha256": {
+    "spatial_experiment.py": "1be4442d5071c0ce26cab38275c3530bfbe0cd194f4531f451b492d354b2089a",
+    "spatial_assets.py": "e7700fa475b501c8612dc41492c3a9c1db8e7fba510143bde518f4decac00ac6",
+    "spatial_scoring.py": "5da1cbe36cd6ef20f4288952f2b88d11c7944f40f6dc624125203c47e57be0c3",
+    "spatial_analysis.py": "53f8768d642a689befbaedb90f3e1ee74bd5b63b44b973c826c44be6c85bd13f",
+    "run.py": "2fbce05d888882c7a9ccf9974a41f30c1b45257e9b9439e5c124b0bcce39b1e6",
+    "keyframe_experiment.py": "e72b0f350b6821b9a083993971f49ff8deca0bfbd03c47823ec305d9febdf079"
+  }
+}

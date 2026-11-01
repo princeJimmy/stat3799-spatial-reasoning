@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0146_00:1595",
+  "prompt": "You are answering a question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not answers. Answer as in a QA benchmark: a single\nword or short phrase (at most 6 words) naming the object, attribute or place asked for.\nUse UNKNOWN only if you cannot answer from these views.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"short phrase, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"178\", \"401\", \"580\", \"803\", \"981\", \"1205\", \"1383\"]\nQuestion: What is left of the sink? Answer the question using a single word or phrase.",
+  "request_bytes": 170382,
+  "payload_sha256": "f14a14b8c977553aabc845ff79419264460e781abb1fa3ce20403da2430f4784",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/spatial40/assets/scene0146_00/frames_256.jpg",
+      "sha256": "163b1fc1788e1cf6b2c5181707f589acdb89433fa885eb62d6efe7671e14640a",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "5aa1fc07a7b1cd4c7c73af6e456596c5f1b7332a152d8817d4092c1083030505"
+}

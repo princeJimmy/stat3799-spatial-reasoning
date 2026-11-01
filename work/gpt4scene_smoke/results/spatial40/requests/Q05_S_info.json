@@ -1,0 +1,28 @@
+{
+  "arm": "S",
+  "sample_id": "scanqa:val:scene0406_00:4066",
+  "prompt": "Review a previous answer to a spatial question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nEach additional image is a clearer original of its labelled montage frame, NOT a new viewpoint.\nFirst parse the question: the anchor object it refers to, the spatial relation (next to,\nleft of, above, between, in front of, ...), and what is asked (an object, attribute or place).\nFind the anchor in ALL views where it appears; if several objects could be the anchor, use the\none the question's description fits best. Then check which object or place stands in that\nrelation to the anchor. Left and right depend on viewpoint: use the viewpoint the question\nimplies, otherwise a view facing the anchor's front. One clearer frame is not the whole scene.\nThe previous answer is a hypothesis: keep it if supported, change it if the evidence warrants\nit, or use UNKNOWN. Answer as a single word or short phrase (at most 6 words).\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"short phrase or UNKNOWN\",\"anchor\":\"short phrase\",\"relation\":\"short phrase\",\n\"frames\":[\"frame IDs where anchor and answer are visible\"],\"changed\":false,\"note\":\"short observation\"}\nchanged means your answer differs from the previous answer. Use allowed frame IDs only.\nKeep every phrase under 8 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"179\", \"403\", \"583\", \"807\", \"986\", \"1211\", \"1390\"]\nQuestion: What is next to the toilet? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"trash can\", \"check\": \"verify object 6 is a trash can beside toilet\", \"selected_frame_ids\": [\"0\"]}",
+  "request_bytes": 476037,
+  "payload_sha256": "7a4b7597fc028c7d9ba4ca6c63a9d7a8a75e9350bd93f1690787201cc5ef0f5c",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/spatial40/assets/scene0406_00/frames_256.jpg",
+      "sha256": "a45557a8b203249658dfcfa36b7595146cd0b6086311c27fcb82a7ba44496669",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/0.jpg",
+      "sha256": "f96e88e26396fba2f5e0cc9ffbe6ab568d93e6dff859a07b0f7d2025ee3c48ea",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "ebce2735cd9429c1d88242db9f80d9c50098c9a6f366c7d595fe235f96ab4c9f",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "0a475e3c95260dfdd20e0be170b341d320ea2a9261cf1c302801f718dabd68c9"
+}

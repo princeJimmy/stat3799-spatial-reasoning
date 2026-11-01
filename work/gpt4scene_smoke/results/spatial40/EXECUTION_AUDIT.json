@@ -1,0 +1,505 @@
+{
+  "schema_version": 1,
+  "generated_at_hong_kong": "2026-11-02T01:02:50.721818+08:00",
+  "branch": "fresh-validation40",
+  "source_commit": "15d0e11821363d8d941ae2f24a86c9878e0ac57a",
+  "protected_sha256_before": {
+    "work/gpt4scene_smoke/spatial_analysis.py": "53f8768d642a689befbaedb90f3e1ee74bd5b63b44b973c826c44be6c85bd13f",
+    "work/gpt4scene_smoke/spatial_assets.py": "e7700fa475b501c8612dc41492c3a9c1db8e7fba510143bde518f4decac00ac6",
+    "work/gpt4scene_smoke/spatial_experiment.py": "1be4442d5071c0ce26cab38275c3530bfbe0cd194f4531f451b492d354b2089a",
+    "work/gpt4scene_smoke/spatial_scoring.py": "5da1cbe36cd6ef20f4288952f2b88d11c7944f40f6dc624125203c47e57be0c3",
+    "work/gpt4scene_smoke/run.py": "2fbce05d888882c7a9ccf9974a41f30c1b45257e9b9439e5c124b0bcce39b1e6",
+    "work/gpt4scene_smoke/keyframe_experiment.py": "e72b0f350b6821b9a083993971f49ff8deca0bfbd03c47823ec305d9febdf079",
+    "work/gpt4scene_smoke/results/spatial40/PREREGISTRATION.txt": "814ec1c3b841fbb4311f3e8dcd03b1c928b1873adb509b4ab17fa7e7d84085c4",
+    "work/gpt4scene_smoke/results/spatial40/selection.json": "b14851f857e43baa8a4fb5aa399dd14d8f9583dd8e3c8d873baac7602767288c"
+  },
+  "protected_sha256_unchanged": {
+    "work/gpt4scene_smoke/spatial_analysis.py": true,
+    "work/gpt4scene_smoke/spatial_assets.py": true,
+    "work/gpt4scene_smoke/spatial_experiment.py": true,
+    "work/gpt4scene_smoke/spatial_scoring.py": true,
+    "work/gpt4scene_smoke/run.py": true,
+    "work/gpt4scene_smoke/keyframe_experiment.py": true,
+    "work/gpt4scene_smoke/results/spatial40/PREREGISTRATION.txt": true,
+    "work/gpt4scene_smoke/results/spatial40/selection.json": true
+  },
+  "planned_cells": 120,
+  "terminal_cells": 120,
+  "status_counts": {
+    "ok": 119,
+    "transport_error": 1
+  },
+  "called_cells": 120,
+  "actual_http_attempts": 130,
+  "automatic_transport_retries": 10,
+  "successful_retries": 9,
+  "failed_transport_attempts": 11,
+  "failed_transport_attempt_classes": {
+    "ReadTimeout": 7,
+    "ConnectionError": 4
+  },
+  "failed_attempts": [
+    {
+      "cell_id": "Q07_S",
+      "attempt": 1,
+      "started_at": "2026-11-01T16:00:35.368342+00:00",
+      "outcome": "transport_error",
+      "exception_class": "ReadTimeout",
+      "elapsed_seconds": 122.135
+    },
+    {
+      "cell_id": "Q10_R",
+      "attempt": 1,
+      "started_at": "2026-11-01T16:05:12.200402+00:00",
+      "outcome": "transport_error",
+      "exception_class": "ReadTimeout",
+      "elapsed_seconds": 121.811
+    },
+    {
+      "cell_id": "Q11_S",
+      "attempt": 1,
+      "started_at": "2026-11-01T16:08:32.389309+00:00",
+      "outcome": "transport_error",
+      "exception_class": "ReadTimeout",
+      "elapsed_seconds": 124.25
+    },
+    {
+      "cell_id": "Q15_R",
+      "attempt": 1,
+      "started_at": "2026-11-01T16:16:56.955848+00:00",
+      "outcome": "transport_error",
+      "exception_class": "ReadTimeout",
+      "elapsed_seconds": 123.613
+    },
+    {
+      "cell_id": "Q15_S",
+      "attempt": 1,
+      "started_at": "2026-11-01T16:19:37.454317+00:00",
+      "outcome": "transport_error",
+      "exception_class": "ReadTimeout",
+      "elapsed_seconds": 122.957
+    },
+    {
+      "cell_id": "Q31_A",
+      "attempt": 1,
+      "started_at": "2026-11-01T16:38:31.385452+00:00",
+      "outcome": "transport_error",
+      "exception_class": "ConnectionError",
+      "elapsed_seconds": 71.052
+    },
+    {
+      "cell_id": "Q31_R",
+      "attempt": 1,
+      "started_at": "2026-11-01T16:39:54.922337+00:00",
+      "outcome": "transport_error",
+      "exception_class": "ReadTimeout",
+      "elapsed_seconds": 126.586
+    },
+    {
+      "cell_id": "Q31_R",
+      "attempt": 2,
+      "started_at": "2026-11-01T16:42:06.535855+00:00",
+      "outcome": "transport_error",
+      "exception_class": "ConnectionError",
+      "elapsed_seconds": 127.801
+    },
+    {
+      "cell_id": "Q34_R",
+      "attempt": 1,
+      "started_at": "2026-11-01T16:47:47.852567+00:00",
+      "outcome": "transport_error",
+      "exception_class": "ReadTimeout",
+      "elapsed_seconds": 130.71
+    },
+    {
+      "cell_id": "Q36_S",
+      "attempt": 1,
+      "started_at": "2026-11-01T16:51:21.306882+00:00",
+      "outcome": "transport_error",
+      "exception_class": "ConnectionError",
+      "elapsed_seconds": 116.998
+    },
+    {
+      "cell_id": "Q37_R",
+      "attempt": 1,
+      "started_at": "2026-11-01T16:55:40.665776+00:00",
+      "outcome": "transport_error",
+      "exception_class": "ConnectionError",
+      "elapsed_seconds": 77.451
+    }
+  ],
+  "retried_cells": [
+    {
+      "cell_id": "Q07_S",
+      "terminal_status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-01T16:00:35.368342+00:00",
+          "outcome": "transport_error",
+          "exception_class": "ReadTimeout",
+          "elapsed_seconds": 122.135
+        },
+        {
+          "started_at": "2026-11-01T16:02:42.511143+00:00",
+          "outcome": "response",
+          "http_status": 200,
+          "elapsed_seconds": 38.047
+        }
+      ]
+    },
+    {
+      "cell_id": "Q10_R",
+      "terminal_status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-01T16:05:12.200402+00:00",
+          "outcome": "transport_error",
+          "exception_class": "ReadTimeout",
+          "elapsed_seconds": 121.811
+        },
+        {
+          "started_at": "2026-11-01T16:07:19.023457+00:00",
+          "outcome": "response",
+          "http_status": 200,
+          "elapsed_seconds": 9.848
+        }
+      ]
+    },
+    {
+      "cell_id": "Q11_S",
+      "terminal_status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-01T16:08:32.389309+00:00",
+          "outcome": "transport_error",
+          "exception_class": "ReadTimeout",
+          "elapsed_seconds": 124.25
+        },
+        {
+          "started_at": "2026-11-01T16:10:41.653504+00:00",
+          "outcome": "response",
+          "http_status": 200,
+          "elapsed_seconds": 102.56
+        }
+      ]
+    },
+    {
+      "cell_id": "Q15_R",
+      "terminal_status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-01T16:16:56.955848+00:00",
+          "outcome": "transport_error",
+          "exception_class": "ReadTimeout",
+          "elapsed_seconds": 123.613
+        },
+        {
+          "started_at": "2026-11-01T16:19:05.581796+00:00",
+          "outcome": "response",
+          "http_status": 200,
+          "elapsed_seconds": 31.839
+        }
+      ]
+    },
+    {
+      "cell_id": "Q15_S",
+      "terminal_status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-01T16:19:37.454317+00:00",
+          "outcome": "transport_error",
+          "exception_class": "ReadTimeout",
+          "elapsed_seconds": 122.957
+        },
+        {
+          "started_at": "2026-11-01T16:21:45.436285+00:00",
+          "outcome": "response",
+          "http_status": 200,
+          "elapsed_seconds": 10.835
+        }
+      ]
+    },
+    {
+      "cell_id": "Q31_A",
+      "terminal_status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-01T16:38:31.385452+00:00",
+          "outcome": "transport_error",
+          "exception_class": "ConnectionError",
+          "elapsed_seconds": 71.052
+        },
+        {
+          "started_at": "2026-11-01T16:39:47.474641+00:00",
+          "outcome": "response",
+          "http_status": 200,
+          "elapsed_seconds": 7.395
+        }
+      ]
+    },
+    {
+      "cell_id": "Q31_R",
+      "terminal_status": "transport_error",
+      "attempts": [
+        {
+          "started_at": "2026-11-01T16:39:54.922337+00:00",
+          "outcome": "transport_error",
+          "exception_class": "ReadTimeout",
+          "elapsed_seconds": 126.586
+        },
+        {
+          "started_at": "2026-11-01T16:42:06.535855+00:00",
+          "outcome": "transport_error",
+          "exception_class": "ConnectionError",
+          "elapsed_seconds": 127.801
+        }
+      ]
+    },
+    {
+      "cell_id": "Q34_R",
+      "terminal_status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-01T16:47:47.852567+00:00",
+          "outcome": "transport_error",
+          "exception_class": "ReadTimeout",
+          "elapsed_seconds": 130.71
+        },
+        {
+          "started_at": "2026-11-01T16:50:03.587221+00:00",
+          "outcome": "response",
+          "http_status": 200,
+          "elapsed_seconds": 9.723
+        }
+      ]
+    },
+    {
+      "cell_id": "Q36_S",
+      "terminal_status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-01T16:51:21.306882+00:00",
+          "outcome": "transport_error",
+          "exception_class": "ConnectionError",
+          "elapsed_seconds": 116.998
+        },
+        {
+          "started_at": "2026-11-01T16:53:23.336118+00:00",
+          "outcome": "response",
+          "http_status": 200,
+          "elapsed_seconds": 16.59
+        }
+      ]
+    },
+    {
+      "cell_id": "Q37_R",
+      "terminal_status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-01T16:55:40.665776+00:00",
+          "outcome": "transport_error",
+          "exception_class": "ConnectionError",
+          "elapsed_seconds": 77.451
+        },
+        {
+          "started_at": "2026-11-01T16:57:03.142925+00:00",
+          "outcome": "response",
+          "http_status": 200,
+          "elapsed_seconds": 15.688
+        }
+      ]
+    }
+  ],
+  "terminal_non_ok": [
+    {
+      "cell_id": "Q31_R",
+      "status": "transport_error",
+      "exception_class": "ConnectionError"
+    }
+  ],
+  "process_interruptions": 0,
+  "full_run_restarts": 0,
+  "manual_cell_retries": 0,
+  "pre_analysis_gate": {
+    "verified_before_analysis_at": "2026-11-01T17:01:23.721079+00:00",
+    "terminal_records": 120,
+    "status_counts": {
+      "ok": 119,
+      "transport_error": 1
+    },
+    "actual_http_attempts": 130,
+    "automatic_retries": 10,
+    "protected_sha256_unchanged": {
+      "work/gpt4scene_smoke/spatial_analysis.py": true,
+      "work/gpt4scene_smoke/spatial_assets.py": true,
+      "work/gpt4scene_smoke/spatial_experiment.py": true,
+      "work/gpt4scene_smoke/spatial_scoring.py": true,
+      "work/gpt4scene_smoke/run.py": true,
+      "work/gpt4scene_smoke/keyframe_experiment.py": true,
+      "work/gpt4scene_smoke/results/spatial40/PREREGISTRATION.txt": true,
+      "work/gpt4scene_smoke/results/spatial40/selection.json": true
+    },
+    "manual_reference_answer_read": false,
+    "analysis_not_yet_run": true,
+    "auth_error_cells": []
+  },
+  "smoke_gate": {
+    "called_cells": [
+      {
+        "cell_id": "Q01_A",
+        "status": "ok",
+        "http_status": 200
+      },
+      {
+        "cell_id": "Q01_R",
+        "status": "ok",
+        "http_status": 200
+      },
+      {
+        "cell_id": "Q01_S",
+        "status": "ok",
+        "http_status": 200
+      }
+    ],
+    "continuation_allowed": true
+  },
+  "resource_summary_as_generated": {
+    "records": 120,
+    "api_calls": 120,
+    "prompt_tokens": null,
+    "completion_tokens": null,
+    "total_tokens": null,
+    "elapsed_seconds": 3998.419,
+    "estimated_cost": null,
+    "known_prompt_tokens": 270779,
+    "known_completion_tokens": 5148,
+    "known_total_tokens": 275927,
+    "known_elapsed_seconds": 3998.419,
+    "known_estimated_cost": 0.322259,
+    "called_records_with_missing_usage": 1,
+    "called_records_with_unknown_cost": 1,
+    "called_records_with_missing_elapsed": 0
+  },
+  "resource_interpretation": {
+    "api_calls_in_generated_report_means": "called cells, not HTTP attempts",
+    "known_usage_is_for_response_attempts": 119,
+    "transport_attempts_without_usage": 11,
+    "complete_tokens_known": false,
+    "complete_cost_known": false,
+    "known_cost_excludes_all_transport_attempts_without_usage": true,
+    "price_is_frozen_catalog_estimate_not_bill": true
+  },
+  "commands": [
+    {
+      "label": "03_tests",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "test_spatial",
+        "test_count_scoring_v2"
+      ],
+      "started_at": "2026-11-01T23:49:04.213177+08:00",
+      "finished_at": "2026-11-01T23:49:07.170313+08:00",
+      "elapsed_seconds": 2.957,
+      "exit_code": 0,
+      "started_at_hong_kong": "2026-11-01T23:49:04.213177+08:00",
+      "finished_at_hong_kong": "2026-11-01T23:49:07.170313+08:00"
+    },
+    {
+      "label": "04_prepare_primary",
+      "command": [
+        "python3",
+        "spatial_assets.py",
+        "prepare"
+      ],
+      "started_at": "2026-11-01T23:49:22.225738+08:00",
+      "finished_at": "2026-11-01T23:52:57.027528+08:00",
+      "elapsed_seconds": 214.802,
+      "exit_code": 0,
+      "started_at_hong_kong": "2026-11-01T23:49:22.225738+08:00",
+      "finished_at_hong_kong": "2026-11-01T23:52:57.027528+08:00"
+    },
+    {
+      "label": "05_freeze",
+      "command": [
+        "python3",
+        "spatial_experiment.py",
+        "freeze",
+        "--env-file",
+        ".env.mainland"
+      ],
+      "started_at": "2026-11-01T23:53:00.372090+08:00",
+      "finished_at": "2026-11-01T23:53:01.258219+08:00",
+      "elapsed_seconds": 0.886,
+      "exit_code": 0,
+      "started_at_hong_kong": "2026-11-01T23:53:00.372090+08:00",
+      "finished_at_hong_kong": "2026-11-01T23:53:01.258219+08:00"
+    },
+    {
+      "label": "06_validate",
+      "command": [
+        "python3",
+        "spatial_experiment.py",
+        "validate"
+      ],
+      "started_at": "2026-11-01T23:53:07.194983+08:00",
+      "finished_at": "2026-11-01T23:53:08.240741+08:00",
+      "elapsed_seconds": 1.046,
+      "exit_code": 0,
+      "started_at_hong_kong": "2026-11-01T23:53:07.194983+08:00",
+      "finished_at_hong_kong": "2026-11-01T23:53:08.240741+08:00"
+    },
+    {
+      "label": "07_smoke3",
+      "command": [
+        "python3",
+        "spatial_experiment.py",
+        "run",
+        "--env-file",
+        ".env.mainland",
+        "--max-cells",
+        "3"
+      ],
+      "started_at": "2026-11-01T23:53:17.595576+08:00",
+      "finished_at": "2026-11-01T23:54:16.923381+08:00",
+      "elapsed_seconds": 59.328,
+      "exit_code": 0,
+      "started_at_hong_kong": "2026-11-01T23:53:17.595576+08:00",
+      "finished_at_hong_kong": "2026-11-01T23:54:16.923381+08:00"
+    },
+    {
+      "label": "08_full_run",
+      "command": [
+        "python3",
+        "spatial_experiment.py",
+        "run",
+        "--env-file",
+        ".env.mainland"
+      ],
+      "started_at": "2026-11-01T23:54:35.481153+08:00",
+      "finished_at": "2026-11-02T01:01:10.763346+08:00",
+      "elapsed_seconds": 3995.29,
+      "exit_code": 0,
+      "started_at_hong_kong": "2026-11-01T23:54:35.481153+08:00",
+      "finished_at_hong_kong": "2026-11-02T01:01:10.763346+08:00"
+    },
+    {
+      "label": "09_analysis",
+      "command": [
+        "python3",
+        "spatial_analysis.py"
+      ],
+      "started_at": "2026-11-02T01:01:23.816419+08:00",
+      "finished_at": "2026-11-02T01:01:24.018627+08:00",
+      "elapsed_seconds": 0.202,
+      "exit_code": 0,
+      "started_at_hong_kong": "2026-11-02T01:01:23.816419+08:00",
+      "finished_at_hong_kong": "2026-11-02T01:01:24.018627+08:00"
+    }
+  ],
+  "test_log_sha256": "24138dd6c30b6850ba873a4bf77f3bc576eeed6961ad1767239cafe2b893c918",
+  "offline_tests_passed": 21,
+  "download_source": "primary; no mirror needed",
+  "reference_answer_access": "Original scorer only after all 120 cells terminal; no manual reference parsing. Original prepare/freeze may hash reference source bytes per frozen code."
+}

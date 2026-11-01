@@ -1,0 +1,28 @@
+{
+  "arm": "R",
+  "sample_id": "scanqa:val:scene0441_00:4670",
+  "prompt": "Review a previous answer to a question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nEach additional image is a clearer original of its labelled montage frame, NOT a new viewpoint.\nUse all supplied visual evidence. Object numbers are auxiliary cues, not answers.\nCheck the stated inspection target. The previous answer is a hypothesis: keep it if\nsupported, change it if the evidence warrants it, and use UNKNOWN if it cannot be\ndetermined. Do not presume that a change helps.\nAnswer as a single word or short phrase (at most 6 words).\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"short phrase, or UNKNOWN\",\"note\":\"one short observation supporting the final answer\"}.\nDo not output a chain of thought.\nAllowed frame IDs: [\"0\", \"97\", \"218\", \"315\", \"437\", \"534\", \"655\", \"752\"]\nQuestion: What is to the left of the urinal? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"toilet\", \"check\": \"verify object left of urinal in Frame 0\", \"selected_frame_ids\": [\"0\"]}",
+  "request_bytes": 496981,
+  "payload_sha256": "0778ec2bd0ad8b0082b22e307112ac90cae63e3d8853ef35412f5600474b37d6",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/spatial40/assets/scene0441_00/frames_256.jpg",
+      "sha256": "d1ddcf9be2d6913b2a1b31d6c56d34c30d33b5d965ad8f800029d7d9394f0606",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/0.jpg",
+      "sha256": "b6e21bc5500f3124efd54c1ab0a5612984d2d6d2730be74e052f2aef0ba91eaf",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "4d457eadc0a4d43c86433240d51543231481505c02ad32e41454ce6f2cac5f69",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "5f746fd344aa93a3d158a0327f7d958fba5ad4250eee51d1a42481bfe09fbf4c"
+}

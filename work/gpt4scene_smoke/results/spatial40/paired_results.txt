@@ -1,0 +1,72 @@
+spatial40：非计数空间关系题，40题 / 20个新场景（模型 qwen3-vl-plus）
+主评分：宽松短语匹配（spatial_phrase_lenient_tokenset_v1）；同时报告严格精确匹配。分母固定，UNKNOWN/失败/阻塞计错。
+
+一、各组正确数（宽松 / 严格）
+组 | 全部40 | 左右关系 | 其他关系
+A | 15 / 9 | 7/13 | 8/27
+R | 14 / 7 | 7/13 | 7/27
+S | 15 / 9 | 7/13 | 8/27
+rule_S_valid | 15 / 9 | 7/13 | 8/27
+
+二、相对初答A（宽松评分）
+比较 | 纠正 | 改错 | 净 | 符号检验p
+take_R_vs_keep_A | 0 | 1 | -1 | 1.000
+take_S_vs_keep_A | 0 | 0 | +0 | —
+S_valid_vs_keep_A | 0 | 0 | +0 | —
+S_vs_R | 1 | 0 | +1 | 1.000
+
+三、预注册假设判定
+H1（普通复核 R 相对 A 净增>0）：不支持
+H2（结构化空间复核 S 相对 A 净增>0）：不支持
+
+四、运行情况
+状态：{"A": {"ok": 40}, "R": {"ok": 39, "transport_error": 1}, "S": {"ok": 40}}
+网络重试使用次数：10；答案改变次数：{'R': 7, 'S': 3}
+三组都成功返回的子集（事后稳健性）：{"n": 39, "lenient": {"A": 14, "R": 14, "S": 14, "rule_keep_A": 14, "rule_take_R": 14, "rule_take_S": 14, "rule_S_valid": 14}, "strict": {"A": 8, "R": 7, "S": 8, "rule_keep_A": 8, "rule_take_R": 7, "rule_take_S": 8, "rule_S_valid": 8}}
+S 声明检查（不是视觉真值）：{"usable_S": 40, "metadata_valid": 36, "issue_counts": {"changed:does_not_match_answer_comparison": 4}, "visual_truth_verified": false}
+
+五、逐题
+题号 | 关系 | 参考 | A | R | S
+Q01 | other_relation | ['to left', 'near fire extinguisher'] | UNKNOWN× | UNKNOWN× | UNKNOWN×
+Q02 | other_relation | ['brown wooden door', 'brown door'] | desk× | desk× | desk×
+Q03 | left_right | ['black chair', 'chair pulled out from table'] | red chair× | red chair× | red chair×
+Q04 | left_right | ['farthest north on left side', 'left of table'] | Frame 0× | Frame 347× | UNKNOWN×
+Q05 | other_relation | ['towel', 'dark grey trash can'] | trash can✓ | trash can✓ | trash can✓
+Q06 | other_relation | ['towel', 'towel'] | towel✓ | folded towel✓ | towel✓
+Q07 | other_relation | ['step stool', 'blue and white plastic step stool'] | bath mat× | bath mat× | bath mat×
+Q08 | other_relation | ['bathroom sink', 'rug'] | bath mat× | bath mat× | bath mat×
+Q09 | other_relation | ['black towel', 'black towel'] | towel✓ | towel✓ | towel✓
+Q10 | other_relation | ['rectangular mirror', 'mirror'] | mirror✓ | mirror✓ | mirror✓
+Q11 | other_relation | ['water fountain', 'water fountain'] | water fountain✓ | water fountain✓ | water fountain✓
+Q12 | other_relation | ['round table', 'table'] | armchair× | armchair× | armchair×
+Q13 | other_relation | ['bed', 'bed'] | office chair× | office chair× | office chair×
+Q14 | other_relation | ['plastic', 'plastic'] | plastic✓ | plastic✓ | plastic✓
+Q15 | other_relation | ['ironing board', 'trash can'] | desk× | desk× | desk×
+Q16 | left_right | ['ironing board', 'ironing board'] | bathroom vanity× | UNKNOWN× | bathroom vanity×
+Q17 | other_relation | ['white rectangle', 'white colored trash can'] | black trash can× | black trash can× | black trash can×
+Q18 | left_right | ['bathroom counter', 'toilet'] | shower stall with curtain× | shower stall with curtain× | shower stall with curtain×
+Q19 | other_relation | ['table', 'tv'] | refrigerator× | refrigerator× | refrigerator×
+Q20 | other_relation | ['refrigerator', 'fridge to left'] | refrigerator✓ | refrigerator✓ | refrigerator✓
+Q21 | other_relation | ['gray counter', 'brown rectangular cabinets'] | copier× | copier× | copier×
+Q22 | other_relation | ['white trash can', 'trash can'] | counter× | floor× | counter×
+Q23 | left_right | ['white door', 'sturdy door'] | chair× | chair× | chair×
+Q24 | other_relation | ['shelves for books', 'beddings'] | books and binders× | UNKNOWN× | books and binders×
+Q25 | left_right | ['kitchen sink', 'sign'] | oven× | oven× | oven×
+Q26 | left_right | ['gray refrigerator', 'microwave'] | refrigerator✓ | refrigerator✓ | refrigerator✓
+Q27 | other_relation | ['bench', 'bench'] | curved sofa× | curved sofa× | curved sofa×
+Q28 | other_relation | ['half circle couch', 'brown couch'] | curved sofa× | curved sectional sofa× | curved sofa×
+Q29 | other_relation | ['office chair', 'black office chair'] | carpet× | carpet× | carpet×
+Q30 | other_relation | ['rectangular picture', 'picture'] | whiteboard× | whiteboard× | whiteboard×
+Q31 | other_relation | ['soap dispenser', 'black soap dispenser'] | soap dispenser✓ | None× | soap dispenser✓
+Q32 | left_right | ['paper towel dispensers', 'paper towels'] | paper towel dispenser✓ | paper towel dispenser✓ | paper towel dispenser✓
+Q33 | left_right | ['paper towel roll', 'cylindrical white paper towel roll'] | paper towel roll✓ | paper towel roll✓ | paper towel roll✓
+Q34 | other_relation | ['brown kitchen cabinets', 'square white dishwasher'] | vacuum cleaner× | black bag× | vacuum cleaner×
+Q35 | left_right | ['white toilet', 'urinal'] | toilet✓ | toilet✓ | toilet✓
+Q36 | left_right | ['toilet', 'sink'] | toilet✓ | toilet✓ | toilet✓
+Q37 | left_right | ['white toilet', 'toilet'] | toilet✓ | toilet✓ | toilet✓
+Q38 | left_right | ['white toilet', 'rail and toilet'] | toilet✓ | toilet✓ | toilet✓
+Q39 | other_relation | ['back right corner', 'right hand corner'] | Frame 0, top-left corner× | Frame 0, top-left corner× | top-left corner×
+Q40 | other_relation | ['in corner', 'behind printer'] | Frame 0× | Frame 0× | above counter 6×
+
+资源：120个调用单元，已知 275927 tokens，已知估算 0.322259 元（目录价，非账单）。
+宽松匹配是自动规则，可能把部分正确的短语判对或判错；40题探索样本，同场景两题相关。

@@ -1,0 +1,28 @@
+{
+  "arm": "R",
+  "sample_id": "scanqa:val:scene0164_00:1707",
+  "prompt": "Review a previous answer to a question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nEach additional image is a clearer original of its labelled montage frame, NOT a new viewpoint.\nUse all supplied visual evidence. Object numbers are auxiliary cues, not answers.\nCheck the stated inspection target. The previous answer is a hypothesis: keep it if\nsupported, change it if the evidence warrants it, and use UNKNOWN if it cannot be\ndetermined. Do not presume that a change helps.\nAnswer as a single word or short phrase (at most 6 words).\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"short phrase, or UNKNOWN\",\"note\":\"one short observation supporting the final answer\"}.\nDo not output a chain of thought.\nAllowed frame IDs: [\"0\", \"238\", \"537\", \"776\", \"1074\", \"1313\", \"1612\", \"1851\"]\nQuestion: What is in front of the door in the alcove on the opposite side? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"vacuum cleaner\", \"check\": \"verify object in front of white door in alcove\", \"selected_frame_ids\": [\"1074\"]}",
+  "request_bytes": 461873,
+  "payload_sha256": "8f241a2977777df0dbf74456cc664eb6640e801a5ef8e1e0159f9ca603305e09",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/spatial40/assets/scene0164_00/frames_256.jpg",
+      "sha256": "f6ec106a0f5f4e3332478dcfca76a7e34e8ad1bddd76ad8f567843f83aa210d6",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/1074.jpg",
+      "sha256": "da759da8cad4247177982681ceb5b9ac8f645e2cedaa5acf726a21dae1fc165b",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "3c89960a281eaa7da09a681d08bce5b54250f5b2a2ccd189faa999082a7b20f3",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "1a44a7e4e0eb9a0c00882bff4076187a5898a20a675b904d5bbedf148d28d544"
+}
