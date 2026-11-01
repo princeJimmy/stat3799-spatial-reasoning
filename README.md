@@ -57,6 +57,7 @@
 | `evidence_integration20/` | 另 20 题、10 个新场景：A 7/20、C 4/20、D 7/20。D 纠正 4 题也改错 4 题，未超过 A；14 题无已解析参考数量冲突层为 A 6/14、D 5/14 |
 | `modification_acceptance/` | 固定 7 案例与 8 条候选的事后开发回放，新增 API 调用为 0；当前默认 `keep_A`，没有新场景独立验证 |
 | `fresh_validation40/` | **已预注册、待运行**：剩余全部 20 个新场景 × 2 题。A/D 沿用原协议以独立检验接受规则（方向1），新增 E“实例清单重计数”，由程序从清单推出数量（方向3）。见 [PREREGISTRATION](work/gpt4scene_smoke/results/fresh_validation40/PREREGISTRATION.txt) |
+| `spatial40/` | **已预注册、待运行**：非计数空间关系题（next to / left of / above 等）40 题、20 个新场景。A 初答，R 普通复核，S 结构化空间复核（锚点、关系、视角）；宽松短语匹配为主、严格匹配为辅；网络失败预先允许重试一次。见 [PREREGISTRATION](work/gpt4scene_smoke/results/spatial40/PREREGISTRATION.txt) |
 
 最新完整解释见 [修改接受回放 FINDINGS](work/gpt4scene_smoke/results/modification_acceptance/FINDINGS.txt) 与 [全局证据整合 FINDINGS](work/gpt4scene_smoke/results/evidence_integration20/FINDINGS.txt)。狭窄的“净数值增加且存在新增可见对象声明”候选在既有 20 题上为 9/20，但规则是在结果已知后开发，不能据此宣称泛化收益或已保护未见场景中的正确答案。历史真实过计数案例没有保存 D 修改提案，有益减数的接受能力仍未验证。
 
