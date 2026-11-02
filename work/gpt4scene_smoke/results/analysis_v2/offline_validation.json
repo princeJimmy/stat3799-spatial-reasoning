@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "synthetic_only": true,
+  "experiment_cells_scored": 0,
+  "network_model_calls": 0,
+  "official_function": "utils.eval.calc_scanqa_score (unchanged source, privately imported)",
+  "point_metrics": {
+    "EM1": 0.3333333333333333,
+    "EM1_refined": 0.6666666666666666,
+    "Bleu_1": 0.4776875400640681,
+    "Bleu_2": 0.0005850453649186391,
+    "Bleu_3": 6.259477550109616e-05,
+    "Bleu_4": 2.0474455351255106e-05,
+    "METEOR": 0.29096629158720333,
+    "ROUGE_L": 0.5429553264604811,
+    "CIDEr": 0.9977947832533802,
+    "strict_em": 1.0,
+    "EM1_corrected": 1.0
+  },
+  "corrected_digit_example": {
+    "strict_em": 1,
+    "EM1": 0,
+    "EM1_refined": 0,
+    "EM1_corrected": 1
+  },
+  "identity_resample_matches_official_metrics": true,
+  "tokenizer_module": "_analysis_v2_coco.tokenizer.ptbtokenizer",
+  "dependency_root": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/analysis_v2/deps/pycocoevalcap",
+  "ptb_temporary_files_in_new_copy": true,
+  "meteor_sufficient_stat_rows": 3,
+  "metric_notes": {
+    "strict_em": "Unchanged symmetric run.score_answer normalization and exact match.",
+    "EM1": "Unchanged official EM@1: official prediction cleaning, original references.",
+    "EM1_refined": "Unchanged official whitespace-free bidirectional substring match; not semantic accuracy.",
+    "EM1_corrected": "Additional exact EM: official prediction cleaning; clean_answer applied to each reference.",
+    "language_metrics": "Unchanged upstream calc_scanqa_score and pycocoevalcap 1.2; raw metric scales, including CIDEr.",
+    "bootstrap": "1000 paired question resamples, NumPy default_rng(0), percentile 95% CI; identical indices in both arms. CIDEr corpus IDF recomputed in every resample. Not a scene-cluster CI.",
+    "by_type": "Question types use unchanged improve_v1_rules.classify; by-type full official metrics are point estimates. Overall metrics have bootstrap score and paired-delta intervals.",
+    "reasoning": "Only response.answer is scored. reasoning_content and raw response bodies are not analysis inputs."
+  }
+}
