@@ -1,0 +1,328 @@
+{
+  "status": "final_terminal_cells",
+  "generated_at": "2026-11-02T12:42:11.462619+00:00",
+  "by_configuration": {
+    "no_bev": {
+      "attempts": 599,
+      "ok_attempts": 490,
+      "failed_attempts": 109,
+      "retry_attempts": 99,
+      "input_tokens": 3063978,
+      "output_tokens": 1334,
+      "total_tokens": 3065312,
+      "reasoning_tokens": 0,
+      "final_text_tokens": 1334,
+      "cached_input_tokens": 1606272,
+      "reasoning_detail_known": 0,
+      "final_text_detail_known": 490,
+      "known_nominal_microcny": 3077318,
+      "missing_usage": 109,
+      "completed_uncertain_reserve_microcny": 1151040,
+      "original_reserve_microcny": 6325440,
+      "latency_seconds": 29286.571523210034,
+      "planned_cells": 500,
+      "terminal_responses": {
+        "ok": 490,
+        "transport_failure": 10
+      },
+      "pending_cells": 0,
+      "attempted_cells": 500,
+      "maximum_attempts_per_cell": 4,
+      "error_attempts": [
+        {
+          "http_status": null,
+          "error_type": "ConnectionError",
+          "error_code": null,
+          "count": 18
+        },
+        {
+          "http_status": null,
+          "error_type": "ReadTimeout",
+          "error_code": null,
+          "count": 88
+        },
+        {
+          "http_status": null,
+          "error_type": "SSLError",
+          "error_code": null,
+          "count": 3
+        }
+      ],
+      "known_nominal_cny": 3.077318,
+      "completed_uncertain_reserve_cny": 1.15104,
+      "budget_exposure_cny": 4.228358,
+      "mean_latency_seconds": 48.89243993858103
+    },
+    "frames16": {
+      "attempts": 538,
+      "ok_attempts": 497,
+      "failed_attempts": 41,
+      "retry_attempts": 38,
+      "input_tokens": 1652462,
+      "output_tokens": 1357,
+      "total_tokens": 1653819,
+      "reasoning_tokens": 0,
+      "final_text_tokens": 1357,
+      "cached_input_tokens": 825216,
+      "reasoning_detail_known": 0,
+      "final_text_detail_known": 497,
+      "known_nominal_microcny": 1666032,
+      "missing_usage": 41,
+      "completed_uncertain_reserve_microcny": 432960,
+      "original_reserve_microcny": 5681280,
+      "latency_seconds": 16406.84276482199,
+      "planned_cells": 500,
+      "terminal_responses": {
+        "ok": 497,
+        "transport_failure": 3
+      },
+      "pending_cells": 0,
+      "attempted_cells": 500,
+      "maximum_attempts_per_cell": 4,
+      "error_attempts": [
+        {
+          "http_status": null,
+          "error_type": "ConnectionError",
+          "error_code": null,
+          "count": 18
+        },
+        {
+          "http_status": null,
+          "error_type": "ReadTimeout",
+          "error_code": null,
+          "count": 23
+        }
+      ],
+      "known_nominal_cny": 1.666032,
+      "completed_uncertain_reserve_cny": 0.43296,
+      "budget_exposure_cny": 2.098992,
+      "mean_latency_seconds": 30.495990269185857
+    },
+    "thinking": {
+      "attempts": 250,
+      "ok_attempts": 199,
+      "failed_attempts": 51,
+      "retry_attempts": 50,
+      "input_tokens": 1282895,
+      "output_tokens": 46358,
+      "total_tokens": 1329253,
+      "reasoning_tokens": 45451,
+      "final_text_tokens": 907,
+      "cached_input_tokens": 800768,
+      "reasoning_detail_known": 199,
+      "final_text_detail_known": 199,
+      "known_nominal_microcny": 1746475,
+      "missing_usage": 51,
+      "completed_uncertain_reserve_microcny": 42317760,
+      "original_reserve_microcny": 207440000,
+      "latency_seconds": 13912.74473650206,
+      "planned_cells": 200,
+      "terminal_responses": {
+        "ok": 199,
+        "transport_failure": 1
+      },
+      "pending_cells": 0,
+      "attempted_cells": 200,
+      "maximum_attempts_per_cell": 4,
+      "error_attempts": [
+        {
+          "http_status": null,
+          "error_type": "ConnectionError",
+          "error_code": null,
+          "count": 9
+        },
+        {
+          "http_status": null,
+          "error_type": "ReadTimeout",
+          "error_code": null,
+          "count": 42
+        }
+      ],
+      "known_nominal_cny": 1.746475,
+      "completed_uncertain_reserve_cny": 42.31776,
+      "budget_exposure_cny": 44.064235,
+      "mean_latency_seconds": 55.65097894600824
+    }
+  },
+  "by_budget_stage": {
+    "original_budget30": {
+      "attempts": 1287,
+      "ok_attempts": 1110,
+      "failed_attempts": 177,
+      "retry_attempts": 152,
+      "input_tokens": 5509097,
+      "output_tokens": 29692,
+      "total_tokens": 5538789,
+      "reasoning_tokens": 26441,
+      "final_text_tokens": 3251,
+      "cached_input_tokens": 3053440,
+      "reasoning_detail_known": 123,
+      "final_text_detail_known": 1110,
+      "known_nominal_microcny": 5806017,
+      "missing_usage": 177,
+      "completed_uncertain_reserve_microcny": 23987520,
+      "original_reserve_microcny": 136470720,
+      "latency_seconds": 52334.24237378499,
+      "known_nominal_cny": 5.806017,
+      "completed_uncertain_reserve_cny": 23.98752,
+      "budget_exposure_cny": 29.793537,
+      "mean_latency_seconds": 40.66374698817793
+    },
+    "authorized_budget40": {
+      "attempts": 25,
+      "ok_attempts": 13,
+      "failed_attempts": 12,
+      "retry_attempts": 23,
+      "input_tokens": 83906,
+      "output_tokens": 3526,
+      "total_tokens": 87432,
+      "reasoning_tokens": 3470,
+      "final_text_tokens": 56,
+      "cached_input_tokens": 12416,
+      "reasoning_detail_known": 13,
+      "final_text_detail_known": 13,
+      "known_nominal_microcny": 119166,
+      "missing_usage": 12,
+      "completed_uncertain_reserve_microcny": 9957120,
+      "original_reserve_microcny": 20744000,
+      "latency_seconds": 3097.0376685830015,
+      "known_nominal_cny": 0.119166,
+      "completed_uncertain_reserve_cny": 9.95712,
+      "budget_exposure_cny": 10.076286,
+      "mean_latency_seconds": 123.88150674332006
+    },
+    "authorized_budget60": {
+      "attempts": 75,
+      "ok_attempts": 63,
+      "failed_attempts": 12,
+      "retry_attempts": 12,
+      "input_tokens": 406332,
+      "output_tokens": 15831,
+      "total_tokens": 422163,
+      "reasoning_tokens": 15540,
+      "final_text_tokens": 291,
+      "cached_input_tokens": 166400,
+      "reasoning_detail_known": 63,
+      "final_text_detail_known": 63,
+      "known_nominal_microcny": 564642,
+      "missing_usage": 12,
+      "completed_uncertain_reserve_microcny": 9957120,
+      "original_reserve_microcny": 62232000,
+      "latency_seconds": 4174.878982166043,
+      "known_nominal_cny": 0.564642,
+      "completed_uncertain_reserve_cny": 9.95712,
+      "budget_exposure_cny": 10.521761999999999,
+      "mean_latency_seconds": 55.66505309554724
+    }
+  },
+  "totals": {
+    "attempts": 1387,
+    "ok_attempts": 1186,
+    "failed_attempts": 201,
+    "retry_attempts": 187,
+    "input_tokens": 5999335,
+    "output_tokens": 49049,
+    "total_tokens": 6048384,
+    "reasoning_tokens": 45451,
+    "final_text_tokens": 3598,
+    "cached_input_tokens": 3232256,
+    "reasoning_detail_known": 199,
+    "final_text_detail_known": 1186,
+    "known_nominal_microcny": 6489825,
+    "missing_usage": 201,
+    "completed_uncertain_reserve_microcny": 43901760,
+    "original_reserve_microcny": 219446720,
+    "latency_seconds": 59606.15902453402,
+    "known_nominal_cny": 6.489825,
+    "completed_uncertain_reserve_cny": 43.90176,
+    "budget_exposure_cny": 50.391585000000006,
+    "mean_latency_seconds": 42.97488033491999
+  },
+  "planned_cells": 1200,
+  "terminal_cells": {
+    "ok": 1186,
+    "transport_failure": 14
+  },
+  "pending_cells": 0,
+  "actual_bill": "unknown; uncached catalog-rate estimates from saved usage only",
+  "missing_attempt_billing": "unknown; retained conservative upper bounds are not verified charges",
+  "pricing": {
+    "input_cny_per_million": 1,
+    "output_cny_per_million": 10,
+    "reasoning": "already included in completion_tokens; never billed twice here",
+    "cached_input": "a subset of prompt_tokens; no cache discount applied to nominal estimate"
+  },
+  "error_attempts": [
+    {
+      "http_status": null,
+      "error_type": "ConnectionError",
+      "error_code": null,
+      "count": 45
+    },
+    {
+      "http_status": null,
+      "error_type": "ReadTimeout",
+      "error_code": null,
+      "count": 153
+    },
+    {
+      "http_status": null,
+      "error_type": "SSLError",
+      "error_code": null,
+      "count": 3
+    }
+  ],
+  "thinking_saved_reasoning_records": 199,
+  "thinking_nonempty_reasoning_records": 199,
+  "thinking_reasoning_tokens_known": 45451,
+  "thinking_reasoning_tokens_min": 30,
+  "thinking_reasoning_tokens_max": 1211,
+  "budget": {
+    "by_configuration": {
+      "frames16": {
+        "planned": 500,
+        "counts": {
+          "ok": 497,
+          "transport_failure": 3
+        }
+      },
+      "no_bev": {
+        "planned": 500,
+        "counts": {
+          "ok": 490,
+          "transport_failure": 10
+        }
+      },
+      "thinking": {
+        "planned": 200,
+        "counts": {
+          "ok": 199,
+          "transport_failure": 1
+        }
+      }
+    },
+    "attempts_started": 1387,
+    "attempts_completed": 1387,
+    "reserved_cny": 50.391585,
+    "budget_exposure_cny": 50.391585,
+    "original_cumulative_reservation_cny": 219.44672,
+    "known_settled_cny": 6.489825,
+    "uncertain_reserve_cny": 43.90176,
+    "uncertain_includes_inflight": true,
+    "completed_uncertain_reserve_cny": 43.90176,
+    "inflight_worst_case_cny": 0.0,
+    "nominal_known_usage_cny": 6.489825,
+    "usage_missing": 201,
+    "budget_cny": 60,
+    "actual_bill": "unknown",
+    "prior_costs": "separate; not charged to this new reservation ledger",
+    "original_budget_cny": 40,
+    "budget_amendment_sha256": "627f0d1de7c357e5747df8e80ee7f5866a8981f054dd8fbc96b0768b95cbac88",
+    "authorized_continuation_cells": 63,
+    "continuation_states": {
+      "ok": 63
+    }
+  },
+  "budget_amendment_sha256": "627f0d1de7c357e5747df8e80ee7f5866a8981f054dd8fbc96b0768b95cbac88",
+  "usage_audit_script_sha256": "7a9c72239e46e6db90b6a4298338861368dc32a3a39ad2bac76033ee136194d0"
+}

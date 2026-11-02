@@ -116,5 +116,64 @@
       "sha256": "02febda929763ef7b50de7f05276c02b64f6b6c6d8e3822cb084d3224d989a74",
       "files_verified": 284
     }
+  },
+  "thinking": {
+    "comparison": "thinking",
+    "split": "dev",
+    "planned_n": 200,
+    "new_status_counts": {
+      "ok": 199,
+      "transport_failure": 1
+    },
+    "baseline_status_counts": {
+      "ok": 200
+    },
+    "new_successful_n": 199,
+    "baseline_successful_n": 200,
+    "common_successful_n": 199,
+    "excluded_from_paired_n": 1,
+    "pending_no_terminal_response_n": 0,
+    "planned_by_type": {
+      "计数": 10,
+      "其他问句": 15,
+      "位置": 50,
+      "其他what/which": 84,
+      "颜色": 41
+    },
+    "new_successful_by_type": {
+      "计数": 10,
+      "其他问句": 15,
+      "位置": 49,
+      "其他what/which": 84,
+      "颜色": 41
+    },
+    "baseline_successful_by_type": {
+      "计数": 10,
+      "其他问句": 15,
+      "位置": 50,
+      "其他what/which": 84,
+      "颜色": 41
+    },
+    "common_successful_by_type": {
+      "其他what/which": 84,
+      "计数": 10,
+      "位置": 49,
+      "颜色": 41,
+      "其他问句": 15
+    },
+    "rule": "Each condition is compared with its baseline on its own common-successful question intersection. Linkage failures and missing/invalid responses are listed separately and excluded; empty final strings from successful responses remain in the denominator and score zero.",
+    "request_plan": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/analysis_v2/thinking_request_plan.json",
+    "request_plan_sha256": "6cde7cd8bd0e5a44a8176b5ae3aa4d7c9bdf5a326b9c6b2b228571a720fb5052",
+    "question_split": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/improve_v1/dev_set.json",
+    "question_split_sha256": "a0f5a6b1359d22e4505579f1d0e7f2b8e15a5b56eb0e794bb74b87c245d73d1d",
+    "baseline_source": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/improve_v1/responses",
+    "baseline_source_sha256": null,
+    "preregistration": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/analysis_v2/preregistration.md",
+    "preregistration_sha256": "79350509e1c4706227e6340a7f409e335c193f560ee91ae7dd02f9e0f0ac1190",
+    "input_provenance_validation": {
+      "file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/analysis_v2/input_provenance.json",
+      "sha256": "02febda929763ef7b50de7f05276c02b64f6b6c6d8e3822cb084d3224d989a74",
+      "files_verified": 284
+    }
   }
 }
