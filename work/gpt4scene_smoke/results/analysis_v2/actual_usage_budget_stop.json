@@ -1,0 +1,76 @@
+{
+  "status": "budget_stop_not_final",
+  "by_configuration": {
+    "frames16": {
+      "attempts": 538,
+      "ok_attempts": 497,
+      "failed_attempts": 41,
+      "input_tokens": 1652462,
+      "output_tokens": 1357,
+      "total_tokens": 1653819,
+      "reasoning_tokens": 0,
+      "missing_usage": 41,
+      "known_nominal_cny": 1.666031999999999
+    },
+    "thinking": {
+      "attempts": 150,
+      "ok_attempts": 123,
+      "failed_attempts": 27,
+      "input_tokens": 792657,
+      "output_tokens": 27001,
+      "total_tokens": 819658,
+      "reasoning_tokens": 26441,
+      "missing_usage": 27,
+      "known_nominal_cny": 1.0626669999999998
+    },
+    "no_bev": {
+      "attempts": 599,
+      "ok_attempts": 490,
+      "failed_attempts": 109,
+      "input_tokens": 3063978,
+      "output_tokens": 1334,
+      "total_tokens": 3065312,
+      "reasoning_tokens": 0,
+      "missing_usage": 109,
+      "known_nominal_cny": 3.077318000000002
+    }
+  },
+  "totals": {
+    "attempts": 1287,
+    "ok_attempts": 1110,
+    "failed_attempts": 177,
+    "input_tokens": 5509097,
+    "output_tokens": 29692,
+    "total_tokens": 5538789,
+    "reasoning_tokens": 26441,
+    "missing_usage": 177,
+    "known_nominal_cny": 5.806017000000001
+  },
+  "actual_bill": "unknown; saved usage at uncached catalog rates only",
+  "missing_attempt_billing": "unknown; retained conservative reserves per frozen budget",
+  "error_attempts": [
+    {
+      "http_status": null,
+      "error_type": "ReadTimeout",
+      "error_code": null,
+      "count": 130
+    },
+    {
+      "http_status": null,
+      "error_type": "ConnectionError",
+      "error_code": null,
+      "count": 44
+    },
+    {
+      "http_status": null,
+      "error_type": "SSLError",
+      "error_code": null,
+      "count": 3
+    }
+  ],
+  "thinking_saved_reasoning_records": 123,
+  "thinking_nonempty_reasoning_records": 123,
+  "thinking_reasoning_tokens_known": 26441,
+  "thinking_reasoning_tokens_min": 31,
+  "thinking_reasoning_tokens_max": 1211
+}

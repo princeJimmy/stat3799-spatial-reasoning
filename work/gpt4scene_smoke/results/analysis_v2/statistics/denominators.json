@@ -1,0 +1,120 @@
+{
+  "no_bev": {
+    "comparison": "no_bev",
+    "split": "test",
+    "planned_n": 500,
+    "new_status_counts": {
+      "ok": 490,
+      "transport_failure": 10
+    },
+    "baseline_status_counts": {
+      "ok": 500
+    },
+    "new_successful_n": 490,
+    "baseline_successful_n": 500,
+    "common_successful_n": 490,
+    "excluded_from_paired_n": 10,
+    "pending_no_terminal_response_n": 0,
+    "planned_by_type": {
+      "计数": 21,
+      "其他what/which": 223,
+      "颜色": 82,
+      "位置": 139,
+      "其他问句": 35
+    },
+    "new_successful_by_type": {
+      "计数": 21,
+      "其他what/which": 220,
+      "颜色": 80,
+      "位置": 135,
+      "其他问句": 34
+    },
+    "baseline_successful_by_type": {
+      "计数": 21,
+      "其他what/which": 223,
+      "颜色": 82,
+      "位置": 139,
+      "其他问句": 35
+    },
+    "common_successful_by_type": {
+      "颜色": 80,
+      "其他what/which": 220,
+      "计数": 21,
+      "位置": 135,
+      "其他问句": 34
+    },
+    "rule": "Each condition is compared with its baseline on its own common-successful question intersection. Linkage failures and missing/invalid responses are listed separately and excluded; empty final strings from successful responses remain in the denominator and score zero.",
+    "request_plan": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/analysis_v2/test_request_plan.json",
+    "request_plan_sha256": "41f7e1888412f5ef52b1315df7de8e442ff5e862f7fa016cf5319a9ba070a92c",
+    "question_split": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/eval_set.json",
+    "question_split_sha256": "879a7840c1745d61d9c32535aaa8d7cef1b8cf5ca79c68e05ef3b3d591973832",
+    "baseline_source": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/final/scores_P.json",
+    "baseline_source_sha256": "ca8f3e4656948d43824d7723e97e2e17d5849710e202d83f3e3d0c344dea266d",
+    "preregistration": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/analysis_v2/preregistration.md",
+    "preregistration_sha256": "79350509e1c4706227e6340a7f409e335c193f560ee91ae7dd02f9e0f0ac1190",
+    "input_provenance_validation": {
+      "file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/analysis_v2/input_provenance.json",
+      "sha256": "02febda929763ef7b50de7f05276c02b64f6b6c6d8e3822cb084d3224d989a74",
+      "files_verified": 284
+    }
+  },
+  "frames16": {
+    "comparison": "frames16",
+    "split": "test",
+    "planned_n": 500,
+    "new_status_counts": {
+      "ok": 497,
+      "transport_failure": 3
+    },
+    "baseline_status_counts": {
+      "ok": 500
+    },
+    "new_successful_n": 497,
+    "baseline_successful_n": 500,
+    "common_successful_n": 497,
+    "excluded_from_paired_n": 3,
+    "pending_no_terminal_response_n": 0,
+    "planned_by_type": {
+      "其他what/which": 223,
+      "位置": 139,
+      "计数": 21,
+      "颜色": 82,
+      "其他问句": 35
+    },
+    "new_successful_by_type": {
+      "其他what/which": 220,
+      "位置": 139,
+      "计数": 21,
+      "颜色": 82,
+      "其他问句": 35
+    },
+    "baseline_successful_by_type": {
+      "其他what/which": 223,
+      "位置": 139,
+      "计数": 21,
+      "颜色": 82,
+      "其他问句": 35
+    },
+    "common_successful_by_type": {
+      "颜色": 82,
+      "其他what/which": 220,
+      "计数": 21,
+      "位置": 139,
+      "其他问句": 35
+    },
+    "rule": "Each condition is compared with its baseline on its own common-successful question intersection. Linkage failures and missing/invalid responses are listed separately and excluded; empty final strings from successful responses remain in the denominator and score zero.",
+    "request_plan": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/analysis_v2/test_request_plan.json",
+    "request_plan_sha256": "41f7e1888412f5ef52b1315df7de8e442ff5e862f7fa016cf5319a9ba070a92c",
+    "question_split": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/eval_set.json",
+    "question_split_sha256": "879a7840c1745d61d9c32535aaa8d7cef1b8cf5ca79c68e05ef3b3d591973832",
+    "baseline_source": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/final/scores_P.json",
+    "baseline_source_sha256": "ca8f3e4656948d43824d7723e97e2e17d5849710e202d83f3e3d0c344dea266d",
+    "preregistration": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/analysis_v2/preregistration.md",
+    "preregistration_sha256": "79350509e1c4706227e6340a7f409e335c193f560ee91ae7dd02f9e0f0ac1190",
+    "input_provenance_validation": {
+      "file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/analysis_v2/input_provenance.json",
+      "sha256": "02febda929763ef7b50de7f05276c02b64f6b6c6d8e3822cb084d3224d989a74",
+      "files_verified": 284
+    }
+  }
+}
