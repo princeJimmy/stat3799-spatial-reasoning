@@ -1,0 +1,12 @@
+{
+  "seed": 0,
+  "primary_metric": "run.score_answer normalized_em",
+  "count_metric": "count_scoring_v2.score_count on successful count-question responses only; preserve unparseable/conflicting reference flags",
+  "official_function": "upstream evaluate/utils/eval.py::calc_scanqa_score",
+  "bootstrap": {"resamples": 1000, "unit": "question", "seed": 0, "interval": "percentile2.5/97.5", "overall_metrics": "corpus metrics recomputed per resample; count_v2 resamples count subset"},
+  "paired_test": "two-sided exact binomial McNemar, strict EM, successful A/P intersection",
+  "repeat": "independent A_repeat requests, raw and normalized answer disagreement, paired strict EM difference",
+  "transport_failures": "retain all attempts; report missingness separately, excluded from model-accuracy denominator; no silent omission",
+  "human_packet": "60 P strict-EM failures, proportional question-prefix strata, seed0, all labels empty",
+  "comparison_scope": "complete input configurations A/P, not isolated BEV ablation; paper model/training/sample differences retained"
+}

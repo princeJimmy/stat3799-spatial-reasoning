@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-02T03:51:30.570696+00:00",
+  "pending": {
+    "P": 322,
+    "A": 337,
+    "A_repeat": 100
+  },
+  "known_previous_nominal_cny": 1.254507,
+  "additional_expected_cny": 2.3616650927827942,
+  "additional_conservative_cny": 4.9038587499999995,
+  "combined_conservative_cny": 6.15836575,
+  "budget_cny": 30,
+  "allowed": true,
+  "token_basis": {
+    "P": {
+      "n": 322,
+      "mean_input": 6426.20786516854,
+      "mean_output": 2.707865168539326,
+      "input_conservative": 8121.25
+    },
+    "A": {
+      "n": 337,
+      "mean_input": 621.1165644171779,
+      "mean_output": 2.8098159509202456,
+      "input_conservative": 791.25
+    },
+    "A_repeat": {
+      "n": 100,
+      "mean_input": 621.1165644171779,
+      "mean_output": 2.8098159509202456,
+      "input_conservative": 791.25
+    }
+  },
+  "billing": "实际账单及历史无usage/中断调用费用未知；按未缓存标价估算",
+  "retry": "最多3次指数退避；预算计入所有历史reserved金额，并为新请求预留；账户错误立即停止整批"
+}

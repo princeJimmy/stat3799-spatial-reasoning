@@ -1,0 +1,40 @@
+{
+  "cell_id": "A_scene0146_00_1598",
+  "config": "A",
+  "scene_id": "scene0146_00",
+  "qid": 1598,
+  "question_type": "其他what/which",
+  "prompt": "The first image is a grid of local views of one indoor scene. Object IDs refer to the same objects across local views. Answer the question with only a short English word or phrase. Do not answer using an object ID.\nQuestion: What is left of the toilet paper? Answer the question using a single word or phrase.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0146_00/A_frames.jpg"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "status": "ok",
+  "answer": "toilet",
+  "usage": {
+    "prompt_tokens": 619,
+    "completion_tokens": 3,
+    "total_tokens": 622,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 546,
+      "text_tokens": 73,
+      "cached_tokens": 0
+    }
+  },
+  "response_id": "chatcmpl-84d5fa52-5ea7-9e82-8435-61d5c3e5c73b",
+  "finish_reason": "stop",
+  "http_status": 200,
+  "latency_seconds": 5.486897833000057,
+  "attempts": 1,
+  "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/attempts/A_scene0146_00_1598_1.json",
+  "completed_at": "2026-11-02T03:32:12.225478+00:00"
+}

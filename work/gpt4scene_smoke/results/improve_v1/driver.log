@@ -1,0 +1,85 @@
+waiting for initial development batch 2026-11-02T04:47:27.776175+00:00
+development complete; starting pre-registered selection flow 2026-11-02T05:31:25.015322+00:00
+/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/literature_code/GPT4Scene-and-VLN-R1/evaluate/utils/helper.py:16: SyntaxWarning: invalid escape sequence '\.'
+  data = re.sub('\.[ ]{2,}', '. ', data)
+/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/literature_code/GPT4Scene-and-VLN-R1/evaluate/utils/helper.py:17: SyntaxWarning: invalid escape sequence '\s'
+  data = re.sub('[^a-zA-Z0-9,\'\s\-:]+', '', data)
+SELECTED {"name": "S2_post", "spec": {"shots": 2, "type_hint": false, "input": "P"}, "postprocess": true, "selected_at": "2026-11-02T05:31:27.002825+00:00", "dev_common_n": 200, "dev_metrics": {"n": 200, "strict_em": 0.335, "official_em": 0.31, "refined_em": 0.49}, "reason": "highest pre-registered lexicographic development criteria; no test-outcome criterion"}
+test 20 500 {'ok': 20} reserved 14.3054
+test 40 500 {'ok': 40} reserved 14.5666
+test 60 500 {'ok': 60} reserved 14.8278
+test 80 500 {'ok': 80} reserved 15.089
+test 100 500 {'ok': 100} reserved 15.3502
+test 120 500 {'ok': 120} reserved 15.6114
+test 140 500 {'ok': 140} reserved 15.8726
+test 160 500 {'ok': 160} reserved 16.1338
+test 180 500 {'ok': 180} reserved 16.395
+test 200 500 {'ok': 200} reserved 16.6562
+test 220 500 {'ok': 220} reserved 16.9174
+test 240 500 {'ok': 240} reserved 17.1786
+test 260 500 {'ok': 260} reserved 17.4398
+test 280 500 {'ok': 280} reserved 17.701
+test 300 500 {'ok': 300} reserved 17.9622
+test 320 500 {'ok': 320} reserved 18.2234
+test 340 500 {'ok': 340} reserved 18.4846
+test 360 500 {'ok': 360} reserved 18.7589
+test 380 500 {'ok': 380} reserved 19.0201
+test 400 500 {'ok': 400} reserved 19.2813
+test 420 500 {'ok': 420} reserved 19.5425
+test 440 500 {'ok': 440} reserved 19.8037
+test 460 500 {'ok': 460} reserved 20.0649
+test 480 500 {'ok': 480} reserved 20.3261
+test 500 500 {'ok': 500} reserved 20.4436
+PTBTokenizer tokenized 1163 tokens at 28491.92 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 70881.69 tokens per second.
+PTBTokenizer tokenized 1163 tokens at 35035.88 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 79361.20 tokens per second.
+bootstrap test_baseline_P 100
+bootstrap test_baseline_P 200
+bootstrap test_baseline_P 300
+bootstrap test_baseline_P 400
+bootstrap test_baseline_P 500
+bootstrap test_baseline_P 600
+bootstrap test_baseline_P 700
+bootstrap test_baseline_P 800
+bootstrap test_baseline_P 900
+bootstrap test_baseline_P 1000
+PTBTokenizer tokenized 358 tokens at 10862.97 tokens per second.
+PTBTokenizer tokenized 1303 tokens at 39953.65 tokens per second.
+PTBTokenizer tokenized 512 tokens at 16579.66 tokens per second.
+PTBTokenizer tokenized 1441 tokens at 43667.11 tokens per second.
+PTBTokenizer tokenized 72 tokens at 2514.50 tokens per second.
+PTBTokenizer tokenized 254 tokens at 8783.30 tokens per second.
+PTBTokenizer tokenized 41 tokens at 1458.48 tokens per second.
+PTBTokenizer tokenized 105 tokens at 3618.77 tokens per second.
+PTBTokenizer tokenized 176 tokens at 6283.91 tokens per second.
+PTBTokenizer tokenized 401 tokens at 14026.76 tokens per second.
+PTBTokenizer tokenized 1244 tokens at 38635.69 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 80623.21 tokens per second.
+PTBTokenizer tokenized 1244 tokens at 38649.29 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 81582.03 tokens per second.
+bootstrap test_final 100
+bootstrap test_final 200
+bootstrap test_final 300
+bootstrap test_final 400
+bootstrap test_final 500
+bootstrap test_final 600
+bootstrap test_final 700
+bootstrap test_final 800
+bootstrap test_final 900
+bootstrap test_final 1000
+PTBTokenizer tokenized 428 tokens at 13686.00 tokens per second.
+PTBTokenizer tokenized 1303 tokens at 39792.33 tokens per second.
+PTBTokenizer tokenized 521 tokens at 17653.86 tokens per second.
+PTBTokenizer tokenized 1441 tokens at 44211.44 tokens per second.
+PTBTokenizer tokenized 75 tokens at 2682.91 tokens per second.
+PTBTokenizer tokenized 254 tokens at 8938.52 tokens per second.
+PTBTokenizer tokenized 41 tokens at 1479.84 tokens per second.
+PTBTokenizer tokenized 105 tokens at 3750.37 tokens per second.
+PTBTokenizer tokenized 175 tokens at 6190.94 tokens per second.
+PTBTokenizer tokenized 401 tokens at 13794.78 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 80225.87 tokens per second.
+PTBTokenizer tokenized 1244 tokens at 39203.89 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 81402.34 tokens per second.
+PTBTokenizer tokenized 1163 tokens at 37273.35 tokens per second.
+FINAL {"selected": "S2_post", "n": 500, "strict_em": 0.27, "paired": {"n": 500, "both_correct": 112, "baseline_only_correct": 17, "new_only_correct": 23, "both_wrong": 348, "delta": 0.012, "mcnemar_exact_p": 0.42959050784338615}, "cost_cny": 10.335372999999999, "validation": {"complete": true, "planned_test_n": 500, "valid_paired_n": 500, "test_cells": 500, "dev_cells": 1400, "protected_files": 13537, "protected_files_changed": [], "frozen_code_or_prompt_mismatches": [], "request_errors": [], "first_test_started_at": "2026-11-02T05:31:27.487813+00:00", "freeze_created_at": "2026-11-02T05:31:27.081151+00:00", "scene_overlap": 0, "all_response_ids_unique": true, "recorded_transport_failures": 25, "unknown_completion_starts": 0, "test_configurations": ["final"], "selection_source": "development only"}}

@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-11-02T03:16:09.648214+00:00",
+  "model_calls": 1100,
+  "expected_cny": 4.265411065386374,
+  "conservative_cny": 11.4105,
+  "max_output_conservative_cny": 13.5225,
+  "threshold_cny": 30,
+  "allowed": true,
+  "A_input_per_call": 900,
+  "P_input_per_call_conservative": 20333.0,
+  "output_assumed": 64,
+  "max_output": 256,
+  "price_source": "https://help.aliyun.com/zh/model-studio/qwen3-vl-plus",
+  "historical_sources": [
+    "results/paired10/comparison.json",
+    "analysis/04_cost.md"
+  ],
+  "note": "Uncached list price estimate, not actual billing. Full-resolution1202 visual token proxy overestimates512px P. Retries not assumed free; runtime guard reserves each attempt and stops at30CNY. Transport cost without usage remains unknown."
+}

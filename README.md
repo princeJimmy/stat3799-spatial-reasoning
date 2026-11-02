@@ -1,5 +1,9 @@
 # STAT3799 毕业设计：Spatial AI 与多视角空间问答
 
+**2026-11-02 结果更新：** 已追加 [baseline_v1 完整基线汇总](work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/final/README.md) 与 [improve_v1 开发及测试汇总](work/gpt4scene_smoke/results/improve_v1/README.md)。`baseline_v1/` 根目录保留历史中断快照，完整 500 题基线以 `resume_20261102_01/final/` 为准。
+
+本次追加包括冻结清单、请求记录、原始响应、逐题评分、token/耗时记录和统计报告。原始及缩放图片、第三方依赖和下载缓存未重复上传；来源、图像路径及哈希保留在各结果目录的清单中。
+
 本仓库保存毕业设计当前工作目录的完整项目备份：研究与汇报材料、实验代码、已取得的样例数据、历史模型输出、评分与审计记录，以及本地收录的第三方参考实现。这里的“完整”指保留项目内容与研究过程；凭据、Git 内部数据、可再生成的缓存与依赖目录按安全导出规则排除。具体文件及排除项见 [BACKUP_MANIFEST.json](BACKUP_MANIFEST.json) 与 [BACKUP_EXCLUSIONS.json](BACKUP_EXCLUSIONS.json)，第三方来源见 [THIRD_PARTY_SOURCES.json](THIRD_PARTY_SOURCES.json)。
 
 **这次上传是完整备份，不是一次新的独立评估，也不表示已经完整复现所列论文。当前默认仍保留初答 A，未启用任何选择性接受修改的候选规则。**

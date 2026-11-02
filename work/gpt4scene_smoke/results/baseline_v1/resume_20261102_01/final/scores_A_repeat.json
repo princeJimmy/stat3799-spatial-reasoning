@@ -1,0 +1,5368 @@
+{
+  "summary": {
+    "n": 100,
+    "metrics": {
+      "EM1": 0.2,
+      "EM1_refined": 0.38,
+      "Bleu_1": 0.22097732993068508,
+      "Bleu_2": 0.13783349150054952,
+      "Bleu_3": 1.2397649841612562e-06,
+      "Bleu_4": 4.893414267407869e-09,
+      "METEOR": 0.1160506689251377,
+      "ROUGE_L": 0.29121031837050737,
+      "CIDEr": 0.582579800886875,
+      "strict_em": 0.21,
+      "count_v2": 0.5
+    },
+    "ci95": {
+      "strict_em": [
+        0.13975000000000004,
+        0.29
+      ],
+      "EM1": [
+        0.12,
+        0.28
+      ],
+      "EM1_refined": [
+        0.28,
+        0.47
+      ],
+      "ROUGE_L": [
+        0.2109356129975197,
+        0.37358467546865176
+      ],
+      "Bleu_1": [
+        0.1603244126277807,
+        0.2880019802736488
+      ],
+      "Bleu_2": [
+        0.04651299675262349,
+        0.22180138471459937
+      ],
+      "Bleu_3": [
+        4.739600189549499e-07,
+        2.7760793709198523e-06
+      ],
+      "Bleu_4": [
+        1.83495440842218e-09,
+        1.9035340601602245e-06
+      ],
+      "CIDEr": [
+        0.40646683820102114,
+        0.7538594269256204
+      ],
+      "METEOR": [
+        0.08633766514385274,
+        0.14906971985104028
+      ],
+      "count_v2": [
+        0.2,
+        0.8
+      ]
+    },
+    "by_type": {
+      "位置": {
+        "n": 20,
+        "metrics": {
+          "EM1": 0.05,
+          "EM1_refined": 0.15,
+          "Bleu_1": 0.14603610208352266,
+          "Bleu_2": 0.06397634656900167,
+          "Bleu_3": 8.021889485994946e-07,
+          "Bleu_4": 4.01717075004145e-09,
+          "METEOR": 0.07668334367957813,
+          "ROUGE_L": 0.18761532735837744,
+          "CIDEr": 0.3017640041007207,
+          "strict_em": 0.0
+        }
+      },
+      "其他what/which": {
+        "n": 45,
+        "metrics": {
+          "EM1": 0.24444444444444444,
+          "EM1_refined": 0.4666666666666667,
+          "Bleu_1": 0.24710508357747643,
+          "Bleu_2": 0.22351495799398882,
+          "Bleu_3": 2.4744498090984144e-06,
+          "Bleu_4": 9.790890117052952e-09,
+          "METEOR": 0.14530357434280414,
+          "ROUGE_L": 0.3279037360704034,
+          "CIDEr": 0.6924657183435833,
+          "strict_em": 0.24444444444444444
+        }
+      },
+      "其他问句": {
+        "n": 11,
+        "metrics": {
+          "EM1": 0.09090909090909091,
+          "EM1_refined": 0.45454545454545453,
+          "Bleu_1": 0.27468359587107105,
+          "Bleu_2": 1.3456693005772113e-08,
+          "Bleu_3": 4.9238734799842925e-08,
+          "Bleu_4": 9.418704144838528e-08,
+          "METEOR": 0.08439949407308102,
+          "ROUGE_L": 0.21412047345019516,
+          "CIDEr": 0.31364299309864196,
+          "strict_em": 0.09090909090909091
+        }
+      },
+      "计数": {
+        "n": 10,
+        "metrics": {
+          "EM1": 0.0,
+          "EM1_refined": 0.0,
+          "Bleu_1": 7.408182205335543e-17,
+          "Bleu_2": 7.408182205705953e-12,
+          "Bleu_3": 3.438573580394677e-10,
+          "Bleu_4": 2.342672909214651e-09,
+          "METEOR": 0.020020855057351412,
+          "ROUGE_L": 0.0,
+          "CIDEr": 0.0,
+          "strict_em": 0.2,
+          "count_v2": 0.5
+        }
+      },
+      "颜色": {
+        "n": 14,
+        "metrics": {
+          "EM1": 0.5,
+          "EM1_refined": 0.6428571428571429,
+          "Bleu_1": 0.4830925454793852,
+          "Bleu_2": 0.0006025222637843078,
+          "Bleu_3": 6.485657646864202e-05,
+          "Bleu_4": 2.1278670065910688e-05,
+          "METEOR": 0.2581002168773213,
+          "ROUGE_L": 0.5898379970544918,
+          "CIDEr": 1.2189131134136453,
+          "strict_em": 0.5
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "cell_id": "A_repeat_scene0019_00_136",
+      "config": "A_repeat",
+      "scene_id": "scene0019_00",
+      "qid": 136,
+      "question_type": "其他what/which",
+      "prompt": "What's the color of the chair stacked in a row? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0019_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "black",
+      "usage": {
+        "prompt_tokens": 623,
+        "completion_tokens": 2,
+        "total_tokens": 625,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 77,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-228cf2c1-cee8-9a74-bcfe-86485d4aee8a",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.154438124999615,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0019_00_136_1.json",
+      "completed_at": "2026-11-02T04:05:21.674692+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 1,
+      "ref_captions": [
+        "brown",
+        "brown"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0019_00_146",
+      "config": "A_repeat",
+      "scene_id": "scene0019_00",
+      "qid": 146,
+      "question_type": "其他what/which",
+      "prompt": "What is next to the snack machine? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0019_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "lamp",
+      "usage": {
+        "prompt_tokens": 619,
+        "completion_tokens": 2,
+        "total_tokens": 621,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 73,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-4b9365cb-4483-953b-90d4-36a78fd0df6d",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 8.130456500000037,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0019_00_146_1.json",
+      "completed_at": "2026-11-02T04:05:23.649919+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 9,
+      "ref_captions": [
+        "tall floor lamp with black base and white shade",
+        "lamp"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0064_00_764",
+      "config": "A_repeat",
+      "scene_id": "scene0064_00",
+      "qid": 764,
+      "question_type": "其他what/which",
+      "prompt": "What is behind the coffee table? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0064_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "bookshelf",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 3,
+        "total_tokens": 621,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-e2d2a85e-bef2-91f9-8e87-d7d4f4b0519c",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 9.337945000000218,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0064_00_764_1.json",
+      "completed_at": "2026-11-02T04:05:24.856368+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 0,
+      "ref_captions": [
+        "armchair",
+        "bookshelf"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0064_00_775",
+      "config": "A_repeat",
+      "scene_id": "scene0064_00",
+      "qid": 775,
+      "question_type": "其他what/which",
+      "prompt": "What is next to a black couch in a room? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0064_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "coffee table",
+      "usage": {
+        "prompt_tokens": 622,
+        "completion_tokens": 3,
+        "total_tokens": 625,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 76,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-dcda7c07-e6c6-9f1c-9f37-381a9e00c975",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.533930707999389,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0064_00_775_1.json",
+      "completed_at": "2026-11-02T04:05:21.054458+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 2,
+      "ref_captions": [
+        "coffee table",
+        "bookshelf"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0064_00_793",
+      "config": "A_repeat",
+      "scene_id": "scene0064_00",
+      "qid": 793,
+      "question_type": "计数",
+      "prompt": "How many armchairs are there? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0064_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "2",
+      "usage": {
+        "prompt_tokens": 619,
+        "completion_tokens": 2,
+        "total_tokens": 621,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 73,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-cc79b4ba-3722-96b5-8c80-785d3aa3af7c",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.288966791999883,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0064_00_793_1.json",
+      "completed_at": "2026-11-02T04:05:22.809032+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 7,
+      "ref_captions": [
+        "2",
+        "2 armchairs"
+      ],
+      "strict_em": 1,
+      "EM1": 0,
+      "EM1_refined": 0,
+      "count_v2": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2 armchairs",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1
+      }
+    },
+    {
+      "cell_id": "A_repeat_scene0064_00_808",
+      "config": "A_repeat",
+      "scene_id": "scene0064_00",
+      "qid": 808,
+      "question_type": "其他what/which",
+      "prompt": "What would be on your right if you were sitting in the black loveseat facing the end table? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0064_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "bookshelf",
+      "usage": {
+        "prompt_tokens": 631,
+        "completion_tokens": 3,
+        "total_tokens": 634,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 85,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-9f9899b8-8030-9eba-bd2d-b2cf910fabc7",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 8.450177207999332,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0064_00_808_1.json",
+      "completed_at": "2026-11-02T04:05:23.968853+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 0,
+      "ref_captions": [
+        "bookshelf",
+        "long short wooden brown bookshelf"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0077_00_819",
+      "config": "A_repeat",
+      "scene_id": "scene0077_00",
+      "qid": 819,
+      "question_type": "其他what/which",
+      "prompt": "What is right in front of the door? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0077_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "printer",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 2,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-1ec5e483-9253-9e53-a261-878322259a53",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.919031915999767,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0077_00_819_1.json",
+      "completed_at": "2026-11-02T04:05:22.437484+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 9,
+      "ref_captions": [
+        "black trash can",
+        "black cylindrical trash can"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0077_00_901",
+      "config": "A_repeat",
+      "scene_id": "scene0077_00",
+      "qid": 901,
+      "question_type": "位置",
+      "prompt": "Where is the trash can sitting? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0077_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "floor",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 2,
+        "total_tokens": 620,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-fbbab4f5-0462-921f-9559-129a67e1beed",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.5469955409998875,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0077_00_901_1.json",
+      "completed_at": "2026-11-02T04:05:22.066113+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 9,
+      "ref_captions": [
+        "between doors",
+        "between 2 doors"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0081_00_940",
+      "config": "A_repeat",
+      "scene_id": "scene0081_00",
+      "qid": 940,
+      "question_type": "计数",
+      "prompt": "How many small round tables are there? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0081_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "1",
+      "usage": {
+        "prompt_tokens": 619,
+        "completion_tokens": 2,
+        "total_tokens": 621,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 73,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-26715998-5248-99ac-9190-3fd4a01f9e6c",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.086412833000395,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0081_00_940_1.json",
+      "completed_at": "2026-11-02T04:05:21.605549+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 4,
+      "ref_captions": [
+        "3",
+        "3"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0,
+      "count_v2": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          3
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "3",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "3",
+            "count": 3,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1
+      }
+    },
+    {
+      "cell_id": "A_repeat_scene0081_00_956",
+      "config": "A_repeat",
+      "scene_id": "scene0081_00",
+      "qid": 956,
+      "question_type": "其他问句",
+      "prompt": "The couch corner is by what? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0081_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "table",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 2,
+        "total_tokens": 620,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-43be21a4-63ab-9aa8-99bf-64cee3f4fda0",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.118555334000121,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0081_00_956_1.json",
+      "completed_at": "2026-11-02T04:05:22.635701+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 0,
+      "ref_captions": [
+        "ottoman",
+        "brown round wooden table and small rectangular red ottoman"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0081_00_958",
+      "config": "A_repeat",
+      "scene_id": "scene0081_00",
+      "qid": 958,
+      "question_type": "其他问句",
+      "prompt": "The rounded table is by what? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0081_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "sofa",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 3,
+        "total_tokens": 621,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-ee69a26b-b575-9eab-ae88-577fb629cc86",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.115839334000157,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0081_00_958_1.json",
+      "completed_at": "2026-11-02T04:05:22.635625+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 4,
+      "ref_captions": [
+        "couch",
+        "table"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0084_00_1010",
+      "config": "A_repeat",
+      "scene_id": "scene0084_00",
+      "qid": 1010,
+      "question_type": "其他what/which",
+      "prompt": "What is the yellow sign? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0084_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "caution sign",
+      "usage": {
+        "prompt_tokens": 617,
+        "completion_tokens": 4,
+        "total_tokens": 621,
+        "completion_tokens_details": {
+          "text_tokens": 4
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 71,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-8385b4ae-f3d2-9d7c-adbc-a7ca084056e9",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.569895958000416,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0084_00_1010_1.json",
+      "completed_at": "2026-11-02T04:05:21.089249+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 27,
+      "ref_captions": [
+        "caution sign",
+        "wet floor sign"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0084_00_1060",
+      "config": "A_repeat",
+      "scene_id": "scene0084_00",
+      "qid": 1060,
+      "question_type": "颜色",
+      "prompt": "What color is the seat? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0084_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "white",
+      "usage": {
+        "prompt_tokens": 617,
+        "completion_tokens": 2,
+        "total_tokens": 619,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 71,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-7d66eb62-5d3b-9732-a620-efc25dd37280",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 4.869854208000106,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0084_00_1060_1.json",
+      "completed_at": "2026-11-02T04:05:25.935273+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 29,
+      "ref_captions": [
+        "white",
+        "white"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0084_00_1061",
+      "config": "A_repeat",
+      "scene_id": "scene0084_00",
+      "qid": 1061,
+      "question_type": "其他问句",
+      "prompt": "In what part of the shower is the seat located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0084_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "corner",
+      "usage": {
+        "prompt_tokens": 622,
+        "completion_tokens": 2,
+        "total_tokens": 624,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 76,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-10b6f778-cafa-9ddd-8e7f-9271506e1f71",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.6942219590000605,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0084_00_1061_1.json",
+      "completed_at": "2026-11-02T04:05:26.792092+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 29,
+      "ref_captions": [
+        "right back corner",
+        "right side in corner"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0084_00_1069",
+      "config": "A_repeat",
+      "scene_id": "scene0084_00",
+      "qid": 1069,
+      "question_type": "计数",
+      "prompt": "How many sinks does the bathroom counter have? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0084_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "2",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 2,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-36559d55-2ea4-9e97-9532-ace9fb4c6b0f",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.211669583000003,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0084_00_1069_1.json",
+      "completed_at": "2026-11-02T04:05:26.828880+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 24,
+      "ref_captions": [
+        "1",
+        "1"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0,
+      "count_v2": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1
+      }
+    },
+    {
+      "cell_id": "A_repeat_scene0084_00_1076",
+      "config": "A_repeat",
+      "scene_id": "scene0084_00",
+      "qid": 1076,
+      "question_type": "位置",
+      "prompt": "Where are these rolls of toilet paper in green and white wrapper? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0084_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "on the sink counter",
+      "usage": {
+        "prompt_tokens": 624,
+        "completion_tokens": 5,
+        "total_tokens": 629,
+        "completion_tokens_details": {
+          "text_tokens": 5
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 78,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-dc3f286d-6077-919d-beb8-51c9f64a0e1d",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.732103082999856,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0084_00_1076_1.json",
+      "completed_at": "2026-11-02T04:05:27.418598+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 30,
+      "ref_captions": [
+        "on bathroom counter",
+        "in toilet paper dispenser"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0086_00_1090",
+      "config": "A_repeat",
+      "scene_id": "scene0086_00",
+      "qid": 1090,
+      "question_type": "其他问句",
+      "prompt": "In what color is the bathroom door for a stall? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0086_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": " beige",
+      "usage": {
+        "prompt_tokens": 622,
+        "completion_tokens": 2,
+        "total_tokens": 624,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 76,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-f818816f-cfe9-9cf3-a37c-eaff98534433",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.004151250000177,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0086_00_1090_1.json",
+      "completed_at": "2026-11-02T04:05:27.077920+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 10,
+      "ref_captions": [
+        "brown color",
+        "beige"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0086_00_1101",
+      "config": "A_repeat",
+      "scene_id": "scene0086_00",
+      "qid": 1101,
+      "question_type": "位置",
+      "prompt": "Where is the paper towel dispenser located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0086_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "near the sinks",
+      "usage": {
+        "prompt_tokens": 619,
+        "completion_tokens": 4,
+        "total_tokens": 623,
+        "completion_tokens_details": {
+          "text_tokens": 4
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 73,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-a7b66967-ac0b-9027-b825-d06b87a4a9d8",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.257717791999312,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0086_00_1101_1.json",
+      "completed_at": "2026-11-02T04:05:27.706314+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 17,
+      "ref_captions": [
+        "above sink",
+        "near sinks"
+      ],
+      "strict_em": 0,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0086_00_1179",
+      "config": "A_repeat",
+      "scene_id": "scene0086_00",
+      "qid": 1179,
+      "question_type": "其他what/which",
+      "prompt": "What is present in front of the sinks? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0086_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "floor",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 2,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-21d57c75-2b05-9c1c-8016-aef500d8ed2c",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.243655875000513,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0086_00_1179_1.json",
+      "completed_at": "2026-11-02T04:05:28.890359+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 8,
+      "ref_captions": [
+        "door",
+        "white door"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0088_00_1247",
+      "config": "A_repeat",
+      "scene_id": "scene0088_00",
+      "qid": 1247,
+      "question_type": "颜色",
+      "prompt": "What color office chair sits behind the large wooden conference table? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0088_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "black",
+      "usage": {
+        "prompt_tokens": 623,
+        "completion_tokens": 2,
+        "total_tokens": 625,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 77,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-3fa4f6cb-5712-938a-bab8-d508db058a8f",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.063432957999794,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0088_00_1247_1.json",
+      "completed_at": "2026-11-02T04:05:28.710619+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 10,
+      "ref_captions": [
+        "black",
+        "black"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0088_00_1263",
+      "config": "A_repeat",
+      "scene_id": "scene0088_00",
+      "qid": 1263,
+      "question_type": "其他问句",
+      "prompt": "In what part of the room is the whiteboard located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0088_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "back wall",
+      "usage": {
+        "prompt_tokens": 623,
+        "completion_tokens": 3,
+        "total_tokens": 626,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 77,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-3960eeaa-4c56-923d-90f0-aa386b956252",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.986508541999683,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0088_00_1263_1.json",
+      "completed_at": "2026-11-02T04:05:29.804284+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 31,
+      "ref_captions": [
+        "upper left hand corner",
+        "corner"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0088_00_1289",
+      "config": "A_repeat",
+      "scene_id": "scene0088_00",
+      "qid": 1289,
+      "question_type": "其他what/which",
+      "prompt": "What is on either side of the table? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0088_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "chairs",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 3,
+        "total_tokens": 623,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-8bb3598f-8c02-9392-9fdf-397fbf208ab0",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.323652291999679,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0088_00_1289_1.json",
+      "completed_at": "2026-11-02T04:05:30.984870+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 1,
+      "ref_captions": [
+        "chairs",
+        "chair"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0088_00_1305",
+      "config": "A_repeat",
+      "scene_id": "scene0088_00",
+      "qid": 1305,
+      "question_type": "其他what/which",
+      "prompt": "What is at the head of the table by the pulled out chair? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0088_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "chair",
+      "usage": {
+        "prompt_tokens": 625,
+        "completion_tokens": 2,
+        "total_tokens": 627,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 79,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-e103ea12-c852-93da-924d-3d338e2a0c2c",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.971017625000059,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0088_00_1305_1.json",
+      "completed_at": "2026-11-02T04:05:31.944915+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 5,
+      "ref_captions": [
+        "office table",
+        "chair"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0088_00_1319",
+      "config": "A_repeat",
+      "scene_id": "scene0088_00",
+      "qid": 1319,
+      "question_type": "其他what/which",
+      "prompt": "What do you do in the room? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0088_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "meet",
+      "usage": {
+        "prompt_tokens": 619,
+        "completion_tokens": 2,
+        "total_tokens": 621,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 73,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-2f1360b7-913f-99c3-bb60-a05b28035261",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 8.63165512500018,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0088_00_1319_1.json",
+      "completed_at": "2026-11-02T04:05:33.493946+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 10,
+      "ref_captions": [
+        "hold meetings",
+        "attend meeting"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0131_00_1456",
+      "config": "A_repeat",
+      "scene_id": "scene0131_00",
+      "qid": 1456,
+      "question_type": "计数",
+      "prompt": "How many black office chairs are in front of a messy stack of papers? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0131_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "1",
+      "usage": {
+        "prompt_tokens": 626,
+        "completion_tokens": 2,
+        "total_tokens": 628,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 80,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-95fc2233-bd84-9acd-8154-5f60c3227a42",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.416262749999987,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0131_00_1456_1.json",
+      "completed_at": "2026-11-02T04:05:31.356274+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 2,
+      "ref_captions": [
+        "2",
+        "5"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0,
+      "count_v2": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2,
+          5
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "5",
+            "count": 5,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1
+      }
+    },
+    {
+      "cell_id": "A_repeat_scene0139_00_1514",
+      "config": "A_repeat",
+      "scene_id": "scene0139_00",
+      "qid": 1514,
+      "question_type": "其他what/which",
+      "prompt": "What is above the silver cabinet? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0139_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "shelf",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 2,
+        "total_tokens": 620,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-976dbd73-00ec-92b0-ae60-d7e0939d603b",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.542276582999875,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0139_00_1514_1.json",
+      "completed_at": "2026-11-02T04:05:33.346129+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 7,
+      "ref_captions": [
+        "vent",
+        "pipe"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0139_00_1520",
+      "config": "A_repeat",
+      "scene_id": "scene0139_00",
+      "qid": 1520,
+      "question_type": "其他what/which",
+      "prompt": "What is found below the shelf? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0139_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "sink",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 2,
+        "total_tokens": 620,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-b26d6b0a-f78d-97bc-8b79-49ffbc830174",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.575792792000357,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0139_00_1520_1.json",
+      "completed_at": "2026-11-02T04:05:34.412613+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 1,
+      "ref_captions": [
+        "sink and washing machine",
+        "washing machines and sink"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0146_00_1598",
+      "config": "A_repeat",
+      "scene_id": "scene0146_00",
+      "qid": 1598,
+      "question_type": "其他what/which",
+      "prompt": "What is left of the toilet paper? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0146_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "toilet",
+      "usage": {
+        "prompt_tokens": 619,
+        "completion_tokens": 3,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 73,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-67855ccf-630a-906b-903f-8ffb0bad0c29",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.857259917000192,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0146_00_1598_1.json",
+      "completed_at": "2026-11-02T04:05:33.941769+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 0,
+      "ref_captions": [
+        "silver rectangular trash can",
+        "trash can"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0149_00_1607",
+      "config": "A_repeat",
+      "scene_id": "scene0149_00",
+      "qid": 1607,
+      "question_type": "位置",
+      "prompt": "Where is the chair located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0149_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "kitchen",
+      "usage": {
+        "prompt_tokens": 617,
+        "completion_tokens": 3,
+        "total_tokens": 620,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 71,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-14670f41-9ff6-970e-958d-d9477b591e3c",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.972774333000416,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0149_00_1607_1.json",
+      "completed_at": "2026-11-02T04:05:33.398653+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 12,
+      "ref_captions": [
+        "by black table",
+        "left of table"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0149_00_1616",
+      "config": "A_repeat",
+      "scene_id": "scene0149_00",
+      "qid": 1616,
+      "question_type": "其他what/which",
+      "prompt": "What is above and between the stove and refrigerator? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0149_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "microwave",
+      "usage": {
+        "prompt_tokens": 621,
+        "completion_tokens": 3,
+        "total_tokens": 624,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 75,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-ae58cf63-7a8f-98f2-8d77-00ad050262ce",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.94283062500017,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0149_00_1616_1.json",
+      "completed_at": "2026-11-02T04:05:34.658475+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 1,
+      "ref_captions": [
+        "cabinet",
+        "cabinets and microwave"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0149_00_1624",
+      "config": "A_repeat",
+      "scene_id": "scene0149_00",
+      "qid": 1624,
+      "question_type": "其他what/which",
+      "prompt": "What surrounds the sink? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0149_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "countertop",
+      "usage": {
+        "prompt_tokens": 616,
+        "completion_tokens": 4,
+        "total_tokens": 620,
+        "completion_tokens_details": {
+          "text_tokens": 4
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 70,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-cbecd11b-c6db-9438-adae-aa538a96e05a",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.79681037499995,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0149_00_1624_1.json",
+      "completed_at": "2026-11-02T04:05:35.517212+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 0,
+      "ref_captions": [
+        "kitchen counter",
+        "counter"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0164_00_1689",
+      "config": "A_repeat",
+      "scene_id": "scene0164_00",
+      "qid": 1689,
+      "question_type": "其他what/which",
+      "prompt": "What is on the counter to the right of refrigerator? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0164_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "toaster",
+      "usage": {
+        "prompt_tokens": 622,
+        "completion_tokens": 3,
+        "total_tokens": 625,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 76,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-dc2b6849-b01d-92b0-b1d5-3f1ff52ee8e3",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.810486959000627,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0164_00_1689_1.json",
+      "completed_at": "2026-11-02T04:05:35.715671+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 16,
+      "ref_captions": [
+        "water bottle",
+        "blue water bottle"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0164_00_1730",
+      "config": "A_repeat",
+      "scene_id": "scene0164_00",
+      "qid": 1730,
+      "question_type": "位置",
+      "prompt": "Where is the tan counter located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0164_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "kitchen",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 3,
+        "total_tokens": 621,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-910fc2fa-0f9f-9526-b14d-e63ba9edc4b7",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 8.008344416999535,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0164_00_1730_1.json",
+      "completed_at": "2026-11-02T04:05:37.817154+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 0,
+      "ref_captions": [
+        "all around kitchen",
+        "on top of cabinets"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0169_00_1819",
+      "config": "A_repeat",
+      "scene_id": "scene0169_00",
+      "qid": 1819,
+      "question_type": "颜色",
+      "prompt": "What colors is the picture above the counter? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0169_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "white",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 2,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-f02b11d4-f9bd-954d-a66c-5fb37471c3b7",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.285812375000205,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0169_00_1819_1.json",
+      "completed_at": "2026-11-02T04:05:37.276831+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 9,
+      "ref_captions": [
+        "blue and gold",
+        "blue and orange"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0169_00_1826",
+      "config": "A_repeat",
+      "scene_id": "scene0169_00",
+      "qid": 1826,
+      "question_type": "位置",
+      "prompt": "Where is the black plastic chair with a metal frame located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0169_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "near the cabinet",
+      "usage": {
+        "prompt_tokens": 623,
+        "completion_tokens": 4,
+        "total_tokens": 627,
+        "completion_tokens_details": {
+          "text_tokens": 4
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 77,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-757a74a5-eee6-9bd8-ba52-7d7db520dc43",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 4.901784249999764,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0169_00_1826_1.json",
+      "completed_at": "2026-11-02T04:05:36.270100+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 6,
+      "ref_captions": [
+        "at end of table",
+        "surrounding middle table"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0187_00_1845",
+      "config": "A_repeat",
+      "scene_id": "scene0187_00",
+      "qid": 1845,
+      "question_type": "位置",
+      "prompt": "Where is the green seat located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0187_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "under table",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 3,
+        "total_tokens": 621,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-cab23961-ed82-9ddc-a113-9ebdaf240d8b",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.12731870800053,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0187_00_1845_1.json",
+      "completed_at": "2026-11-02T04:05:39.080516+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 5,
+      "ref_captions": [
+        "bottom end of square table",
+        "next to white table in middle of room"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0193_00_1878",
+      "config": "A_repeat",
+      "scene_id": "scene0193_00",
+      "qid": 1878,
+      "question_type": "其他what/which",
+      "prompt": "What is the purpose of the patio door? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0193_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "Access outdoors",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 3,
+        "total_tokens": 623,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-748926ad-deca-9827-978d-d846097b2668",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.542580792000081,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0193_00_1878_1.json",
+      "completed_at": "2026-11-02T04:05:39.901811+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 13,
+      "ref_captions": [
+        "to aerate work room",
+        "bathroom door"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0196_00_1927",
+      "config": "A_repeat",
+      "scene_id": "scene0196_00",
+      "qid": 1927,
+      "question_type": "计数",
+      "prompt": "How many rectangular table are put together to make up the table near the door? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0196_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "2",
+      "usage": {
+        "prompt_tokens": 627,
+        "completion_tokens": 2,
+        "total_tokens": 629,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 81,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-17a17ed2-c71c-9133-8900-b139804f5b0b",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.510530083000049,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0196_00_1927_1.json",
+      "completed_at": "2026-11-02T04:05:39.922656+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 1,
+      "ref_captions": [
+        "2 rectangual tables",
+        "1"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0,
+      "count_v2": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1,
+          2
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 rectangual tables",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "1",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1
+      }
+    },
+    {
+      "cell_id": "A_repeat_scene0203_00_1946",
+      "config": "A_repeat",
+      "scene_id": "scene0203_00",
+      "qid": 1946,
+      "question_type": "计数",
+      "prompt": "How many shelves does the bookshelf have? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0203_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "4",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 2,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-f329bc80-24c2-9f41-9b59-9c56c260e876",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.3959105419999105,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0203_00_1946_1.json",
+      "completed_at": "2026-11-02T04:05:39.901650+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 42,
+      "ref_captions": [
+        "5 shelves",
+        "5 shelves"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0,
+      "count_v2": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          5
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "5 shelves",
+            "count": 5,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "5 shelves",
+            "count": 5,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 4,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1
+      }
+    },
+    {
+      "cell_id": "A_repeat_scene0203_00_1982",
+      "config": "A_repeat",
+      "scene_id": "scene0203_00",
+      "qid": 1982,
+      "question_type": "颜色",
+      "prompt": "What color is the shoe rack? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0203_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "black",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 2,
+        "total_tokens": 620,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-7766e4d8-be43-9b3f-ada5-51ae10ebab04",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.72642900000028,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0203_00_1982_1.json",
+      "completed_at": "2026-11-02T04:05:40.678258+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 6,
+      "ref_captions": [
+        "brown",
+        "brown shoe rack"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0208_00_2107",
+      "config": "A_repeat",
+      "scene_id": "scene0208_00",
+      "qid": 2107,
+      "question_type": "其他what/which",
+      "prompt": "What type of magazine rack is at the end of the book shelf closest to the wall? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0208_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "floor-standing",
+      "usage": {
+        "prompt_tokens": 629,
+        "completion_tokens": 3,
+        "total_tokens": 632,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 83,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-0cdb7354-9b41-98be-9315-4442047cafca",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.581745958000283,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0208_00_2107_1.json",
+      "completed_at": "2026-11-02T04:05:41.999834+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 12,
+      "ref_captions": [
+        "tall cylindrical book rack",
+        "left most 1"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0208_00_2134",
+      "config": "A_repeat",
+      "scene_id": "scene0208_00",
+      "qid": 2134,
+      "question_type": "其他what/which",
+      "prompt": "What is atop the table? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0208_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "Books",
+      "usage": {
+        "prompt_tokens": 617,
+        "completion_tokens": 2,
+        "total_tokens": 619,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 71,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-27024d2d-964c-95d9-84e0-16e02f7270a1",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.8934981669999615,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0208_00_2134_1.json",
+      "completed_at": "2026-11-02T04:05:40.564978+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 4,
+      "ref_captions": [
+        "books",
+        "books"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0221_00_2159",
+      "config": "A_repeat",
+      "scene_id": "scene0221_00",
+      "qid": 2159,
+      "question_type": "位置",
+      "prompt": "Where is the white pillow placed? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0221_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "on the bed",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 4,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 4
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-aaa5baa4-991e-9c13-837c-76bcc8815700",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.670996082999409,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0221_00_2159_1.json",
+      "completed_at": "2026-11-02T04:05:42.192265+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 7,
+      "ref_captions": [
+        "next to another same pillow",
+        "near headboard of both beds"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0221_00_2234",
+      "config": "A_repeat",
+      "scene_id": "scene0221_00",
+      "qid": 2234,
+      "question_type": "其他what/which",
+      "prompt": "What is the cabinet to the left of in the room? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0221_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "bed",
+      "usage": {
+        "prompt_tokens": 623,
+        "completion_tokens": 2,
+        "total_tokens": 625,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 77,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-f379229f-6bba-9398-841c-4e40b90addcb",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.59469270900081,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0221_00_2234_1.json",
+      "completed_at": "2026-11-02T04:05:43.315413+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 3,
+      "ref_captions": [
+        "to left of first bed",
+        "office chair"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0221_00_2241",
+      "config": "A_repeat",
+      "scene_id": "scene0221_00",
+      "qid": 2241,
+      "question_type": "其他what/which",
+      "prompt": "What is the desk to the right of the office desk made from? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0221_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "wood",
+      "usage": {
+        "prompt_tokens": 625,
+        "completion_tokens": 2,
+        "total_tokens": 627,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 79,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-aa05bae1-45e4-9a58-af1e-f1f47b914f3e",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.4987419999997655,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0221_00_2241_1.json",
+      "completed_at": "2026-11-02T04:05:41.773719+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 10,
+      "ref_captions": [
+        "wooden desk",
+        "table"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0221_00_2247",
+      "config": "A_repeat",
+      "scene_id": "scene0221_00",
+      "qid": 2247,
+      "question_type": "位置",
+      "prompt": "Where is the hotel room bed closest to the entrance door? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0221_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "Frame 123",
+      "usage": {
+        "prompt_tokens": 623,
+        "completion_tokens": 6,
+        "total_tokens": 629,
+        "completion_tokens_details": {
+          "text_tokens": 6
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 77,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-79c0e679-b2db-9f03-b329-d74f0ef4b88e",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 4.752459457999976,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0221_00_2247_1.json",
+      "completed_at": "2026-11-02T04:05:42.034967+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 7,
+      "ref_captions": [
+        "on left side of room to left of nightstand",
+        "left side of room"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0231_00_2376",
+      "config": "A_repeat",
+      "scene_id": "scene0231_00",
+      "qid": 2376,
+      "question_type": "位置",
+      "prompt": "Where is the kitchen cabinet? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0231_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "kitchen",
+      "usage": {
+        "prompt_tokens": 617,
+        "completion_tokens": 3,
+        "total_tokens": 620,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 71,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-2f3842d2-407e-9667-b5b8-820028b0d974",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.791382124999473,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0231_00_2376_1.json",
+      "completed_at": "2026-11-02T04:05:44.618446+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 46,
+      "ref_captions": [
+        "above counter to left of range hood",
+        "in kitchen against walls"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0231_00_2393",
+      "config": "A_repeat",
+      "scene_id": "scene0231_00",
+      "qid": 2393,
+      "question_type": "位置",
+      "prompt": "Where is the brown wooden chair located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0231_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "kitchen",
+      "usage": {
+        "prompt_tokens": 619,
+        "completion_tokens": 3,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 73,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-f60624b6-1838-9dd6-ac24-e8c226c1479e",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 8.712454208000054,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0231_00_2393_1.json",
+      "completed_at": "2026-11-02T04:05:47.799883+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 39,
+      "ref_captions": [
+        "to right of red chair",
+        "next to fireplace"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0231_00_2394",
+      "config": "A_repeat",
+      "scene_id": "scene0231_00",
+      "qid": 2394,
+      "question_type": "其他what/which",
+      "prompt": "What is the kitchen cabinet on the far wall on the right? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0231_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "sink",
+      "usage": {
+        "prompt_tokens": 624,
+        "completion_tokens": 2,
+        "total_tokens": 626,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 78,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-7ec494e7-70e1-932a-84c8-64bc1c8fb4ff",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 4.906126666000091,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0231_00_2394_1.json",
+      "completed_at": "2026-11-02T04:05:44.823148+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 46,
+      "ref_captions": [
+        "cabinet with 2 doors and drawer",
+        "cherry wood kitchen cabinet"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0231_00_2448",
+      "config": "A_repeat",
+      "scene_id": "scene0231_00",
+      "qid": 2448,
+      "question_type": "其他问句",
+      "prompt": "To what side of the sink is the kitchen cabinet located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0231_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "left",
+      "usage": {
+        "prompt_tokens": 623,
+        "completion_tokens": 2,
+        "total_tokens": 625,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 77,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-5c684f7f-c41d-9330-9d56-6a49e28470eb",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.745585208999728,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0231_00_2448_1.json",
+      "completed_at": "2026-11-02T04:05:45.663135+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 49,
+      "ref_captions": [
+        "left side of sink",
+        "left and right sides"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0231_00_2459",
+      "config": "A_repeat",
+      "scene_id": "scene0231_00",
+      "qid": 2459,
+      "question_type": "颜色",
+      "prompt": "What color is the doorknob on the white door in the center of the room? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0231_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "Silver",
+      "usage": {
+        "prompt_tokens": 629,
+        "completion_tokens": 2,
+        "total_tokens": 631,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 83,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-0358f037-ce8d-927f-8966-8df40ba042dd",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.635712165999394,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0231_00_2459_1.json",
+      "completed_at": "2026-11-02T04:05:47.565587+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 74,
+      "ref_captions": [
+        "copper doorknob",
+        "copper doorknob"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0231_00_2490",
+      "config": "A_repeat",
+      "scene_id": "scene0231_00",
+      "qid": 2490,
+      "question_type": "其他what/which",
+      "prompt": "What is on the wall to the left of the kitchen sink? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0231_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "window",
+      "usage": {
+        "prompt_tokens": 624,
+        "completion_tokens": 2,
+        "total_tokens": 626,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 78,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-44918524-6233-95cc-8e1b-90278b171d24",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 8.423985291999998,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0231_00_2490_1.json",
+      "completed_at": "2026-11-02T04:05:49.002804+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 57,
+      "ref_captions": [
+        "brown kitchen cabinet",
+        "cabinets"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0231_00_2531",
+      "config": "A_repeat",
+      "scene_id": "scene0231_00",
+      "qid": 2531,
+      "question_type": "其他what/which",
+      "prompt": "What is the armchair surrounded by? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0231_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "furniture",
+      "usage": {
+        "prompt_tokens": 619,
+        "completion_tokens": 3,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 73,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-37078840-8dc8-9d11-b623-3e3290253a27",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.373971583000639,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0231_00_2531_1.json",
+      "completed_at": "2026-11-02T04:05:48.063116+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 11,
+      "ref_captions": [
+        "trashcan and lamp",
+        "table and fireplace"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0231_00_2534",
+      "config": "A_repeat",
+      "scene_id": "scene0231_00",
+      "qid": 2534,
+      "question_type": "计数",
+      "prompt": "How many cups are by the rice cooker? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0231_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "2",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 2,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-bbd34f86-b831-9d39-8c9a-bda1d3440a43",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.417175292000138,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0231_00_2534_1.json",
+      "completed_at": "2026-11-02T04:05:49.198102+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 37,
+      "ref_captions": [
+        "2 cups",
+        "0"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0,
+      "count_v2": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          0,
+          2
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2 cups",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "0",
+            "count": 0,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1
+      }
+    },
+    {
+      "cell_id": "A_repeat_scene0246_00_2567",
+      "config": "A_repeat",
+      "scene_id": "scene0246_00",
+      "qid": 2567,
+      "question_type": "位置",
+      "prompt": "Where is the lamp located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0246_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "near the desk",
+      "usage": {
+        "prompt_tokens": 617,
+        "completion_tokens": 4,
+        "total_tokens": 621,
+        "completion_tokens_details": {
+          "text_tokens": 4
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 71,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-c31035e3-f223-965d-a726-b276d17c16d2",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.937104874999932,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0246_00_2567_1.json",
+      "completed_at": "2026-11-02T04:05:47.947112+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 1,
+      "ref_captions": [
+        "beside red curtains and black chair",
+        "next to bed"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0246_00_2582",
+      "config": "A_repeat",
+      "scene_id": "scene0246_00",
+      "qid": 2582,
+      "question_type": "其他what/which",
+      "prompt": "What is on the wall near the toilet? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0246_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "Towel",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 3,
+        "total_tokens": 623,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-be53c7f1-9cbc-984c-b63c-e7334acabea4",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.632411458999741,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0246_00_2582_1.json",
+      "completed_at": "2026-11-02T04:05:47.671824+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 11,
+      "ref_captions": [
+        "white cabinet",
+        "cabinet"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0246_00_2588",
+      "config": "A_repeat",
+      "scene_id": "scene0246_00",
+      "qid": 2588,
+      "question_type": "其他问句",
+      "prompt": "On what side of the table is the wicker chair located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0246_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "left",
+      "usage": {
+        "prompt_tokens": 624,
+        "completion_tokens": 2,
+        "total_tokens": 626,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 78,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-185d1b6e-3fe9-9fe1-81ff-777a68a0b170",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.633230708000156,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0246_00_2588_1.json",
+      "completed_at": "2026-11-02T04:05:47.831102+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 1,
+      "ref_captions": [
+        "on right side of table",
+        "behind"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0246_00_2590",
+      "config": "A_repeat",
+      "scene_id": "scene0246_00",
+      "qid": 2590,
+      "question_type": "位置",
+      "prompt": "Where is the white towel hanging in the bathroom? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0246_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "on a rack",
+      "usage": {
+        "prompt_tokens": 621,
+        "completion_tokens": 4,
+        "total_tokens": 625,
+        "completion_tokens_details": {
+          "text_tokens": 4
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 75,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-4fc41c3c-1330-9a3f-a3ef-2526cff6360b",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 4.962551874999917,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0246_00_2590_1.json",
+      "completed_at": "2026-11-02T04:05:48.288441+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 20,
+      "ref_captions": [
+        "on side of bathroom on hangar",
+        "by toilet"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0246_00_2611",
+      "config": "A_repeat",
+      "scene_id": "scene0246_00",
+      "qid": 2611,
+      "question_type": "颜色",
+      "prompt": "What color pillow is on the bed in front of the dark blue pillow? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0246_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "white",
+      "usage": {
+        "prompt_tokens": 626,
+        "completion_tokens": 2,
+        "total_tokens": 628,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 80,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-2b8263f2-7733-9983-9c7e-383f10c31d1f",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.925775583999894,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0246_00_2611_1.json",
+      "completed_at": "2026-11-02T04:05:52.554777+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 38,
+      "ref_captions": [
+        "blue",
+        "white"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0246_00_2629",
+      "config": "A_repeat",
+      "scene_id": "scene0246_00",
+      "qid": 2629,
+      "question_type": "其他问句",
+      "prompt": "The toilet is to the right of what? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0246_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "bed",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 2,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-096b88fb-2881-9ab8-9d37-3efbc09d25cd",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.6117300410005555,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0246_00_2629_1.json",
+      "completed_at": "2026-11-02T04:05:51.441029+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 6,
+      "ref_captions": [
+        "left of towel",
+        "cabinet"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0246_00_2635",
+      "config": "A_repeat",
+      "scene_id": "scene0246_00",
+      "qid": 2635,
+      "question_type": "其他what/which",
+      "prompt": "What is on the nightstand? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0246_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "lamp",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 2,
+        "total_tokens": 620,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-e711758e-242f-9440-814e-a705935621ee",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.519583624999541,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0246_00_2635_1.json",
+      "completed_at": "2026-11-02T04:05:52.189191+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 5,
+      "ref_captions": [
+        "red and white paper",
+        "white shaded lamp"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0249_00_2652",
+      "config": "A_repeat",
+      "scene_id": "scene0249_00",
+      "qid": 2652,
+      "question_type": "其他what/which",
+      "prompt": "What is left of the trash can? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0249_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "table",
+      "usage": {
+        "prompt_tokens": 619,
+        "completion_tokens": 2,
+        "total_tokens": 621,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 73,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-f7511deb-ebbe-9b06-b863-ff1580f45f25",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 9.818632874999821,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0249_00_2652_1.json",
+      "completed_at": "2026-11-02T04:05:57.395624+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 25,
+      "ref_captions": [
+        "rectangular table",
+        "table"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0249_00_2676",
+      "config": "A_repeat",
+      "scene_id": "scene0249_00",
+      "qid": 2676,
+      "question_type": "颜色",
+      "prompt": "What color is the chair in the conference room? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0249_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "red",
+      "usage": {
+        "prompt_tokens": 621,
+        "completion_tokens": 2,
+        "total_tokens": 623,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 75,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-8b480a97-e15d-96eb-846f-193bf2b39b4b",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.901463958000022,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0249_00_2676_1.json",
+      "completed_at": "2026-11-02T04:05:54.579555+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 6,
+      "ref_captions": [
+        "black chair",
+        "red chair"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0257_00_2797",
+      "config": "A_repeat",
+      "scene_id": "scene0257_00",
+      "qid": 2797,
+      "question_type": "颜色",
+      "prompt": "What color are the armrest of the chairs in the front row? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0257_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "Black",
+      "usage": {
+        "prompt_tokens": 625,
+        "completion_tokens": 2,
+        "total_tokens": 627,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 79,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-877d9927-358e-9431-8ae6-e1b157ea9092",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 9.232939708000231,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0257_00_2797_1.json",
+      "completed_at": "2026-11-02T04:05:57.037482+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 10,
+      "ref_captions": [
+        "brown armrests",
+        "brown"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0257_00_2810",
+      "config": "A_repeat",
+      "scene_id": "scene0257_00",
+      "qid": 2810,
+      "question_type": "位置",
+      "prompt": "Where is the table in relation to the green chair? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0257_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "in front of",
+      "usage": {
+        "prompt_tokens": 622,
+        "completion_tokens": 4,
+        "total_tokens": 626,
+        "completion_tokens_details": {
+          "text_tokens": 4
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 76,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-3670c336-2185-9e4e-8fd3-238cf614b5f4",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.2878550420000465,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0257_00_2810_1.json",
+      "completed_at": "2026-11-02T04:05:53.124289+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 2,
+      "ref_captions": [
+        "right side of green chair",
+        "on right side of green chair"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0257_00_2819",
+      "config": "A_repeat",
+      "scene_id": "scene0257_00",
+      "qid": 2819,
+      "question_type": "位置",
+      "prompt": "Where is the black cushioned object located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0257_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "classroom",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 3,
+        "total_tokens": 623,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-3ed4e13d-51b8-9f8c-8d75-f24021d34bed",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.81985479100058,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0257_00_2819_1.json",
+      "completed_at": "2026-11-02T04:05:54.771279+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 32,
+      "ref_captions": [
+        "behind green chair",
+        "left of blackboard"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0277_00_2846",
+      "config": "A_repeat",
+      "scene_id": "scene0277_00",
+      "qid": 2846,
+      "question_type": "颜色",
+      "prompt": "What color is the cover on the mattress? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0277_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "blue",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 2,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-9d07e7d5-1dea-974b-acba-069218490d12",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 4.721931916999893,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0277_00_2846_1.json",
+      "completed_at": "2026-11-02T04:05:52.789922+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 1,
+      "ref_captions": [
+        "navy blue cover",
+        "blue"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0277_00_2852",
+      "config": "A_repeat",
+      "scene_id": "scene0277_00",
+      "qid": 2852,
+      "question_type": "计数",
+      "prompt": "How many trash cans are present in front of the radiator? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0277_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "1",
+      "usage": {
+        "prompt_tokens": 623,
+        "completion_tokens": 2,
+        "total_tokens": 625,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 77,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-8094afdb-72ba-9a19-b918-1f7802318865",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.639962167000704,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0277_00_2852_1.json",
+      "completed_at": "2026-11-02T04:05:55.938624+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 12,
+      "ref_captions": [
+        "1 trash can",
+        "2 of them"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0,
+      "count_v2": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          1,
+          2
+        ],
+        "conflict": true,
+        "reference_stratum": "conflicting",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "1 trash can",
+            "count": 1,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2 of them",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 1,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1
+      }
+    },
+    {
+      "cell_id": "A_repeat_scene0307_00_2967",
+      "config": "A_repeat",
+      "scene_id": "scene0307_00",
+      "qid": 2967,
+      "question_type": "计数",
+      "prompt": "How many tiers does the shelf on the right or a chair have? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0307_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "3",
+      "usage": {
+        "prompt_tokens": 625,
+        "completion_tokens": 2,
+        "total_tokens": 627,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 79,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-7374feb2-63a9-9599-afc7-b6549c33f8c2",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.452601541999684,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0307_00_2967_1.json",
+      "completed_at": "2026-11-02T04:05:55.467563+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 15,
+      "ref_captions": [
+        "5 tiers",
+        "5"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0,
+      "count_v2": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          5
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "5 tiers",
+            "count": 5,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "5",
+            "count": 5,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 3,
+        "answer_status": "ok",
+        "correct": false,
+        "denominator_weight": 1
+      }
+    },
+    {
+      "cell_id": "A_repeat_scene0307_00_2970",
+      "config": "A_repeat",
+      "scene_id": "scene0307_00",
+      "qid": 2970,
+      "question_type": "其他what/which",
+      "prompt": "What is just to the right of a bank of windows? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0307_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "door",
+      "usage": {
+        "prompt_tokens": 623,
+        "completion_tokens": 2,
+        "total_tokens": 625,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 77,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-315e8959-9205-9e27-b12e-48ff59545315",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.4096419170000445,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0307_00_2970_1.json",
+      "completed_at": "2026-11-02T04:05:54.614150+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 17,
+      "ref_captions": [
+        "refrigerator",
+        "cabinet"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0316_00_3045",
+      "config": "A_repeat",
+      "scene_id": "scene0316_00",
+      "qid": 3045,
+      "question_type": "其他what/which",
+      "prompt": "What is next to the white interior door? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0316_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "armchair",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 3,
+        "total_tokens": 623,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-5e44144b-febf-9ac0-9db7-b0720d3abb8b",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 8.440517707999788,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0316_00_3045_1.json",
+      "completed_at": "2026-11-02T04:05:59.893093+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 2,
+      "ref_captions": [
+        "brown armchair",
+        "brown armchair"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0328_00_3080",
+      "config": "A_repeat",
+      "scene_id": "scene0328_00",
+      "qid": 3080,
+      "question_type": "其他what/which",
+      "prompt": "What does the embelzel sink appear to be? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0328_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "sink",
+      "usage": {
+        "prompt_tokens": 622,
+        "completion_tokens": 2,
+        "total_tokens": 624,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 76,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-eb6352f3-b313-9410-aec4-7126315a264a",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.662540499999523,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0328_00_3080_1.json",
+      "completed_at": "2026-11-02T04:05:57.864264+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 8,
+      "ref_captions": [
+        "it appears to be empty",
+        "below window"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0328_00_3087",
+      "config": "A_repeat",
+      "scene_id": "scene0328_00",
+      "qid": 3087,
+      "question_type": "颜色",
+      "prompt": "What color is the wooden unit above the kitchen work surface? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0328_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "Brown",
+      "usage": {
+        "prompt_tokens": 623,
+        "completion_tokens": 2,
+        "total_tokens": 625,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 77,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-cc19efd9-268f-9430-b023-628aceb84c6b",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 4.848047874999793,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0328_00_3087_1.json",
+      "completed_at": "2026-11-02T04:05:57.407102+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 19,
+      "ref_captions": [
+        "dark brown",
+        "cherry"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0328_00_3088",
+      "config": "A_repeat",
+      "scene_id": "scene0328_00",
+      "qid": 3088,
+      "question_type": "其他what/which",
+      "prompt": "What do the knobs on the brown wooden unit have? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0328_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "Labels",
+      "usage": {
+        "prompt_tokens": 622,
+        "completion_tokens": 2,
+        "total_tokens": 624,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 76,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-14f6df16-9af4-9440-bf9a-1926c6a2012f",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.50329416600016,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0328_00_3088_1.json",
+      "completed_at": "2026-11-02T04:05:59.300238+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 7,
+      "ref_captions": [
+        "gold knobs",
+        "gray rectangular knobs"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0338_00_3178",
+      "config": "A_repeat",
+      "scene_id": "scene0338_00",
+      "qid": 3178,
+      "question_type": "其他what/which",
+      "prompt": "What sits near the wall to the right of some cardboard boxes? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0338_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "trash can",
+      "usage": {
+        "prompt_tokens": 624,
+        "completion_tokens": 3,
+        "total_tokens": 627,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 78,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-217392c8-35c3-911d-8af0-10010b80bf4c",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 8.331967249999252,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0338_00_3178_1.json",
+      "completed_at": "2026-11-02T04:06:01.467135+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 2,
+      "ref_captions": [
+        "copier",
+        "black cabinet"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0351_00_3312",
+      "config": "A_repeat",
+      "scene_id": "scene0351_00",
+      "qid": 3312,
+      "question_type": "位置",
+      "prompt": "Where is the keyboard located in the back of the room? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0351_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "on the desk near the window",
+      "usage": {
+        "prompt_tokens": 623,
+        "completion_tokens": 7,
+        "total_tokens": 630,
+        "completion_tokens_details": {
+          "text_tokens": 7
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 77,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-e2cd7b16-cd64-9a30-8104-999529195cac",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.480751417000647,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0351_00_3312_1.json",
+      "completed_at": "2026-11-02T04:06:02.071480+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 12,
+      "ref_captions": [
+        "both sides of long desk",
+        "in front of monitor"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0351_00_3329",
+      "config": "A_repeat",
+      "scene_id": "scene0351_00",
+      "qid": 3329,
+      "question_type": "其他what/which",
+      "prompt": "What is the furthest monitor from the plant on the right side of the office desk? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0351_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "monitor on the left desk",
+      "usage": {
+        "prompt_tokens": 629,
+        "completion_tokens": 6,
+        "total_tokens": 635,
+        "completion_tokens_details": {
+          "text_tokens": 6
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 83,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-6a466035-7a94-9d8a-acd0-2b57cf26c9ae",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 9.398861458999818,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0351_00_3329_1.json",
+      "completed_at": "2026-11-02T04:06:04.021875+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 12,
+      "ref_captions": [
+        "black rectangular monitor",
+        "monitor nearest to window"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0382_00_3890",
+      "config": "A_repeat",
+      "scene_id": "scene0382_00",
+      "qid": 3890,
+      "question_type": "其他问句",
+      "prompt": "On what side of the window is the rectangular brown shelf located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0382_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "left",
+      "usage": {
+        "prompt_tokens": 624,
+        "completion_tokens": 2,
+        "total_tokens": 626,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 78,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-aeb59527-313c-913d-a724-c5b9e8031567",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 9.242186292000042,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0382_00_3890_1.json",
+      "completed_at": "2026-11-02T04:06:04.022047+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 1,
+      "ref_captions": [
+        "right",
+        "left side of window"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0382_00_3901",
+      "config": "A_repeat",
+      "scene_id": "scene0382_00",
+      "qid": 3901,
+      "question_type": "其他what/which",
+      "prompt": "What sits to the right of a desk? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0382_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "chair",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 2,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-63cacc36-062f-9731-b51f-35394f968465",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.995402667000235,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0382_00_3901_1.json",
+      "completed_at": "2026-11-02T04:06:02.472129+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 0,
+      "ref_captions": [
+        "shelf",
+        "shelf"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0389_00_3910",
+      "config": "A_repeat",
+      "scene_id": "scene0389_00",
+      "qid": 3910,
+      "question_type": "颜色",
+      "prompt": "What color is the tv set? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0389_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "black",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 2,
+        "total_tokens": 620,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-cd96f4fd-1e29-95b4-8bb5-e207ed7d1241",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.495561250000719,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0389_00_3910_1.json",
+      "completed_at": "2026-11-02T04:06:02.443548+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 5,
+      "ref_captions": [
+        "black",
+        "black"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0389_00_3952",
+      "config": "A_repeat",
+      "scene_id": "scene0389_00",
+      "qid": 3952,
+      "question_type": "其他what/which",
+      "prompt": "What is to the left of the door? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0389_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "bed",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 2,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-b9b12940-577a-9eff-bf12-e2e8f8e32906",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.500992416999907,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0389_00_3952_1.json",
+      "completed_at": "2026-11-02T04:06:03.542049+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 13,
+      "ref_captions": [
+        "trash can",
+        "large picture frame"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0389_00_3962",
+      "config": "A_repeat",
+      "scene_id": "scene0389_00",
+      "qid": 3962,
+      "question_type": "其他what/which",
+      "prompt": "What is under the top of a cabinet? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0389_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "television",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 3,
+        "total_tokens": 623,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-a5403647-54fe-9584-a521-2797238c5523",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.747416750000411,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0389_00_3962_1.json",
+      "completed_at": "2026-11-02T04:06:04.158182+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 6,
+      "ref_captions": [
+        "microwave",
+        "microwave"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0406_00_4046",
+      "config": "A_repeat",
+      "scene_id": "scene0406_00",
+      "qid": 4046,
+      "question_type": "其他what/which",
+      "prompt": "What type of bathtub is behind a shower curtain? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0406_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "soaking tub",
+      "usage": {
+        "prompt_tokens": 621,
+        "completion_tokens": 4,
+        "total_tokens": 625,
+        "completion_tokens_details": {
+          "text_tokens": 4
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 75,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-3743b107-7c72-98fe-b1ef-2f46f47fcae7",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 4.7908887499997945,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0406_00_4046_1.json",
+      "completed_at": "2026-11-02T04:06:02.207191+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 0,
+      "ref_captions": [
+        "white rectangular bathtub",
+        "white round bathtub"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0406_00_4053",
+      "config": "A_repeat",
+      "scene_id": "scene0406_00",
+      "qid": 4053,
+      "question_type": "其他what/which",
+      "prompt": "What is below a sink? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0406_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "cabinet",
+      "usage": {
+        "prompt_tokens": 617,
+        "completion_tokens": 3,
+        "total_tokens": 620,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 71,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-90b9df77-c413-99ea-ba33-8e192d8e4775",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.458968542000548,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0406_00_4053_1.json",
+      "completed_at": "2026-11-02T04:06:03.333295+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 4,
+      "ref_captions": [
+        "towel",
+        "counter"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0426_00_4275",
+      "config": "A_repeat",
+      "scene_id": "scene0426_00",
+      "qid": 4275,
+      "question_type": "位置",
+      "prompt": "Where does the black chair sit when you enter the door? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0426_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "near the door",
+      "usage": {
+        "prompt_tokens": 623,
+        "completion_tokens": 4,
+        "total_tokens": 627,
+        "completion_tokens_details": {
+          "text_tokens": 4
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 77,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-ea2e43fd-9ee8-9c5c-9c61-d415ad37d536",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 4.7075608750001265,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0426_00_4275_1.json",
+      "completed_at": "2026-11-02T04:06:04.021731+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 1,
+      "ref_captions": [
+        "2",
+        "directly in front"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0426_00_4295",
+      "config": "A_repeat",
+      "scene_id": "scene0426_00",
+      "qid": 4295,
+      "question_type": "位置",
+      "prompt": "Where is the tall lamp located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0426_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "near the door",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 4,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 4
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-fc6be55e-cf8a-994a-a382-ea4fe78fd33e",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.165668665999874,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0426_00_4295_1.json",
+      "completed_at": "2026-11-02T04:06:05.069572+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 1,
+      "ref_captions": [
+        "between 2 chairs",
+        "in front of closet doors"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0426_00_4362",
+      "config": "A_repeat",
+      "scene_id": "scene0426_00",
+      "qid": 4362,
+      "question_type": "位置",
+      "prompt": "Where is the pillow on the side of the bed? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0426_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "on the bed",
+      "usage": {
+        "prompt_tokens": 622,
+        "completion_tokens": 4,
+        "total_tokens": 626,
+        "completion_tokens_details": {
+          "text_tokens": 4
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 76,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-a0d1a27f-1a39-9909-9f1f-5ee49bcf059a",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.9900535829992805,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0426_00_4362_1.json",
+      "completed_at": "2026-11-02T04:06:07.470411+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 0,
+      "ref_captions": [
+        "edge",
+        "northern sides"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0426_00_4367",
+      "config": "A_repeat",
+      "scene_id": "scene0426_00",
+      "qid": 4367,
+      "question_type": "其他what/which",
+      "prompt": "What instrument is located at the top of the bed on the right hand side of the table? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0426_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "keyboard",
+      "usage": {
+        "prompt_tokens": 630,
+        "completion_tokens": 2,
+        "total_tokens": 632,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 84,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-e01e2d1e-a92a-9618-b5d1-7bc251e57d41",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.045214750000014,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0426_00_4367_1.json",
+      "completed_at": "2026-11-02T04:06:09.128143+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 28,
+      "ref_captions": [
+        "keyboard piano",
+        "keyboard piano"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0430_00_4415",
+      "config": "A_repeat",
+      "scene_id": "scene0430_00",
+      "qid": 4415,
+      "question_type": "其他问句",
+      "prompt": "How is the chair facing the table? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0430_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "Towards",
+      "usage": {
+        "prompt_tokens": 619,
+        "completion_tokens": 2,
+        "total_tokens": 621,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 73,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-80a9b07d-bd59-9ce0-a4b4-0c6485abbb52",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 8.910946707999756,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0430_00_4415_1.json",
+      "completed_at": "2026-11-02T04:06:11.129770+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 2,
+      "ref_captions": [
+        "surrounding each side",
+        "against table"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0430_00_4420",
+      "config": "A_repeat",
+      "scene_id": "scene0430_00",
+      "qid": 4420,
+      "question_type": "其他what/which",
+      "prompt": "What shape is the brown table? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0430_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "rectangular",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 3,
+        "total_tokens": 621,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-3d0cd01d-44b5-93b8-ad16-ba39e940d19e",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.099233875000209,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0430_00_4420_1.json",
+      "completed_at": "2026-11-02T04:06:08.550995+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 20,
+      "ref_captions": [
+        "square",
+        "square shape"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0430_00_4421",
+      "config": "A_repeat",
+      "scene_id": "scene0430_00",
+      "qid": 4421,
+      "question_type": "其他what/which",
+      "prompt": "What is the rectangular brown table surrounded by? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0430_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "chairs",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 3,
+        "total_tokens": 623,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-9edc3844-e333-9da1-a28a-5fef43b742a9",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.209393875000387,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0430_00_4421_1.json",
+      "completed_at": "2026-11-02T04:06:07.687210+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 2,
+      "ref_captions": [
+        "chairs",
+        "several black office chairs"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0430_00_4455",
+      "config": "A_repeat",
+      "scene_id": "scene0430_00",
+      "qid": 4455,
+      "question_type": "其他问句",
+      "prompt": "The third chair from the right is facing what direction? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0430_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "forward",
+      "usage": {
+        "prompt_tokens": 622,
+        "completion_tokens": 2,
+        "total_tokens": 624,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 76,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-eef2d88c-8f10-9d6a-a3ca-9b49c44eea05",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.578450416999658,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0430_00_4455_1.json",
+      "completed_at": "2026-11-02T04:06:08.921496+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 0,
+      "ref_captions": [
+        "left",
+        "southeast"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0432_00_4485",
+      "config": "A_repeat",
+      "scene_id": "scene0432_00",
+      "qid": 4485,
+      "question_type": "颜色",
+      "prompt": "What color seat is across from the blue sofa chair? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0432_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "blue",
+      "usage": {
+        "prompt_tokens": 622,
+        "completion_tokens": 2,
+        "total_tokens": 624,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 76,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-da0e5df8-c1ae-97f7-8d5c-041e0f530d97",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.9888036669999565,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0432_00_4485_1.json",
+      "completed_at": "2026-11-02T04:06:09.537159+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 1,
+      "ref_captions": [
+        "sofa chair",
+        "bluw"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0435_00_4495",
+      "config": "A_repeat",
+      "scene_id": "scene0435_00",
+      "qid": 4495,
+      "question_type": "颜色",
+      "prompt": "What color is the pillow on the left of the left bed? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0435_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "white",
+      "usage": {
+        "prompt_tokens": 624,
+        "completion_tokens": 2,
+        "total_tokens": 626,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 78,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-974f1700-1dc8-95bd-b6c6-a8048f23cbfa",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 7.583936750000248,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0435_00_4495_1.json",
+      "completed_at": "2026-11-02T04:06:11.625067+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 44,
+      "ref_captions": [
+        "white",
+        "white"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0435_00_4555",
+      "config": "A_repeat",
+      "scene_id": "scene0435_00",
+      "qid": 4555,
+      "question_type": "其他what/which",
+      "prompt": "What is the lamp in between two beds on top of? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0435_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "nightstand",
+      "usage": {
+        "prompt_tokens": 623,
+        "completion_tokens": 3,
+        "total_tokens": 626,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 77,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-da5a2a56-7d6c-9c5c-875f-cc1774d166ae",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.000497332999657,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0435_00_4555_1.json",
+      "completed_at": "2026-11-02T04:06:09.041223+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 38,
+      "ref_captions": [
+        "nightstand",
+        "nightstand"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0435_00_4576",
+      "config": "A_repeat",
+      "scene_id": "scene0435_00",
+      "qid": 4576,
+      "question_type": "其他what/which",
+      "prompt": "What kind of chair is sitting in front of a desk? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0435_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "office chair",
+      "usage": {
+        "prompt_tokens": 623,
+        "completion_tokens": 3,
+        "total_tokens": 626,
+        "completion_tokens_details": {
+          "text_tokens": 3
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 77,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-e5714c17-7708-9e96-b059-b1ee5b8ea467",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 5.021668416000466,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0435_00_4576_1.json",
+      "completed_at": "2026-11-02T04:06:09.061185+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 4,
+      "ref_captions": [
+        "black swivel office chair",
+        "black office chair with rolling wheels"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0435_00_4579",
+      "config": "A_repeat",
+      "scene_id": "scene0435_00",
+      "qid": 4579,
+      "question_type": "其他what/which",
+      "prompt": "What is the size of the black suitcase? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0435_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "large",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 2,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-875ba67e-b801-9d9b-858a-67fc89b356e7",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 8.026425833000758,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0435_00_4579_1.json",
+      "completed_at": "2026-11-02T04:06:12.191899+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 60,
+      "ref_captions": [
+        "medium sized",
+        "medium sized black suitcase"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    },
+    {
+      "cell_id": "A_repeat_scene0435_00_4657",
+      "config": "A_repeat",
+      "scene_id": "scene0435_00",
+      "qid": 4657,
+      "question_type": "计数",
+      "prompt": "How many. queen size beds are there? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0435_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "2",
+      "usage": {
+        "prompt_tokens": 620,
+        "completion_tokens": 2,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 74,
+          "cached_tokens": 384
+        }
+      },
+      "response_id": "chatcmpl-38ff3342-2232-9381-8a6a-c1c803c598ab",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 4.701874542000041,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0435_00_4657_1.json",
+      "completed_at": "2026-11-02T04:06:09.781064+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 10,
+      "ref_captions": [
+        "2",
+        "2"
+      ],
+      "strict_em": 1,
+      "EM1": 0,
+      "EM1_refined": 0,
+      "count_v2": {
+        "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+        "counts": [
+          2
+        ],
+        "conflict": false,
+        "reference_stratum": "consistent",
+        "partial_parse": false,
+        "no_explicit_count": false,
+        "reference_count": 2,
+        "parsed_reference_count": 2,
+        "per_reference": [
+          {
+            "index": 0,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          },
+          {
+            "index": 1,
+            "text": "2",
+            "count": 2,
+            "status": "parsed",
+            "reason": "one_explicit_cardinal"
+          }
+        ],
+        "canonical_answer": 2,
+        "answer_status": "ok",
+        "correct": true,
+        "denominator_weight": 1
+      }
+    },
+    {
+      "cell_id": "A_repeat_scene0441_00_4658",
+      "config": "A_repeat",
+      "scene_id": "scene0441_00",
+      "qid": 4658,
+      "question_type": "颜色",
+      "prompt": "What color is the urinal? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0441_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "white",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 2,
+        "total_tokens": 620,
+        "completion_tokens_details": {
+          "text_tokens": 2
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-bd11cfe9-5753-9f5b-9eea-81c3415b8b63",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.524344333000045,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0441_00_4658_1.json",
+      "completed_at": "2026-11-02T04:06:14.002948+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 7,
+      "ref_captions": [
+        "white",
+        "white"
+      ],
+      "strict_em": 1,
+      "EM1": 1,
+      "EM1_refined": 1
+    },
+    {
+      "cell_id": "A_repeat_scene0441_00_4671",
+      "config": "A_repeat",
+      "scene_id": "scene0441_00",
+      "qid": 4671,
+      "question_type": "位置",
+      "prompt": "Where is the trash can located? Answer the question using a single word or phrase.",
+      "images": [
+        "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0441_00/A_frames.jpg"
+      ],
+      "generation": {
+        "model": "qwen3-vl-plus",
+        "temperature": 0,
+        "top_p": 1,
+        "enable_thinking": false,
+        "max_tokens": 256
+      },
+      "status": "ok",
+      "answer": "near the door",
+      "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 4,
+        "total_tokens": 622,
+        "completion_tokens_details": {
+          "text_tokens": 4
+        },
+        "prompt_tokens_details": {
+          "image_tokens": 546,
+          "text_tokens": 72,
+          "cached_tokens": 0
+        }
+      },
+      "response_id": "chatcmpl-865e61b5-ff9e-9aa6-a472-e518f4918385",
+      "finish_reason": "stop",
+      "http_status": 200,
+      "latency_seconds": 6.301471499999934,
+      "attempts": 1,
+      "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_repeat_scene0441_00_4671_1.json",
+      "completed_at": "2026-11-02T04:06:14.002771+00:00",
+      "batch": "recovery_after_recharge",
+      "obj_id": 9,
+      "ref_captions": [
+        "in front of trash can",
+        "in front of door"
+      ],
+      "strict_em": 0,
+      "EM1": 0,
+      "EM1_refined": 0
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-02T04:40:17.836247+00:00",
+  "initial_dev_calls": 1400,
+  "optional_dev_calls_max": 400,
+  "test_calls": 500,
+  "total_calls_max": 2300,
+  "estimated_expected_cny": 14.385000000000002,
+  "conservative_max_output_cny": 25.238,
+  "budget_cny": 30,
+  "allowed": true,
+  "unit_input_tokens_upper": {
+    "P0": 9000,
+    "S2": 9600,
+    "S3": 9700,
+    "no_bev": 8800,
+    "frames16": 4800,
+    "frames8": 2800,
+    "res384": 5600,
+    "R1": 9700,
+    "R2": 10500,
+    "test": 10500
+  },
+  "pricing": "Beijing <=32K input1/output10 CNY per million; uncached nominal; actual billing unknown",
+  "historical_basis": "baseline P max6497 tokens; upper bounds include rescaling buffer and10/15 example prompts",
+  "retries": "max3 retries; exponential1,2,4; all attempt reservations included in30CNY guard; account failures circuit-break whole batch"
+}

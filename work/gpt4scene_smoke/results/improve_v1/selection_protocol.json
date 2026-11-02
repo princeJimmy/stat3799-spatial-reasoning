@@ -1,0 +1,18 @@
+{
+  "primary": "development strict normalized EM, common successful200-question intersection across candidates",
+  "tie_break": [
+    "official refined EM",
+    "official EM@1",
+    "fewer prompt-example tokens",
+    "prefer no postprocessing if still tied"
+  ],
+  "eligible": [
+    "P0",
+    "S1",
+    "S2_post",
+    "S3_post"
+  ],
+  "optional_trigger": "best S2_post or S3_post beats P0 by >=5pp and exact paired McNemar p<=0.1",
+  "optional_rounds": "if triggered, same hint policy with1 and3 examples/type; each200 dev calls; at most2 rounds; no test inputs/outcomes used",
+  "test": "only final chosen prompt/input/postprocess, frozen hashes before500 calls; no test-driven changes"
+}

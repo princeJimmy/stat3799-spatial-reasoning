@@ -1,0 +1,41 @@
+{
+  "cell_id": "A_scene0426_00_4295",
+  "config": "A",
+  "scene_id": "scene0426_00",
+  "qid": 4295,
+  "question_type": "位置",
+  "prompt": "The first image is a grid of local views of one indoor scene. Object IDs refer to the same objects across local views. Answer the question with only a short English word or phrase. Do not answer using an object ID.\nQuestion: Where is the tall lamp located? Answer the question using a single word or phrase.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0426_00/A_frames.jpg"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "status": "ok",
+  "answer": "near the door",
+  "usage": {
+    "prompt_tokens": 618,
+    "completion_tokens": 4,
+    "total_tokens": 622,
+    "completion_tokens_details": {
+      "text_tokens": 4
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 546,
+      "text_tokens": 72,
+      "cached_tokens": 0
+    }
+  },
+  "response_id": "chatcmpl-788344e6-0454-913a-90a5-ac629a9758fa",
+  "finish_reason": "stop",
+  "http_status": 200,
+  "latency_seconds": 6.417896750000182,
+  "attempts": 1,
+  "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_scene0426_00_4295_1.json",
+  "completed_at": "2026-11-02T04:00:35.150654+00:00",
+  "batch": "recovery_after_recharge"
+}

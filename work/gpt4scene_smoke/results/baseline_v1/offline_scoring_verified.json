@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-11-02T03:22:05.395630+00:00",
+  "official_function": "utils.eval.calc_scanqa_score",
+  "function_run_success": true,
+  "scores": {
+    "EM1": 1.0,
+    "EM1_refined": 1.0,
+    "Bleu_1": 0.9999999990000008,
+    "Bleu_2": 0.0009999999992500006,
+    "Bleu_3": 9.999999993333343e-05,
+    "Bleu_4": 3.1622776581919576e-05,
+    "METEOR": 1.0,
+    "ROUGE_L": 1.0,
+    "CIDEr": 2.3108460874400354
+  },
+  "java": "OpenJDK21.0.3",
+  "dependency": "pycocoevalcap1.2 only baseline_v1/deps",
+  "cli_missing": [
+    "omegaconf",
+    "easydict"
+  ],
+  "meteor_adapter": "explicit -a path to unchanged paraphrase-en.gz; Java auto URL path double-encodes spaces/Chinese",
+  "network_model_calls": 0
+}

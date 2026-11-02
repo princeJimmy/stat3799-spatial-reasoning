@@ -1,0 +1,70 @@
+{
+  "created_at": "2026-11-02T03:16:09.646266+00:00",
+  "seed": 0,
+  "dataset": "ScanQA",
+  "split": "val",
+  "excluded_scenes": [
+    "scene0011_00",
+    "scene0015_00",
+    "scene0025_00",
+    "scene0030_00",
+    "scene0046_00",
+    "scene0050_00",
+    "scene0095_00",
+    "scene0144_00",
+    "scene0207_00",
+    "scene0222_00",
+    "scene0251_00",
+    "scene0256_00",
+    "scene0300_00",
+    "scene0314_00",
+    "scene0329_00",
+    "scene0343_00",
+    "scene0353_00",
+    "scene0354_00",
+    "scene0357_00",
+    "scene0377_00",
+    "scene0378_00",
+    "scene0412_00",
+    "scene0423_00"
+  ],
+  "eligible_n": 3014,
+  "eligible_scenes": 48,
+  "eligible_type_counts": {
+    "计数": 127,
+    "其他what/which": 1388,
+    "颜色": 470,
+    "其他问句": 382,
+    "位置": 647
+  },
+  "eval_counts": {
+    "计数": 21,
+    "其他what/which": 230,
+    "颜色": 78,
+    "其他问句": 64,
+    "位置": 107
+  },
+  "repeat_counts": {
+    "其他what/which": 45,
+    "颜色": 14,
+    "计数": 10,
+    "位置": 20,
+    "其他问句": 11
+  },
+  "eval_scenes": 47,
+  "repeat_scenes": 37,
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "eval_set_sha256": "879a7840c1745d61d9c32535aaa8d7cef1b8cf5ca79c68e05ef3b3d591973832",
+  "repeat_subset_sha256": "0e2b7f9ef428c0d68a0171b07e6893a2cd778503367a7e9381df3ccd21940aec",
+  "annotation_sha256": "066c4cd4a9c82dc2f73515c60163e407660ac9e982d953c88c8e510dd176aee4",
+  "frame_manifest_sha256": "3f7f7ab26b943cc10debd96c313a6fb7cfa29351dca3e021c311bf1de795d3b3",
+  "protocol": "A500, P500, A_repeat100; independent requests; no response cache reuse; max 3 retries (4 attempts), delays 1,2,4 seconds; all attempts retained",
+  "allocation_method": "floor(n*p), minimum10, adjust largest residual; sorted stable ties; Python random.Random(0)",
+  "question_type_rule": "prior audit prefix rule; no nonempty direction stratum in eligible val"
+}

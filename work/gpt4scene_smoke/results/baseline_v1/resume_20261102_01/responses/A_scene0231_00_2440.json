@@ -1,0 +1,41 @@
+{
+  "cell_id": "A_scene0231_00_2440",
+  "config": "A",
+  "scene_id": "scene0231_00",
+  "qid": 2440,
+  "question_type": "位置",
+  "prompt": "The first image is a grid of local views of one indoor scene. Object IDs refer to the same objects across local views. Answer the question with only a short English word or phrase. Do not answer using an object ID.\nQuestion: Where is the grey patterned couch located? Answer the question using a single word or phrase.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0231_00/A_frames.jpg"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "status": "ok",
+  "answer": "living room",
+  "usage": {
+    "prompt_tokens": 620,
+    "completion_tokens": 3,
+    "total_tokens": 623,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 546,
+      "text_tokens": 74,
+      "cached_tokens": 0
+    }
+  },
+  "response_id": "chatcmpl-befc212a-50a2-9e74-9c89-e515160b5a28",
+  "finish_reason": "stop",
+  "http_status": 200,
+  "latency_seconds": 5.445878957999412,
+  "attempts": 1,
+  "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/resume_20261102_01/attempts/A_scene0231_00_2440_1.json",
+  "completed_at": "2026-11-02T03:54:25.100960+00:00",
+  "batch": "recovery_after_recharge"
+}
