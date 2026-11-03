@@ -1,0 +1,105 @@
+{
+  "attempts": 1840,
+  "retries": 40,
+  "prompt_tokens": 14587426,
+  "completion_tokens": 5738,
+  "total_tokens": 14593164,
+  "known_cost_microcny": 14644806,
+  "unknown_reserve_microcny": 583350,
+  "missing_usage": 40,
+  "latency_seconds": 42897.25374277844,
+  "known_nominal_cost_cny": 14.644806,
+  "unknown_reserve_cny": 0.58335,
+  "budget_exposure_cny": 15.228156,
+  "actual_bill": "unknown",
+  "by_configuration": {
+    "dev/L1": {
+      "attempts": 204,
+      "retries": 4,
+      "prompt_tokens": 1929957,
+      "completion_tokens": 637,
+      "total_tokens": 1930594,
+      "known_cost_microcny": 1936327,
+      "unknown_reserve_microcny": 63584,
+      "missing_usage": 4,
+      "statuses": {
+        "ok": 200,
+        "transport_failure": 4
+      },
+      "latency_seconds": 7669.1490462551155
+    },
+    "dev/L2": {
+      "attempts": 210,
+      "retries": 10,
+      "prompt_tokens": 1404565,
+      "completion_tokens": 606,
+      "total_tokens": 1405171,
+      "known_cost_microcny": 1410625,
+      "unknown_reserve_microcny": 123994,
+      "missing_usage": 10,
+      "statuses": {
+        "ok": 200,
+        "transport_failure": 10
+      },
+      "latency_seconds": 9037.91869879415
+    },
+    "dev/L3": {
+      "attempts": 208,
+      "retries": 8,
+      "prompt_tokens": 1270789,
+      "completion_tokens": 651,
+      "total_tokens": 1271440,
+      "known_cost_microcny": 1277299,
+      "unknown_reserve_microcny": 96375,
+      "missing_usage": 8,
+      "statuses": {
+        "ok": 200,
+        "transport_failure": 8
+      },
+      "latency_seconds": 5510.940771827984
+    },
+    "dev/L4": {
+      "attempts": 218,
+      "retries": 18,
+      "prompt_tokens": 1971757,
+      "completion_tokens": 583,
+      "total_tokens": 1972340,
+      "known_cost_microcny": 1977587,
+      "unknown_reserve_microcny": 299397,
+      "missing_usage": 18,
+      "statuses": {
+        "ok": 200,
+        "transport_failure": 18
+      },
+      "latency_seconds": 9190.315540086973
+    },
+    "test/L3": {
+      "attempts": 500,
+      "retries": 0,
+      "prompt_tokens": 3132941,
+      "completion_tokens": 1659,
+      "total_tokens": 3134600,
+      "known_cost_microcny": 3149531,
+      "unknown_reserve_microcny": 0,
+      "missing_usage": 0,
+      "statuses": {
+        "ok": 500
+      },
+      "latency_seconds": 4830.575846104257
+    },
+    "test/L4": {
+      "attempts": 500,
+      "retries": 0,
+      "prompt_tokens": 4877417,
+      "completion_tokens": 1602,
+      "total_tokens": 4879019,
+      "known_cost_microcny": 4893437,
+      "unknown_reserve_microcny": 0,
+      "missing_usage": 0,
+      "statuses": {
+        "ok": 500
+      },
+      "latency_seconds": 6658.353839709962
+    }
+  }
+}
