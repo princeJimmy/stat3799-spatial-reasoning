@@ -1,0 +1,28 @@
+{
+  "arm": "R",
+  "sample_id": "scanqa:val:scene0257_00:2822",
+  "prompt": "Review a previous answer to a question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nEach additional image is a clearer original of its labelled montage frame, NOT a new viewpoint.\nUse all supplied visual evidence. Object numbers are auxiliary cues, not answers.\nCheck the stated inspection target. The previous answer is a hypothesis: keep it if\nsupported, change it if the evidence warrants it, and use UNKNOWN if it cannot be\ndetermined. Do not presume that a change helps.\nAnswer as a single word or short phrase (at most 6 words).\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"short phrase, or UNKNOWN\",\"note\":\"one short observation supporting the final answer\"}.\nDo not output a chain of thought.\nAllowed frame IDs: [\"0\", \"208\", \"470\", \"678\", \"940\", \"1148\", \"1410\", \"1618\"]\nQuestion: What is the wooden thing beside the purple chair? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"desk\", \"check\": \"verify if the wooden object beside purple chair is a student desk or lectern\", \"selected_frame_ids\": [\"208\"]}",
+  "request_bytes": 478923,
+  "payload_sha256": "126585d093c77960eb0fa88ccff0db4bd9e0c5ff2dbb72b7a369ab74b8c6db16",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/spatial40/assets/scene0257_00/frames_256.jpg",
+      "sha256": "8104ab065f55ba2d36e108aabd47a65f9f643d62db155ec723fe3cc97b4f4637",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/208.jpg",
+      "sha256": "7ba7ec002806b6d86c2f80844e24808bfbbca2079c5b440b6a5d526f85a2feb2",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "c13913b74604551ed47607a1729e22ac4214ca61920e965f6da4c35f9d8a57e5",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "fd502fa44e24c3c6de3fe2d700609067d9026d9bbfe8c4a0fc93683d5112bef5"
+}

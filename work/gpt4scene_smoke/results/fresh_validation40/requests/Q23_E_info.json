@@ -1,0 +1,29 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0196_00:1932",
+  "payload_sha256": "8b00ad9c15ca36a0cc572c3fbcc24c2a6a047461c59302803af7683b38118c5b",
+  "request_bytes": 495477,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"243\", \"548\", \"791\", \"1096\", \"1340\", \"1644\", \"1888\"]\nQuestion: How many legs does the table have? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"4\", \"check\": \"verify all four legs of the central rectangular table are visible and not occluded\", \"selected_frame_ids\": [\"791\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0196_00/frames_256.jpg",
+      "sha256": "9aa5c67746c78fba4a028e0e2fdf3a0486f55495ae6157fa52f91a2986e7f10d",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0196_00/791.jpg",
+      "sha256": "45e63a61ed04182295655ba370d0e330b7648b6acd48c9e78455b1c2c35942a5",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "072cc150a43d5d2ca097247f512f6d4f286b214b13f7be674a3464057feb2cc2",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "9702fa2ae1088c8a8318623bd5a7334afad8cbe429b2608d0340cd920f0d47a4",
+  "max_tokens": 640
+}

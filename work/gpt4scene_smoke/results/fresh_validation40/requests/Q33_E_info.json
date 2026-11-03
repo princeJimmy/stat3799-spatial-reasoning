@@ -1,0 +1,29 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0355_00:3535",
+  "payload_sha256": "7f8cf3834f295726431a160702a5febeeeca13c4d40f151b9f8323f0d15b05fb",
+  "request_bytes": 703046,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"144\", \"325\", \"470\", \"651\", \"796\", \"977\", \"1121\"]\nQuestion: How many chairs are at a table? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"4\", \"check\": \"verify if all four chairs (1,2,4,8) are fully around the table and not partially occluded\", \"selected_frame_ids\": [\"0\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0355_00/frames_256.jpg",
+      "sha256": "0089895915563438b6f3f926b223d71d6d26e0e062caed5eabb330db7546f69a",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0355_00/0.jpg",
+      "sha256": "6910cb11ed38f41b7fc6e0614b26b58a2a763a16409d5735b3456d8726177f87",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "4aa4663e85a888622232105bfbf1c0685e479b685fd5074ad557a7d61d5ff062",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "db95bd89c9d6cef2fd753a58c07c6c9886cf7f1af80ec5bcd7590efe78fa2861",
+  "max_tokens": 640
+}

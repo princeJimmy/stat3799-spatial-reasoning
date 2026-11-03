@@ -1,0 +1,37 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0427_00:4407",
+  "payload_sha256": "62116ef14e381ca1b56afb39b0d011ffb737a049fdf2c4ba1ccf8d8cd0fd45f8",
+  "request_bytes": 868982,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"167\", \"376\", \"544\", \"753\", \"921\", \"1130\", \"1298\"]\nQuestion: How many chairs doesn't have a wheel? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"2\", \"check\": \"verify if chairs 1 and 6 are fixed (no wheels) in high-res\", \"selected_frame_ids\": [\"0\", \"753\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0427_00/frames_256.jpg",
+      "sha256": "e83f877ccadcbe8da2a89ff1049465a8761ac75af9208c7a2db745ea557d2702",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0427_00/0.jpg",
+      "sha256": "13da6c3bacf167a63640169a4ea06c3845f4710fba35652b07214b7b54be74a9",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0427_00/753.jpg",
+      "sha256": "bcbb20aa0acf4ecb701f1e5c3ea7dd425d105c67ddfc7e2383b5399273407f4e",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "c59e21fc333b0d211685c8b0234f9d4edeafadb60b99a31d43e08efcfa85524e",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "0afb8d18ea35ee70c16bc3ae3f7b3a281f96e10931859f06eb961d71e947bece",
+  "max_tokens": 640
+}

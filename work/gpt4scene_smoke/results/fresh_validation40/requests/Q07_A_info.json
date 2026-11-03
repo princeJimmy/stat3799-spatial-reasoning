@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0277_00:2836",
+  "payload_sha256": "b8b453bbe6b1c99554a84feaa493aa855fb9e6140016e68bc9a03ca7f5f0efed",
+  "request_bytes": 190600,
+  "prompt": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"145\", \"328\", \"474\", \"656\", \"802\", \"984\", \"1130\"]\nQuestion: How many levels is the shelf on top of a desk? Answer the question using a single word or phrase.",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0277_00/frames_256.jpg",
+      "sha256": "fcab11f37b66a5b5e573d1fb1a9b60463c4d4ef60dfe3d3c5f606dae745b5caa",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "f3fc6c1b5da73a366ef094be79477f358fc71878d15f109ba5a185c60cbc3793"
+}

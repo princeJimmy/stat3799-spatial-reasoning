@@ -1,0 +1,5694 @@
+{
+  "experiment": "spatial40",
+  "generated_at": "2026-11-01T17:01:24.001048+00:00",
+  "model": "qwen3-vl-plus",
+  "scoring_version": "spatial_phrase_lenient_tokenset_v1",
+  "question_count": 40,
+  "by_group": {
+    "all": {
+      "n": 40,
+      "lenient": {
+        "A": 15,
+        "R": 14,
+        "S": 15,
+        "rule_keep_A": 15,
+        "rule_take_R": 14,
+        "rule_take_S": 15,
+        "rule_S_valid": 15
+      },
+      "strict": {
+        "A": 9,
+        "R": 7,
+        "S": 9,
+        "rule_keep_A": 9,
+        "rule_take_R": 7,
+        "rule_take_S": 9,
+        "rule_S_valid": 9
+      }
+    },
+    "left_right": {
+      "n": 13,
+      "lenient": {
+        "A": 7,
+        "R": 7,
+        "S": 7,
+        "rule_keep_A": 7,
+        "rule_take_R": 7,
+        "rule_take_S": 7,
+        "rule_S_valid": 7
+      },
+      "strict": {
+        "A": 3,
+        "R": 3,
+        "S": 3,
+        "rule_keep_A": 3,
+        "rule_take_R": 3,
+        "rule_take_S": 3,
+        "rule_S_valid": 3
+      }
+    },
+    "other_relation": {
+      "n": 27,
+      "lenient": {
+        "A": 8,
+        "R": 7,
+        "S": 8,
+        "rule_keep_A": 8,
+        "rule_take_R": 7,
+        "rule_take_S": 8,
+        "rule_S_valid": 8
+      },
+      "strict": {
+        "A": 6,
+        "R": 4,
+        "S": 6,
+        "rule_keep_A": 6,
+        "rule_take_R": 4,
+        "rule_take_S": 6,
+        "rule_S_valid": 6
+      }
+    },
+    "all_three_returned": {
+      "n": 39,
+      "lenient": {
+        "A": 14,
+        "R": 14,
+        "S": 14,
+        "rule_keep_A": 14,
+        "rule_take_R": 14,
+        "rule_take_S": 14,
+        "rule_S_valid": 14
+      },
+      "strict": {
+        "A": 8,
+        "R": 7,
+        "S": 8,
+        "rule_keep_A": 8,
+        "rule_take_R": 7,
+        "rule_take_S": 8,
+        "rule_S_valid": 8
+      }
+    }
+  },
+  "comparisons": {
+    "take_R_vs_keep_A": {
+      "lenient": {
+        "fixed": 0,
+        "broke": 1,
+        "net": -1,
+        "fixed_case_ids": [],
+        "broke_case_ids": [
+          "Q31"
+        ],
+        "sign_test_two_sided_p": 1.0
+      },
+      "strict": {
+        "fixed": 0,
+        "broke": 2,
+        "net": -2,
+        "fixed_case_ids": [],
+        "broke_case_ids": [
+          "Q06",
+          "Q31"
+        ],
+        "sign_test_two_sided_p": 0.5
+      }
+    },
+    "take_S_vs_keep_A": {
+      "lenient": {
+        "fixed": 0,
+        "broke": 0,
+        "net": 0,
+        "fixed_case_ids": [],
+        "broke_case_ids": [],
+        "sign_test_two_sided_p": null
+      },
+      "strict": {
+        "fixed": 0,
+        "broke": 0,
+        "net": 0,
+        "fixed_case_ids": [],
+        "broke_case_ids": [],
+        "sign_test_two_sided_p": null
+      }
+    },
+    "S_valid_vs_keep_A": {
+      "lenient": {
+        "fixed": 0,
+        "broke": 0,
+        "net": 0,
+        "fixed_case_ids": [],
+        "broke_case_ids": [],
+        "sign_test_two_sided_p": null
+      },
+      "strict": {
+        "fixed": 0,
+        "broke": 0,
+        "net": 0,
+        "fixed_case_ids": [],
+        "broke_case_ids": [],
+        "sign_test_two_sided_p": null
+      }
+    },
+    "S_vs_R": {
+      "lenient": {
+        "fixed": 1,
+        "broke": 0,
+        "net": 1,
+        "fixed_case_ids": [
+          "Q31"
+        ],
+        "broke_case_ids": [],
+        "sign_test_two_sided_p": 1.0
+      },
+      "strict": {
+        "fixed": 2,
+        "broke": 0,
+        "net": 2,
+        "fixed_case_ids": [
+          "Q06",
+          "Q31"
+        ],
+        "broke_case_ids": [],
+        "sign_test_two_sided_p": 0.5
+      }
+    }
+  },
+  "verdict": {
+    "H1_rule": "take_R",
+    "H1_supported": false,
+    "H2_rule": "take_S",
+    "H2_supported": false,
+    "criteria": "Fixed in PREREGISTRATION.txt; lenient score primary; descriptive, not powered for significance."
+  },
+  "status_counts": {
+    "A": {
+      "ok": 40
+    },
+    "R": {
+      "ok": 39,
+      "transport_error": 1
+    },
+    "S": {
+      "ok": 40
+    }
+  },
+  "transport_retries_used": 10,
+  "answers_changed": {
+    "R": 7,
+    "S": 3
+  },
+  "S_audit": {
+    "usable_S": 40,
+    "metadata_valid": 36,
+    "issue_counts": {
+      "changed:does_not_match_answer_comparison": 4
+    },
+    "visual_truth_verified": false
+  },
+  "actual_resources": {
+    "records": 120,
+    "api_calls": 120,
+    "prompt_tokens": null,
+    "completion_tokens": null,
+    "total_tokens": null,
+    "elapsed_seconds": 3998.419,
+    "estimated_cost": null,
+    "known_prompt_tokens": 270779,
+    "known_completion_tokens": 5148,
+    "known_total_tokens": 275927,
+    "known_elapsed_seconds": 3998.419,
+    "known_estimated_cost": 0.322259,
+    "called_records_with_missing_usage": 1,
+    "called_records_with_unknown_cost": 1,
+    "called_records_with_missing_elapsed": 0
+  },
+  "rows": [
+    {
+      "case_id": "Q01",
+      "scene_id": "scene0257_00",
+      "prompt": "Where is a door located in front of the wooden door with the metal hardware? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "to left",
+        "near fire extinguisher"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "unknown",
+        "attempts": 1,
+        "parsed": {
+          "answer": "UNKNOWN",
+          "check": "verify if any door is directly in front of the wooden door with metal hardware",
+          "selected_frame_ids": [
+            "0",
+            "208"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "208"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 796,
+          "completion_tokens": 34,
+          "total_tokens": 830,
+          "reported_total_tokens": 830,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 13.011,
+          "estimated_cost": 0.001136,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "unknown",
+        "attempts": 1,
+        "parsed": {
+          "answer": "UNKNOWN",
+          "note": "No door is visible directly in front of the wooden door (52) in frames 0 or 208; only a chair (19) and fire extinguisher (50) are in that foreground area.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3248,
+          "completion_tokens": 55,
+          "total_tokens": 3303,
+          "reported_total_tokens": 3303,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 33.299,
+          "estimated_cost": 0.003798,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "unknown",
+        "attempts": 1,
+        "parsed": {
+          "answer": "UNKNOWN",
+          "anchor": "wooden door with metal hardware",
+          "relation": "in front of",
+          "frames": [
+            "0",
+            "208"
+          ],
+          "note": "no door visible directly in front; only one wooden door present",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3373,
+          "completion_tokens": 48,
+          "total_tokens": 3421,
+          "reported_total_tokens": 3421,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 11.916,
+          "estimated_cost": 0.003853,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "UNKNOWN",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "unknown"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "UNKNOWN",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "unknown"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "UNKNOWN",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "unknown"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "UNKNOWN",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "unknown"
+      }
+    },
+    {
+      "case_id": "Q02",
+      "scene_id": "scene0257_00",
+      "prompt": "What is the wooden thing beside the purple chair? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "brown wooden door",
+        "brown door"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "desk",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "desk",
+          "check": "verify if the wooden object beside purple chair is a student desk or lectern",
+          "selected_frame_ids": [
+            "208"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "208"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 790,
+          "completion_tokens": 32,
+          "total_tokens": 822,
+          "reported_total_tokens": 822,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 9.5,
+          "estimated_cost": 0.00111,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "desk",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "desk",
+          "note": "Frame 208 shows a wooden counter with sink (13) and a white folding table (35) beside the purple chair (19); the wooden object adjacent to the chair is the counter, but the question asks for the wooden thing *beside* the chair—object 35 is a table, not wooden; however, the only prominent wooden structure near the chair is the counter/desk unit labeled 13/35, consistent with 'desk' as prior answer.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2033,
+          "completion_tokens": 111,
+          "total_tokens": 2144,
+          "reported_total_tokens": 2144,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 15.08,
+          "estimated_cost": 0.003143,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "desk",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "desk",
+          "anchor": "purple chair",
+          "relation": "beside",
+          "frames": [
+            "208"
+          ],
+          "note": "wooden desk (35) is left of purple chair (19) in frame 208",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2158,
+          "completion_tokens": 51,
+          "total_tokens": 2209,
+          "reported_total_tokens": 2209,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 32.86,
+          "estimated_cost": 0.002668,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "desk",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "desk",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "desk",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "desk",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q03",
+      "scene_id": "scene0249_00",
+      "prompt": "What is the chair out of the row of chairs on the left side of the room? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "reference_answers": [
+        "black chair",
+        "chair pulled out from table"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "red chair",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "red chair",
+          "check": "identify the single red chair among otherwise black/gray chairs on left side",
+          "selected_frame_ids": [
+            "347",
+            "1561"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "347",
+            "1561"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 800,
+          "completion_tokens": 37,
+          "total_tokens": 837,
+          "reported_total_tokens": 837,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 20.159,
+          "estimated_cost": 0.00117,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "red chair",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "red chair",
+          "note": "Frame 347 shows chair 40 as red among black/gray chairs; Frame 1561 confirms chair 17 is red and isolated on left side.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3258,
+          "completion_tokens": 47,
+          "total_tokens": 3305,
+          "reported_total_tokens": 3305,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 12.422,
+          "estimated_cost": 0.003728,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "red chair",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "red chair",
+          "anchor": "row of chairs on left side",
+          "relation": "out of",
+          "frames": [
+            "347",
+            "1561"
+          ],
+          "note": "Chair 17 is red, others black/gray in left row",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3383,
+          "completion_tokens": 53,
+          "total_tokens": 3436,
+          "reported_total_tokens": 3436,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 37.876,
+          "estimated_cost": 0.003913,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "red chair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "red chair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "red chair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "red chair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q04",
+      "scene_id": "scene0249_00",
+      "prompt": "Where is the chair on the left side of the table? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "reference_answers": [
+        "farthest north on left side",
+        "left of table"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "Frame 0",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "Frame 0",
+          "check": "verify chair presence left of table in Frame 0 vs Frame 347",
+          "selected_frame_ids": [
+            "0",
+            "347"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "347"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 794,
+          "completion_tokens": 37,
+          "total_tokens": 831,
+          "reported_total_tokens": 831,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.526,
+          "estimated_cost": 0.001164,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "Frame 347",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "Frame 347",
+          "note": "Frame 0 shows no chair left of table; Frame 347 shows multiple chairs (e.g., 10, 18, 75) on the left side of the long table.",
+          "answer_changed": true
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3249,
+          "completion_tokens": 56,
+          "total_tokens": 3305,
+          "reported_total_tokens": 3305,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 68.13,
+          "estimated_cost": 0.003809,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "unknown",
+        "attempts": 1,
+        "parsed": {
+          "answer": "UNKNOWN",
+          "anchor": "table",
+          "relation": "left of",
+          "frames": [
+            "0",
+            "347"
+          ],
+          "note": "Frame 0 shows no chair left of table; Frame 347 shows chairs but left side ambiguous due to perspective",
+          "answer_changed": true,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3374,
+          "completion_tokens": 54,
+          "total_tokens": 3428,
+          "reported_total_tokens": 3428,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 21.242,
+          "estimated_cost": 0.003914,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "Frame 0",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "Frame 347",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "UNKNOWN",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "unknown"
+      },
+      "rule_S_valid": {
+        "selected_from": "S",
+        "answer": "UNKNOWN",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "unknown"
+      }
+    },
+    {
+      "case_id": "Q05",
+      "scene_id": "scene0406_00",
+      "prompt": "What is next to the toilet? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "towel",
+        "dark grey trash can"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "trash can",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "trash can",
+          "check": "verify object 6 is a trash can beside toilet",
+          "selected_frame_ids": [
+            "0"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 786,
+          "completion_tokens": 28,
+          "total_tokens": 814,
+          "reported_total_tokens": 814,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 11.283,
+          "estimated_cost": 0.001066,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "trash can",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "trash can",
+          "note": "Frame 0 shows object 6, a metallic bin with lid, directly beside the toilet (object 5) on its left.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2021,
+          "completion_tokens": 37,
+          "total_tokens": 2058,
+          "reported_total_tokens": 2058,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 31.87,
+          "estimated_cost": 0.002391,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "trash can",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "trash can",
+          "anchor": "toilet",
+          "relation": "next to",
+          "frames": [
+            "0",
+            "1390"
+          ],
+          "note": "Frame 0 and 1390 show object 6 (trash can) beside toilet (5)",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2146,
+          "completion_tokens": 55,
+          "total_tokens": 2201,
+          "reported_total_tokens": 2201,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.934,
+          "estimated_cost": 0.002696,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "trash can",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "trash can",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "trash can",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "trash can",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q06",
+      "scene_id": "scene0406_00",
+      "prompt": "What is sitting on top of the toilet tank lid? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "towel",
+        "towel"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "towel",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "towel",
+          "check": "verify if object 8 is a folded towel",
+          "selected_frame_ids": [
+            "0"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 790,
+          "completion_tokens": 27,
+          "total_tokens": 817,
+          "reported_total_tokens": 817,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.024,
+          "estimated_cost": 0.00106,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "folded towel",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "folded towel",
+          "note": "Object 8 is a white, neatly folded fabric item on the tank lid, consistent with a towel.",
+          "answer_changed": true
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2024,
+          "completion_tokens": 32,
+          "total_tokens": 2056,
+          "reported_total_tokens": 2056,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 42.786,
+          "estimated_cost": 0.002344,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "towel",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "towel",
+          "anchor": "toilet tank lid",
+          "relation": "on top of",
+          "frames": [
+            "0",
+            "1390"
+          ],
+          "note": "Object 8 is a folded white towel on tank lid in frames 0 and 1390",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2149,
+          "completion_tokens": 57,
+          "total_tokens": 2206,
+          "reported_total_tokens": 2206,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 11.245,
+          "estimated_cost": 0.002719,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "towel",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "folded towel",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "towel",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "towel",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q07",
+      "scene_id": "scene0100_00",
+      "prompt": "What is in the middle of the room below the towel rack? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "step stool",
+        "blue and white plastic step stool"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "bath mat",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "bath mat",
+          "check": "verify object directly under towel rack in center of floor",
+          "selected_frame_ids": [
+            "0",
+            "998"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "998"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 790,
+          "completion_tokens": 34,
+          "total_tokens": 824,
+          "reported_total_tokens": 824,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 9.595,
+          "estimated_cost": 0.00113,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "bath mat",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "bath mat",
+          "note": "Frame 0 and 998 show a dark rectangular mat on floor directly below towel rack (7) and in front of toilet (0)",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3239,
+          "completion_tokens": 41,
+          "total_tokens": 3280,
+          "reported_total_tokens": 3280,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 11.921,
+          "estimated_cost": 0.003649,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "bath mat",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 2,
+        "parsed": {
+          "answer": "bath mat",
+          "anchor": "towel rack",
+          "relation": "below",
+          "frames": [
+            "0",
+            "998"
+          ],
+          "note": "towel rack (7) above bath mat (1) in center floor view",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3364,
+          "completion_tokens": 49,
+          "total_tokens": 3413,
+          "reported_total_tokens": 3413,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 160.182,
+          "estimated_cost": 0.003854,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "bath mat",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "bath mat",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "bath mat",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "bath mat",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q08",
+      "scene_id": "scene0100_00",
+      "prompt": "What is in front of the bathroom door? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "bathroom sink",
+        "rug"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "bath mat",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "bath mat",
+          "check": "verify if the dark rectangular object on floor is a bath mat or rug",
+          "selected_frame_ids": [
+            "0",
+            "998"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "998"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 786,
+          "completion_tokens": 38,
+          "total_tokens": 824,
+          "reported_total_tokens": 824,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.385,
+          "estimated_cost": 0.001166,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "bath mat",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "bath mat",
+          "note": "dark rectangular floor object in front of toilet and door matches typical bath mat placement and texture",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3239,
+          "completion_tokens": 28,
+          "total_tokens": 3267,
+          "reported_total_tokens": 3267,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 20.551,
+          "estimated_cost": 0.003519,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "bath mat",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "bath mat",
+          "anchor": "bathroom door",
+          "relation": "in front of",
+          "frames": [
+            "0",
+            "998"
+          ],
+          "note": "dark rectangular floor object in front of door (1) is bath mat",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3364,
+          "completion_tokens": 49,
+          "total_tokens": 3413,
+          "reported_total_tokens": 3413,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 10.581,
+          "estimated_cost": 0.003854,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "bath mat",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "bath mat",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "bath mat",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "bath mat",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q09",
+      "scene_id": "scene0153_00",
+      "prompt": "What is hanged near the curtain and door? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "black towel",
+        "black towel"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "towel",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "towel",
+          "check": "verify if object 9 is a towel hanging near curtain and door",
+          "selected_frame_ids": [
+            "0",
+            "571"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "571"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 786,
+          "completion_tokens": 36,
+          "total_tokens": 822,
+          "reported_total_tokens": 822,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 10.471,
+          "estimated_cost": 0.001146,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "towel",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "towel",
+          "note": "Object 9 in Frame 0 is a green textured fabric hanging on a rod near the sink, consistent with a towel; it is absent in Frame 571 but the inspection target only requires verification in frames where it appears.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3237,
+          "completion_tokens": 57,
+          "total_tokens": 3294,
+          "reported_total_tokens": 3294,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 17.957,
+          "estimated_cost": 0.003807,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "towel",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "towel",
+          "anchor": "curtain and door",
+          "relation": "hanged near",
+          "frames": [
+            "0",
+            "332"
+          ],
+          "note": "Frame 0 shows green towel (9) on rack left of sink, near shower curtain (5) and door (7); Frame 332 confirms curtain (5) and door (7) with towel (9) visible.",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3362,
+          "completion_tokens": 83,
+          "total_tokens": 3445,
+          "reported_total_tokens": 3445,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 14.627,
+          "estimated_cost": 0.004192,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "towel",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "towel",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "towel",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "towel",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q10",
+      "scene_id": "scene0153_00",
+      "prompt": "What is above the sink? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "rectangular mirror",
+        "mirror"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "mirror",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "mirror",
+          "check": "verify if mirror is mounted directly above sink in high-res",
+          "selected_frame_ids": [
+            "0",
+            "571"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "571"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 782,
+          "completion_tokens": 30,
+          "total_tokens": 812,
+          "reported_total_tokens": 812,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.471,
+          "estimated_cost": 0.001082,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "mirror",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 2,
+        "parsed": {
+          "answer": "mirror",
+          "note": "Frame 571 shows a rectangular reflective surface (6) directly above sink (2), consistent with a mirror.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3230,
+          "completion_tokens": 33,
+          "total_tokens": 3263,
+          "reported_total_tokens": 3263,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 131.659,
+          "estimated_cost": 0.00356,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "mirror",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "mirror",
+          "anchor": "sink",
+          "relation": "above",
+          "frames": [
+            "0",
+            "571"
+          ],
+          "note": "mirror (6) is directly above sink (2) in frame 571; frame 0 shows same area but mirror not visible",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3355,
+          "completion_tokens": 57,
+          "total_tokens": 3412,
+          "reported_total_tokens": 3412,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 22.5,
+          "estimated_cost": 0.003925,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "mirror",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "mirror",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "mirror",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "mirror",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q11",
+      "scene_id": "scene0316_00",
+      "prompt": "What is on the wall next to the brown chair? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "water fountain",
+        "water fountain"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "water fountain",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "water fountain",
+          "check": "verify object directly adjacent to brown chair on wall",
+          "selected_frame_ids": [
+            "0",
+            "537"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "537"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 787,
+          "completion_tokens": 29,
+          "total_tokens": 816,
+          "reported_total_tokens": 816,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 15.943,
+          "estimated_cost": 0.001077,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "water fountain",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "water fountain",
+          "note": "Frame 0 and 537 show a dual-level water fountain (7,10) mounted on the wall directly to the left of the brown chair (0).",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3234,
+          "completion_tokens": 45,
+          "total_tokens": 3279,
+          "reported_total_tokens": 3279,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 47.538,
+          "estimated_cost": 0.003684,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "water fountain",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 2,
+        "parsed": {
+          "answer": "water fountain",
+          "anchor": "brown chair",
+          "relation": "next to",
+          "frames": [
+            "0",
+            "537"
+          ],
+          "note": "chair 0 adjacent to wall-mounted water fountains 7 and 10",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3359,
+          "completion_tokens": 48,
+          "total_tokens": 3407,
+          "reported_total_tokens": 3407,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 226.81,
+          "estimated_cost": 0.003839,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "water fountain",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "water fountain",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "water fountain",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "water fountain",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q12",
+      "scene_id": "scene0316_00",
+      "prompt": "What is next to the ottoman? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "round table",
+        "table"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "armchair",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "armchair",
+          "check": "verify if armchair is directly adjacent to ottoman in full-res view",
+          "selected_frame_ids": [
+            "317",
+            "756"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "317",
+            "756"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 784,
+          "completion_tokens": 39,
+          "total_tokens": 823,
+          "reported_total_tokens": 823,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 16.638,
+          "estimated_cost": 0.001174,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "armchair",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "armchair",
+          "note": "Frame 317 and 756 show ottoman (3) directly adjacent to armchair (2) with no intervening objects.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3240,
+          "completion_tokens": 39,
+          "total_tokens": 3279,
+          "reported_total_tokens": 3279,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 73.939,
+          "estimated_cost": 0.00363,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "armchair",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "armchair",
+          "anchor": "ottoman",
+          "relation": "next to",
+          "frames": [
+            "317",
+            "756"
+          ],
+          "note": "armchair (2) directly adjacent to ottoman (3) in both frames",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3365,
+          "completion_tokens": 50,
+          "total_tokens": 3415,
+          "reported_total_tokens": 3415,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 15.393,
+          "estimated_cost": 0.003865,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "armchair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "armchair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "armchair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "armchair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q13",
+      "scene_id": "scene0356_00",
+      "prompt": "What is in front of the desk? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "bed",
+        "bed"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "office chair",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "office chair",
+          "check": "verify chair position relative to desk in high-res",
+          "selected_frame_ids": [
+            "0",
+            "776"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "776"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 787,
+          "completion_tokens": 32,
+          "total_tokens": 819,
+          "reported_total_tokens": 819,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 13.432,
+          "estimated_cost": 0.001107,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "office chair",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "office chair",
+          "note": "In both high-res frames 0 and 776, object 9 (black office chair) is positioned directly in front of desk 3.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3234,
+          "completion_tokens": 41,
+          "total_tokens": 3275,
+          "reported_total_tokens": 3275,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 45.995,
+          "estimated_cost": 0.003644,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "office chair",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "office chair",
+          "anchor": "desk",
+          "relation": "in front of",
+          "frames": [
+            "0",
+            "776"
+          ],
+          "note": "chair (9) positioned directly in front of desk (3) in both frames",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3359,
+          "completion_tokens": 48,
+          "total_tokens": 3407,
+          "reported_total_tokens": 3407,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 14.651,
+          "estimated_cost": 0.003839,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "office chair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "office chair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "office chair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "office chair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q14",
+      "scene_id": "scene0356_00",
+      "prompt": "What is the trash bin made of on top of the table? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "plastic",
+        "plastic"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "plastic",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "plastic",
+          "check": "texture and sheen of the blue bin to confirm plastic",
+          "selected_frame_ids": [
+            "0",
+            "1337"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "1337"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 792,
+          "completion_tokens": 32,
+          "total_tokens": 824,
+          "reported_total_tokens": 824,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 11.78,
+          "estimated_cost": 0.001112,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "plastic",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "plastic",
+          "note": "smooth surface and molded shape with uniform sheen indicate plastic",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3243,
+          "completion_tokens": 21,
+          "total_tokens": 3264,
+          "reported_total_tokens": 3264,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 23.544,
+          "estimated_cost": 0.003453,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "plastic",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "plastic",
+          "anchor": "blue trash bin",
+          "relation": "on top of table",
+          "frames": [
+            "0",
+            "1337"
+          ],
+          "note": "blue bin 33 has smooth sheen and molded shape typical of plastic",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3368,
+          "completion_tokens": 51,
+          "total_tokens": 3419,
+          "reported_total_tokens": 3419,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 18.586,
+          "estimated_cost": 0.003878,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "plastic",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "plastic",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "plastic",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "plastic",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q15",
+      "scene_id": "scene0221_00",
+      "prompt": "What is next to the end of some cabinets and near the entraceway? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "ironing board",
+        "trash can"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "desk",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "desk",
+          "check": "object next to cabinets and near entrance in hallway view",
+          "selected_frame_ids": [
+            "0",
+            "960"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "960"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 793,
+          "completion_tokens": 29,
+          "total_tokens": 822,
+          "reported_total_tokens": 822,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 38.407,
+          "estimated_cost": 0.001083,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "desk",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 2,
+        "parsed": {
+          "answer": "desk",
+          "note": "Frame 0 shows a desk (5) next to cabinets (45) and near the entrance door (21); Frame 960 confirms the same desk (5) in that location.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3240,
+          "completion_tokens": 50,
+          "total_tokens": 3290,
+          "reported_total_tokens": 3290,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 155.452,
+          "estimated_cost": 0.00374,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "desk",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 2,
+        "parsed": {
+          "answer": "desk",
+          "anchor": "cabinets",
+          "relation": "next to",
+          "frames": [
+            "0",
+            "960"
+          ],
+          "note": "Frame 0 shows desk (5) next to cabinets (45) near door (21); Frame 960 confirms same layout.",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3365,
+          "completion_tokens": 62,
+          "total_tokens": 3427,
+          "reported_total_tokens": 3427,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 133.792,
+          "estimated_cost": 0.003985,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "desk",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "desk",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "desk",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "desk",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q16",
+      "scene_id": "scene0221_00",
+      "prompt": "What is on the right side of a cabinet that is left of the bathroom vanity? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "reference_answers": [
+        "ironing board",
+        "ironing board"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "bathroom vanity",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "bathroom vanity",
+          "check": "verify cabinet left of vanity and what is immediately to its right",
+          "selected_frame_ids": [
+            "557"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "557"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 794,
+          "completion_tokens": 33,
+          "total_tokens": 827,
+          "reported_total_tokens": 827,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.646,
+          "estimated_cost": 0.001124,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "unknown",
+        "attempts": 1,
+        "parsed": {
+          "answer": "UNKNOWN",
+          "note": "Frame 557 shows a table and chairs, no cabinet or bathroom vanity visible",
+          "answer_changed": true
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2036,
+          "completion_tokens": 26,
+          "total_tokens": 2062,
+          "reported_total_tokens": 2062,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.18,
+          "estimated_cost": 0.002296,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "bathroom vanity",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "bathroom vanity",
+          "anchor": "cabinet",
+          "relation": "right side of",
+          "frames": [
+            "836",
+            "960"
+          ],
+          "note": "Cabinet (45) left of vanity (5) in frames 836/960; vanity is to cabinet's right",
+          "answer_changed": false,
+          "metadata_valid": false,
+          "metadata_issues": [
+            "changed:does_not_match_answer_comparison"
+          ],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2161,
+          "completion_tokens": 65,
+          "total_tokens": 2226,
+          "reported_total_tokens": 2226,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 9.284,
+          "estimated_cost": 0.002811,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "bathroom vanity",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "UNKNOWN",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "unknown"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "bathroom vanity",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "bathroom vanity",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q17",
+      "scene_id": "scene0084_00",
+      "prompt": "What is the trash can on the wall next to the toilet? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "white rectangle",
+        "white colored trash can"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "black trash can",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "black trash can",
+          "check": "confirm trash can color and mounting on wall next to toilet",
+          "selected_frame_ids": [
+            "0",
+            "250"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "250"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 794,
+          "completion_tokens": 32,
+          "total_tokens": 826,
+          "reported_total_tokens": 826,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.376,
+          "estimated_cost": 0.001114,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "black trash can",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "black trash can",
+          "note": "Frame 0 shows a black trash can (17) under the sink, not on the wall; no trash can is mounted on the wall next to the toilet in any frame.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3244,
+          "completion_tokens": 48,
+          "total_tokens": 3292,
+          "reported_total_tokens": 3292,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 80.765,
+          "estimated_cost": 0.003724,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "black trash can",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "black trash can",
+          "anchor": "toilet",
+          "relation": "next to",
+          "frames": [
+            "0",
+            "250"
+          ],
+          "note": "trash can (17) is black, on floor beside sink, not mounted on wall; toilet not visible in these frames",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3369,
+          "completion_tokens": 58,
+          "total_tokens": 3427,
+          "reported_total_tokens": 3427,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 52.668,
+          "estimated_cost": 0.003949,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "black trash can",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "black trash can",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "black trash can",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "black trash can",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q18",
+      "scene_id": "scene0084_00",
+      "prompt": "What is in the right corner of the room? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "reference_answers": [
+        "bathroom counter",
+        "toilet"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "shower stall with curtain",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "shower stall with curtain",
+          "check": "confirm if curtain is present in right corner of Frame 0 and Frame 1126",
+          "selected_frame_ids": [
+            "0",
+            "1126"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "1126"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 791,
+          "completion_tokens": 43,
+          "total_tokens": 834,
+          "reported_total_tokens": 834,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 13.637,
+          "estimated_cost": 0.001221,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "shower stall with curtain",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "shower stall with curtain",
+          "note": "Frame 1126 shows a curtain (24) in the right corner adjacent to a tiled wall and floor drain, consistent with a shower stall.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3253,
+          "completion_tokens": 45,
+          "total_tokens": 3298,
+          "reported_total_tokens": 3298,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 65.87,
+          "estimated_cost": 0.003703,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "shower stall with curtain",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "shower stall with curtain",
+          "anchor": "shower stall",
+          "relation": "in right corner",
+          "frames": [
+            "0",
+            "1126"
+          ],
+          "note": "Frame 0 shows curtain (24) in right corner; Frame 1126 confirms shower stall (24,32) in right corner",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3378,
+          "completion_tokens": 70,
+          "total_tokens": 3448,
+          "reported_total_tokens": 3448,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 43.148,
+          "estimated_cost": 0.004078,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "shower stall with curtain",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "shower stall with curtain",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "shower stall with curtain",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "shower stall with curtain",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q19",
+      "scene_id": "scene0063_00",
+      "prompt": "What is next to the wall? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "table",
+        "tv"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "refrigerator",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "refrigerator",
+          "check": "verify if object 5 is a refrigerator and its position relative to the wall",
+          "selected_frame_ids": [
+            "237",
+            "474"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "237",
+            "474"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 784,
+          "completion_tokens": 42,
+          "total_tokens": 826,
+          "reported_total_tokens": 826,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 9.714,
+          "estimated_cost": 0.001204,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "refrigerator",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "refrigerator",
+          "note": "Object 5 is a stainless steel refrigerator positioned directly against wall 24 in frames 237 and 474.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3242,
+          "completion_tokens": 38,
+          "total_tokens": 3280,
+          "reported_total_tokens": 3280,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 14.49,
+          "estimated_cost": 0.003622,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "refrigerator",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "refrigerator",
+          "anchor": "refrigerator",
+          "relation": "next to",
+          "frames": [
+            "237",
+            "474"
+          ],
+          "note": "refrigerator (5) is adjacent to wall (24) in both frames",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3367,
+          "completion_tokens": 53,
+          "total_tokens": 3420,
+          "reported_total_tokens": 3420,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 16.708,
+          "estimated_cost": 0.003897,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "refrigerator",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "refrigerator",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "refrigerator",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "refrigerator",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q20",
+      "scene_id": "scene0063_00",
+      "prompt": "What is directly beside the door? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "refrigerator",
+        "fridge to left"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "refrigerator",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "refrigerator",
+          "check": "verify object adjacent to door in high-res view",
+          "selected_frame_ids": [
+            "579",
+            "711"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "579",
+            "711"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 784,
+          "completion_tokens": 36,
+          "total_tokens": 820,
+          "reported_total_tokens": 820,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 13.813,
+          "estimated_cost": 0.001144,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "refrigerator",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "refrigerator",
+          "note": "Frame 579 shows a stainless steel refrigerator directly beside the red door.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3236,
+          "completion_tokens": 27,
+          "total_tokens": 3263,
+          "reported_total_tokens": 3263,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 30.878,
+          "estimated_cost": 0.003506,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "refrigerator",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "refrigerator",
+          "anchor": "door",
+          "relation": "directly beside",
+          "frames": [
+            "579",
+            "711"
+          ],
+          "note": "In frame 579, red door is right of refrigerator; in 711, door visible but refrigerator not in view—still consistent with prior answer based on full scene context.",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3361,
+          "completion_tokens": 74,
+          "total_tokens": 3435,
+          "reported_total_tokens": 3435,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 36.064,
+          "estimated_cost": 0.004101,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "refrigerator",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "refrigerator",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "refrigerator",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "refrigerator",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q21",
+      "scene_id": "scene0278_00",
+      "prompt": "What is on the opposite side of the chair? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "gray counter",
+        "brown rectangular cabinets"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "copier",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "copier",
+          "check": "verify object directly behind chair 4/6",
+          "selected_frame_ids": [
+            "0",
+            "552"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "552"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 787,
+          "completion_tokens": 29,
+          "total_tokens": 816,
+          "reported_total_tokens": 816,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 23.115,
+          "estimated_cost": 0.001077,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "copier",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "copier",
+          "note": "Frame 0 shows chair 6 with copier 0 directly behind it against the green wall.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3234,
+          "completion_tokens": 30,
+          "total_tokens": 3264,
+          "reported_total_tokens": 3264,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 12.847,
+          "estimated_cost": 0.003534,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "copier",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "copier",
+          "anchor": "chair",
+          "relation": "opposite side",
+          "frames": [
+            "0",
+            "552"
+          ],
+          "note": "Chair (4/6) faces copier (0) across space in frame 0; frame 552 confirms copier position behind chair's location.",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3359,
+          "completion_tokens": 65,
+          "total_tokens": 3424,
+          "reported_total_tokens": 3424,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 10.046,
+          "estimated_cost": 0.004009,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "copier",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "copier",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "copier",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "copier",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q22",
+      "scene_id": "scene0278_00",
+      "prompt": "What is between a chair and copier? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "white trash can",
+        "trash can"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "counter",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "counter",
+          "check": "verify if counter physically separates chair and copier in original resolution",
+          "selected_frame_ids": [
+            "0",
+            "552"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "552"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 786,
+          "completion_tokens": 31,
+          "total_tokens": 817,
+          "reported_total_tokens": 817,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.44,
+          "estimated_cost": 0.001096,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "floor",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "floor",
+          "note": "In Frame 0, chair (6) and copier (0) are both on the floor with no counter between them; the counter (5/7) is to the right of the copier, not between them.",
+          "answer_changed": true
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3235,
+          "completion_tokens": 55,
+          "total_tokens": 3290,
+          "reported_total_tokens": 3290,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 37.729,
+          "estimated_cost": 0.003785,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "counter",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "counter",
+          "anchor": "copier",
+          "relation": "between chair and copier",
+          "frames": [
+            "0"
+          ],
+          "note": "Frame 0 shows chair (6), copier (0), and counter (5/7) in between; frame 552 lacks chair view",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3360,
+          "completion_tokens": 61,
+          "total_tokens": 3421,
+          "reported_total_tokens": 3421,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 13.231,
+          "estimated_cost": 0.00397,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "counter",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "floor",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "counter",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "counter",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q23",
+      "scene_id": "scene0193_00",
+      "prompt": "What is to the left of the desk with the drawer? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "reference_answers": [
+        "white door",
+        "sturdy door"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "chair",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "chair",
+          "check": "verify if chair is directly left of desk with drawer in original resolution",
+          "selected_frame_ids": [
+            "0",
+            "408"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "408"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 788,
+          "completion_tokens": 35,
+          "total_tokens": 823,
+          "reported_total_tokens": 823,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.629,
+          "estimated_cost": 0.001138,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "chair",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "chair",
+          "note": "In Frame 0 and Frame 408, object 6 (chair) is directly left of desk 69 with drawers.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3238,
+          "completion_tokens": 37,
+          "total_tokens": 3275,
+          "reported_total_tokens": 3275,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.579,
+          "estimated_cost": 0.003608,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "chair",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "chair",
+          "anchor": "desk with the drawer",
+          "relation": "to the left of",
+          "frames": [
+            "0",
+            "408"
+          ],
+          "note": "chair (6) is directly left of desk (69) in both frames",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3363,
+          "completion_tokens": 51,
+          "total_tokens": 3414,
+          "reported_total_tokens": 3414,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 9.839,
+          "estimated_cost": 0.003873,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "chair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "chair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "chair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "chair",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q24",
+      "scene_id": "scene0193_00",
+      "prompt": "What do the shelves behind the writing surface hold? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "shelves for books",
+        "beddings"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "books and binders",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "books and binders",
+          "check": "contents of shelf above desk in Frame 0 and 408",
+          "selected_frame_ids": [
+            "0",
+            "408"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "408"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 786,
+          "completion_tokens": 41,
+          "total_tokens": 827,
+          "reported_total_tokens": 827,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.182,
+          "estimated_cost": 0.001196,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "UNKNOWN",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "unknown",
+        "attempts": 1,
+        "parsed": {
+          "answer": "UNKNOWN",
+          "note": "shelves are empty in both Frame 0 and 408",
+          "answer_changed": true
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3240,
+          "completion_tokens": 23,
+          "total_tokens": 3263,
+          "reported_total_tokens": 3263,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 58.213,
+          "estimated_cost": 0.00347,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "books and binders",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "books and binders",
+          "anchor": "writing surface (69)",
+          "relation": "behind",
+          "frames": [
+            "0",
+            "408"
+          ],
+          "note": "shelves above desk contain indistinct items; previous answer plausible but not verifiable in detail",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3365,
+          "completion_tokens": 56,
+          "total_tokens": 3421,
+          "reported_total_tokens": 3421,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 11.027,
+          "estimated_cost": 0.003925,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "books and binders",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "UNKNOWN",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "unknown"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "books and binders",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "books and binders",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q25",
+      "scene_id": "scene0328_00",
+      "prompt": "What is located on the left side of the kitchen below the window? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "reference_answers": [
+        "kitchen sink",
+        "sign"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "oven",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "oven",
+          "check": "verify appliance below window on left",
+          "selected_frame_ids": [
+            "0",
+            "805"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "805"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 793,
+          "completion_tokens": 25,
+          "total_tokens": 818,
+          "reported_total_tokens": 818,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.615,
+          "estimated_cost": 0.001043,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "oven",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "oven",
+          "note": "Frame 0 shows a black oven (24) below the window on the left, adjacent to refrigerator (1) and cabinets (2,18,65).",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3236,
+          "completion_tokens": 44,
+          "total_tokens": 3280,
+          "reported_total_tokens": 3280,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 12.901,
+          "estimated_cost": 0.003676,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "oven",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "oven",
+          "anchor": "window",
+          "relation": "left side below",
+          "frames": [
+            "0",
+            "805"
+          ],
+          "note": "Frame 0 shows window above counter; oven (24) is left of center below it.",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3361,
+          "completion_tokens": 51,
+          "total_tokens": 3412,
+          "reported_total_tokens": 3412,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 35.849,
+          "estimated_cost": 0.003871,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "oven",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "oven",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "oven",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "oven",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q26",
+      "scene_id": "scene0328_00",
+      "prompt": "What is next to the kitchen cabinet on the left side of the room? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "reference_answers": [
+        "gray refrigerator",
+        "microwave"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "refrigerator",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "refrigerator",
+          "check": "object 1 position relative to left cabinet",
+          "selected_frame_ids": [
+            "0",
+            "179"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "179"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 794,
+          "completion_tokens": 29,
+          "total_tokens": 823,
+          "reported_total_tokens": 823,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.991,
+          "estimated_cost": 0.001084,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "refrigerator",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "refrigerator",
+          "note": "Object 1 is a tall stainless steel appliance directly left of the leftmost cabinet (object 65) in Frame 0.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3241,
+          "completion_tokens": 38,
+          "total_tokens": 3279,
+          "reported_total_tokens": 3279,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 18.403,
+          "estimated_cost": 0.003621,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "refrigerator",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "refrigerator",
+          "anchor": "kitchen cabinet",
+          "relation": "next to",
+          "frames": [
+            "0",
+            "179"
+          ],
+          "note": "Object 1 (refrigerator) is left of cabinet 65 in frame 0; cabinet 65 is on left side.",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3366,
+          "completion_tokens": 63,
+          "total_tokens": 3429,
+          "reported_total_tokens": 3429,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 10.101,
+          "estimated_cost": 0.003996,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "refrigerator",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "refrigerator",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "refrigerator",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "refrigerator",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q27",
+      "scene_id": "scene0334_00",
+      "prompt": "What is next to a wide pillar? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "bench",
+        "bench"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "curved sofa",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "curved sofa",
+          "check": "verify if the curved sofa (object 6) is directly adjacent to the wide pillar in frame 0",
+          "selected_frame_ids": [
+            "0",
+            "150"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "150"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 787,
+          "completion_tokens": 42,
+          "total_tokens": 829,
+          "reported_total_tokens": 829,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 7.182,
+          "estimated_cost": 0.001207,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "curved sofa",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "curved sofa",
+          "note": "In Frame 0, object 6 (curved sofa) is directly adjacent to the wide pillar (object 0).",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3247,
+          "completion_tokens": 36,
+          "total_tokens": 3283,
+          "reported_total_tokens": 3283,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 10.4,
+          "estimated_cost": 0.003607,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "curved sofa",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "curved sofa",
+          "anchor": "wide pillar",
+          "relation": "next to",
+          "frames": [
+            "0",
+            "150"
+          ],
+          "note": "pillar (0) adjacent to curved sofa (6) in both frames",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3372,
+          "completion_tokens": 47,
+          "total_tokens": 3419,
+          "reported_total_tokens": 3419,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 74.204,
+          "estimated_cost": 0.003842,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "curved sofa",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "curved sofa",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "curved sofa",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "curved sofa",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q28",
+      "scene_id": "scene0334_00",
+      "prompt": "What is the coffee table sitting in front of? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "half circle couch",
+        "brown couch"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "curved sofa",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "curved sofa",
+          "check": "verify if the coffee table is directly in front of the curved sectional sofa",
+          "selected_frame_ids": [
+            "150",
+            "1165"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "150",
+            "1165"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 789,
+          "completion_tokens": 38,
+          "total_tokens": 827,
+          "reported_total_tokens": 827,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 10.332,
+          "estimated_cost": 0.001169,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "curved sectional sofa",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "curved sectional sofa",
+          "note": "Frames 150 and 1165 show coffee table (1) centered within the U-shaped arrangement of sofa sections (6 and 0), confirming it sits directly in front of the curved sectional sofa.",
+          "answer_changed": true
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3248,
+          "completion_tokens": 56,
+          "total_tokens": 3304,
+          "reported_total_tokens": 3304,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 10.599,
+          "estimated_cost": 0.003808,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "curved sofa",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "curved sofa",
+          "anchor": "coffee table",
+          "relation": "in front of",
+          "frames": [
+            "150",
+            "1165"
+          ],
+          "note": "coffee table (1) centered before curved sofa (6) in both frames",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3373,
+          "completion_tokens": 52,
+          "total_tokens": 3425,
+          "reported_total_tokens": 3425,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 9.907,
+          "estimated_cost": 0.003893,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "curved sofa",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "curved sectional sofa",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "curved sofa",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "curved sofa",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q29",
+      "scene_id": "scene0169_00",
+      "prompt": "What is under a light brown table? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "office chair",
+        "black office chair"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "carpet",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "carpet",
+          "check": "floor material directly beneath table 9",
+          "selected_frame_ids": [
+            "0",
+            "1161"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "1161"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 789,
+          "completion_tokens": 28,
+          "total_tokens": 817,
+          "reported_total_tokens": 817,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.382,
+          "estimated_cost": 0.001069,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "carpet",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "carpet",
+          "note": "frames 0 and 1161 show patterned carpet directly beneath table 9",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3236,
+          "completion_tokens": 28,
+          "total_tokens": 3264,
+          "reported_total_tokens": 3264,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 19.884,
+          "estimated_cost": 0.003516,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "carpet",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "carpet",
+          "anchor": "light brown table",
+          "relation": "under",
+          "frames": [
+            "0",
+            "1161"
+          ],
+          "note": "floor beneath table 9 is carpeted in both frames",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3361,
+          "completion_tokens": 44,
+          "total_tokens": 3405,
+          "reported_total_tokens": 3405,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 49.738,
+          "estimated_cost": 0.003801,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "carpet",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "carpet",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "carpet",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "carpet",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q30",
+      "scene_id": "scene0169_00",
+      "prompt": "What is above the brown cabinet? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "rectangular picture",
+        "picture"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "whiteboard",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "whiteboard",
+          "check": "verify if whiteboard is mounted directly above cabinet in high-res",
+          "selected_frame_ids": [
+            "258",
+            "1419"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "258",
+            "1419"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 788,
+          "completion_tokens": 35,
+          "total_tokens": 823,
+          "reported_total_tokens": 823,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.348,
+          "estimated_cost": 0.001138,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "whiteboard",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "whiteboard",
+          "note": "Frame 1419 shows whiteboard (23) mounted directly above cabinet (9)",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3244,
+          "completion_tokens": 30,
+          "total_tokens": 3274,
+          "reported_total_tokens": 3274,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 9.729,
+          "estimated_cost": 0.003544,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "whiteboard",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "whiteboard",
+          "anchor": "brown cabinet",
+          "relation": "above",
+          "frames": [
+            "258",
+            "1419"
+          ],
+          "note": "whiteboard mounted on wall directly above cabinet in both frames",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3369,
+          "completion_tokens": 45,
+          "total_tokens": 3414,
+          "reported_total_tokens": 3414,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 70.739,
+          "estimated_cost": 0.003819,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "whiteboard",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "whiteboard",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "whiteboard",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "whiteboard",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q31",
+      "scene_id": "scene0086_00",
+      "prompt": "What is between the sink and another sink? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "soap dispenser",
+        "black soap dispenser"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "soap dispenser",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 2,
+        "parsed": {
+          "answer": "soap dispenser",
+          "check": "verify object 1 placement between sinks 2 and 0",
+          "selected_frame_ids": [
+            "0",
+            "588"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "588"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 788,
+          "completion_tokens": 32,
+          "total_tokens": 820,
+          "reported_total_tokens": 820,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 78.447,
+          "estimated_cost": 0.001108,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "transport_error",
+        "answer": null,
+        "lenient": false,
+        "strict": false,
+        "answer_status": "request_failure",
+        "attempts": 2,
+        "parsed": {},
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "total_tokens": null,
+          "reported_total_tokens": null,
+          "image_tokens": null,
+          "cached_tokens": null,
+          "usage_complete": false,
+          "elapsed_seconds": 254.387,
+          "estimated_cost": null,
+          "cost_known": false
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "soap dispenser",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "soap dispenser",
+          "anchor": "sink 0 and sink 2",
+          "relation": "between",
+          "frames": [
+            "0",
+            "588"
+          ],
+          "note": "object 1 is centered between sinks 0 and 2 in both frames",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3363,
+          "completion_tokens": 52,
+          "total_tokens": 3415,
+          "reported_total_tokens": 3415,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.376,
+          "estimated_cost": 0.003883,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "soap dispenser",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": null,
+        "status": "transport_error",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "request_failure"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "soap dispenser",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "soap dispenser",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q32",
+      "scene_id": "scene0086_00",
+      "prompt": "What is to the right of the sinks? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "reference_answers": [
+        "paper towel dispensers",
+        "paper towels"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "paper towel dispenser",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "paper towel dispenser",
+          "check": "verify object to right of sinks in wide view",
+          "selected_frame_ids": [
+            "0",
+            "588"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "588"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 788,
+          "completion_tokens": 30,
+          "total_tokens": 818,
+          "reported_total_tokens": 818,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 20.751,
+          "estimated_cost": 0.001088,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "paper towel dispenser",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "paper towel dispenser",
+          "note": "Frame 588 shows object 13 (paper towel dispenser) directly to the right of sink 0",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3236,
+          "completion_tokens": 34,
+          "total_tokens": 3270,
+          "reported_total_tokens": 3270,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 28.887,
+          "estimated_cost": 0.003576,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "paper towel dispenser",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "paper towel dispenser",
+          "anchor": "sinks",
+          "relation": "to the right of",
+          "frames": [
+            "0",
+            "588"
+          ],
+          "note": "In both frames, sink 0 and 2 are left; object 13 (paper towel dispenser) is to their right.",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3361,
+          "completion_tokens": 62,
+          "total_tokens": 3423,
+          "reported_total_tokens": 3423,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 18.103,
+          "estimated_cost": 0.003981,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "paper towel dispenser",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "paper towel dispenser",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "paper towel dispenser",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "paper towel dispenser",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q33",
+      "scene_id": "scene0164_00",
+      "prompt": "What is to the right of the water bottle on the counter? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "reference_answers": [
+        "paper towel roll",
+        "cylindrical white paper towel roll"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "paper towel roll",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "paper towel roll",
+          "check": "verify object immediately right of water bottle on counter in Frame 776",
+          "selected_frame_ids": [
+            "776"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "776"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 794,
+          "completion_tokens": 36,
+          "total_tokens": 830,
+          "reported_total_tokens": 830,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.445,
+          "estimated_cost": 0.001154,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "paper towel roll",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "paper towel roll",
+          "note": "In Frame 776, object 34 (paper towel roll) is immediately right of water bottle 63.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2039,
+          "completion_tokens": 37,
+          "total_tokens": 2076,
+          "reported_total_tokens": 2076,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 92.438,
+          "estimated_cost": 0.002409,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "paper towel roll",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "paper towel roll",
+          "anchor": "water bottle",
+          "relation": "to the right of",
+          "frames": [
+            "776"
+          ],
+          "note": "Frame 776 shows water bottle (63) left of paper towel roll (34) on counter.",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2164,
+          "completion_tokens": 57,
+          "total_tokens": 2221,
+          "reported_total_tokens": 2221,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.588,
+          "estimated_cost": 0.002734,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "paper towel roll",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "paper towel roll",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "paper towel roll",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "paper towel roll",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q34",
+      "scene_id": "scene0164_00",
+      "prompt": "What is in front of the door in the alcove on the opposite side? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "brown kitchen cabinets",
+        "square white dishwasher"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "vacuum cleaner",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "vacuum cleaner",
+          "check": "verify object in front of white door in alcove",
+          "selected_frame_ids": [
+            "1074"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "1074"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 797,
+          "completion_tokens": 32,
+          "total_tokens": 829,
+          "reported_total_tokens": 829,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 21.015,
+          "estimated_cost": 0.001117,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "black bag",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 2,
+        "parsed": {
+          "answer": "black bag",
+          "note": "Frame 1074 shows a black bag (16) on the floor directly in front of the white door (25) in the alcove; no vacuum cleaner is visible there.",
+          "answer_changed": true
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2039,
+          "completion_tokens": 50,
+          "total_tokens": 2089,
+          "reported_total_tokens": 2089,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 140.433,
+          "estimated_cost": 0.002539,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "vacuum cleaner",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "vacuum cleaner",
+          "anchor": "door in alcove",
+          "relation": "in front of",
+          "frames": [
+            "1074"
+          ],
+          "note": "Frame 1074 shows vacuum cleaner (5) in front of white door (25) in alcove.",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2164,
+          "completion_tokens": 60,
+          "total_tokens": 2224,
+          "reported_total_tokens": 2224,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.507,
+          "estimated_cost": 0.002764,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "vacuum cleaner",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "black bag",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "vacuum cleaner",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "vacuum cleaner",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q35",
+      "scene_id": "scene0441_00",
+      "prompt": "What is the first thing on the left of the bathroom stall door? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "reference_answers": [
+        "white toilet",
+        "urinal"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "toilet",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "toilet",
+          "check": "verify object immediately left of stall door in Frame 0",
+          "selected_frame_ids": [
+            "0"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 790,
+          "completion_tokens": 27,
+          "total_tokens": 817,
+          "reported_total_tokens": 817,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 16.968,
+          "estimated_cost": 0.00106,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "toilet",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "toilet",
+          "note": "In Frame 0, the toilet (object 2) is immediately to the left of the stall door frame on the far left.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2026,
+          "completion_tokens": 37,
+          "total_tokens": 2063,
+          "reported_total_tokens": 2063,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.21,
+          "estimated_cost": 0.002396,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "toilet",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "toilet",
+          "anchor": "bathroom stall door",
+          "relation": "left of",
+          "frames": [
+            "0"
+          ],
+          "note": "Frame 0 shows toilet immediately left of stall door (edge visible on far left)",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2151,
+          "completion_tokens": 47,
+          "total_tokens": 2198,
+          "reported_total_tokens": 2198,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 36.349,
+          "estimated_cost": 0.002621,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q36",
+      "scene_id": "scene0441_00",
+      "prompt": "What is to the left of the urinal? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "reference_answers": [
+        "toilet",
+        "sink"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "toilet",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "toilet",
+          "check": "verify object left of urinal in Frame 0",
+          "selected_frame_ids": [
+            "0"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 786,
+          "completion_tokens": 26,
+          "total_tokens": 812,
+          "reported_total_tokens": 812,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.267,
+          "estimated_cost": 0.001046,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "toilet",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "toilet",
+          "note": "Frame 0 shows a toilet (2) with no urinal present; the question assumes a urinal exists, but none is visible in any frame.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2021,
+          "completion_tokens": 41,
+          "total_tokens": 2062,
+          "reported_total_tokens": 2062,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 113.817,
+          "estimated_cost": 0.002431,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "toilet",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 2,
+        "parsed": {
+          "answer": "toilet",
+          "anchor": "urinal",
+          "relation": "left of",
+          "frames": [
+            "534"
+          ],
+          "note": "urinal only in Frame 534; toilet is left of it",
+          "answer_changed": false,
+          "metadata_valid": false,
+          "metadata_issues": [
+            "changed:does_not_match_answer_comparison"
+          ],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2146,
+          "completion_tokens": 45,
+          "total_tokens": 2191,
+          "reported_total_tokens": 2191,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 133.588,
+          "estimated_cost": 0.002596,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q37",
+      "scene_id": "scene0146_00",
+      "prompt": "What is to the right of the toilet paper dispenser? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "reference_answers": [
+        "white toilet",
+        "toilet"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "toilet",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "toilet",
+          "check": "verify object immediately right of dispenser in full-resolution view",
+          "selected_frame_ids": [
+            "0",
+            "1383"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "1383"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 790,
+          "completion_tokens": 31,
+          "total_tokens": 821,
+          "reported_total_tokens": 821,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 6.807,
+          "estimated_cost": 0.0011,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "toilet",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 2,
+        "parsed": {
+          "answer": "toilet",
+          "note": "In both Frame 0 and Frame 1383, the toilet (3) is directly to the right of the toilet paper dispenser (8).",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3240,
+          "completion_tokens": 41,
+          "total_tokens": 3281,
+          "reported_total_tokens": 3281,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 93.139,
+          "estimated_cost": 0.00365,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "toilet",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "toilet",
+          "anchor": "toilet paper dispenser",
+          "relation": "to the right of",
+          "frames": [
+            "0",
+            "1383"
+          ],
+          "note": "In both frames, toilet (3) is immediately right of dispenser (8).",
+          "answer_changed": false,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3365,
+          "completion_tokens": 53,
+          "total_tokens": 3418,
+          "reported_total_tokens": 3418,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 20.745,
+          "estimated_cost": 0.003895,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": true,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q38",
+      "scene_id": "scene0146_00",
+      "prompt": "What is left of the sink? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "reference_answers": [
+        "white toilet",
+        "rail and toilet"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "toilet",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "toilet",
+          "check": "verify if toilet is directly left of sink in full-resolution view",
+          "selected_frame_ids": [
+            "0",
+            "1383"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "1383"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 786,
+          "completion_tokens": 33,
+          "total_tokens": 819,
+          "reported_total_tokens": 819,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 21.474,
+          "estimated_cost": 0.001116,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "toilet",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "toilet",
+          "note": "Frame 0 and Frame 1383 both show the toilet (3) immediately to the left of the sink (0), with no intervening object.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3238,
+          "completion_tokens": 42,
+          "total_tokens": 3280,
+          "reported_total_tokens": 3280,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 41.46,
+          "estimated_cost": 0.003658,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "toilet",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "toilet",
+          "anchor": "sink",
+          "relation": "left of",
+          "frames": [
+            "401",
+            "580"
+          ],
+          "note": "Sink appears only in frames 401 and 580; toilet is not left of sink—no object is directly left of sink in those views.",
+          "answer_changed": false,
+          "metadata_valid": false,
+          "metadata_issues": [
+            "changed:does_not_match_answer_comparison"
+          ],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3363,
+          "completion_tokens": 66,
+          "total_tokens": 3429,
+          "reported_total_tokens": 3429,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 9.098,
+          "estimated_cost": 0.004023,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "toilet",
+        "status": "ok",
+        "lenient": true,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q39",
+      "scene_id": "scene0077_00",
+      "prompt": "Where is the window in the corner of the room? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "back right corner",
+        "right hand corner"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "Frame 0, top-left corner",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "Frame 0, top-left corner",
+          "check": "verify window position relative to cabinets and printer in top-left",
+          "selected_frame_ids": [
+            "0"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 787,
+          "completion_tokens": 34,
+          "total_tokens": 821,
+          "reported_total_tokens": 821,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 5.005,
+          "estimated_cost": 0.001127,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "Frame 0, top-left corner",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "Frame 0, top-left corner",
+          "note": "Window (12) is clearly visible in top-left, above cabinets (6) and printer (1), matching prior claim.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2028,
+          "completion_tokens": 41,
+          "total_tokens": 2069,
+          "reported_total_tokens": 2069,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 39.122,
+          "estimated_cost": 0.002438,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "top-left corner",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "top-left corner",
+          "anchor": "window",
+          "relation": "in corner of room",
+          "frames": [
+            "0",
+            "593"
+          ],
+          "note": "Window (12) appears in top-left corner in frames 0 and 593",
+          "answer_changed": true,
+          "metadata_valid": false,
+          "metadata_issues": [
+            "changed:does_not_match_answer_comparison"
+          ],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 2153,
+          "completion_tokens": 53,
+          "total_tokens": 2206,
+          "reported_total_tokens": 2206,
+          "image_tokens": 1748,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.373,
+          "estimated_cost": 0.002683,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "Frame 0, top-left corner",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "Frame 0, top-left corner",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "top-left corner",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "A",
+        "answer": "Frame 0, top-left corner",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    },
+    {
+      "case_id": "Q40",
+      "scene_id": "scene0077_00",
+      "prompt": "Where is the window above the counter at the back of the room? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "reference_answers": [
+        "in corner",
+        "behind printer"
+      ],
+      "A": {
+        "status": "ok",
+        "answer": "Frame 0",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "Frame 0",
+          "check": "verify window position relative to counter in back wall",
+          "selected_frame_ids": [
+            "0",
+            "593"
+          ],
+          "selection_status": "ok",
+          "raw_selected_frame_ids": [
+            "0",
+            "593"
+          ]
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 790,
+          "completion_tokens": 30,
+          "total_tokens": 820,
+          "reported_total_tokens": 820,
+          "image_tokens": 546,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 21.581,
+          "estimated_cost": 0.00109,
+          "cost_known": true
+        }
+      },
+      "R": {
+        "status": "ok",
+        "answer": "Frame 0",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "Frame 0",
+          "note": "Window 12 is directly above counter 6 in Frame 0, with consistent object layout confirming back wall position.",
+          "answer_changed": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3238,
+          "completion_tokens": 35,
+          "total_tokens": 3273,
+          "reported_total_tokens": 3273,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 8.619,
+          "estimated_cost": 0.003588,
+          "cost_known": true
+        }
+      },
+      "S": {
+        "status": "ok",
+        "answer": "above counter 6",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok",
+        "attempts": 1,
+        "parsed": {
+          "answer": "above counter 6",
+          "anchor": "counter 6",
+          "relation": "above",
+          "frames": [
+            "0",
+            "593"
+          ],
+          "note": "window 12 is directly above counter 6 in both frames",
+          "answer_changed": true,
+          "metadata_valid": true,
+          "metadata_issues": [],
+          "visual_truth_verified": false
+        },
+        "resources": {
+          "api_called": true,
+          "prompt_tokens": 3363,
+          "completion_tokens": 47,
+          "total_tokens": 3410,
+          "reported_total_tokens": 3410,
+          "image_tokens": 2950,
+          "cached_tokens": 0,
+          "usage_complete": true,
+          "elapsed_seconds": 56.035,
+          "estimated_cost": 0.003833,
+          "cost_known": true
+        }
+      },
+      "rule_keep_A": {
+        "selected_from": "A",
+        "answer": "Frame 0",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_R": {
+        "selected_from": "R",
+        "answer": "Frame 0",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_take_S": {
+        "selected_from": "S",
+        "answer": "above counter 6",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      },
+      "rule_S_valid": {
+        "selected_from": "S",
+        "answer": "above counter 6",
+        "status": "ok",
+        "lenient": false,
+        "strict": false,
+        "answer_status": "ok"
+      }
+    }
+  ],
+  "input_hashes": {
+    "plan": "777bf5d3aa4264b8beee55820868b2f94452cfa0e5eb24d693a32d673e8b8c14",
+    "ledger": "acd12489b397b90e756e472491a05761b2b3be8c15b0e1f5d203e692af86a8e3",
+    "decisions": "9bc55fff13048918a9c79605bb522ce261d92deae70e8a32950508111957b0db",
+    "preregistration": "814ec1c3b841fbb4311f3e8dcd03b1c928b1873adb509b4ab17fa7e7d84085c4"
+  }
+}

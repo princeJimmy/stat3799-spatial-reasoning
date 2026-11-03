@@ -1,0 +1,28 @@
+{
+  "arm": "D",
+  "sample_id": "scanqa:val:scene0246_00:2605",
+  "payload_sha256": "d92f3f7bf07c46266b1a807bdf07353fd86d396e6b203a7d7139f8f2c1fe9b6f",
+  "request_bytes": 366441,
+  "prompt": "Review a counting answer about ONE indoor scene.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Reconcile ALL views.\nState the count unit, reference object (anchor), and scope. The previous answer\nAND its interpretation are hypotheses; revise either when evidence supports it.\nAn object missing or cropped in ONE clearer frame is NOT evidence to remove it\nfrom the global count. Before decreasing, compare at least TWO montage frames\nand explain duplication, wrong category, wrong relation, or corrected scope.\nDecreases remain allowed. Object numbers are optional cues, not ground truth.\nCheck the inspection target. Keep or change the answer on evidence, or UNKNOWN.\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"N or UNKNOWN\",\"unit\":\"short phrase\",\"anchor\":\"short phrase or none\",\n\"scope\":\"short phrase\",\"changed\":false,\"changes\":[],\"global_frames\":[\"frame ID\"],\n\"global_note\":\"short observation across views\"}.\nchanged means final answer differs from previous answer. If changing, include\n1-3 changes: {\"op\":\"add|exclude|merge|reinterpret\",\"subject\":\"short phrase\",\n\"reason\":\"new_visible|duplicate|category_mismatch|relation_mismatch|scope_correction|partial_visibility|not_seen|uncertain\",\n\"frames\":[\"allowed frame IDs\"],\"evidence\":\"short visible observation\"}.\nUse allowed frame IDs only. For a decrease, cite at least TWO frames in\nglobal_frames AND in a supported removal change. Unchanged answers may use\nchanges:[]; global_frames must still cite at least one reviewed frame.\nKeep every phrase under 8 words and the entire JSON brief. No chain of thought;\nreport short observations only, not a step-by-step reasoning trace.\nAllowed frame IDs: [\"0\", \"375\", \"844\", \"1220\", \"1689\", \"2065\", \"2534\", \"2910\"]\nQuestion: How many legs does the nightstand have? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"4\", \"check\": \"verify nightstand leg count under white dresser-like nightstand\", \"selected_frame_ids\": [\"2065\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0246_00/frames_256.jpg",
+      "sha256": "3c50e0428baa77a206a9595c8ab824ce2416a1081db50420df21b68e182f2580",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0246_00/2065.jpg",
+      "sha256": "0f004543431a621da03fba11cd3aeb8bd289fe3463614a8a4d1fec3b71accf52",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "2e2b0d7cd8fa93490fa609294c5616dead35447c2554c84fbd521172d1e0a5e7",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "eff23f9f32b1fe7c013360c0a3052c33f475c076aafa7a4d0e7236e09b476ca3"
+}

@@ -1,0 +1,36 @@
+{
+  "arm": "D",
+  "sample_id": "scanqa:val:scene0277_00:2836",
+  "payload_sha256": "1b549dc36d0f9e5d3e7ab00f0bf4e80d85860d79ee64ddc38030be54b2532cd7",
+  "request_bytes": 575938,
+  "prompt": "Review a counting answer about ONE indoor scene.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Reconcile ALL views.\nState the count unit, reference object (anchor), and scope. The previous answer\nAND its interpretation are hypotheses; revise either when evidence supports it.\nAn object missing or cropped in ONE clearer frame is NOT evidence to remove it\nfrom the global count. Before decreasing, compare at least TWO montage frames\nand explain duplication, wrong category, wrong relation, or corrected scope.\nDecreases remain allowed. Object numbers are optional cues, not ground truth.\nCheck the inspection target. Keep or change the answer on evidence, or UNKNOWN.\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"N or UNKNOWN\",\"unit\":\"short phrase\",\"anchor\":\"short phrase or none\",\n\"scope\":\"short phrase\",\"changed\":false,\"changes\":[],\"global_frames\":[\"frame ID\"],\n\"global_note\":\"short observation across views\"}.\nchanged means final answer differs from previous answer. If changing, include\n1-3 changes: {\"op\":\"add|exclude|merge|reinterpret\",\"subject\":\"short phrase\",\n\"reason\":\"new_visible|duplicate|category_mismatch|relation_mismatch|scope_correction|partial_visibility|not_seen|uncertain\",\n\"frames\":[\"allowed frame IDs\"],\"evidence\":\"short visible observation\"}.\nUse allowed frame IDs only. For a decrease, cite at least TWO frames in\nglobal_frames AND in a supported removal change. Unchanged answers may use\nchanges:[]; global_frames must still cite at least one reviewed frame.\nKeep every phrase under 8 words and the entire JSON brief. No chain of thought;\nreport short observations only, not a step-by-step reasoning trace.\nAllowed frame IDs: [\"0\", \"145\", \"328\", \"474\", \"656\", \"802\", \"984\", \"1130\"]\nQuestion: How many levels is the shelf on top of a desk? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"2\", \"check\": \"verify if the shelf above the desk has two horizontal surfaces or one with a back panel\", \"selected_frame_ids\": [\"0\", \"656\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0277_00/frames_256.jpg",
+      "sha256": "fcab11f37b66a5b5e573d1fb1a9b60463c4d4ef60dfe3d3c5f606dae745b5caa",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0277_00/0.jpg",
+      "sha256": "cd03a7ac0305b7a64e4651e920b1ae9470c06efa78a1a7bb63defed2da7c054b",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0277_00/656.jpg",
+      "sha256": "c08d43d6af80fd9c5eadc5ce475db6af6640cc95471a3b4b966c7664dd3e2a9a",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "bf67339d2cc002ccbd744abb363cb9f3dfda5b2842c8f0efebb20212e6b6e3ae",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "bc21b72eaece8e782bce8e45f66660105359cef5c01ee8fe1b5bf94e90361991"
+}

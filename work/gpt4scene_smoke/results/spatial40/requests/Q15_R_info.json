@@ -1,0 +1,36 @@
+{
+  "arm": "R",
+  "sample_id": "scanqa:val:scene0221_00:2268",
+  "prompt": "Review a previous answer to a question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nEach additional image is a clearer original of its labelled montage frame, NOT a new viewpoint.\nUse all supplied visual evidence. Object numbers are auxiliary cues, not answers.\nCheck the stated inspection target. The previous answer is a hypothesis: keep it if\nsupported, change it if the evidence warrants it, and use UNKNOWN if it cannot be\ndetermined. Do not presume that a change helps.\nAnswer as a single word or short phrase (at most 6 words).\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"short phrase, or UNKNOWN\",\"note\":\"one short observation supporting the final answer\"}.\nDo not output a chain of thought.\nAllowed frame IDs: [\"0\", \"123\", \"278\", \"402\", \"557\", \"681\", \"836\", \"960\"]\nQuestion: What is next to the end of some cabinets and near the entraceway? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"desk\", \"check\": \"object next to cabinets and near entrance in hallway view\", \"selected_frame_ids\": [\"0\", \"960\"]}",
+  "request_bytes": 968833,
+  "payload_sha256": "09b04aad94214c7e736ed65d4857aa3f0456950e1ff73221c3d42610bde274d6",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/spatial40/assets/scene0221_00/frames_256.jpg",
+      "sha256": "ce9e030e51cb3a1cd6514bc59cc8ba7728ef2f4fa49bd7579f39e20c00670193",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/0.jpg",
+      "sha256": "cf40cd3e1052a06dfa9c8190286912ae0a9b5e10778afdbbe368ed5ca9ae3451",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/960.jpg",
+      "sha256": "e4180df603c55c20339fde0cd9fdcb71cbfe537493248cb922f640d99fb8ccb4",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "f00f2196d3f258bbcf02a8eb291e472459d407f6870fe5540a24a3e8e7745f0b",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "1baf1ce0bbb375db699a72dff63ba96592c07a0ac7200e95ac92c359f098b94d"
+}

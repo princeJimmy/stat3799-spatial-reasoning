@@ -1,0 +1,36 @@
+{
+  "arm": "S",
+  "sample_id": "scanqa:val:scene0334_00:3160",
+  "prompt": "Review a previous answer to a spatial question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nEach additional image is a clearer original of its labelled montage frame, NOT a new viewpoint.\nFirst parse the question: the anchor object it refers to, the spatial relation (next to,\nleft of, above, between, in front of, ...), and what is asked (an object, attribute or place).\nFind the anchor in ALL views where it appears; if several objects could be the anchor, use the\none the question's description fits best. Then check which object or place stands in that\nrelation to the anchor. Left and right depend on viewpoint: use the viewpoint the question\nimplies, otherwise a view facing the anchor's front. One clearer frame is not the whole scene.\nThe previous answer is a hypothesis: keep it if supported, change it if the evidence warrants\nit, or use UNKNOWN. Answer as a single word or short phrase (at most 6 words).\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"short phrase or UNKNOWN\",\"anchor\":\"short phrase\",\"relation\":\"short phrase\",\n\"frames\":[\"frame IDs where anchor and answer are visible\"],\"changed\":false,\"note\":\"short observation\"}\nchanged means your answer differs from the previous answer. Use allowed frame IDs only.\nKeep every phrase under 8 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"150\", \"338\", \"488\", \"676\", \"826\", \"1014\", \"1165\"]\nQuestion: What is next to a wide pillar? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"curved sofa\", \"check\": \"verify if the curved sofa (object 6) is directly adjacent to the wide pillar in frame 0\", \"selected_frame_ids\": [\"0\", \"150\"]}",
+  "request_bytes": 737957,
+  "payload_sha256": "79ef807dca373e1bfb0cd233134534e8c50ba5538944fba8db1f34643f1d1964",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/spatial40/assets/scene0334_00/frames_256.jpg",
+      "sha256": "fd427037a79a4ec2c14e8f9ded1c7cc97f4c6b9a3d1ecd36ba9e7967618eb477",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/0.jpg",
+      "sha256": "e79946a2b286c9690d3005c6845daeff8a13521c6399aa793727fa422f3a0434",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/150.jpg",
+      "sha256": "fc88534f0be0343fa6fd8bce1bf55b368be0082f310068bdbd543824f707830b",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "84276c3b17ba9be358fe4c0d61c33bc809b5d6bfa2a38b346687a0a748acb69d",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "79f41582de621217a960e7477beae2f7f41458308fef64169e45756a7000bf1d"
+}

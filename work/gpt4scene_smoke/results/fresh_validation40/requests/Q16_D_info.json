@@ -1,0 +1,28 @@
+{
+  "arm": "D",
+  "sample_id": "scanqa:val:scene0203_00:1946",
+  "payload_sha256": "efd4ff25e68a8a68ba19d102e9892d77cc3f079ba59cf2869f274e28caf3f749",
+  "request_bytes": 566307,
+  "prompt": "Review a counting answer about ONE indoor scene.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Reconcile ALL views.\nState the count unit, reference object (anchor), and scope. The previous answer\nAND its interpretation are hypotheses; revise either when evidence supports it.\nAn object missing or cropped in ONE clearer frame is NOT evidence to remove it\nfrom the global count. Before decreasing, compare at least TWO montage frames\nand explain duplication, wrong category, wrong relation, or corrected scope.\nDecreases remain allowed. Object numbers are optional cues, not ground truth.\nCheck the inspection target. Keep or change the answer on evidence, or UNKNOWN.\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"N or UNKNOWN\",\"unit\":\"short phrase\",\"anchor\":\"short phrase or none\",\n\"scope\":\"short phrase\",\"changed\":false,\"changes\":[],\"global_frames\":[\"frame ID\"],\n\"global_note\":\"short observation across views\"}.\nchanged means final answer differs from previous answer. If changing, include\n1-3 changes: {\"op\":\"add|exclude|merge|reinterpret\",\"subject\":\"short phrase\",\n\"reason\":\"new_visible|duplicate|category_mismatch|relation_mismatch|scope_correction|partial_visibility|not_seen|uncertain\",\n\"frames\":[\"allowed frame IDs\"],\"evidence\":\"short visible observation\"}.\nUse allowed frame IDs only. For a decrease, cite at least TWO frames in\nglobal_frames AND in a supported removal change. Unchanged answers may use\nchanges:[]; global_frames must still cite at least one reviewed frame.\nKeep every phrase under 8 words and the entire JSON brief. No chain of thought;\nreport short observations only, not a step-by-step reasoning trace.\nAllowed frame IDs: [\"0\", \"185\", \"416\", \"601\", \"833\", \"1018\", \"1249\", \"1434\"]\nQuestion: How many shelves does the bookshelf have? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"4\", \"check\": \"verify number of horizontal shelf levels in the bookshelf\", \"selected_frame_ids\": [\"1249\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0203_00/frames_256.jpg",
+      "sha256": "ef813f2f1f8df4fe963c5af30e317fc16b528ec15808834e73142904aeb63249",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0203_00/1249.jpg",
+      "sha256": "421ea6990e9a06cd7aff21e4171c8c9de82428942af86c599a81ec2fe444af36",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "cd43a8cd8f69bcc6f57393a440cf82c21ea9eb27d8582adb8ee56a059361ec93",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "530284fab3df12d472c9201daf4584a1661a7c654f3138d2528e496a7410a597"
+}
