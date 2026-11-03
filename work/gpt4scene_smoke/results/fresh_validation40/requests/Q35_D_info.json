@@ -1,0 +1,36 @@
+{
+  "arm": "D",
+  "sample_id": "scanqa:val:scene0081_00:923",
+  "payload_sha256": "1e9c06acd99bf3ea2b3d2dfd2f6ce02f96060c41bb402ca0319e4f6e48b27551",
+  "request_bytes": 842580,
+  "prompt": "Review a counting answer about ONE indoor scene.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Reconcile ALL views.\nState the count unit, reference object (anchor), and scope. The previous answer\nAND its interpretation are hypotheses; revise either when evidence supports it.\nAn object missing or cropped in ONE clearer frame is NOT evidence to remove it\nfrom the global count. Before decreasing, compare at least TWO montage frames\nand explain duplication, wrong category, wrong relation, or corrected scope.\nDecreases remain allowed. Object numbers are optional cues, not ground truth.\nCheck the inspection target. Keep or change the answer on evidence, or UNKNOWN.\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"N or UNKNOWN\",\"unit\":\"short phrase\",\"anchor\":\"short phrase or none\",\n\"scope\":\"short phrase\",\"changed\":false,\"changes\":[],\"global_frames\":[\"frame ID\"],\n\"global_note\":\"short observation across views\"}.\nchanged means final answer differs from previous answer. If changing, include\n1-3 changes: {\"op\":\"add|exclude|merge|reinterpret\",\"subject\":\"short phrase\",\n\"reason\":\"new_visible|duplicate|category_mismatch|relation_mismatch|scope_correction|partial_visibility|not_seen|uncertain\",\n\"frames\":[\"allowed frame IDs\"],\"evidence\":\"short visible observation\"}.\nUse allowed frame IDs only. For a decrease, cite at least TWO frames in\nglobal_frames AND in a supported removal change. Unchanged answers may use\nchanges:[]; global_frames must still cite at least one reviewed frame.\nKeep every phrase under 8 words and the entire JSON brief. No chain of thought;\nreport short observations only, not a step-by-step reasoning trace.\nAllowed frame IDs: [\"0\", \"37\", \"84\", \"121\", \"168\", \"205\", \"252\", \"289\"]\nQuestion: How many wooden tables are on either side of the blue couch? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"2\", \"check\": \"verify if the round tables flanking the blue couch are wooden and distinct objects\", \"selected_frame_ids\": [\"0\", \"121\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0081_00/frames_256.jpg",
+      "sha256": "25003e65a49f4fb043a19d7c8a834a7a518eff759597f40333f1893248c5a15e",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0081_00/0.jpg",
+      "sha256": "f7276a1b807f203b3a8bc982925ced7ca6df05fdf07f97a9f450fd1d93baa35b",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0081_00/121.jpg",
+      "sha256": "1a5e494033071a67ce757e3629271d845e4268ac5b9741efceed396bdd5d3965",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "0d4c7018f9c6860fcee182c4b95936937438b895db75e9e80d51f6ab226f4bba",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "2fb2882006164c3286430c6c7bf59717dfa7c30abbd64a5ec3712ebfb73e439f"
+}

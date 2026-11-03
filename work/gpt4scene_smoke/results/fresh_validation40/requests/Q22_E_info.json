@@ -1,0 +1,29 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0246_00:2577",
+  "payload_sha256": "0f71b83943d36f9f06f29e1ec658c08fd3d7442ba4fd1c7d2b678fbe3889cfcc",
+  "request_bytes": 508213,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"375\", \"844\", \"1220\", \"1689\", \"2065\", \"2534\", \"2910\"]\nQuestion: How many chairs are next to the curtain? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"1\", \"check\": \"verify if the black chair (obj 1) is directly next to the red curtain (obj 14) and not partially obscured or duplicated\", \"selected_frame_ids\": [\"0\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0246_00/frames_256.jpg",
+      "sha256": "3c50e0428baa77a206a9595c8ab824ce2416a1081db50420df21b68e182f2580",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0246_00/0.jpg",
+      "sha256": "2e36f22a7f0dcfed79ddaa2e268122e2fb4b8ad045b1f1d3e793809c89879335",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "cafce59d9bcd1ebace109970f453552610d18d01c3f2e2fcfa1fb6eb89c104bb",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "507223e0f58da704bc908c6eac75e3e286b7acf30f84827cdca76c9092cf5389",
+  "max_tokens": 640
+}

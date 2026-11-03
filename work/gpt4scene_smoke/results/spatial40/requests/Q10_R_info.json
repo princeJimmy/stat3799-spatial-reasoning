@@ -1,0 +1,36 @@
+{
+  "arm": "R",
+  "sample_id": "scanqa:val:scene0153_00:1672",
+  "prompt": "Review a previous answer to a question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nEach additional image is a clearer original of its labelled montage frame, NOT a new viewpoint.\nUse all supplied visual evidence. Object numbers are auxiliary cues, not answers.\nCheck the stated inspection target. The previous answer is a hypothesis: keep it if\nsupported, change it if the evidence warrants it, and use UNKNOWN if it cannot be\ndetermined. Do not presume that a change helps.\nAnswer as a single word or short phrase (at most 6 words).\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"short phrase, or UNKNOWN\",\"note\":\"one short observation supporting the final answer\"}.\nDo not output a chain of thought.\nAllowed frame IDs: [\"0\", \"73\", \"166\", \"239\", \"332\", \"405\", \"497\", \"571\"]\nQuestion: What is above the sink? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"mirror\", \"check\": \"verify if mirror is mounted directly above sink in high-res\", \"selected_frame_ids\": [\"0\", \"571\"]}",
+  "request_bytes": 674198,
+  "payload_sha256": "b3618b2c6d1fc9ce16accfef7b373ef0882f00f6a6961bd0e5cccd283aefd11f",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/spatial40/assets/scene0153_00/frames_256.jpg",
+      "sha256": "afafd323461d054ea2a26f73a43659266ecfdada2771ff259ef6f5460efd1bc4",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/0.jpg",
+      "sha256": "fdca5d1d2ff1d540fd1b7bd0a28dacee4a09c62dcfbc6abb36c151abb2357624",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/571.jpg",
+      "sha256": "d9dc3bd8500d2b09fa149a89cf5309f3e524faa8f1585db54ae9e63d733b9d02",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "da992c13fddb698ca4304836b12f3b28d5446669a1ffd0e4886cfdbebc4eb5ba",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "5fce1548a0c7e61fec941962f4b5463529adbf607bf4d710093110f3e8952010"
+}

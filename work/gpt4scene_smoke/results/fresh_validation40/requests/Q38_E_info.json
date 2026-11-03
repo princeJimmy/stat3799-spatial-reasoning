@@ -1,0 +1,29 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0427_00:4382",
+  "payload_sha256": "a7927fe3425a515a8e4357e691dd73da3517aeb4983b692a921c749631f1afbf",
+  "request_bytes": 620229,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"167\", \"376\", \"544\", \"753\", \"921\", \"1130\", \"1298\"]\nQuestion: How many black office chairs are in the corner of the room? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"1\", \"check\": \"verify if chair 1 is the only black office chair in the corner and not duplicated across frames\", \"selected_frame_ids\": [\"0\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0427_00/frames_256.jpg",
+      "sha256": "e83f877ccadcbe8da2a89ff1049465a8761ac75af9208c7a2db745ea557d2702",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0427_00/0.jpg",
+      "sha256": "13da6c3bacf167a63640169a4ea06c3845f4710fba35652b07214b7b54be74a9",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "9c7b158b7ac15628083bc462ff8c59f1f0a77db4dfdb1d4881bd5dd7c2307a47",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "bbd9e2da18df2e36c3d4ddf2e367a76e6e44cbe5c1b1dd0ecf7f55d9a71d8636",
+  "max_tokens": 640
+}

@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_no_bev_scene0086_00_1127",
+  "cell_sha256": "3625338a3aaf7a96d475d6c1546a013c625b0d0f0a1e03b13773df7b4f7c4792",
+  "config": "no_bev",
+  "stage": "test",
+  "phase": "test",
+  "scene_id": "scene0086_00",
+  "qid": 1127,
+  "attempt": 1,
+  "started_at": "2026-11-02T09:18:22.046659+00:00",
+  "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/analysis_v2/requests/test_no_bev_scene0086_00_1127.json",
+  "reserved_cost_microcny": 10560,
+  "reserved_cost_cny": 0.01056,
+  "original_reserve_microcny": 10560,
+  "settled_known_microcny": 6308,
+  "uncertain_reserve_microcny": 0,
+  "http_status": 200,
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"toilet paper dispenser\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":6258,\"completion_tokens\":5,\"total_tokens\":6263,\"completion_tokens_details\":{\"text_tokens\":5},\"prompt_tokens_details\":{\"image_tokens\":6208,\"text_tokens\":50,\"cached_tokens\":6016}},\"created\":1793611110,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-318cb2e3-713b-98d2-92e1-a1e9cf4542f4\"}",
+  "exact_api_key_redacted": false,
+  "raw_response_redaction": "exact runtime API key only; all other fields retained",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "toilet paper dispenser",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 6258,
+      "completion_tokens": 5,
+      "total_tokens": 6263,
+      "completion_tokens_details": {
+        "text_tokens": 5
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 6208,
+        "text_tokens": 50,
+        "cached_tokens": 6016
+      }
+    },
+    "created": 1793611110,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-318cb2e3-713b-98d2-92e1-a1e9cf4542f4"
+  },
+  "usage": {
+    "prompt_tokens": 6258,
+    "completion_tokens": 5,
+    "total_tokens": 6263,
+    "completion_tokens_details": {
+      "text_tokens": 5
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 6208,
+      "text_tokens": 50,
+      "cached_tokens": 6016
+    }
+  },
+  "latency_seconds": 8.518082416001562,
+  "status": "ok",
+  "answer": "toilet paper dispenser",
+  "reasoning_content": "",
+  "response_id": "chatcmpl-318cb2e3-713b-98d2-92e1-a1e9cf4542f4",
+  "finish_reason": "stop",
+  "retry_allowed": false
+}

@@ -1,0 +1,63 @@
+{
+  "batch": "budget40_2026-11-02T104431_919728+0000",
+  "completed_at": "2026-11-02T11:02:55.616169+00:00",
+  "planned": 77,
+  "counts": {
+    "ok": 13,
+    "budget_stopped": 3,
+    "transport_failure": 1,
+    "not_started": 60
+  },
+  "budget_cny": 40,
+  "stop_reason": "budget_stopped",
+  "budget_amendment_sha256": "bcf214d253c19bc0bc8d61477367458145f2d368fa84885ac9cfd6961ed8c86a",
+  "summary": {
+    "by_configuration": {
+      "frames16": {
+        "planned": 500,
+        "counts": {
+          "ok": 497,
+          "transport_failure": 3
+        }
+      },
+      "no_bev": {
+        "planned": 500,
+        "counts": {
+          "ok": 490,
+          "transport_failure": 10
+        }
+      },
+      "thinking": {
+        "planned": 200,
+        "counts": {
+          "ok": 136,
+          "transport_failure": 1,
+          "pending": 63
+        }
+      }
+    },
+    "attempts_started": 1312,
+    "attempts_completed": 1312,
+    "reserved_cny": 39.869823,
+    "budget_exposure_cny": 39.869823,
+    "original_cumulative_reservation_cny": 157.21472,
+    "known_settled_cny": 5.925183,
+    "uncertain_reserve_cny": 33.94464,
+    "uncertain_includes_inflight": true,
+    "completed_uncertain_reserve_cny": 33.94464,
+    "inflight_worst_case_cny": 0.0,
+    "nominal_known_usage_cny": 5.925183,
+    "usage_missing": 189,
+    "budget_cny": 40,
+    "actual_bill": "unknown",
+    "prior_costs": "separate; not charged to this new reservation ledger",
+    "original_budget_cny": 30,
+    "budget_amendment_sha256": "bcf214d253c19bc0bc8d61477367458145f2d368fa84885ac9cfd6961ed8c86a",
+    "authorized_continuation_cells": 77,
+    "continuation_states": {
+      "ok": 13,
+      "transport_failure": 1,
+      "pending": 63
+    }
+  }
+}

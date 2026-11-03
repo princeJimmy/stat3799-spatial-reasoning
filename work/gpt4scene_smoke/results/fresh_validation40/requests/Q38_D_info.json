@@ -1,0 +1,28 @@
+{
+  "arm": "D",
+  "sample_id": "scanqa:val:scene0427_00:4382",
+  "payload_sha256": "f1026cff70b6c627cd625cd30aeb7a0a2e22a07d895b88a6b62ff4439cca8d23",
+  "request_bytes": 620280,
+  "prompt": "Review a counting answer about ONE indoor scene.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Reconcile ALL views.\nState the count unit, reference object (anchor), and scope. The previous answer\nAND its interpretation are hypotheses; revise either when evidence supports it.\nAn object missing or cropped in ONE clearer frame is NOT evidence to remove it\nfrom the global count. Before decreasing, compare at least TWO montage frames\nand explain duplication, wrong category, wrong relation, or corrected scope.\nDecreases remain allowed. Object numbers are optional cues, not ground truth.\nCheck the inspection target. Keep or change the answer on evidence, or UNKNOWN.\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"N or UNKNOWN\",\"unit\":\"short phrase\",\"anchor\":\"short phrase or none\",\n\"scope\":\"short phrase\",\"changed\":false,\"changes\":[],\"global_frames\":[\"frame ID\"],\n\"global_note\":\"short observation across views\"}.\nchanged means final answer differs from previous answer. If changing, include\n1-3 changes: {\"op\":\"add|exclude|merge|reinterpret\",\"subject\":\"short phrase\",\n\"reason\":\"new_visible|duplicate|category_mismatch|relation_mismatch|scope_correction|partial_visibility|not_seen|uncertain\",\n\"frames\":[\"allowed frame IDs\"],\"evidence\":\"short visible observation\"}.\nUse allowed frame IDs only. For a decrease, cite at least TWO frames in\nglobal_frames AND in a supported removal change. Unchanged answers may use\nchanges:[]; global_frames must still cite at least one reviewed frame.\nKeep every phrase under 8 words and the entire JSON brief. No chain of thought;\nreport short observations only, not a step-by-step reasoning trace.\nAllowed frame IDs: [\"0\", \"167\", \"376\", \"544\", \"753\", \"921\", \"1130\", \"1298\"]\nQuestion: How many black office chairs are in the corner of the room? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"1\", \"check\": \"verify if chair 1 is the only black office chair in the corner and not duplicated across frames\", \"selected_frame_ids\": [\"0\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0427_00/frames_256.jpg",
+      "sha256": "e83f877ccadcbe8da2a89ff1049465a8761ac75af9208c7a2db745ea557d2702",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0427_00/0.jpg",
+      "sha256": "13da6c3bacf167a63640169a4ea06c3845f4710fba35652b07214b7b54be74a9",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "9c7b158b7ac15628083bc462ff8c59f1f0a77db4dfdb1d4881bd5dd7c2307a47",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "17a315275e9463e6be11217fb4456a1f048431648eb85d304f9980e9d690a9c9"
+}

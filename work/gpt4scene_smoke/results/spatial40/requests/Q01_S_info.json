@@ -1,0 +1,36 @@
+{
+  "arm": "S",
+  "sample_id": "scanqa:val:scene0257_00:2805",
+  "prompt": "Review a previous answer to a spatial question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nEach additional image is a clearer original of its labelled montage frame, NOT a new viewpoint.\nFirst parse the question: the anchor object it refers to, the spatial relation (next to,\nleft of, above, between, in front of, ...), and what is asked (an object, attribute or place).\nFind the anchor in ALL views where it appears; if several objects could be the anchor, use the\none the question's description fits best. Then check which object or place stands in that\nrelation to the anchor. Left and right depend on viewpoint: use the viewpoint the question\nimplies, otherwise a view facing the anchor's front. One clearer frame is not the whole scene.\nThe previous answer is a hypothesis: keep it if supported, change it if the evidence warrants\nit, or use UNKNOWN. Answer as a single word or short phrase (at most 6 words).\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"short phrase or UNKNOWN\",\"anchor\":\"short phrase\",\"relation\":\"short phrase\",\n\"frames\":[\"frame IDs where anchor and answer are visible\"],\"changed\":false,\"note\":\"short observation\"}\nchanged means your answer differs from the previous answer. Use allowed frame IDs only.\nKeep every phrase under 8 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"208\", \"470\", \"678\", \"940\", \"1148\", \"1410\", \"1618\"]\nQuestion: Where is a door located in front of the wooden door with the metal hardware? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"UNKNOWN\", \"check\": \"verify if any door is directly in front of the wooden door with metal hardware\", \"selected_frame_ids\": [\"0\", \"208\"]}",
+  "request_bytes": 764491,
+  "payload_sha256": "99bb4787e79a775c782631601d0db0ac99dde424bbcdc99afa92a4bea8d92332",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/spatial40/assets/scene0257_00/frames_256.jpg",
+      "sha256": "8104ab065f55ba2d36e108aabd47a65f9f643d62db155ec723fe3cc97b4f4637",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/0.jpg",
+      "sha256": "4b79b43294916a27d8712c0144a1a6de7684cf1639e0185e41bf85d4f433a28d",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/208.jpg",
+      "sha256": "7ba7ec002806b6d86c2f80844e24808bfbbca2079c5b440b6a5d526f85a2feb2",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "fff7d309aaa4da335dbb20786242b6e94373064201aca81e2847ae5a4958ee0a",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "aa56d4a1fbae8d45fe0a81bbbd53ff6a801559b229b7dbe8b765a8f3f23730a0"
+}

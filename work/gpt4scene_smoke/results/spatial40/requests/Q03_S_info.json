@@ -1,0 +1,36 @@
+{
+  "arm": "S",
+  "sample_id": "scanqa:val:scene0249_00:2688",
+  "prompt": "Review a previous answer to a spatial question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nEach additional image is a clearer original of its labelled montage frame, NOT a new viewpoint.\nFirst parse the question: the anchor object it refers to, the spatial relation (next to,\nleft of, above, between, in front of, ...), and what is asked (an object, attribute or place).\nFind the anchor in ALL views where it appears; if several objects could be the anchor, use the\none the question's description fits best. Then check which object or place stands in that\nrelation to the anchor. Left and right depend on viewpoint: use the viewpoint the question\nimplies, otherwise a view facing the anchor's front. One clearer frame is not the whole scene.\nThe previous answer is a hypothesis: keep it if supported, change it if the evidence warrants\nit, or use UNKNOWN. Answer as a single word or short phrase (at most 6 words).\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"short phrase or UNKNOWN\",\"anchor\":\"short phrase\",\"relation\":\"short phrase\",\n\"frames\":[\"frame IDs where anchor and answer are visible\"],\"changed\":false,\"note\":\"short observation\"}\nchanged means your answer differs from the previous answer. Use allowed frame IDs only.\nKeep every phrase under 8 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"347\", \"780\", \"1127\", \"1561\", \"1908\", \"2342\", \"2689\"]\nQuestion: What is the chair out of the row of chairs on the left side of the room? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"red chair\", \"check\": \"identify the single red chair among otherwise black/gray chairs on left side\", \"selected_frame_ids\": [\"347\", \"1561\"]}",
+  "request_bytes": 878827,
+  "payload_sha256": "cc98d04a94979200705e77c5bc00824a586f6f26f6c8204b0199a3013321dcb8",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/spatial40/assets/scene0249_00/frames_256.jpg",
+      "sha256": "aa86aef8d00de96a4386ba39c26db9ddf259baf90cc11e413d870f02357b0fbc",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/347.jpg",
+      "sha256": "71431302f49db1e812c4613761c8f71a4ffe0583253adbcf4aa540433ae26d60",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/1561.jpg",
+      "sha256": "1e7c51bae319bfec40a0a049cb9506a9e5c354dd0fa339e44e83fd58181c97a7",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "88cc907e2b9f0dc6f96be7f5a018d02b836362fd41657dd6c630f8d4768d4799",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "f4fa15f0ba8ce810d5433651ba89ed05835239cbcb72e0467bf560ed01b31571"
+}

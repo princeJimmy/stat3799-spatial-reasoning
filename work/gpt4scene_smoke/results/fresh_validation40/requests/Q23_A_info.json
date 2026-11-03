@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0196_00:1932",
+  "payload_sha256": "22bfffa75a05e55ca145a3ada8ac44f9670790dd5aac940852f87a50819d0379",
+  "request_bytes": 233147,
+  "prompt": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"243\", \"548\", \"791\", \"1096\", \"1340\", \"1644\", \"1888\"]\nQuestion: How many legs does the table have? Answer the question using a single word or phrase.",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0196_00/frames_256.jpg",
+      "sha256": "9aa5c67746c78fba4a028e0e2fdf3a0486f55495ae6157fa52f91a2986e7f10d",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "cdc91bd48bb33cd6c98ea5778819591058d2cf9f720ed4dc44391777a253d067"
+}

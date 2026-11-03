@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_no_bev_scene0435_00_4555",
+  "cell_sha256": "66490d0b2c15d99f9f1cd2e9e0aba49fcbb72b509c69b4d214c3dd0a044a1472",
+  "config": "no_bev",
+  "stage": "test",
+  "phase": "test",
+  "scene_id": "scene0435_00",
+  "qid": 4555,
+  "attempt": 1,
+  "started_at": "2026-11-02T08:40:46.694145+00:00",
+  "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/analysis_v2/requests/test_no_bev_scene0435_00_4555.json",
+  "reserved_cost_microcny": 10560,
+  "reserved_cost_cny": 0.01056,
+  "original_reserve_microcny": 10560,
+  "settled_known_microcny": 6285,
+  "uncertain_reserve_microcny": 0,
+  "http_status": 200,
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"nightstand\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":6255,\"completion_tokens\":3,\"total_tokens\":6258,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":6208,\"text_tokens\":47,\"cached_tokens\":6016}},\"created\":1793608855,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-9fb2d3ac-3054-9e74-89f3-b6c54bee3d34\"}",
+  "exact_api_key_redacted": false,
+  "raw_response_redaction": "exact runtime API key only; all other fields retained",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "nightstand",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 6255,
+      "completion_tokens": 3,
+      "total_tokens": 6258,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 6208,
+        "text_tokens": 47,
+        "cached_tokens": 6016
+      }
+    },
+    "created": 1793608855,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-9fb2d3ac-3054-9e74-89f3-b6c54bee3d34"
+  },
+  "usage": {
+    "prompt_tokens": 6255,
+    "completion_tokens": 3,
+    "total_tokens": 6258,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 6208,
+      "text_tokens": 47,
+      "cached_tokens": 6016
+    }
+  },
+  "latency_seconds": 8.179181708001124,
+  "status": "ok",
+  "answer": "nightstand",
+  "reasoning_content": "",
+  "response_id": "chatcmpl-9fb2d3ac-3054-9e74-89f3-b6c54bee3d34",
+  "finish_reason": "stop",
+  "retry_allowed": false
+}

@@ -1,0 +1,51 @@
+fresh40 独立验证：预注册
+冻结日期：2026-10-31（Asia/Hong_Kong）。本文件与 selection.json 在下载任何图像、调用任何模型之前提交到 git；
+plan.json 记录本文件 SHA256，运行时若本文件或冻结源码被修改，程序拒绝继续。
+
+一、目的
+方向1：用全新场景独立检验 modification_acceptance 中事后开发的接受规则，尤其是“净增加且有 add/new_visible 声明”。
+方向3：检验一种新的复核方法 E（实例清单重计数），看它能否同时处理漏计与重复计数。
+
+二、样本（已冻结于 selection.json）
+ScanQA val 中题干以 “How many” 开头的题目；排除此前全部 23 个实验场景；剩余满足“同场景至少2题”的场景恰为20个，全部入选，每场景按固定 SHA256 次序取2题，共40题。
+选样只读题干、qid、scene_id 与作者公开选帧清单；没有读取参考答案或 obj_id。缺图不换题。
+每场景沿用作者公开顺序的8个均匀帧，4x2 拼图规则不变。
+
+三、条件（同一模型 qwen3-vl-plus、同一北京端点，temperature=0，top_p=1，enable_thinking=false）
+A：与 keyframe20/evidence_integration20 完全相同的初答与1–2帧选择提示，max_tokens=256。
+D：evidence_integration20 的全局证据整合复核，提示逐字不变（程序核对），max_tokens=256。
+E：新方法“实例清单重计数”（ledger_protocol.py）。输入与 D 完全相同：同一 A 初答 JSON、同一拼图、同一所选原图；仅指令与输出格式不同。
+   模型须先确定计数目标，再逐个列出满足目标的物理实例（描述+位置线索+可见帧号），同一物体跨帧只列一次；
+   被排除的候选写入 rejected（duplicate_of:I<n> / category_mismatch / relation_mismatch / out_of_scope / uncertain）。
+   E 的最终答案由程序从清单推出：声明 UNKNOWN 则为 UNKNOWN，否则为清单中有效且不重复的实例数；声明数字与清单不一致只记为字段问题，不回退 A。
+   因清单较长，E 的 max_tokens=640；这是与 D 的已知差异，结果只能归于“整套 E 方法”。
+D 与 E 均从同一 A 分叉，互不可见。奇数题顺序 A,D,E；偶数题 A,E,D。每格一次机会，不自动重试；总预算 40×3=120 次调用。
+A 失败或选帧无效时，该题 D/E 记为阻塞（计错），不替换题目。
+
+四、评分（不变）
+count_scoring_v2：模型数字匹配公开参考中任一可明确解析的非负整数即为正确；UNKNOWN、无效、失败、阻塞计错；分母固定40。
+参考分层 consistent / conflicting / unscorable 预先单列；冲突题匹配一个参考不代表分歧已解决。
+全部120格终结前，评分程序拒绝读取参考答案；接受规则决定先写入 decisions.json，再联接参考。
+
+五、预先固定的接受规则（选择器只看推理时信号，不看题号、场景或参考）
+基于 D（与 modification_acceptance 同一实现）：keep_A、take_D、policy、increase_new_visible、no_decrease_control。
+基于 E：take_E（直接采用E）、E_metadata（E改变答案且字段全部合规才接受）、E_increase_only（只接受E的数值增加）、
+DE_agree（D与E改成同一数字才接受；同模型两次调用一致不等于视觉验证）。
+
+六、主要假设与判定标准（描述性，样本不足以做显著性结论）
+H1（方向1）：increase_new_visible 相对 keep_A 净纠正数 > 0，且改错 ≤ 1 题，则判为“在新场景得到初步支持”；否则“不支持”。
+H2（方向3）：take_E 相对 keep_A 净纠正数 > 0，判为“初步支持”。
+H2b：报告 E 相对 D 的纠正/改错与净差。
+次要：按 A 的错误类型（A 高于全部参考数量=过计数；低于全部=漏计）分别报告 D、E 的纠正数；E 的重复排除、多帧引用、声明不一致次数。
+同时报告精确双侧符号检验 p 值，仅作参考。
+
+七、不会做的事
+不根据结果修改提示、规则、评分或样本；不重跑失败格；不把本轮与以往不同题目的分数直接拼接比较。
+若需要修改，另开新版本与新输出目录，并把本轮作为开发数据如实标注。
+
+八、复现命令（work/gpt4scene_smoke 目录，本机需能访问 huggingface 或 hf-mirror，以及 DashScope 北京端点）
+python3 fresh_validation_assets.py prepare            # 只下载冻结的160帧，约 25MB 内；可加 --source-base https://hf-mirror.com/datasets/alexzyqi/GPT4Scene-All
+python3 fresh_validation_experiment.py freeze --env-file .env.mainland
+python3 fresh_validation_experiment.py validate       # 离线检查，不调用 API
+python3 fresh_validation_experiment.py run --env-file .env.mainland
+python3 fresh_validation_analysis.py                  # 全部终结后才评分

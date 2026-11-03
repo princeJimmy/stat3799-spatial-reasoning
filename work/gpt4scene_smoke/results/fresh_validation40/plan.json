@@ -1,0 +1,70 @@
+{
+  "experiment": "fresh_validation40",
+  "protocol_version": "fresh40_shared_A_frozen_D_ledger_E_v1",
+  "frozen_at": "2026-10-31T14:54:13.311934+00:00",
+  "manifest_path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/inference_manifest.json",
+  "manifest_sha256": "4ec83d19b82f7cab081633f7bd43560b8bbbb7e094b40a99137ed47acc64076f",
+  "preregistration_sha256": "ab9f637f88288fd9d3db1faf08e65d029e2d949e5f00434a1e7c5a7d03b368ae",
+  "model": "qwen3-vl-plus",
+  "endpoint": "https://ws-rbkiesb391tkplft.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "generation": {
+    "max_tokens": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false
+  },
+  "e_max_tokens": 640,
+  "max_new_attempts": 120,
+  "question_count": 40,
+  "arms": [
+    "A",
+    "D",
+    "E"
+  ],
+  "pricing": {
+    "currency": "CNY",
+    "input_per_million": 1.0,
+    "output_per_million": 10.0,
+    "tiers": [
+      {
+        "max_input_tokens": 32000,
+        "input_per_million": 1.0,
+        "output_per_million": 10.0
+      },
+      {
+        "max_input_tokens": 128000,
+        "input_per_million": 1.5,
+        "output_per_million": 15.0
+      },
+      {
+        "max_input_tokens": 256000,
+        "input_per_million": 3.0,
+        "output_per_million": 30.0
+      }
+    ],
+    "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "checked_date": "2026-10-31",
+    "region": "Beijing, mainland China",
+    "caveat": "Uncached nominal list-price estimate; actual bills, quotas and discounts unknown."
+  },
+  "initial_instruction": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.",
+  "integration_instruction": "Review a counting answer about ONE indoor scene.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Reconcile ALL views.\nState the count unit, reference object (anchor), and scope. The previous answer\nAND its interpretation are hypotheses; revise either when evidence supports it.\nAn object missing or cropped in ONE clearer frame is NOT evidence to remove it\nfrom the global count. Before decreasing, compare at least TWO montage frames\nand explain duplication, wrong category, wrong relation, or corrected scope.\nDecreases remain allowed. Object numbers are optional cues, not ground truth.\nCheck the inspection target. Keep or change the answer on evidence, or UNKNOWN.\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"N or UNKNOWN\",\"unit\":\"short phrase\",\"anchor\":\"short phrase or none\",\n\"scope\":\"short phrase\",\"changed\":false,\"changes\":[],\"global_frames\":[\"frame ID\"],\n\"global_note\":\"short observation across views\"}.\nchanged means final answer differs from previous answer. If changing, include\n1-3 changes: {\"op\":\"add|exclude|merge|reinterpret\",\"subject\":\"short phrase\",\n\"reason\":\"new_visible|duplicate|category_mismatch|relation_mismatch|scope_correction|partial_visibility|not_seen|uncertain\",\n\"frames\":[\"allowed frame IDs\"],\"evidence\":\"short visible observation\"}.\nUse allowed frame IDs only. For a decrease, cite at least TWO frames in\nglobal_frames AND in a supported removal change. Unchanged answers may use\nchanges:[]; global_frames must still cite at least one reviewed frame.\nKeep every phrase under 8 words and the entire JSON brief. No chain of thought;\nreport short observations only, not a step-by-step reasoning trace.",
+  "ledger_instruction": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.",
+  "ledger_protocol_version": "instance_ledger_recount_v1",
+  "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+  "reference_source_path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/annotation/scanqa_val.json",
+  "reference_source_sha256": "066c4cd4a9c82dc2f73515c60163e407660ac9e982d953c88c8e510dd176aee4",
+  "review_order": "Odd case: A,D,E. Even case: A,E,D. D and E are independent forks of the same A.",
+  "source_sha256": {
+    "fresh_validation_experiment.py": "65bc2e34e19392732fe90c473dfa62b73e0ed767edb83299be91ee938a670e65",
+    "fresh_validation_assets.py": "f0dfe28680a6fc54777da9fa641d8b243c67e657dc6f1b97e4873abce9928591",
+    "fresh_validation_analysis.py": "0e1720b9e76812b5deb68c14c9227908c016d23d4c0a8fd2f226510977282980",
+    "ledger_protocol.py": "93a2aa79bfe230d6b404233f09d24ebb766eccf597dbb7cd90af1a1bd49cce9c",
+    "integration_protocol.py": "c9abe90ba68e81fb9988378dd170efc38f5b632ab5e71492dec5a778b3c7b652",
+    "keyframe_experiment.py": "e72b0f350b6821b9a083993971f49ff8deca0bfbd03c47823ec305d9febdf079",
+    "evidence_integration_experiment.py": "26fd4ca946c2a3505cebd592621135c5a11e6d2df62b0f63fe8d5692f9cafedb",
+    "modification_acceptance.py": "9df1fab741f93c29c07ae8d46566726a64768e3553d9de8fb7a933dae5605ddb",
+    "count_scoring_v2.py": "f579d732f0ba918e0a840ab228c5788417330d99a91d690e24fc6d78f03f32ee",
+    "run.py": "2fbce05d888882c7a9ccf9974a41f30c1b45257e9b9439e5c124b0bcce39b1e6"
+  }
+}

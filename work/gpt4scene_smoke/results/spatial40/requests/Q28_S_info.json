@@ -1,0 +1,36 @@
+{
+  "arm": "S",
+  "sample_id": "scanqa:val:scene0334_00:3163",
+  "prompt": "Review a previous answer to a spatial question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nEach additional image is a clearer original of its labelled montage frame, NOT a new viewpoint.\nFirst parse the question: the anchor object it refers to, the spatial relation (next to,\nleft of, above, between, in front of, ...), and what is asked (an object, attribute or place).\nFind the anchor in ALL views where it appears; if several objects could be the anchor, use the\none the question's description fits best. Then check which object or place stands in that\nrelation to the anchor. Left and right depend on viewpoint: use the viewpoint the question\nimplies, otherwise a view facing the anchor's front. One clearer frame is not the whole scene.\nThe previous answer is a hypothesis: keep it if supported, change it if the evidence warrants\nit, or use UNKNOWN. Answer as a single word or short phrase (at most 6 words).\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"short phrase or UNKNOWN\",\"anchor\":\"short phrase\",\"relation\":\"short phrase\",\n\"frames\":[\"frame IDs where anchor and answer are visible\"],\"changed\":false,\"note\":\"short observation\"}\nchanged means your answer differs from the previous answer. Use allowed frame IDs only.\nKeep every phrase under 8 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"150\", \"338\", \"488\", \"676\", \"826\", \"1014\", \"1165\"]\nQuestion: What is the coffee table sitting in front of? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"curved sofa\", \"check\": \"verify if the coffee table is directly in front of the curved sectional sofa\", \"selected_frame_ids\": [\"150\", \"1165\"]}",
+  "request_bytes": 637923,
+  "payload_sha256": "f73c2d8f6985db06451753582f04e3e41bf30888a20d582386ba4b78cf004aeb",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/spatial40/assets/scene0334_00/frames_256.jpg",
+      "sha256": "fd427037a79a4ec2c14e8f9ded1c7cc97f4c6b9a3d1ecd36ba9e7967618eb477",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/150.jpg",
+      "sha256": "fc88534f0be0343fa6fd8bce1bf55b368be0082f310068bdbd543824f707830b",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/1165.jpg",
+      "sha256": "5f30d4b4a9b5ce6f24e13167c8de2cf75250e992e1e29c848080f0c5b405a056",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "132c745d91967b2cd8b2503eae9d870ca70294dc05adddad907f2ae324b3bc59",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "e09f9143012a25f3feaa60f539d58ab8eecd4d072eaef937c9f2d6e3e8a520bc"
+}

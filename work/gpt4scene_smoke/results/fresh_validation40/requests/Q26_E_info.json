@@ -1,0 +1,37 @@
+{
+  "arm": "E",
+  "sample_id": "scanqa:val:scene0351_00:3352",
+  "payload_sha256": "23b3d8cb831264c895e56178dab6bf0d52799770390297117939d2c7a7f6de4b",
+  "request_bytes": 944541,
+  "prompt": "Recount a counting question about ONE indoor scene by building an instance ledger.\nThe first image is the original eight-frame montage. Extra images are clearer\noriginals of labelled montage frames, NOT new viewpoints. Use ALL eight views.\nThe previous answer is only a hypothesis; do not assume it is right or wrong.\nFirst fix the target: which category, relation and scope the question asks about.\nThen list EVERY distinct physical instance that satisfies the target, ONCE each.\nIf the question counts parts or levels (legs, shelves, doors, tiers), each part is an instance.\nThe same physical object seen in several frames is ONE instance: list it once and\ncite all frames where it is visible. Use position cues (walls, furniture, windows)\nto decide whether two sightings are the same object. An object cropped or hidden\nin one frame still counts if another frame shows it.\nPut candidates you did NOT count in \"rejected\": a repeat sighting of a listed\ninstance (why \"duplicate_of:I<n>\"), wrong category, wrong relation, outside the\nasked scope, or too uncertain. Object numbers are optional cues, not ground truth.\nReturn ONLY compact JSON with these exact fields:\n{\"target\":\"short phrase\",\"instances\":[{\"id\":\"I1\",\"desc\":\"object + location cue\",\"frames\":[\"frame ID\"]}],\n\"rejected\":[{\"desc\":\"short phrase\",\"why\":\"duplicate_of:I1|category_mismatch|relation_mismatch|out_of_scope|uncertain\",\"frames\":[\"frame ID\"]}],\n\"answer\":\"number of instances, or UNKNOWN\"}\nanswer MUST equal the number of instances listed. Use UNKNOWN only if the target\ncannot be counted from these views. Use allowed frame IDs only. At most 30\ninstances and 6 rejected. Keep every phrase under 10 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"185\", \"417\", \"602\", \"834\", \"1020\", \"1252\", \"1437\"]\nQuestion: How many monitors are on the table? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"2\", \"check\": \"verify if object 17 and 21 are both monitors on the same table in Frame 0 vs Frame 602\", \"selected_frame_ids\": [\"0\", \"602\"]}",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0351_00/frames_256.jpg",
+      "sha256": "928ad73985f0d967a87112063cb47365b9dfeadc6528de555a0bbc1025565fd5",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0351_00/0.jpg",
+      "sha256": "1fee5e97cadcb42701fb619a61dccb29fa75cd39b1d12ba54db923246be4d917",
+      "dimensions": [
+        1296,
+        968
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0351_00/602.jpg",
+      "sha256": "cd01c291f13318639bd040a10560d13e0d1da7cd7955ffc4982fbd2aa6511577",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "e7ee38a4d958498bdf95f98faf0249da19d9a473955c03f98269a11ef10487e9",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "0aa8a5cb7d533254010df3b2211eda2d592c17f8631ed996095420374309371f",
+  "max_tokens": 640
+}

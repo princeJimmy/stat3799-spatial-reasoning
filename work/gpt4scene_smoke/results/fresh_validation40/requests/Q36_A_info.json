@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "sample_id": "scanqa:val:scene0081_00:939",
+  "payload_sha256": "ae0a275896653d464ee0ba187712d4e6768f3417e408fdb5047b2028e6456b64",
+  "request_bytes": 206108,
+  "prompt": "You are answering a counting question about ONE indoor scene.\nThe image is an eight-frame montage; each panel is labelled with its original frame ID.\nObject numbers are auxiliary cues, not counts. Avoid counting one physical object twice.\nGive your best initial count from the visible evidence. Use UNKNOWN if you cannot answer.\nSelect exactly ONE or TWO DISTINCT frame IDs from the allowed list whose original-resolution\nimages would be most useful to check a concrete uncertainty. Select frames even if confident.\nReturn exactly one JSON object, no prose or markdown:\n{\"answer\":\"a nonnegative integer, or UNKNOWN\",\"selected_frame_ids\":[\"an allowed frame ID\"],\"check\":\"one short concrete issue to inspect\"}.\nDo not output a chain of thought. The check field is a short inspection target only.\nAllowed frame IDs: [\"0\", \"37\", \"84\", \"121\", \"168\", \"205\", \"252\", \"289\"]\nQuestion: How many small round tables are in front of the bend between the couches? Answer the question using a single word or phrase.",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/fresh_validation40/assets/scene0081_00/frames_256.jpg",
+      "sha256": "25003e65a49f4fb043a19d7c8a834a7a518eff759597f40333f1893248c5a15e",
+      "dimensions": [
+        1024,
+        556
+      ]
+    }
+  ],
+  "initial_context_sha256": null,
+  "reference_answers_in_request": false,
+  "request_fingerprint": "e2d0a45ccba45a30f4bdc5ba324d2a0e2d263277768657f465583d1b466cb608"
+}

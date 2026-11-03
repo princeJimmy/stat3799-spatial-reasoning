@@ -1,0 +1,1285 @@
+{
+  "experiment": "spatial40",
+  "frozen_at": "2026-11-01T15:40:32.541127+00:00",
+  "seed": "spatial40-2026-11-01-v1",
+  "selection": {
+    "question_rule": "starts with what/where/which, contains a spatial relation word, excludes colour/shape/type/kind/material/size/how many; question text only",
+    "spatial_words": "\\b(next to|beside|besides|left|right|in front of|behind|under|underneath|beneath|below|above|on top of|between|across from|opposite|facing|near|close to|corner)\\b",
+    "excluded_words": "\\b(colou?r|shape|type|kind|material|size|how many)\\b",
+    "ranking": "SHA256 of compact canonical JSON [seed, scene/question, identifiers, prompt]",
+    "scene_count": 20,
+    "questions_per_scene": 2,
+    "excluded_prior_scenes": [
+      "scene0011_00",
+      "scene0015_00",
+      "scene0019_00",
+      "scene0025_00",
+      "scene0030_00",
+      "scene0046_00",
+      "scene0050_00",
+      "scene0064_00",
+      "scene0081_00",
+      "scene0088_00",
+      "scene0095_00",
+      "scene0131_00",
+      "scene0144_00",
+      "scene0149_00",
+      "scene0196_00",
+      "scene0203_00",
+      "scene0207_00",
+      "scene0208_00",
+      "scene0222_00",
+      "scene0231_00",
+      "scene0246_00",
+      "scene0251_00",
+      "scene0256_00",
+      "scene0277_00",
+      "scene0300_00",
+      "scene0307_00",
+      "scene0314_00",
+      "scene0329_00",
+      "scene0343_00",
+      "scene0351_00",
+      "scene0353_00",
+      "scene0354_00",
+      "scene0355_00",
+      "scene0357_00",
+      "scene0377_00",
+      "scene0378_00",
+      "scene0412_00",
+      "scene0423_00",
+      "scene0426_00",
+      "scene0427_00",
+      "scene0430_00",
+      "scene0432_00",
+      "scene0435_00"
+    ],
+    "candidate_counts": {
+      "matching_questions": 434,
+      "matching_scenes": 28,
+      "eligible_scenes_with_two_questions": 27
+    },
+    "answers_used_for_selection": false,
+    "obj_id_used_for_selection": false,
+    "missing_asset_policy": "preserve selected case and report error; never replace",
+    "frame_rule": "8 uniform indices round(i*(N-1)/7) in author's published frame order"
+  },
+  "sources": [
+    {
+      "path": "data/annotation/scanqa_val.json",
+      "sha256": "066c4cd4a9c82dc2f73515c60163e407660ac9e982d953c88c8e510dd176aee4",
+      "bytes": 1408362
+    },
+    {
+      "path": "data/annotation/selected_images_mark_3D_val_32.json",
+      "sha256": "3f7f7ab26b943cc10debd96c313a6fb7cfa29351dca3e021c311bf1de795d3b3",
+      "bytes": 365321
+    },
+    {
+      "path": "results/protocol_revision_v2/metadata_sources/images_2D_zip_members.json",
+      "sha256": "3d025f6d2258558bfacadf0d8907105b232b2e1b53fe0c5ee8463354a221a532",
+      "bytes": 11327082
+    },
+    {
+      "path": "results/protocol_revision_v2/metadata_sources/images_2D_directory_audit.json",
+      "sha256": "35301f4cb5e4e3ee62f54f7f8812f0702be7f619be4f524fe74f410017e58b59",
+      "bytes": 384
+    }
+  ],
+  "prior_experiment_sources": [
+    {
+      "path": "results/fresh_validation40/selection.json",
+      "sha256": "229613667f570b3d2ee4f3fc8e8ac102c93817714ee4fa98d1944d7690521ce1",
+      "bytes": 41328,
+      "scenes_excluded": [
+        "scene0011_00",
+        "scene0015_00",
+        "scene0019_00",
+        "scene0025_00",
+        "scene0030_00",
+        "scene0046_00",
+        "scene0050_00",
+        "scene0064_00",
+        "scene0081_00",
+        "scene0088_00",
+        "scene0095_00",
+        "scene0131_00",
+        "scene0144_00",
+        "scene0149_00",
+        "scene0196_00",
+        "scene0203_00",
+        "scene0207_00",
+        "scene0208_00",
+        "scene0222_00",
+        "scene0231_00",
+        "scene0246_00",
+        "scene0251_00",
+        "scene0256_00",
+        "scene0277_00",
+        "scene0300_00",
+        "scene0307_00",
+        "scene0314_00",
+        "scene0329_00",
+        "scene0343_00",
+        "scene0351_00",
+        "scene0353_00",
+        "scene0354_00",
+        "scene0355_00",
+        "scene0357_00",
+        "scene0377_00",
+        "scene0378_00",
+        "scene0412_00",
+        "scene0423_00",
+        "scene0426_00",
+        "scene0427_00",
+        "scene0430_00",
+        "scene0432_00",
+        "scene0435_00"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "Q01",
+      "sample_id": "scanqa:val:scene0257_00:2805",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0257_00",
+      "qid": 2805,
+      "prompt": "Where is a door located in front of the wooden door with the metal hardware? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 2805,
+      "dataset_question_index": 2805
+    },
+    {
+      "case_id": "Q02",
+      "sample_id": "scanqa:val:scene0257_00:2822",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0257_00",
+      "qid": 2822,
+      "prompt": "What is the wooden thing beside the purple chair? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 2822,
+      "dataset_question_index": 2822
+    },
+    {
+      "case_id": "Q03",
+      "sample_id": "scanqa:val:scene0249_00:2688",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0249_00",
+      "qid": 2688,
+      "prompt": "What is the chair out of the row of chairs on the left side of the room? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "annotation_index": 2688,
+      "dataset_question_index": 2688
+    },
+    {
+      "case_id": "Q04",
+      "sample_id": "scanqa:val:scene0249_00:2656",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0249_00",
+      "qid": 2656,
+      "prompt": "Where is the chair on the left side of the table? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "annotation_index": 2656,
+      "dataset_question_index": 2656
+    },
+    {
+      "case_id": "Q05",
+      "sample_id": "scanqa:val:scene0406_00:4066",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0406_00",
+      "qid": 4066,
+      "prompt": "What is next to the toilet? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 4066,
+      "dataset_question_index": 4066
+    },
+    {
+      "case_id": "Q06",
+      "sample_id": "scanqa:val:scene0406_00:3991",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0406_00",
+      "qid": 3991,
+      "prompt": "What is sitting on top of the toilet tank lid? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 3991,
+      "dataset_question_index": 3991
+    },
+    {
+      "case_id": "Q07",
+      "sample_id": "scanqa:val:scene0100_00:1401",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0100_00",
+      "qid": 1401,
+      "prompt": "What is in the middle of the room below the towel rack? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 1401,
+      "dataset_question_index": 1401
+    },
+    {
+      "case_id": "Q08",
+      "sample_id": "scanqa:val:scene0100_00:1407",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0100_00",
+      "qid": 1407,
+      "prompt": "What is in front of the bathroom door? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 1407,
+      "dataset_question_index": 1407
+    },
+    {
+      "case_id": "Q09",
+      "sample_id": "scanqa:val:scene0153_00:1677",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0153_00",
+      "qid": 1677,
+      "prompt": "What is hanged near the curtain and door? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 1677,
+      "dataset_question_index": 1677
+    },
+    {
+      "case_id": "Q10",
+      "sample_id": "scanqa:val:scene0153_00:1672",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0153_00",
+      "qid": 1672,
+      "prompt": "What is above the sink? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 1672,
+      "dataset_question_index": 1672
+    },
+    {
+      "case_id": "Q11",
+      "sample_id": "scanqa:val:scene0316_00:3054",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0316_00",
+      "qid": 3054,
+      "prompt": "What is on the wall next to the brown chair? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 3054,
+      "dataset_question_index": 3054
+    },
+    {
+      "case_id": "Q12",
+      "sample_id": "scanqa:val:scene0316_00:3046",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0316_00",
+      "qid": 3046,
+      "prompt": "What is next to the ottoman? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 3046,
+      "dataset_question_index": 3046
+    },
+    {
+      "case_id": "Q13",
+      "sample_id": "scanqa:val:scene0356_00:3614",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0356_00",
+      "qid": 3614,
+      "prompt": "What is in front of the desk? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 3614,
+      "dataset_question_index": 3614
+    },
+    {
+      "case_id": "Q14",
+      "sample_id": "scanqa:val:scene0356_00:3636",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0356_00",
+      "qid": 3636,
+      "prompt": "What is the trash bin made of on top of the table? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 3636,
+      "dataset_question_index": 3636
+    },
+    {
+      "case_id": "Q15",
+      "sample_id": "scanqa:val:scene0221_00:2268",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0221_00",
+      "qid": 2268,
+      "prompt": "What is next to the end of some cabinets and near the entraceway? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 2268,
+      "dataset_question_index": 2268
+    },
+    {
+      "case_id": "Q16",
+      "sample_id": "scanqa:val:scene0221_00:2196",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0221_00",
+      "qid": 2196,
+      "prompt": "What is on the right side of a cabinet that is left of the bathroom vanity? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "annotation_index": 2196,
+      "dataset_question_index": 2196
+    },
+    {
+      "case_id": "Q17",
+      "sample_id": "scanqa:val:scene0084_00:1086",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0084_00",
+      "qid": 1086,
+      "prompt": "What is the trash can on the wall next to the toilet? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 1086,
+      "dataset_question_index": 1086
+    },
+    {
+      "case_id": "Q18",
+      "sample_id": "scanqa:val:scene0084_00:988",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0084_00",
+      "qid": 988,
+      "prompt": "What is in the right corner of the room? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "annotation_index": 988,
+      "dataset_question_index": 988
+    },
+    {
+      "case_id": "Q19",
+      "sample_id": "scanqa:val:scene0063_00:686",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0063_00",
+      "qid": 686,
+      "prompt": "What is next to the wall? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 686,
+      "dataset_question_index": 686
+    },
+    {
+      "case_id": "Q20",
+      "sample_id": "scanqa:val:scene0063_00:696",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0063_00",
+      "qid": 696,
+      "prompt": "What is directly beside the door? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 696,
+      "dataset_question_index": 696
+    },
+    {
+      "case_id": "Q21",
+      "sample_id": "scanqa:val:scene0278_00:2904",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0278_00",
+      "qid": 2904,
+      "prompt": "What is on the opposite side of the chair? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 2904,
+      "dataset_question_index": 2904
+    },
+    {
+      "case_id": "Q22",
+      "sample_id": "scanqa:val:scene0278_00:2905",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0278_00",
+      "qid": 2905,
+      "prompt": "What is between a chair and copier? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 2905,
+      "dataset_question_index": 2905
+    },
+    {
+      "case_id": "Q23",
+      "sample_id": "scanqa:val:scene0193_00:1875",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0193_00",
+      "qid": 1875,
+      "prompt": "What is to the left of the desk with the drawer? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "annotation_index": 1875,
+      "dataset_question_index": 1875
+    },
+    {
+      "case_id": "Q24",
+      "sample_id": "scanqa:val:scene0193_00:1877",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0193_00",
+      "qid": 1877,
+      "prompt": "What do the shelves behind the writing surface hold? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 1877,
+      "dataset_question_index": 1877
+    },
+    {
+      "case_id": "Q25",
+      "sample_id": "scanqa:val:scene0328_00:3090",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0328_00",
+      "qid": 3090,
+      "prompt": "What is located on the left side of the kitchen below the window? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "annotation_index": 3090,
+      "dataset_question_index": 3090
+    },
+    {
+      "case_id": "Q26",
+      "sample_id": "scanqa:val:scene0328_00:3103",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0328_00",
+      "qid": 3103,
+      "prompt": "What is next to the kitchen cabinet on the left side of the room? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "annotation_index": 3103,
+      "dataset_question_index": 3103
+    },
+    {
+      "case_id": "Q27",
+      "sample_id": "scanqa:val:scene0334_00:3160",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0334_00",
+      "qid": 3160,
+      "prompt": "What is next to a wide pillar? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 3160,
+      "dataset_question_index": 3160
+    },
+    {
+      "case_id": "Q28",
+      "sample_id": "scanqa:val:scene0334_00:3163",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0334_00",
+      "qid": 3163,
+      "prompt": "What is the coffee table sitting in front of? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 3163,
+      "dataset_question_index": 3163
+    },
+    {
+      "case_id": "Q29",
+      "sample_id": "scanqa:val:scene0169_00:1770",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0169_00",
+      "qid": 1770,
+      "prompt": "What is under a light brown table? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 1770,
+      "dataset_question_index": 1770
+    },
+    {
+      "case_id": "Q30",
+      "sample_id": "scanqa:val:scene0169_00:1818",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0169_00",
+      "qid": 1818,
+      "prompt": "What is above the brown cabinet? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 1818,
+      "dataset_question_index": 1818
+    },
+    {
+      "case_id": "Q31",
+      "sample_id": "scanqa:val:scene0086_00:1152",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0086_00",
+      "qid": 1152,
+      "prompt": "What is between the sink and another sink? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 1152,
+      "dataset_question_index": 1152
+    },
+    {
+      "case_id": "Q32",
+      "sample_id": "scanqa:val:scene0086_00:1163",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0086_00",
+      "qid": 1163,
+      "prompt": "What is to the right of the sinks? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "annotation_index": 1163,
+      "dataset_question_index": 1163
+    },
+    {
+      "case_id": "Q33",
+      "sample_id": "scanqa:val:scene0164_00:1690",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0164_00",
+      "qid": 1690,
+      "prompt": "What is to the right of the water bottle on the counter? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "annotation_index": 1690,
+      "dataset_question_index": 1690
+    },
+    {
+      "case_id": "Q34",
+      "sample_id": "scanqa:val:scene0164_00:1707",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0164_00",
+      "qid": 1707,
+      "prompt": "What is in front of the door in the alcove on the opposite side? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 1707,
+      "dataset_question_index": 1707
+    },
+    {
+      "case_id": "Q35",
+      "sample_id": "scanqa:val:scene0441_00:4661",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0441_00",
+      "qid": 4661,
+      "prompt": "What is the first thing on the left of the bathroom stall door? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "annotation_index": 4661,
+      "dataset_question_index": 4661
+    },
+    {
+      "case_id": "Q36",
+      "sample_id": "scanqa:val:scene0441_00:4670",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0441_00",
+      "qid": 4670,
+      "prompt": "What is to the left of the urinal? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "annotation_index": 4670,
+      "dataset_question_index": 4670
+    },
+    {
+      "case_id": "Q37",
+      "sample_id": "scanqa:val:scene0146_00:1593",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0146_00",
+      "qid": 1593,
+      "prompt": "What is to the right of the toilet paper dispenser? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "annotation_index": 1593,
+      "dataset_question_index": 1593
+    },
+    {
+      "case_id": "Q38",
+      "sample_id": "scanqa:val:scene0146_00:1595",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0146_00",
+      "qid": 1595,
+      "prompt": "What is left of the sink? Answer the question using a single word or phrase.",
+      "relation_group": "left_right",
+      "annotation_index": 1595,
+      "dataset_question_index": 1595
+    },
+    {
+      "case_id": "Q39",
+      "sample_id": "scanqa:val:scene0077_00:889",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0077_00",
+      "qid": 889,
+      "prompt": "Where is the window in the corner of the room? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 889,
+      "dataset_question_index": 889
+    },
+    {
+      "case_id": "Q40",
+      "sample_id": "scanqa:val:scene0077_00:891",
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0077_00",
+      "qid": 891,
+      "prompt": "Where is the window above the counter at the back of the room? Answer the question using a single word or phrase.",
+      "relation_group": "other_relation",
+      "annotation_index": 891,
+      "dataset_question_index": 891
+    }
+  ],
+  "scenes": {
+    "scene0257_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/208.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/470.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/678.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/940.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/1148.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/1410.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0257_00/1618.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "208",
+        "470",
+        "678",
+        "940",
+        "1148",
+        "1410",
+        "1618"
+      ]
+    },
+    "scene0249_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/347.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/780.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/1127.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/1561.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/1908.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/2342.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0249_00/2689.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "347",
+        "780",
+        "1127",
+        "1561",
+        "1908",
+        "2342",
+        "2689"
+      ]
+    },
+    "scene0406_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/179.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/403.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/583.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/807.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/986.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/1211.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0406_00/1390.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "179",
+        "403",
+        "583",
+        "807",
+        "986",
+        "1211",
+        "1390"
+      ]
+    },
+    "scene0100_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/128.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/290.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/418.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/580.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/708.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/870.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0100_00/998.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "128",
+        "290",
+        "418",
+        "580",
+        "708",
+        "870",
+        "998"
+      ]
+    },
+    "scene0153_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/73.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/166.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/239.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/332.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/405.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/497.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0153_00/571.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "73",
+        "166",
+        "239",
+        "332",
+        "405",
+        "497",
+        "571"
+      ]
+    },
+    "scene0316_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/97.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/219.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/317.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/439.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/537.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/659.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0316_00/756.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "97",
+        "219",
+        "317",
+        "439",
+        "537",
+        "659",
+        "756"
+      ]
+    },
+    "scene0356_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/172.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/388.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/560.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/776.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/949.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/1164.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0356_00/1337.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "172",
+        "388",
+        "560",
+        "776",
+        "949",
+        "1164",
+        "1337"
+      ]
+    },
+    "scene0221_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/123.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/278.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/402.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/557.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/681.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/836.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0221_00/960.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "123",
+        "278",
+        "402",
+        "557",
+        "681",
+        "836",
+        "960"
+      ]
+    },
+    "scene0084_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/250.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/563.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/813.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/1126.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/1376.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/1689.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0084_00/1939.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "250",
+        "563",
+        "813",
+        "1126",
+        "1376",
+        "1689",
+        "1939"
+      ]
+    },
+    "scene0063_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/105.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/237.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/342.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/474.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/579.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/711.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0063_00/816.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "105",
+        "237",
+        "342",
+        "474",
+        "579",
+        "711",
+        "816"
+      ]
+    },
+    "scene0278_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/100.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/226.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/326.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/452.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/552.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/678.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0278_00/778.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "100",
+        "226",
+        "326",
+        "452",
+        "552",
+        "678",
+        "778"
+      ]
+    },
+    "scene0193_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/90.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/204.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/294.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/408.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/498.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/612.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0193_00/702.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "90",
+        "204",
+        "294",
+        "408",
+        "498",
+        "612",
+        "702"
+      ]
+    },
+    "scene0328_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/179.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/402.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/581.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/805.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/984.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/1208.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0328_00/1387.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "179",
+        "402",
+        "581",
+        "805",
+        "984",
+        "1208",
+        "1387"
+      ]
+    },
+    "scene0334_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/150.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/338.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/488.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/676.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/826.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/1014.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0334_00/1165.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "150",
+        "338",
+        "488",
+        "676",
+        "826",
+        "1014",
+        "1165"
+      ]
+    },
+    "scene0169_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/258.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/580.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/839.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/1161.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/1419.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/1742.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0169_00/2000.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "258",
+        "580",
+        "839",
+        "1161",
+        "1419",
+        "1742",
+        "2000"
+      ]
+    },
+    "scene0086_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/181.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/407.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/588.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/815.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/996.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/1223.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0086_00/1404.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "181",
+        "407",
+        "588",
+        "815",
+        "996",
+        "1223",
+        "1404"
+      ]
+    },
+    "scene0164_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/238.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/537.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/776.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/1074.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/1313.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/1612.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/1851.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "238",
+        "537",
+        "776",
+        "1074",
+        "1313",
+        "1612",
+        "1851"
+      ]
+    },
+    "scene0441_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/97.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/218.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/315.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/437.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/534.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/655.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0441_00/752.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "97",
+        "218",
+        "315",
+        "437",
+        "534",
+        "655",
+        "752"
+      ]
+    },
+    "scene0146_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/178.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/401.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/580.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/803.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/981.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/1205.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0146_00/1383.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "178",
+        "401",
+        "580",
+        "803",
+        "981",
+        "1205",
+        "1383"
+      ]
+    },
+    "scene0077_00": {
+      "selected_original_paths": [
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/0.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/76.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/172.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/248.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/344.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/421.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/516.jpg",
+        "data/images_2D/val/2D_image_mark_val_64imgs/scene0077_00/593.jpg"
+      ],
+      "frame_indices": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "published_frame_count": 32,
+      "frame_ids": [
+        "0",
+        "76",
+        "172",
+        "248",
+        "344",
+        "421",
+        "516",
+        "593"
+      ]
+    }
+  }
+}

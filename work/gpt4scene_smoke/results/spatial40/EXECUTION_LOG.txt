@@ -1,0 +1,37 @@
+spatial40 执行记录
+分支：fresh-validation40
+源码起点：15d0e11821363d8d941ae2f24a86c9878e0ac57a
+严格沿用预注册样本、提示、评分、生成参数、超时与自动重试规则。8个受保护文件SHA256前后不变。
+指定21项离线测试全通过；其中mock请求输出不是实际API调用。
+主站一次prepare成功，160帧，下载27,523,340字节；未用镜像，未替换题目。
+freeze与40题validate通过；前3格Q01_A/R/S均ok，无重试。
+完整run仅执行一次，复用前3格终结结果，未重复调用。无进程中断、无重新启动、无人工重试。
+全部120格终结后才运行原spatial_analysis.py。没有手工读取参考答案；原prepare/freeze按冻结源码进行参考源字节哈希。
+最终119格ok，Q31_R为transport_error；没有401/403、输出格式错误、截断、阻塞、预算或冻结校验错误。
+实际120个调用单元，130次HTTP尝试，其中自动重试10次；9格重试恢复成功，Q31_R重试后仍失败。
+网络失败尝试共11次：ReadTimeout 7次、ConnectionError 4次。
+已返回usage：275,927 tokens（输入270,779，输出5,148）；冻结目录价估算0.322259元，非账单。
+生成报告的api_calls=120指调用单元，不是HTTP尝试数。其missing_usage=1只统计最终失败单元；重试成功之前的9次失败，以及Q31_R两次失败，共11次尝试无usage。
+因此完整tokens和完整费用未知，不能把0.322259元称作完整费用；不把失败尝试费用按0计。
+本次请求耗时累计3998.419秒，不含5秒重试等待或本地处理。
+
+逐格重试记录：
+Q07_S | final=ok | 1:ReadTimeout; 2:HTTP 200
+Q10_R | final=ok | 1:ReadTimeout; 2:HTTP 200
+Q11_S | final=ok | 1:ReadTimeout; 2:HTTP 200
+Q15_R | final=ok | 1:ReadTimeout; 2:HTTP 200
+Q15_S | final=ok | 1:ReadTimeout; 2:HTTP 200
+Q31_A | final=ok | 1:ConnectionError; 2:HTTP 200
+Q31_R | final=transport_error | 1:ReadTimeout; 2:ConnectionError
+Q34_R | final=ok | 1:ReadTimeout; 2:HTTP 200
+Q36_S | final=ok | 1:ConnectionError; 2:HTTP 200
+Q37_R | final=ok | 1:ConnectionError; 2:HTTP 200
+
+命令、退出码与耗时：
+python3 -m unittest test_spatial test_count_scoring_v2 | exit=0 | seconds=2.957
+python3 spatial_assets.py prepare | exit=0 | seconds=214.802
+python3 spatial_experiment.py freeze --env-file .env.mainland | exit=0 | seconds=0.886
+python3 spatial_experiment.py validate | exit=0 | seconds=1.046
+python3 spatial_experiment.py run --env-file .env.mainland --max-cells 3 | exit=0 | seconds=59.328
+python3 spatial_experiment.py run --env-file .env.mainland | exit=0 | seconds=3995.29
+python3 spatial_analysis.py | exit=0 | seconds=0.202

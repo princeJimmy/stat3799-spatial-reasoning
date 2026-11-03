@@ -1,0 +1,65 @@
+fresh-validation40 执行记录
+分支：fresh-validation40
+起始提交：01a4de9af6136be15122ae89e256338b40a540fb
+严格沿用预注册源码、提示、评分、样本、生成参数。受保护12文件SHA256前后完全一致。
+指定42项离线测试全通过；测试输出为合成数据，不计入真实API调用。
+冻结160帧主站一次prepare成功，未用镜像，未替换样本。
+首次bounded smoke发起3次：Q01_A ReadTimeout；Q02_A HTTP200 ok；Q02_E ReadTimeout。Q01_D/E按协议阻塞。
+上述状态未满足最初“都ok或少量invalid_output”的继续描述，已向用户说明；用户明确回复：保留失败格，按原命令继续完整运行。
+完整run仅执行一次，自动跳过smoke中已终结格；无人工重试失败格，无进程中断或重启。
+全部120格终结后才执行fresh_validation_analysis.py；未手工打开/解析参考答案。原freeze/prepare按原代码只做参考源字节哈希核验。
+终结状态：{"transport_error": 18, "blocked_initial": 18, "ok": 81, "invalid_output": 1, "invalid_or_truncated_response": 2}
+真实调用：102；传输失败18（ReadTimeout10、ConnectionError8）；因A失败阻塞18格，不调用API。
+已返回用量：183244 tokens（prompt169449、completion13795），按冻结目录价估算0.307399元；18次传输失败无usage，完整tokens与完整估算费用仍为未知，不能按0计或等同实际账单。
+Q23_D：invalid_output，response_must_be_json；Q25_E、Q27_E：invalid_or_truncated_response，finish_reason=length。未增加输出上限或重跑。
+未出现401/403、预算耗尽或冻结哈希错误。
+
+命令、退出码与耗时：
+python3 -m unittest test_ledger_protocol test_fresh_validation test_count_scoring_v2 test_modification_acceptance | exit=0 | seconds=2.817
+python3 fresh_validation_assets.py prepare | exit=0 | seconds=101.877
+python3 fresh_validation_experiment.py freeze --env-file .env.mainland | exit=0 | seconds=0.805
+python3 fresh_validation_experiment.py validate | exit=0 | seconds=1.201
+python3 fresh_validation_experiment.py run --env-file .env.mainland --max-cells 3 | exit=0 | seconds=111.949
+python3 fresh_validation_experiment.py run --env-file .env.mainland | exit=0 | seconds=1882.042
+python3 fresh_validation_analysis.py | exit=0 | seconds=0.198
+
+逐格异常：
+Q01_A | transport_error | ReadTimeout | elapsed=15.9
+Q01_D | blocked_initial | no_usable_initial | elapsed=0
+Q01_E | blocked_initial | no_usable_initial | elapsed=0
+Q02_E | transport_error | ReadTimeout | elapsed=90.923
+Q03_A | transport_error | ConnectionError | elapsed=90.405
+Q03_D | blocked_initial | no_usable_initial | elapsed=0
+Q03_E | blocked_initial | no_usable_initial | elapsed=0
+Q04_E | transport_error | ConnectionError | elapsed=75.377
+Q06_D | transport_error | ReadTimeout | elapsed=90.953
+Q07_D | transport_error | ReadTimeout | elapsed=91.982
+Q08_E | transport_error | ConnectionError | elapsed=60.877
+Q09_D | transport_error | ReadTimeout | elapsed=92.569
+Q14_A | transport_error | ReadTimeout | elapsed=90.868
+Q14_D | blocked_initial | no_usable_initial | elapsed=0
+Q14_E | blocked_initial | no_usable_initial | elapsed=0
+Q23_D | invalid_output | response_must_be_json | elapsed=4.299
+Q24_A | transport_error | ConnectionError | elapsed=89.183
+Q24_D | blocked_initial | no_usable_initial | elapsed=0
+Q24_E | blocked_initial | no_usable_initial | elapsed=0
+Q25_D | transport_error | ReadTimeout | elapsed=94.044
+Q25_E | invalid_or_truncated_response | length | elapsed=18.615
+Q27_E | invalid_or_truncated_response | length | elapsed=18.205
+Q28_A | transport_error | ConnectionError | elapsed=65.461
+Q28_D | blocked_initial | no_usable_initial | elapsed=0
+Q28_E | blocked_initial | no_usable_initial | elapsed=0
+Q30_A | transport_error | ReadTimeout | elapsed=90.909
+Q30_D | blocked_initial | no_usable_initial | elapsed=0
+Q30_E | blocked_initial | no_usable_initial | elapsed=0
+Q34_A | transport_error | ConnectionError | elapsed=70.103
+Q34_D | blocked_initial | no_usable_initial | elapsed=0
+Q34_E | blocked_initial | no_usable_initial | elapsed=0
+Q35_D | transport_error | ReadTimeout | elapsed=93.952
+Q36_A | transport_error | ConnectionError | elapsed=89.858
+Q36_D | blocked_initial | no_usable_initial | elapsed=0
+Q36_E | blocked_initial | no_usable_initial | elapsed=0
+Q37_D | transport_error | ConnectionError | elapsed=87.183
+Q40_A | transport_error | ReadTimeout | elapsed=15.131
+Q40_D | blocked_initial | no_usable_initial | elapsed=0
+Q40_E | blocked_initial | no_usable_initial | elapsed=0

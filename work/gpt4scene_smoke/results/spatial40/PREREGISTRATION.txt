@@ -1,0 +1,52 @@
+spatial40 非计数空间关系实验：预注册
+冻结日期：2026-11-01（Asia/Hong_Kong）。本文件与 selection.json 在下载图像、调用模型之前提交到 git；
+plan.json 记录本文件与全部相关源码的 SHA256，任一改动后运行程序拒绝继续。
+
+一、目的
+此前三轮只测了计数题，结论是“同一模型自我复核不能纠正计数错误”。本实验检验这一结论能否推广到非计数的空间关系题：
+例如“What is next to the toilet”“What is to the left of the urinal”“Where is the window above the counter”。
+
+二、样本（已冻结于 selection.json）
+ScanQA val；题干以 what/where/which 开头，含空间关系词（next to、beside、left、right、in front of、behind、under、
+beneath、below、above、on top of、between、across from、opposite、facing、near、close to、corner），
+且不含 colour/shape/type/kind/material/size/how many。
+排除此前计数实验用过的全部 43 个场景。满足“同场景至少 2 题”的场景有 27 个，按固定 SHA256 次序取 20 个，每场景 2 题，共 40 题。
+选样只读题干与 ID，没有读取参考答案或 obj_id；缺图不换题。按题干把题目预先分为 left_right（13 题）与 other_relation（27 题）两层。
+每场景沿用作者公开顺序的 8 个均匀帧与相同 4x2 拼图。
+
+三、条件（与计数实验同一模型 qwen3-vl-plus、同一北京端点；temperature=0，top_p=1，enable_thinking=false，max_tokens=256）
+A：初答。只看拼图，回答一个单词或短语（≤6 词），并选择 1–2 个想看原图的帧。
+R：普通复核（相当于计数第 1 轮的清晰原图复核）。收到 A 的答案与检查点、同一拼图、A 所选帧的原图；可保留或修改答案。
+S：结构化空间复核。输入与 R 完全相同；要求先说明锚点物体（anchor）、空间关系（relation），在所有视角中定位锚点，
+   说明左右判断所用视角，列出锚点与答案可见的帧号，再给出答案。字段检查只作诊断，不改变答案，不回退 A。
+R 与 S 都从同一 A 分叉，互不可见。奇数题顺序 A,R,S；偶数题 A,S,R。
+A 失败或选帧无效时，该题 R/S 记为阻塞（计错），不替换题目。
+答案超过 12 个词视为无效输出。
+
+四、网络失败处理（相对计数实验的预先改动）
+fresh40 有 18/102 次请求因网络失败丢失。本实验预先允许：仅对超时/连接错误（requests.RequestException）重试一次，间隔 5 秒；
+读超时由 90 秒放宽到 120 秒。HTTP 错误、非 JSON、截断、字段错误都不重试。
+总请求上限 160 次（计划 120 次 + 最多 40 次重试）。重试与否不依赖答案内容，所有尝试都记录在 ledger。
+
+五、评分（推理前固定，spatial_scoring.py）
+主指标“宽松短语匹配”：小写与 NFKC 规范化，去标点与功能词（a/the/of/to/on/in/side 等），简单单复数归一与少量同义词（couch=sofa，tv=television，trashcan=trash）；
+模型答案的词集合与任一参考相同、或一方为另一方的非空子集、或去掉空格后相同，即判对。
+次指标“严格匹配”：原有规范化精确匹配（run.score_answer）。
+UNKNOWN、无效、失败、阻塞均计错；分母固定 40。全部 120 个单元终结前，评分程序拒绝读取参考答案；规则决定先写入 decisions.json。
+宽松匹配是自动规则，可能误判；两种分数都会报告。
+
+六、预先固定的比较与假设（宽松评分为主，描述性，不做显著性结论）
+H1：直接采用 R 相对 A 净纠正数 > 0，判为“初步支持”。
+H2：直接采用 S 相对 A 净纠正数 > 0，判为“初步支持”。
+另报告：S_valid 规则（S 改变答案且字段全部合规才接受，否则保留 A）；S 相对 R；left_right 与 other_relation 两层；严格评分下的同样比较；
+三组都成功返回子集（事后稳健性，标注为事后）；精确双侧符号检验 p 值仅作参考。
+
+七、不会做的事
+不根据结果修改提示、评分、样本或重试规则；不额外重跑失败格；不把本实验分数与计数实验直接相加或比较绝对准确率。
+
+八、复现命令（work/gpt4scene_smoke）
+python3 spatial_assets.py prepare            # 只下载冻结的160帧；可加 --source-base https://hf-mirror.com/datasets/alexzyqi/GPT4Scene-All
+python3 spatial_experiment.py freeze --env-file .env.mainland
+python3 spatial_experiment.py validate       # 离线，不调用 API
+python3 spatial_experiment.py run --env-file .env.mainland
+python3 spatial_analysis.py                  # 全部终结后才评分

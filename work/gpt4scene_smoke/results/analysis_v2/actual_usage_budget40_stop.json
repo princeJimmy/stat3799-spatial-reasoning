@@ -1,0 +1,310 @@
+{
+  "status": "budget40_stop_not_final",
+  "generated_at": "2026-11-02T11:07:52.716826+00:00",
+  "by_configuration": {
+    "no_bev": {
+      "attempts": 599,
+      "ok_attempts": 490,
+      "failed_attempts": 109,
+      "retry_attempts": 99,
+      "input_tokens": 3063978,
+      "output_tokens": 1334,
+      "total_tokens": 3065312,
+      "reasoning_tokens": 0,
+      "final_text_tokens": 1334,
+      "cached_input_tokens": 1606272,
+      "reasoning_detail_known": 0,
+      "final_text_detail_known": 490,
+      "known_nominal_microcny": 3077318,
+      "missing_usage": 109,
+      "completed_uncertain_reserve_microcny": 1151040,
+      "original_reserve_microcny": 6325440,
+      "latency_seconds": 29286.571523210034,
+      "planned_cells": 500,
+      "terminal_responses": {
+        "ok": 490,
+        "transport_failure": 10
+      },
+      "pending_cells": 0,
+      "attempted_cells": 500,
+      "maximum_attempts_per_cell": 4,
+      "error_attempts": [
+        {
+          "http_status": null,
+          "error_type": "ConnectionError",
+          "error_code": null,
+          "count": 18
+        },
+        {
+          "http_status": null,
+          "error_type": "ReadTimeout",
+          "error_code": null,
+          "count": 88
+        },
+        {
+          "http_status": null,
+          "error_type": "SSLError",
+          "error_code": null,
+          "count": 3
+        }
+      ],
+      "known_nominal_cny": 3.077318,
+      "completed_uncertain_reserve_cny": 1.15104,
+      "budget_exposure_cny": 4.228358,
+      "mean_latency_seconds": 48.89243993858103
+    },
+    "frames16": {
+      "attempts": 538,
+      "ok_attempts": 497,
+      "failed_attempts": 41,
+      "retry_attempts": 38,
+      "input_tokens": 1652462,
+      "output_tokens": 1357,
+      "total_tokens": 1653819,
+      "reasoning_tokens": 0,
+      "final_text_tokens": 1357,
+      "cached_input_tokens": 825216,
+      "reasoning_detail_known": 0,
+      "final_text_detail_known": 497,
+      "known_nominal_microcny": 1666032,
+      "missing_usage": 41,
+      "completed_uncertain_reserve_microcny": 432960,
+      "original_reserve_microcny": 5681280,
+      "latency_seconds": 16406.84276482199,
+      "planned_cells": 500,
+      "terminal_responses": {
+        "ok": 497,
+        "transport_failure": 3
+      },
+      "pending_cells": 0,
+      "attempted_cells": 500,
+      "maximum_attempts_per_cell": 4,
+      "error_attempts": [
+        {
+          "http_status": null,
+          "error_type": "ConnectionError",
+          "error_code": null,
+          "count": 18
+        },
+        {
+          "http_status": null,
+          "error_type": "ReadTimeout",
+          "error_code": null,
+          "count": 23
+        }
+      ],
+      "known_nominal_cny": 1.666032,
+      "completed_uncertain_reserve_cny": 0.43296,
+      "budget_exposure_cny": 2.098992,
+      "mean_latency_seconds": 30.495990269185857
+    },
+    "thinking": {
+      "attempts": 175,
+      "ok_attempts": 136,
+      "failed_attempts": 39,
+      "retry_attempts": 38,
+      "input_tokens": 876563,
+      "output_tokens": 30527,
+      "total_tokens": 907090,
+      "reasoning_tokens": 29911,
+      "final_text_tokens": 616,
+      "cached_input_tokens": 634368,
+      "reasoning_detail_known": 136,
+      "final_text_detail_known": 136,
+      "known_nominal_microcny": 1181833,
+      "missing_usage": 39,
+      "completed_uncertain_reserve_microcny": 32360640,
+      "original_reserve_microcny": 145208000,
+      "latency_seconds": 9737.865754336017,
+      "planned_cells": 200,
+      "terminal_responses": {
+        "ok": 136,
+        "transport_failure": 1
+      },
+      "pending_cells": 63,
+      "attempted_cells": 137,
+      "maximum_attempts_per_cell": 4,
+      "error_attempts": [
+        {
+          "http_status": null,
+          "error_type": "ConnectionError",
+          "error_code": null,
+          "count": 8
+        },
+        {
+          "http_status": null,
+          "error_type": "ReadTimeout",
+          "error_code": null,
+          "count": 31
+        }
+      ],
+      "known_nominal_cny": 1.181833,
+      "completed_uncertain_reserve_cny": 32.36064,
+      "budget_exposure_cny": 33.542472999999994,
+      "mean_latency_seconds": 55.644947167634385
+    }
+  },
+  "by_budget_stage": {
+    "original_budget30": {
+      "attempts": 1287,
+      "ok_attempts": 1110,
+      "failed_attempts": 177,
+      "retry_attempts": 152,
+      "input_tokens": 5509097,
+      "output_tokens": 29692,
+      "total_tokens": 5538789,
+      "reasoning_tokens": 26441,
+      "final_text_tokens": 3251,
+      "cached_input_tokens": 3053440,
+      "reasoning_detail_known": 123,
+      "final_text_detail_known": 1110,
+      "known_nominal_microcny": 5806017,
+      "missing_usage": 177,
+      "completed_uncertain_reserve_microcny": 23987520,
+      "original_reserve_microcny": 136470720,
+      "latency_seconds": 52334.24237378499,
+      "known_nominal_cny": 5.806017,
+      "completed_uncertain_reserve_cny": 23.98752,
+      "budget_exposure_cny": 29.793537,
+      "mean_latency_seconds": 40.66374698817793
+    },
+    "authorized_budget40": {
+      "attempts": 25,
+      "ok_attempts": 13,
+      "failed_attempts": 12,
+      "retry_attempts": 23,
+      "input_tokens": 83906,
+      "output_tokens": 3526,
+      "total_tokens": 87432,
+      "reasoning_tokens": 3470,
+      "final_text_tokens": 56,
+      "cached_input_tokens": 12416,
+      "reasoning_detail_known": 13,
+      "final_text_detail_known": 13,
+      "known_nominal_microcny": 119166,
+      "missing_usage": 12,
+      "completed_uncertain_reserve_microcny": 9957120,
+      "original_reserve_microcny": 20744000,
+      "latency_seconds": 3097.0376685830015,
+      "known_nominal_cny": 0.119166,
+      "completed_uncertain_reserve_cny": 9.95712,
+      "budget_exposure_cny": 10.076286,
+      "mean_latency_seconds": 123.88150674332006
+    }
+  },
+  "totals": {
+    "attempts": 1312,
+    "ok_attempts": 1123,
+    "failed_attempts": 189,
+    "retry_attempts": 175,
+    "input_tokens": 5593003,
+    "output_tokens": 33218,
+    "total_tokens": 5626221,
+    "reasoning_tokens": 29911,
+    "final_text_tokens": 3307,
+    "cached_input_tokens": 3065856,
+    "reasoning_detail_known": 136,
+    "final_text_detail_known": 1123,
+    "known_nominal_microcny": 5925183,
+    "missing_usage": 189,
+    "completed_uncertain_reserve_microcny": 33944640,
+    "original_reserve_microcny": 157214720,
+    "latency_seconds": 55431.28004236799,
+    "known_nominal_cny": 5.925183,
+    "completed_uncertain_reserve_cny": 33.94464,
+    "budget_exposure_cny": 39.869823,
+    "mean_latency_seconds": 42.24945125180487
+  },
+  "planned_cells": 1200,
+  "terminal_cells": {
+    "ok": 1123,
+    "transport_failure": 14
+  },
+  "pending_cells": 63,
+  "actual_bill": "unknown; saved usage at uncached catalog rates only",
+  "missing_attempt_billing": "unknown; retained conservative upper bounds are not verified charges",
+  "pricing": {
+    "input_cny_per_million": 1,
+    "output_cny_per_million": 10,
+    "reasoning": "already included in completion_tokens; never add reasoning_tokens again",
+    "cached_input": "subset of prompt_tokens; uncached nominal rates applied without discount"
+  },
+  "error_attempts": [
+    {
+      "http_status": null,
+      "error_type": "ConnectionError",
+      "error_code": null,
+      "count": 44
+    },
+    {
+      "http_status": null,
+      "error_type": "ReadTimeout",
+      "error_code": null,
+      "count": 142
+    },
+    {
+      "http_status": null,
+      "error_type": "SSLError",
+      "error_code": null,
+      "count": 3
+    }
+  ],
+  "thinking_saved_reasoning_records": 136,
+  "thinking_nonempty_reasoning_records": 136,
+  "thinking_reasoning_tokens_known": 29911,
+  "thinking_reasoning_tokens_min": 31,
+  "thinking_reasoning_tokens_max": 1211,
+  "thinking_effect_statistics_generated": false,
+  "final_budget": {
+    "by_configuration": {
+      "frames16": {
+        "planned": 500,
+        "counts": {
+          "ok": 497,
+          "transport_failure": 3
+        }
+      },
+      "no_bev": {
+        "planned": 500,
+        "counts": {
+          "ok": 490,
+          "transport_failure": 10
+        }
+      },
+      "thinking": {
+        "planned": 200,
+        "counts": {
+          "ok": 136,
+          "transport_failure": 1,
+          "pending": 63
+        }
+      }
+    },
+    "attempts_started": 1312,
+    "attempts_completed": 1312,
+    "reserved_cny": 39.869823,
+    "budget_exposure_cny": 39.869823,
+    "original_cumulative_reservation_cny": 157.21472,
+    "known_settled_cny": 5.925183,
+    "uncertain_reserve_cny": 33.94464,
+    "uncertain_includes_inflight": true,
+    "completed_uncertain_reserve_cny": 33.94464,
+    "inflight_worst_case_cny": 0.0,
+    "nominal_known_usage_cny": 5.925183,
+    "usage_missing": 189,
+    "budget_cny": 40,
+    "actual_bill": "unknown",
+    "prior_costs": "separate; not charged to this new reservation ledger",
+    "original_budget_cny": 30,
+    "budget_amendment_sha256": "bcf214d253c19bc0bc8d61477367458145f2d368fa84885ac9cfd6961ed8c86a",
+    "authorized_continuation_cells": 77,
+    "continuation_states": {
+      "ok": 13,
+      "transport_failure": 1,
+      "pending": 63
+    }
+  },
+  "budget_amendment_sha256": "bcf214d253c19bc0bc8d61477367458145f2d368fa84885ac9cfd6961ed8c86a",
+  "usage_helpers_file": "operations/analysis_v2_finalize_usage.py",
+  "usage_helpers_sha256": "17f89479717094266fdeb71202d818180865f7e95d114873cfa52b163b6ed69a"
+}

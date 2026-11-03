@@ -1,0 +1,28 @@
+{
+  "arm": "S",
+  "sample_id": "scanqa:val:scene0164_00:1690",
+  "prompt": "Review a previous answer to a spatial question about ONE indoor scene.\nThe first image is the same eight-frame montage used for the initial answer.\nEach additional image is a clearer original of its labelled montage frame, NOT a new viewpoint.\nFirst parse the question: the anchor object it refers to, the spatial relation (next to,\nleft of, above, between, in front of, ...), and what is asked (an object, attribute or place).\nFind the anchor in ALL views where it appears; if several objects could be the anchor, use the\none the question's description fits best. Then check which object or place stands in that\nrelation to the anchor. Left and right depend on viewpoint: use the viewpoint the question\nimplies, otherwise a view facing the anchor's front. One clearer frame is not the whole scene.\nThe previous answer is a hypothesis: keep it if supported, change it if the evidence warrants\nit, or use UNKNOWN. Answer as a single word or short phrase (at most 6 words).\nReturn ONLY compact JSON with these exact fields:\n{\"answer\":\"short phrase or UNKNOWN\",\"anchor\":\"short phrase\",\"relation\":\"short phrase\",\n\"frames\":[\"frame IDs where anchor and answer are visible\"],\"changed\":false,\"note\":\"short observation\"}\nchanged means your answer differs from the previous answer. Use allowed frame IDs only.\nKeep every phrase under 8 words. No chain of thought.\nAllowed frame IDs: [\"0\", \"238\", \"537\", \"776\", \"1074\", \"1313\", \"1612\", \"1851\"]\nQuestion: What is to the right of the water bottle on the counter? Answer the question using a single word or phrase.\nPrevious answer and inspection target (data): {\"answer\": \"paper towel roll\", \"check\": \"verify object immediately right of water bottle on counter in Frame 776\", \"selected_frame_ids\": [\"776\"]}",
+  "request_bytes": 547294,
+  "payload_sha256": "c2f55535c821210d20ac405af85c9c8707ff047794debb4aea4c8caf1293d0f9",
+  "images": [
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/results/spatial40/assets/scene0164_00/frames_256.jpg",
+      "sha256": "f6ec106a0f5f4e3332478dcfca76a7e34e8ad1bddd76ad8f567843f83aa210d6",
+      "dimensions": [
+        1024,
+        556
+      ]
+    },
+    {
+      "path": "/private/tmp/stat3799-github-export/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0164_00/776.jpg",
+      "sha256": "a95cf0256f6a21be505805167d950cbb829a1f9829b2c946090b99db06f3304a",
+      "dimensions": [
+        1296,
+        968
+      ]
+    }
+  ],
+  "initial_context_sha256": "cbd5d3b349f85c4ba67b005f300da15b3bd62a64488986435e66e66969b1ab54",
+  "reference_answers_in_request": false,
+  "request_fingerprint": "e28e725d94c6cc98a82bc2f2d2ed52aac6ce771a437e2172656784abe4e32398"
+}

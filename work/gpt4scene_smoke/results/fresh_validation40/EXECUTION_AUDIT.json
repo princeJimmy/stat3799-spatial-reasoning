@@ -1,0 +1,676 @@
+{
+  "execution_type": "Run unchanged preregistered fresh-validation40 protocol",
+  "created_at_utc": "2026-10-31T15:32:32.384512+00:00",
+  "starting_branch": "fresh-validation40",
+  "starting_commit": "01a4de9af6136be15122ae89e256338b40a540fb",
+  "protected_files_sha256_before": {
+    "fresh_validation_experiment.py": "65bc2e34e19392732fe90c473dfa62b73e0ed767edb83299be91ee938a670e65",
+    "fresh_validation_assets.py": "f0dfe28680a6fc54777da9fa641d8b243c67e657dc6f1b97e4873abce9928591",
+    "fresh_validation_analysis.py": "0e1720b9e76812b5deb68c14c9227908c016d23d4c0a8fd2f226510977282980",
+    "ledger_protocol.py": "93a2aa79bfe230d6b404233f09d24ebb766eccf597dbb7cd90af1a1bd49cce9c",
+    "integration_protocol.py": "c9abe90ba68e81fb9988378dd170efc38f5b632ab5e71492dec5a778b3c7b652",
+    "keyframe_experiment.py": "e72b0f350b6821b9a083993971f49ff8deca0bfbd03c47823ec305d9febdf079",
+    "evidence_integration_experiment.py": "26fd4ca946c2a3505cebd592621135c5a11e6d2df62b0f63fe8d5692f9cafedb",
+    "modification_acceptance.py": "9df1fab741f93c29c07ae8d46566726a64768e3553d9de8fb7a933dae5605ddb",
+    "count_scoring_v2.py": "f579d732f0ba918e0a840ab228c5788417330d99a91d690e24fc6d78f03f32ee",
+    "run.py": "2fbce05d888882c7a9ccf9974a41f30c1b45257e9b9439e5c124b0bcce39b1e6",
+    "results/fresh_validation40/PREREGISTRATION.txt": "ab9f637f88288fd9d3db1faf08e65d029e2d949e5f00434a1e7c5a7d03b368ae",
+    "results/fresh_validation40/selection.json": "229613667f570b3d2ee4f3fc8e8ac102c93817714ee4fa98d1944d7690521ce1"
+  },
+  "protected_files_sha256_after": {
+    "fresh_validation_experiment.py": "65bc2e34e19392732fe90c473dfa62b73e0ed767edb83299be91ee938a670e65",
+    "fresh_validation_assets.py": "f0dfe28680a6fc54777da9fa641d8b243c67e657dc6f1b97e4873abce9928591",
+    "fresh_validation_analysis.py": "0e1720b9e76812b5deb68c14c9227908c016d23d4c0a8fd2f226510977282980",
+    "ledger_protocol.py": "93a2aa79bfe230d6b404233f09d24ebb766eccf597dbb7cd90af1a1bd49cce9c",
+    "integration_protocol.py": "c9abe90ba68e81fb9988378dd170efc38f5b632ab5e71492dec5a778b3c7b652",
+    "keyframe_experiment.py": "e72b0f350b6821b9a083993971f49ff8deca0bfbd03c47823ec305d9febdf079",
+    "evidence_integration_experiment.py": "26fd4ca946c2a3505cebd592621135c5a11e6d2df62b0f63fe8d5692f9cafedb",
+    "modification_acceptance.py": "9df1fab741f93c29c07ae8d46566726a64768e3553d9de8fb7a933dae5605ddb",
+    "count_scoring_v2.py": "f579d732f0ba918e0a840ab228c5788417330d99a91d690e24fc6d78f03f32ee",
+    "run.py": "2fbce05d888882c7a9ccf9974a41f30c1b45257e9b9439e5c124b0bcce39b1e6",
+    "results/fresh_validation40/PREREGISTRATION.txt": "ab9f637f88288fd9d3db1faf08e65d029e2d949e5f00434a1e7c5a7d03b368ae",
+    "results/fresh_validation40/selection.json": "229613667f570b3d2ee4f3fc8e8ac102c93817714ee4fa98d1944d7690521ce1"
+  },
+  "protected_files_unchanged": true,
+  "plan_source_hashes_match": true,
+  "offline_tests": {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "test_ledger_protocol",
+      "test_fresh_validation",
+      "test_count_scoring_v2",
+      "test_modification_acceptance"
+    ],
+    "tests_run": 42,
+    "passed": true,
+    "exit_code": 0,
+    "synthetic_test_output_is_not_real_model_inference": true,
+    "log_sha256": "d8bc2e42b301fe70d0297f88a59490cc111176a27e0513d5d0013187300a1159"
+  },
+  "assets": {
+    "source": "primary huggingface.co",
+    "verified_frames": 160,
+    "mirror_used": false,
+    "sample_replacements": 0
+  },
+  "operations": [
+    {
+      "label": "04_tests",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "test_ledger_protocol",
+        "test_fresh_validation",
+        "test_count_scoring_v2",
+        "test_modification_acceptance"
+      ],
+      "started_at_utc": "2026-10-31T14:51:30.748996+00:00",
+      "finished_at_utc": "2026-10-31T14:51:33.565728+00:00",
+      "exit_code": 0,
+      "elapsed_seconds": 2.817,
+      "log": "04_tests.log"
+    },
+    {
+      "label": "05_prepare_primary",
+      "command": [
+        "python3",
+        "fresh_validation_assets.py",
+        "prepare"
+      ],
+      "started_at_utc": "2026-10-31T14:52:12.984510+00:00",
+      "finished_at_utc": "2026-10-31T14:53:54.861962+00:00",
+      "exit_code": 0,
+      "elapsed_seconds": 101.877,
+      "log": "05_prepare_primary.log"
+    },
+    {
+      "label": "06_freeze",
+      "command": [
+        "python3",
+        "fresh_validation_experiment.py",
+        "freeze",
+        "--env-file",
+        ".env.mainland"
+      ],
+      "started_at_utc": "2026-10-31T14:54:12.522346+00:00",
+      "finished_at_utc": "2026-10-31T14:54:13.327379+00:00",
+      "exit_code": 0,
+      "elapsed_seconds": 0.805,
+      "log": "06_freeze.log"
+    },
+    {
+      "label": "07_validate",
+      "command": [
+        "python3",
+        "fresh_validation_experiment.py",
+        "validate"
+      ],
+      "started_at_utc": "2026-10-31T14:54:15.980809+00:00",
+      "finished_at_utc": "2026-10-31T14:54:17.181662+00:00",
+      "exit_code": 0,
+      "elapsed_seconds": 1.201,
+      "log": "07_validate.log"
+    },
+    {
+      "label": "08_smoke3",
+      "command": [
+        "python3",
+        "fresh_validation_experiment.py",
+        "run",
+        "--env-file",
+        ".env.mainland",
+        "--max-cells",
+        "3"
+      ],
+      "started_at_utc": "2026-10-31T14:54:32.820530+00:00",
+      "finished_at_utc": "2026-10-31T14:56:24.769465+00:00",
+      "exit_code": 0,
+      "elapsed_seconds": 111.949,
+      "log": "08_smoke3.log"
+    },
+    {
+      "label": "09_full_run",
+      "command": [
+        "python3",
+        "fresh_validation_experiment.py",
+        "run",
+        "--env-file",
+        ".env.mainland"
+      ],
+      "started_at_utc": "2026-10-31T14:58:22.645835+00:00",
+      "finished_at_utc": "2026-10-31T15:29:44.689246+00:00",
+      "exit_code": 0,
+      "elapsed_seconds": 1882.042,
+      "log": "09_full_run.log"
+    },
+    {
+      "label": "10_analysis",
+      "command": [
+        "python3",
+        "fresh_validation_analysis.py"
+      ],
+      "started_at_utc": "2026-10-31T15:30:13.679734+00:00",
+      "finished_at_utc": "2026-10-31T15:30:13.877578+00:00",
+      "exit_code": 0,
+      "elapsed_seconds": 0.198,
+      "log": "10_analysis.log"
+    }
+  ],
+  "smoke_continuation_confirmation": {
+    "confirmed_at_utc": "2026-10-31T14:58:17.617337+00:00",
+    "reason": "Initial three requests included partial ReadTimeout failures; success-only smoke continuation condition required clarification.",
+    "initial_actual_calls": {
+      "Q01_A": "transport_error:ReadTimeout",
+      "Q02_A": "ok:HTTP200",
+      "Q02_E": "transport_error:ReadTimeout"
+    },
+    "dependent_cells": {
+      "Q01_D": "blocked_initial",
+      "Q01_E": "blocked_initial"
+    },
+    "user_response": "保留失败格，按原命令继续完整运行",
+    "action": "Continue original full run command; no failed-cell retry, no code/config/prompt/sample/scoring changes."
+  },
+  "terminal_gate_before_scoring": {
+    "verified_at_utc": "2026-10-31T15:30:13.640079+00:00",
+    "terminal_cells": 120,
+    "actual_attempts": 102,
+    "status_counts": {
+      "transport_error": 18,
+      "blocked_initial": 18,
+      "ok": 81,
+      "invalid_output": 1,
+      "invalid_or_truncated_response": 2
+    },
+    "exception_classes": {
+      "ReadTimeout": 10,
+      "ConnectionError": 8
+    },
+    "protected_files_unchanged": true,
+    "source_hashes_match_frozen_plan": true,
+    "reference_answers_parsed_before_all_terminal": false,
+    "hard_stop_conditions": []
+  },
+  "scoring_started_only_after_all_cells_terminal": true,
+  "manual_reference_answer_access": false,
+  "reference_file_hashing": "Only original freeze/prepare integrity hashing before scoring; no manual answer parsing. The original scoring script parsed references after terminal gate.",
+  "failed_cell_manual_retries": 0,
+  "process_interruptions": 0,
+  "full_command_restarts": 0,
+  "planned_runs": [
+    "bounded smoke --max-cells 3",
+    "full run skips terminal cells from smoke"
+  ],
+  "status_counts": {
+    "transport_error": 18,
+    "blocked_initial": 18,
+    "ok": 81,
+    "invalid_output": 1,
+    "invalid_or_truncated_response": 2
+  },
+  "transport_exception_counts": {
+    "ReadTimeout": 10,
+    "ConnectionError": 8
+  },
+  "actual_resources": {
+    "records": 120,
+    "api_calls": 102,
+    "prompt_tokens": null,
+    "completion_tokens": null,
+    "total_tokens": null,
+    "elapsed_seconds": 1987.702,
+    "estimated_cost": null,
+    "known_prompt_tokens": 169449,
+    "known_completion_tokens": 13795,
+    "known_total_tokens": 183244,
+    "known_elapsed_seconds": 1987.702,
+    "known_estimated_cost": 0.307399,
+    "called_records_with_missing_usage": 18,
+    "called_records_with_unknown_cost": 18,
+    "called_records_with_missing_elapsed": 0
+  },
+  "exceptions_and_blocked_records": [
+    {
+      "cell_id": "Q01_A",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ReadTimeout",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 15.9,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q01_D",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q01_E",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q02_E",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ReadTimeout",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 90.923,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q03_A",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ConnectionError",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 90.405,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q03_D",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q03_E",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q04_E",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ConnectionError",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 75.377,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q06_D",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ReadTimeout",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 90.953,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q07_D",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ReadTimeout",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 91.982,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q08_E",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ConnectionError",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 60.877,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q09_D",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ReadTimeout",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 92.569,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q14_A",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ReadTimeout",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 90.868,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q14_D",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q14_E",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q23_D",
+      "status": "invalid_output",
+      "http_status": 200,
+      "exception_class": null,
+      "parse_error": "response_must_be_json",
+      "finish_reason": "stop",
+      "elapsed_seconds": 4.299,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q24_A",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ConnectionError",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 89.183,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q24_D",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q24_E",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q25_D",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ReadTimeout",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 94.044,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q25_E",
+      "status": "invalid_or_truncated_response",
+      "http_status": 200,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": "length",
+      "elapsed_seconds": 18.615,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q27_E",
+      "status": "invalid_or_truncated_response",
+      "http_status": 200,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": "length",
+      "elapsed_seconds": 18.205,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q28_A",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ConnectionError",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 65.461,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q28_D",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q28_E",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q30_A",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ReadTimeout",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 90.909,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q30_D",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q30_E",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q34_A",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ConnectionError",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 70.103,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q34_D",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q34_E",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q35_D",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ReadTimeout",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 93.952,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q36_A",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ConnectionError",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 89.858,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q36_D",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q36_E",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q37_D",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ConnectionError",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 87.183,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q40_A",
+      "status": "transport_error",
+      "http_status": null,
+      "exception_class": "ReadTimeout",
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 15.131,
+      "blocked_reason": null,
+      "api_called": true
+    },
+    {
+      "cell_id": "Q40_D",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    },
+    {
+      "cell_id": "Q40_E",
+      "status": "blocked_initial",
+      "http_status": null,
+      "exception_class": null,
+      "parse_error": null,
+      "finish_reason": null,
+      "elapsed_seconds": 0,
+      "blocked_reason": "no_usable_initial",
+      "api_called": false
+    }
+  ],
+  "hard_stop_conditions_encountered": [],
+  "result_hashes": {
+    "plan.json": "9d3b44f65346cf0868c6d55587f3b3c62e70114abc01e9739d5ef45367b6e537",
+    "inference_manifest.json": "4ec83d19b82f7cab081633f7bd43560b8bbbb7e094b40a99137ed47acc64076f",
+    "ledger.json": "1fc669d9f287db6961aa073deb222784b3657bd308c4f3f7e983af471f902992",
+    "decisions.json": "eb72356913809764195b15d8f923e04c13d2b922aba24372559c8b256deac3e6",
+    "comparison.json": "236a6a015d0ec4cb2e03c00ea827adbdc747fd57e3cd10c977aac39a1faca2f8",
+    "paired_results.txt": "acb5a792ff187592145a61fdc590e0183823369043be735f8051148f722011aa"
+  },
+  "submission_scope": "results/fresh_validation40 only; excludes .experiment.lock and all .env*; no source or design changes"
+}
