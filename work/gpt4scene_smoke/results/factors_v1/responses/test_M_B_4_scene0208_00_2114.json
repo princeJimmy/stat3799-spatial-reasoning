@@ -1,0 +1,59 @@
+{
+  "cell_id": "test_M_B_4_scene0208_00_2114",
+  "phase": "test",
+  "stage": "test",
+  "config": "M_B_4",
+  "scene_id": "scene0208_00",
+  "qid": 2114,
+  "question": "What is to the right of the bookshelf on the left/right/back/front of room? Answer the question using a single word or phrase.",
+  "prompt": "What is to the right of the bookshelf on the left/right/back/front of room? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0208_00/P_00_scene0208_00_3D_with_text.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0208_00/P_01_0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0208_00/P_11_758.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0208_00/P_22_1592.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0208_00/P_32_2350.jpg"
+  ],
+  "image_sha256": [
+    "122293032a9f6d80fd5cdd000cebf394c2c6e51659d4fdf31d445aed4a512003",
+    "610644461e9a932f03285382f72a61687b32799012930c188943b943c584bd3b",
+    "2291a3026bad15b405ce618edae050b7383a2f206862f44501a58139ee4c5e39",
+    "51abb972f9f19f2019e02f30f1c303b569732381a02449f44a343e24f5873b4d",
+    "ab79618d848016630437d6a3d353962f21f105056a6a8908fe82b16ec4e8ef91"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "reserved_cost_microcny": 4140,
+  "cell_sha256": "27b65d5a932cb7c3047fcca27d8000ea5c4bf82ad08770b937cdf90a6b060a68",
+  "status": "ok",
+  "answer": "bookshelf",
+  "reasoning_content": "",
+  "usage": {
+    "prompt_tokens": 1039,
+    "completion_tokens": 3,
+    "total_tokens": 1042,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 986,
+      "text_tokens": 53,
+      "cached_tokens": 384
+    }
+  },
+  "response_id": "chatcmpl-99c7dafa-82f2-9a2e-814b-aee2445b92d2",
+  "finish_reason": "stop",
+  "http_status": 200,
+  "latency_seconds": 2.564843333999306,
+  "original_reserve_microcny": 4140,
+  "settled_known_microcny": 1069,
+  "uncertain_reserve_microcny": 0,
+  "attempts": 1,
+  "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/factors_v1/attempts/test_M_B_4_scene0208_00_2114_1.json",
+  "completed_at": "2026-11-04T11:49:40.553818+00:00"
+}

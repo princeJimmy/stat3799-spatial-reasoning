@@ -1,0 +1,59 @@
+{
+  "cell_id": "test_M_B_4_scene0231_00_2481",
+  "phase": "test",
+  "stage": "test",
+  "config": "M_B_4",
+  "scene_id": "scene0231_00",
+  "qid": 2481,
+  "question": "Where is the red chair with wheels located? Answer the question using a single word or phrase.",
+  "prompt": "Where is the red chair with wheels located? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0231_00/P_00_scene0231_00_3D_with_text.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0231_00/P_01_0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0231_00/P_11_1408.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0231_00/P_22_2958.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0231_00/P_32_4367.jpg"
+  ],
+  "image_sha256": [
+    "923deb171e5ecabf1d52915d3d733052dd6da5d291642aff80559039e73964da",
+    "bf020b242b11bc93e627517f9448cb89286289b365bd2de69c6526d47ba85c01",
+    "ae722868e9c5fda283bc6f6e29148292c213cf2e58afc1bb57bb32676894aec1",
+    "f9926142425e77afb880feed61b4b2cfbc284c5104edcbf2969ff841f7019874",
+    "d581dade906b0bdf411496e5e8f66d6a4053d124e9295c618b2403179b35c68b"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "reserved_cost_microcny": 4108,
+  "cell_sha256": "190953e59e1eb40bc1da22e6d010dbbec54833e56af73b3599bd68304fbbac5e",
+  "status": "ok",
+  "answer": "dining room",
+  "reasoning_content": "",
+  "usage": {
+    "prompt_tokens": 998,
+    "completion_tokens": 4,
+    "total_tokens": 1002,
+    "completion_tokens_details": {
+      "text_tokens": 4
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 954,
+      "text_tokens": 44,
+      "cached_tokens": 384
+    }
+  },
+  "response_id": "chatcmpl-f10f59ff-134f-9de0-9fe8-93a908e06ddc",
+  "finish_reason": "stop",
+  "http_status": 200,
+  "latency_seconds": 1.5764180419992044,
+  "original_reserve_microcny": 4108,
+  "settled_known_microcny": 1038,
+  "uncertain_reserve_microcny": 0,
+  "attempts": 1,
+  "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/factors_v1/attempts/test_M_B_4_scene0231_00_2481_1.json",
+  "completed_at": "2026-11-04T11:27:31.427293+00:00"
+}

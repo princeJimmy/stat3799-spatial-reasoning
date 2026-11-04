@@ -1,0 +1,57 @@
+{
+  "cell_id": "test_M_N_4_scene0427_00_4373",
+  "phase": "test",
+  "stage": "test",
+  "config": "M_N_4",
+  "scene_id": "scene0427_00",
+  "qid": 4373,
+  "question": "What part of the chair is black? Answer the question using a single word or phrase.",
+  "prompt": "What part of the chair is black? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0427_00/P_01_0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0427_00/P_11_418.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0427_00/P_22_879.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0427_00/P_32_1298.jpg"
+  ],
+  "image_sha256": [
+    "700af7ba73582af2528dbdd807ea6b55806a0c6e64af8b05f01300343a06de09",
+    "d0f844481d8520fe78c63c03d18e58cb8e18a7a368093e2550ed8afbc15e3bee",
+    "6cc625385038cffa3df806814cc70062c5a03886fc59b6df0451d0c929bf0b24",
+    "758e916fff050b70bbe13268696ef80cd73cf6ebef2fc84a725362156ac1734f"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "reserved_cost_microcny": 3847,
+  "cell_sha256": "672a94ce172601eabbb7485c72f4b46c6e1bc56591d4782ce2e441492f5e0727",
+  "status": "ok",
+  "answer": "seat",
+  "reasoning_content": "",
+  "usage": {
+    "prompt_tokens": 819,
+    "completion_tokens": 2,
+    "total_tokens": 821,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 43,
+      "cached_tokens": 384
+    }
+  },
+  "response_id": "chatcmpl-3ac4cec8-a758-9be0-a220-0a80d6a0cf50",
+  "finish_reason": "stop",
+  "http_status": 200,
+  "latency_seconds": 2.333610666999448,
+  "original_reserve_microcny": 3847,
+  "settled_known_microcny": 839,
+  "uncertain_reserve_microcny": 0,
+  "attempts": 1,
+  "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/factors_v1/attempts/test_M_N_4_scene0427_00_4373_1.json",
+  "completed_at": "2026-11-04T11:23:58.970626+00:00"
+}

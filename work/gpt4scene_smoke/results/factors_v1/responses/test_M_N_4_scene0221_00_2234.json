@@ -1,0 +1,57 @@
+{
+  "cell_id": "test_M_N_4_scene0221_00_2234",
+  "phase": "test",
+  "stage": "test",
+  "config": "M_N_4",
+  "scene_id": "scene0221_00",
+  "qid": 2234,
+  "question": "What is the cabinet to the left of in the room? Answer the question using a single word or phrase.",
+  "prompt": "What is the cabinet to the left of in the room? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0221_00/P_01_0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0221_00/P_11_309.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0221_00/P_22_650.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0221_00/P_32_960.jpg"
+  ],
+  "image_sha256": [
+    "e9a6f9e22636c01b54554380f6d58e85894e46b6af7c8e7241ef639389ba780f",
+    "176ca9e33534d1e10521e9cb5f7be6cb0d90dc35efdb7dc7485302636105a1a9",
+    "2be2243958d4904f5c0722331a4275007d2af56bce534fc7344164200b7a7f7f",
+    "02256d6b2706e9ebb09f8f8d0a3402da0a4701cc5562f18e4f0a448147486361"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "reserved_cost_microcny": 3862,
+  "cell_sha256": "ae1170424caad8e8d039fda162b46db433badeee5a063dfcb85712b401a3cb7c",
+  "status": "ok",
+  "answer": "desk",
+  "reasoning_content": "",
+  "usage": {
+    "prompt_tokens": 823,
+    "completion_tokens": 2,
+    "total_tokens": 825,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 47,
+      "cached_tokens": 0
+    }
+  },
+  "response_id": "chatcmpl-950749db-6d7b-9049-ad35-e3e64bb2502d",
+  "finish_reason": "stop",
+  "http_status": 200,
+  "latency_seconds": 1.5464643329996761,
+  "original_reserve_microcny": 3862,
+  "settled_known_microcny": 843,
+  "uncertain_reserve_microcny": 0,
+  "attempts": 1,
+  "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/factors_v1/attempts/test_M_N_4_scene0221_00_2234_1.json",
+  "completed_at": "2026-11-04T11:06:00.253669+00:00"
+}

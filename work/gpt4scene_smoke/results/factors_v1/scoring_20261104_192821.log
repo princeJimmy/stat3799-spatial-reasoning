@@ -1,0 +1,67 @@
+Waiting for inference PID 18005; frozen scoring manifest 65ab294f9e29cea9a155320cdb5f65b4e94c6ac71fd319b1ada3f2e5849571e4
+/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/literature_code/GPT4Scene-and-VLN-R1/evaluate/utils/helper.py:16: SyntaxWarning: invalid escape sequence '\.'
+  data = re.sub('\.[ ]{2,}', '. ', data)
+/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/literature_code/GPT4Scene-and-VLN-R1/evaluate/utils/helper.py:17: SyntaxWarning: invalid escape sequence '\s'
+  data = re.sub('[^a-zA-Z0-9,\'\s\-:]+', '', data)
+PTBTokenizer tokenized 1163 tokens at 31486.01 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 80972.77 tokens per second.
+PTBTokenizer tokenized 1144 tokens at 35403.62 tokens per second.
+PTBTokenizer tokenized 3435 tokens at 79575.06 tokens per second.
+PTBTokenizer tokenized 1161 tokens at 36256.99 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 80177.44 tokens per second.
+PTBTokenizer tokenized 1185 tokens at 37382.64 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 80236.20 tokens per second.
+PTBTokenizer tokenized 1162 tokens at 35057.37 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 81039.09 tokens per second.
+PTBTokenizer tokenized 1174 tokens at 37582.53 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 14780.51 tokens per second.
+PTBTokenizer tokenized 1196 tokens at 38371.05 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 78484.09 tokens per second.
+PTBTokenizer tokenized 1148 tokens at 36089.00 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 80154.54 tokens per second.
+PTBTokenizer tokenized 1178 tokens at 35191.84 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 81440.85 tokens per second.
+Scoring markers_32
+Scoring bev_32
+Scoring markers_8
+Scoring bev_8
+Scoring markers_4
+Scoring bev_4
+Scoring markers_mean
+Scoring bev_mean
+Scoring frames_M_B_8_vs_32
+Scoring frames_M_B_4_vs_32
+Scoring frames_M_N_8_vs_32
+Scoring frames_M_N_4_vs_32
+Scoring frames_U_N_8_vs_32
+Scoring frames_U_N_4_vs_32
+Scoring frames_4_vs_32_mean
+Scoring markers_interaction_8_vs_32
+Scoring markers_interaction_4_vs_32
+Scoring bev_interaction_8_vs_32
+Scoring bev_interaction_4_vs_32
+# factors_v1
+
+ScanQA 冻结测试集，500 题、47 场景。Qwen3-VL-Plus 共九个条件，其中两个沿用历史响应。
+
+| 严格 EM 效应 | 配对题数 | 差值 [95% CI] | Holm p |
+|---|---:|---:|---:|
+| 编号（有 − 去除） | 490 | +0.00 pp [-1.36, +1.56] | 1 |
+| BEV（有 − 无） | 490 | +0.07 pp [-1.23, +1.22] | 1 |
+| 4 帧 − 32 帧 | 490 | -3.67 pp [-5.99, -1.56] | 0.004282 |
+| 编号 × 8 帧（对 32） | 490 | -1.02 pp [-4.08, +2.04] | — |
+| 编号 × 4 帧（对 32） | 490 | -0.82 pp [-3.88, +2.25] | — |
+| BEV × 8 帧（对 32） | 490 | +2.24 pp [-0.20, +4.69] | — |
+| BEV × 4 帧（对 32） | 490 | +1.63 pp [-0.61, +4.09] | — |
+
+主效应在相应的帧数或输入列上等权平均。交互为相对 32 帧的效应差。区间来自 1,000 次逐题配对 bootstrap。
+
+- 编号交互的 GEE 联合检验 p 为 0.7913（按题聚类），0.8371（按场景聚类）。
+- BEV交互的 GEE 联合检验 p 为 0.1571（按题聚类），0.06458（按场景聚类）。
+
+本轮 3,500 个新格子有 3,500 个成功。共发出 3,545 次请求，已知用量估价 ¥7.0235，另保留 ¥0.2514 未知用量预留。实际扣费未知。
+
+去编号后自动检测到 8/1504 帧残留。修复痕迹及历史对照的运行日期差异是本实验局限。
+
+逐帧数效应、官方次要指标、题型分组、输入 token、耗时及 GEE 优势比见 [完整评分](scores.json)。 链路失败见 [排除清单](exclusions.json)。
+

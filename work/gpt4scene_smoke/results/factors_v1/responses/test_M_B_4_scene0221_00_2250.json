@@ -1,0 +1,59 @@
+{
+  "cell_id": "test_M_B_4_scene0221_00_2250",
+  "phase": "test",
+  "stage": "test",
+  "config": "M_B_4",
+  "scene_id": "scene0221_00",
+  "qid": 2250,
+  "question": "What type of table is at the side of the room? Answer the question using a single word or phrase.",
+  "prompt": "What type of table is at the side of the room? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0221_00/P_00_scene0221_00_3D_with_text.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0221_00/P_01_0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0221_00/P_11_309.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0221_00/P_22_650.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0221_00/P_32_960.jpg"
+  ],
+  "image_sha256": [
+    "7d24187a03b4cb08d987be41127679ece98f4232a785773b2e5cc45b76ed87a8",
+    "e9a6f9e22636c01b54554380f6d58e85894e46b6af7c8e7241ef639389ba780f",
+    "176ca9e33534d1e10521e9cb5f7be6cb0d90dc35efdb7dc7485302636105a1a9",
+    "2be2243958d4904f5c0722331a4275007d2af56bce534fc7344164200b7a7f7f",
+    "02256d6b2706e9ebb09f8f8d0a3402da0a4701cc5562f18e4f0a448147486361"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "reserved_cost_microcny": 4111,
+  "cell_sha256": "18b4afc95f6ac76780f58ebc0ee285b6c2cba653ef8f3ce855fa6324bbe52df4",
+  "status": "ok",
+  "answer": "desk",
+  "reasoning_content": "",
+  "usage": {
+    "prompt_tokens": 937,
+    "completion_tokens": 2,
+    "total_tokens": 939,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 890,
+      "text_tokens": 47,
+      "cached_tokens": 384
+    }
+  },
+  "response_id": "chatcmpl-cef76741-ca3c-9323-9355-26df0abce8f9",
+  "finish_reason": "stop",
+  "http_status": 200,
+  "latency_seconds": 1.736813292000079,
+  "original_reserve_microcny": 4111,
+  "settled_known_microcny": 957,
+  "uncertain_reserve_microcny": 0,
+  "attempts": 1,
+  "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/factors_v1/attempts/test_M_B_4_scene0221_00_2250_1.json",
+  "completed_at": "2026-11-04T11:31:51.093630+00:00"
+}

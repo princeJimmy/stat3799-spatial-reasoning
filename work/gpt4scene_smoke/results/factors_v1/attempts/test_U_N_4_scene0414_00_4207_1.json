@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_U_N_4_scene0414_00_4207",
+  "cell_sha256": "8cd44bc77a6d06ef198bd568d9d08868f2e8341b205a3464aef13278ed0c55aa",
+  "config": "U_N_4",
+  "stage": "test",
+  "phase": "test",
+  "scene_id": "scene0414_00",
+  "qid": 4207,
+  "attempt": 1,
+  "started_at": "2026-11-04T10:56:02.372215+00:00",
+  "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/factors_v1/requests/test_U_N_4_scene0414_00_4207.json",
+  "reserved_cost_microcny": 3869,
+  "reserved_cost_cny": 0.003869,
+  "original_reserve_microcny": 3869,
+  "settled_known_microcny": 1035,
+  "uncertain_reserve_microcny": 0,
+  "http_status": 200,
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"chair on left: black chair near table edge  \\nchair on right: gray chair in row of chairs\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":825,\"completion_tokens\":21,\"total_tokens\":846,\"completion_tokens_details\":{\"text_tokens\":21},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":49,\"cached_tokens\":0}},\"created\":1793789766,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-5e5831e9-e119-9e81-95fd-82b298a25200\"}",
+  "exact_api_key_redacted": false,
+  "raw_response_redaction": "exact runtime API key only; all other fields retained",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "chair on left: black chair near table edge  \nchair on right: gray chair in row of chairs",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 825,
+      "completion_tokens": 21,
+      "total_tokens": 846,
+      "completion_tokens_details": {
+        "text_tokens": 21
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 49,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793789766,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-5e5831e9-e119-9e81-95fd-82b298a25200"
+  },
+  "usage": {
+    "prompt_tokens": 825,
+    "completion_tokens": 21,
+    "total_tokens": 846,
+    "completion_tokens_details": {
+      "text_tokens": 21
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 49,
+      "cached_tokens": 0
+    }
+  },
+  "latency_seconds": 3.841995083999791,
+  "status": "ok",
+  "answer": "chair on left: black chair near table edge  \nchair on right: gray chair in row of chairs",
+  "reasoning_content": "",
+  "response_id": "chatcmpl-5e5831e9-e119-9e81-95fd-82b298a25200",
+  "finish_reason": "stop",
+  "retry_allowed": false
+}

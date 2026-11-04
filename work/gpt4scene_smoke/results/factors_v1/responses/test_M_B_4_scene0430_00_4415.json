@@ -1,0 +1,59 @@
+{
+  "cell_id": "test_M_B_4_scene0430_00_4415",
+  "phase": "test",
+  "stage": "test",
+  "config": "M_B_4",
+  "scene_id": "scene0430_00",
+  "qid": 4415,
+  "question": "How is the chair facing the table? Answer the question using a single word or phrase.",
+  "prompt": "How is the chair facing the table? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0430_00/P_00_scene0430_00_3D_with_text.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0430_00/P_01_0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0430_00/P_11_731.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0430_00/P_22_1536.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0430_00/P_32_2267.jpg"
+  ],
+  "image_sha256": [
+    "7a01de4ca0cab56308293fa8e720ed8431d5985c99ecd8d3425981c60ba79416",
+    "c6774e210ada62c99ec79bdc44957cd33d41399eab17c4fd7325292e04d6b4e7",
+    "3a02516fdf1bafc4eb029bc6398835436bca889d9689c91eb229d10886d35865",
+    "ab00d9f9a2c3657b8f50704bdfa96826c704896473aa5ffabf991f6f861f7e48",
+    "5b49355461421993a09a2fa305ebec34057f77a2ae36d54d7a5beeb8404c16d9"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "reserved_cost_microcny": 4099,
+  "cell_sha256": "5feed7acf7182269a1ff89152cf15eae7b5f145d74bd4b27a2f2e859e0b35ea3",
+  "status": "ok",
+  "answer": "backwards",
+  "reasoning_content": "",
+  "usage": {
+    "prompt_tokens": 1045,
+    "completion_tokens": 3,
+    "total_tokens": 1048,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1002,
+      "text_tokens": 43,
+      "cached_tokens": 384
+    }
+  },
+  "response_id": "chatcmpl-b9fbc01f-6e9a-9bb8-84c3-9a0f65237a5e",
+  "finish_reason": "stop",
+  "http_status": 200,
+  "latency_seconds": 1.4823557079980674,
+  "original_reserve_microcny": 4099,
+  "settled_known_microcny": 1075,
+  "uncertain_reserve_microcny": 0,
+  "attempts": 1,
+  "raw_response_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/factors_v1/attempts/test_M_B_4_scene0430_00_4415_1.json",
+  "completed_at": "2026-11-04T11:48:49.141335+00:00"
+}
