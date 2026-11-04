@@ -1,0 +1,1795 @@
+{
+ "n": 500,
+ "flips": {
+  "vs_S2_post_strict_em": {
+   "total": {
+    "fixed": 16,
+    "broke": 21
+   },
+   "by_type": {
+    "其他what/which": {
+     "fixed": 13,
+     "broke": 11
+    },
+    "颜色": {
+     "fixed": 1
+    },
+    "位置": {
+     "broke": 9
+    },
+    "其他问句": {
+     "fixed": 1,
+     "broke": 1
+    },
+    "计数": {
+     "fixed": 1
+    }
+   }
+  },
+  "vs_S2_post_EM1_refined": {
+   "total": {
+    "broke": 27,
+    "fixed": 33
+   },
+   "by_type": {
+    "其他what/which": {
+     "broke": 17,
+     "fixed": 24
+    },
+    "颜色": {
+     "fixed": 2,
+     "broke": 1
+    },
+    "其他问句": {
+     "fixed": 3,
+     "broke": 4
+    },
+    "位置": {
+     "broke": 5,
+     "fixed": 4
+    }
+   }
+  },
+  "vs_P_strict_em": {
+   "total": {
+    "fixed": 17,
+    "broke": 16
+   },
+   "by_type": {
+    "其他问句": {
+     "fixed": 3
+    },
+    "其他what/which": {
+     "fixed": 12,
+     "broke": 10
+    },
+    "计数": {
+     "broke": 2,
+     "fixed": 1
+    },
+    "颜色": {
+     "broke": 4,
+     "fixed": 1
+    }
+   }
+  },
+  "vs_P_EM1_refined": {
+   "total": {
+    "broke": 33,
+    "fixed": 35
+   },
+   "by_type": {
+    "其他what/which": {
+     "broke": 17,
+     "fixed": 18
+    },
+    "位置": {
+     "fixed": 11,
+     "broke": 12
+    },
+    "其他问句": {
+     "fixed": 3,
+     "broke": 1
+    },
+    "颜色": {
+     "broke": 3,
+     "fixed": 3
+    }
+   }
+  }
+ },
+ "changed_vs_S2_post": {
+  "n_changed": 157,
+  "new_answer_is_list_label": 63,
+  "old_answer_is_list_label": 43,
+  "refined_fixed": 33,
+  "refined_broke": 27
+ },
+ "answers_equal_to_a_list_label": {
+  "P": 177,
+  "S2_post": 162,
+  "L4": 182
+ },
+ "answers_with_object_id_or_obj": {
+  "P": 0,
+  "S2_post": 0,
+  "L4": 0
+ },
+ "counting": {
+  "n": 21,
+  "with_list_match": 14,
+  "list_count_vs_refs": {
+   "over": 9,
+   "within": 4,
+   "null": 7,
+   "under": 1
+  },
+  "L4_equals_list_count": 3,
+  "L4_changed_vs_S2_post": 4,
+  "rows": [
+   {
+    "scene_id": "scene0019_00",
+    "qid": "155",
+    "question": "How many brown chairs are next to black couches?",
+    "target_head": "chair",
+    "list_count_same_head": 7,
+    "list_ids": [
+     16,
+     18,
+     23,
+     55,
+     63,
+     69,
+     99
+    ],
+    "refs": [
+     "6 brown chairs",
+     "6"
+    ],
+    "P": "2",
+    "S2_post": "2",
+    "L4": "2",
+    "L4_equals_list_count": false,
+    "list_count_vs_refs": "over",
+    "L4_correct": false,
+    "S2_post_correct": false,
+    "P_correct": false
+   },
+   {
+    "scene_id": "scene0063_00",
+    "qid": "694",
+    "question": "How many chairs are on the left side of the microwave?",
+    "target_head": "chair",
+    "list_count_same_head": 8,
+    "list_ids": [
+     2,
+     3,
+     9,
+     10,
+     87,
+     90,
+     96,
+     97
+    ],
+    "refs": [
+     "1",
+     "1 chair"
+    ],
+    "P": "1",
+    "S2_post": "1",
+    "L4": "1",
+    "L4_equals_list_count": false,
+    "list_count_vs_refs": "over",
+    "L4_correct": true,
+    "S2_post_correct": true,
+    "P_correct": true
+   },
+   {
+    "scene_id": "scene0064_00",
+    "qid": "793",
+    "question": "How many armchairs are there?",
+    "target_head": "armchair",
+    "list_count_same_head": 7,
+    "list_ids": [
+     2,
+     3,
+     18,
+     28,
+     30,
+     46,
+     85
+    ],
+    "refs": [
+     "2",
+     "2 armchairs"
+    ],
+    "P": "4",
+    "S2_post": "4",
+    "L4": "4",
+    "L4_equals_list_count": false,
+    "list_count_vs_refs": "over",
+    "L4_correct": false,
+    "S2_post_correct": false,
+    "P_correct": false
+   },
+   {
+    "scene_id": "scene0081_00",
+    "qid": "940",
+    "question": "How many small round tables are there?",
+    "target_head": "table",
+    "list_count_same_head": 18,
+    "list_ids": [
+     0,
+     1,
+     3,
+     6,
+     7,
+     8,
+     9,
+     12,
+     15,
+     22,
+     26,
+     28,
+     30,
+     35,
+     51,
+     55,
+     89,
+     93
+    ],
+    "refs": [
+     "3",
+     "3"
+    ],
+    "P": "3",
+    "S2_post": "3",
+    "L4": "3",
+    "L4_equals_list_count": false,
+    "list_count_vs_refs": "over",
+    "L4_correct": true,
+    "S2_post_correct": true,
+    "P_correct": true
+   },
+   {
+    "scene_id": "scene0084_00",
+    "qid": "1069",
+    "question": "How many sinks does the bathroom counter have?",
+    "target_head": "sink",
+    "list_count_same_head": 1,
+    "list_ids": [
+     7
+    ],
+    "refs": [
+     "1",
+     "1"
+    ],
+    "P": "1",
+    "S2_post": "1",
+    "L4": "1",
+    "L4_equals_list_count": true,
+    "list_count_vs_refs": "within",
+    "L4_correct": true,
+    "S2_post_correct": true,
+    "P_correct": true
+   },
+   {
+    "scene_id": "scene0088_00",
+    "qid": "1323",
+    "question": "How many black chairs are on the right?",
+    "target_head": "chair",
+    "list_count_same_head": 51,
+    "list_ids": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24,
+     26,
+     27,
+     30,
+     37,
+     38,
+     39,
+     41,
+     44,
+     45,
+     49,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     62,
+     67,
+     70,
+     71,
+     74,
+     77,
+     80,
+     86,
+     87,
+     92,
+     95,
+     96
+    ],
+    "refs": [
+     "4 chairs",
+     "12"
+    ],
+    "P": "10",
+    "S2_post": "10",
+    "L4": "8",
+    "L4_equals_list_count": false,
+    "list_count_vs_refs": "over",
+    "L4_correct": false,
+    "S2_post_correct": false,
+    "P_correct": false
+   },
+   {
+    "scene_id": "scene0100_00",
+    "qid": "1405",
+    "question": "How many towels hangs on the shower door?",
+    "target_head": "hang",
+    "list_count_same_head": 0,
+    "list_ids": [],
+    "refs": [
+     "3 towels",
+     "3"
+    ],
+    "P": "2",
+    "S2_post": "2",
+    "L4": "2",
+    "L4_equals_list_count": null,
+    "list_count_vs_refs": null,
+    "L4_correct": false,
+    "S2_post_correct": false,
+    "P_correct": false
+   },
+   {
+    "scene_id": "scene0131_00",
+    "qid": "1436",
+    "question": "How many chairs is the monitor facing?",
+    "target_head": "chair",
+    "list_count_same_head": 19,
+    "list_ids": [
+     4,
+     7,
+     8,
+     10,
+     12,
+     14,
+     16,
+     17,
+     20,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     38,
+     42,
+     50,
+     73
+    ],
+    "refs": [
+     "2 black chairs",
+     "2"
+    ],
+    "P": "2",
+    "S2_post": "3",
+    "L4": "3",
+    "L4_equals_list_count": false,
+    "list_count_vs_refs": "over",
+    "L4_correct": false,
+    "S2_post_correct": false,
+    "P_correct": true
+   },
+   {
+    "scene_id": "scene0131_00",
+    "qid": "1456",
+    "question": "How many black office chairs are in front of a messy stack of papers?",
+    "target_head": "chair",
+    "list_count_same_head": 19,
+    "list_ids": [
+     4,
+     7,
+     8,
+     10,
+     12,
+     14,
+     16,
+     17,
+     20,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     38,
+     42,
+     50,
+     73
+    ],
+    "refs": [
+     "2",
+     "5"
+    ],
+    "P": "2",
+    "S2_post": "3",
+    "L4": "3",
+    "L4_equals_list_count": false,
+    "list_count_vs_refs": "over",
+    "L4_correct": false,
+    "S2_post_correct": false,
+    "P_correct": true
+   },
+   {
+    "scene_id": "scene0196_00",
+    "qid": "1906",
+    "question": "How many tables does the chair set between?",
+    "target_head": "table",
+    "list_count_same_head": 9,
+    "list_ids": [
+     9,
+     16,
+     17,
+     20,
+     21,
+     27,
+     33,
+     44,
+     78
+    ],
+    "refs": [
+     "2",
+     "5"
+    ],
+    "P": "2",
+    "S2_post": "2",
+    "L4": "2",
+    "L4_equals_list_count": false,
+    "list_count_vs_refs": "over",
+    "L4_correct": true,
+    "S2_post_correct": true,
+    "P_correct": true
+   },
+   {
+    "scene_id": "scene0196_00",
+    "qid": "1927",
+    "question": "How many rectangular table are put together to make up the table near the door?",
+    "target_head": "table",
+    "list_count_same_head": 9,
+    "list_ids": [
+     9,
+     16,
+     17,
+     20,
+     21,
+     27,
+     33,
+     44,
+     78
+    ],
+    "refs": [
+     "2 rectangual tables",
+     "1"
+    ],
+    "P": "2",
+    "S2_post": "2",
+    "L4": "2",
+    "L4_equals_list_count": false,
+    "list_count_vs_refs": "over",
+    "L4_correct": false,
+    "S2_post_correct": false,
+    "P_correct": false
+   },
+   {
+    "scene_id": "scene0203_00",
+    "qid": "1946",
+    "question": "How many shelves does the bookshelf have?",
+    "target_head": "shelf",
+    "list_count_same_head": 4,
+    "list_ids": [
+     15,
+     19,
+     55,
+     80
+    ],
+    "refs": [
+     "5 shelves",
+     "5 shelves"
+    ],
+    "P": "4",
+    "S2_post": "4",
+    "L4": "4",
+    "L4_equals_list_count": true,
+    "list_count_vs_refs": "under",
+    "L4_correct": false,
+    "S2_post_correct": false,
+    "P_correct": false
+   },
+   {
+    "scene_id": "scene0231_00",
+    "qid": "2390",
+    "question": "How many shelves are there?",
+    "target_head": "shelf",
+    "list_count_same_head": 3,
+    "list_ids": [
+     66,
+     68,
+     86
+    ],
+    "refs": [
+     "6 shelves",
+     "1"
+    ],
+    "P": "2",
+    "S2_post": "3",
+    "L4": "2",
+    "L4_equals_list_count": false,
+    "list_count_vs_refs": "within",
+    "L4_correct": false,
+    "S2_post_correct": false,
+    "P_correct": false
+   },
+   {
+    "scene_id": "scene0231_00",
+    "qid": "2478",
+    "question": "How many seats does the couch have?",
+    "target_head": "seat",
+    "list_count_same_head": 0,
+    "list_ids": [],
+    "refs": [
+     "2 seat couch",
+     "2"
+    ],
+    "P": "2",
+    "S2_post": "2",
+    "L4": "2",
+    "L4_equals_list_count": null,
+    "list_count_vs_refs": null,
+    "L4_correct": true,
+    "S2_post_correct": true,
+    "P_correct": true
+   },
+   {
+    "scene_id": "scene0231_00",
+    "qid": "2534",
+    "question": "How many cups are by the rice cooker?",
+    "target_head": "cup",
+    "list_count_same_head": 0,
+    "list_ids": [],
+    "refs": [
+     "2 cups",
+     "0"
+    ],
+    "P": "2",
+    "S2_post": "2",
+    "L4": "2",
+    "L4_equals_list_count": null,
+    "list_count_vs_refs": null,
+    "L4_correct": false,
+    "S2_post_correct": false,
+    "P_correct": false
+   },
+   {
+    "scene_id": "scene0277_00",
+    "qid": "2852",
+    "question": "How many trash cans are present in front of the radiator?",
+    "target_head": "can",
+    "list_count_same_head": 1,
+    "list_ids": [
+     11
+    ],
+    "refs": [
+     "1 trash can",
+     "2 of them"
+    ],
+    "P": "2",
+    "S2_post": "2",
+    "L4": "2",
+    "L4_equals_list_count": false,
+    "list_count_vs_refs": "within",
+    "L4_correct": false,
+    "S2_post_correct": false,
+    "P_correct": false
+   },
+   {
+    "scene_id": "scene0307_00",
+    "qid": "2967",
+    "question": "How many tiers does the shelf on the right or a chair have?",
+    "target_head": "tier",
+    "list_count_same_head": 0,
+    "list_ids": [],
+    "refs": [
+     "5 tiers",
+     "5"
+    ],
+    "P": "4",
+    "S2_post": "3",
+    "L4": "3",
+    "L4_equals_list_count": null,
+    "list_count_vs_refs": null,
+    "L4_correct": false,
+    "S2_post_correct": false,
+    "P_correct": false
+   },
+   {
+    "scene_id": "scene0426_00",
+    "qid": "4286",
+    "question": "How many monitor sits on top of the desk?",
+    "target_head": "sit",
+    "list_count_same_head": 0,
+    "list_ids": [],
+    "refs": [
+     "2 monitors",
+     "2"
+    ],
+    "P": "2",
+    "S2_post": "2",
+    "L4": "2",
+    "L4_equals_list_count": null,
+    "list_count_vs_refs": null,
+    "L4_correct": true,
+    "S2_post_correct": true,
+    "P_correct": true
+   },
+   {
+    "scene_id": "scene0426_00",
+    "qid": "4336",
+    "question": "How many drawers does the organizer shelf contain?",
+    "target_head": "drawer",
+    "list_count_same_head": 0,
+    "list_ids": [],
+    "refs": [
+     "6",
+     "5"
+    ],
+    "P": "4",
+    "S2_post": "0",
+    "L4": "4",
+    "L4_equals_list_count": null,
+    "list_count_vs_refs": null,
+    "L4_correct": false,
+    "S2_post_correct": false,
+    "P_correct": false
+   },
+   {
+    "scene_id": "scene0435_00",
+    "qid": "4594",
+    "question": "How many pillows are on top of the bed?",
+    "target_head": "pillow",
+    "list_count_same_head": 4,
+    "list_ids": [
+     6,
+     8,
+     11,
+     15
+    ],
+    "refs": [
+     "4",
+     "4"
+    ],
+    "P": "7",
+    "S2_post": "2",
+    "L4": "4",
+    "L4_equals_list_count": true,
+    "list_count_vs_refs": "within",
+    "L4_correct": true,
+    "S2_post_correct": false,
+    "P_correct": false
+   },
+   {
+    "scene_id": "scene0435_00",
+    "qid": "4657",
+    "question": "How many. queen size beds are there?",
+    "target_head": "",
+    "list_count_same_head": 0,
+    "list_ids": [],
+    "refs": [
+     "2",
+     "2"
+    ],
+    "P": "2",
+    "S2_post": "2",
+    "L4": "2",
+    "L4_equals_list_count": null,
+    "list_count_vs_refs": null,
+    "L4_correct": true,
+    "S2_post_correct": true,
+    "P_correct": true
+   }
+  ]
+ },
+ "examples_fixed_refined": [
+  {
+   "scene_id": "scene0063_00",
+   "qid": "691",
+   "type": "颜色",
+   "question": "What color is the counter top on the fridge?",
+   "refs": [
+    "black",
+    "black"
+   ],
+   "S2_post": "gray",
+   "L4": "black",
+   "related_list_entries": []
+  },
+  {
+   "scene_id": "scene0064_00",
+   "qid": "764",
+   "type": "其他what/which",
+   "question": "What is behind the coffee table?",
+   "refs": [
+    "armchair",
+    "bookshelf"
+   ],
+   "S2_post": "sofa",
+   "L4": "armchair",
+   "related_list_entries": [
+    "OBJ002 armchair",
+    "OBJ003 armchair",
+    "OBJ018 armchair",
+    "OBJ027 couch",
+    "OBJ028 armchair",
+    "OBJ030 armchair"
+   ]
+  },
+  {
+   "scene_id": "scene0077_00",
+   "qid": "819",
+   "type": "其他what/which",
+   "question": "What is right in front of the door?",
+   "refs": [
+    "black trash can",
+    "black cylindrical trash can"
+   ],
+   "S2_post": "box",
+   "L4": "trash can",
+   "related_list_entries": [
+    "OBJ002 trash can",
+    "OBJ013 box",
+    "OBJ017 box",
+    "OBJ018 box",
+    "OBJ020 trash can",
+    "OBJ030 trash can"
+   ]
+  },
+  {
+   "scene_id": "scene0077_00",
+   "qid": "871",
+   "type": "其他what/which",
+   "question": "What is on the wood floor and against the wall?",
+   "refs": [
+    "trashcan",
+    "copier"
+   ],
+   "S2_post": "trash bin",
+   "L4": "trash can",
+   "related_list_entries": [
+    "OBJ002 trash can",
+    "OBJ020 trash can",
+    "OBJ030 trash can",
+    "OBJ038 recycling bin",
+    "OBJ040 storage bin",
+    "OBJ042 trash can"
+   ]
+  },
+  {
+   "scene_id": "scene0077_00",
+   "qid": "893",
+   "type": "其他what/which",
+   "question": "What type of cabinet is located below the window in a kitchen?",
+   "refs": [
+    "white cabinet",
+    "counter top"
+   ],
+   "S2_post": "counter cabinet",
+   "L4": "cabinet",
+   "related_list_entries": [
+    "OBJ006 cabinet",
+    "OBJ032 cabinet",
+    "OBJ033 file cabinet",
+    "OBJ036 counter",
+    "OBJ063 file cabinet",
+    "OBJ079 counter"
+   ]
+  },
+  {
+   "scene_id": "scene0081_00",
+   "qid": "922",
+   "type": "其他what/which",
+   "question": "What is up against a red wall?",
+   "refs": [
+    "booths",
+    "couch"
+   ],
+   "S2_post": "bench",
+   "L4": "couch",
+   "related_list_entries": [
+    "OBJ002 couch",
+    "OBJ017 couch",
+    "OBJ036 bench",
+    "OBJ040 couch",
+    "OBJ043 bench",
+    "OBJ046 couch"
+   ]
+  },
+  {
+   "scene_id": "scene0081_00",
+   "qid": "952",
+   "type": "其他问句",
+   "question": "The small round table is on the right by what?",
+   "refs": [
+    "couch",
+    "red ottoman"
+   ],
+   "S2_post": "booth",
+   "L4": "couch",
+   "related_list_entries": [
+    "OBJ002 couch",
+    "OBJ017 couch",
+    "OBJ040 couch",
+    "OBJ046 couch",
+    "OBJ048 couch",
+    "OBJ052 sofa chair"
+   ]
+  },
+  {
+   "scene_id": "scene0084_00",
+   "qid": "1011",
+   "type": "其他问句",
+   "question": "The white door is left of what?",
+   "refs": [
+    "bathroom counter",
+    "mirrow"
+   ],
+   "S2_post": "sink",
+   "L4": "counter",
+   "related_list_entries": [
+    "OBJ007 sink",
+    "OBJ031 counter",
+    "OBJ035 bathroom counter"
+   ]
+  },
+  {
+   "scene_id": "scene0084_00",
+   "qid": "1086",
+   "type": "其他what/which",
+   "question": "What is the trash can on the wall next to the toilet?",
+   "refs": [
+    "white rectangle",
+    "white colored trash can"
+   ],
+   "S2_post": "no trash can on wall next to toilet",
+   "L4": "trash can",
+   "related_list_entries": [
+    "OBJ008 toilet seat cover dispenser",
+    "OBJ009 trash can",
+    "OBJ010 toilet",
+    "OBJ011 trash bin",
+    "OBJ017 trash can",
+    "OBJ018 toilet paper"
+   ]
+  },
+  {
+   "scene_id": "scene0086_00",
+   "qid": "1154",
+   "type": "其他what/which",
+   "question": "What is wall mounted?",
+   "refs": [
+    "paper towel dispenser",
+    "soap dispenser"
+   ],
+   "S2_post": "sink",
+   "L4": "sink, soap dispenser, paper towel dispenser, trash can, toilet paper dispenser, toilet seat cover dispenser, mirror, handicap bar",
+   "related_list_entries": [
+    "OBJ000 sink",
+    "OBJ001 soap dispenser",
+    "OBJ002 sink",
+    "OBJ005 toilet paper dispenser",
+    "OBJ006 toilet",
+    "OBJ007 bar"
+   ]
+  },
+  {
+   "scene_id": "scene0088_00",
+   "qid": "1311",
+   "type": "其他what/which",
+   "question": "What office chair is on the side between two chairs?",
+   "refs": [
+    "right side",
+    "black chair"
+   ],
+   "S2_post": "",
+   "L4": "chair",
+   "related_list_entries": [
+    "OBJ000 chair",
+    "OBJ001 chair",
+    "OBJ002 chair",
+    "OBJ003 chair",
+    "OBJ004 chair",
+    "OBJ005 chair"
+   ]
+  },
+  {
+   "scene_id": "scene0131_00",
+   "qid": "1491",
+   "type": "其他what/which",
+   "question": "What is behind the black filing cabinet on the floor?",
+   "refs": [
+    "whiteboard",
+    "table and wall"
+   ],
+   "S2_post": "desk",
+   "L4": "wall",
+   "related_list_entries": [
+    "OBJ018 desk",
+    "OBJ022 desk",
+    "OBJ078 desk"
+   ]
+  },
+  {
+   "scene_id": "scene0164_00",
+   "qid": "1690",
+   "type": "其他what/which",
+   "question": "What is to the right of the water bottle on the counter?",
+   "refs": [
+    "paper towel roll",
+    "cylindrical white paper towel roll"
+   ],
+   "S2_post": "refrigerator",
+   "L4": "paper towel roll",
+   "related_list_entries": [
+    "OBJ001 towel",
+    "OBJ004 refrigerator",
+    "OBJ016 paper bag",
+    "OBJ034 paper towel roll",
+    "OBJ038 paper towel dispenser",
+    "OBJ058 paper bag"
+   ]
+  },
+  {
+   "scene_id": "scene0164_00",
+   "qid": "1758",
+   "type": "其他what/which",
+   "question": "What kind of towels are they?",
+   "refs": [
+    "white kitchen towel",
+    "white cotton towel"
+   ],
+   "S2_post": "checkered",
+   "L4": "kitchen towel",
+   "related_list_entries": [
+    "OBJ001 towel",
+    "OBJ003 kitchen cabinet",
+    "OBJ009 kitchen cabinet",
+    "OBJ011 kitchen cabinet",
+    "OBJ012 kitchen cabinet",
+    "OBJ017 kitchen cabinet"
+   ]
+  },
+  {
+   "scene_id": "scene0169_00",
+   "qid": "1795",
+   "type": "其他what/which",
+   "question": "What is sitting above the brown cabinet?",
+   "refs": [
+    "rectangle picture",
+    "picture"
+   ],
+   "S2_post": "painting",
+   "L4": "picture",
+   "related_list_entries": [
+    "OBJ006 picture",
+    "OBJ065 picture"
+   ]
+  },
+  {
+   "scene_id": "scene0169_00",
+   "qid": "1825",
+   "type": "其他what/which",
+   "question": "What is on the left of the gray chair?",
+   "refs": [
+    "white cabinet",
+    "red chair"
+   ],
+   "S2_post": "whiteboard",
+   "L4": "cabinet",
+   "related_list_entries": [
+    "OBJ009 cabinet",
+    "OBJ023 whiteboard",
+    "OBJ025 cabinet",
+    "OBJ068 cabinet",
+    "OBJ071 whiteboard",
+    "OBJ087 whiteboard"
+   ]
+  },
+  {
+   "scene_id": "scene0187_00",
+   "qid": "1830",
+   "type": "其他what/which",
+   "question": "What is the seat to the left of the tan chair?",
+   "refs": [
+    "small orange seat",
+    "orange stool"
+   ],
+   "S2_post": "ottoman",
+   "L4": "stool",
+   "related_list_entries": [
+    "OBJ007 stool",
+    "OBJ011 stool",
+    "OBJ028 stool",
+    "OBJ043 ottoman",
+    "OBJ049 ottoman",
+    "OBJ054 ottoman"
+   ]
+  },
+  {
+   "scene_id": "scene0196_00",
+   "qid": "1912",
+   "type": "位置",
+   "question": "Where is the tan desk chair located?",
+   "refs": [
+    "at end of table on right side",
+    "at table near door"
+   ],
+   "S2_post": "not present",
+   "L4": "near door",
+   "related_list_entries": [
+    "OBJ022 door",
+    "OBJ076 door"
+   ]
+  },
+  {
+   "scene_id": "scene0221_00",
+   "qid": "2234",
+   "type": "其他what/which",
+   "question": "What is the cabinet to the left of in the room?",
+   "refs": [
+    "to left of first bed",
+    "office chair"
+   ],
+   "S2_post": "desk",
+   "L4": "bed",
+   "related_list_entries": [
+    "OBJ003 bed",
+    "OBJ007 bed",
+    "OBJ034 desk",
+    "OBJ041 bed",
+    "OBJ064 desk"
+   ]
+  },
+  {
+   "scene_id": "scene0231_00",
+   "qid": "2410",
+   "type": "其他what/which",
+   "question": "What is to the right of the oven?",
+   "refs": [
+    "brown wooden cabinet with 2 handles",
+    "brown kitchen cabinet"
+   ],
+   "S2_post": "cabinets",
+   "L4": "kitchen cabinet",
+   "related_list_entries": [
+    "OBJ003 kitchen cabinet",
+    "OBJ011 kitchen cabinet",
+    "OBJ012 kitchen cabinet",
+    "OBJ018 kitchen cabinet",
+    "OBJ020 kitchen cabinet",
+    "OBJ025 kitchen cabinet"
+   ]
+  },
+  {
+   "scene_id": "scene0249_00",
+   "qid": "2657",
+   "type": "其他问句",
+   "question": "The black chair is in front of what in the room?",
+   "refs": [
+    "in front of table",
+    "in front of white board"
+   ],
+   "S2_post": "window",
+   "L4": "whiteboard",
+   "related_list_entries": [
+    "OBJ016 window",
+    "OBJ031 window",
+    "OBJ036 window",
+    "OBJ043 whiteboard",
+    "OBJ047 whiteboard",
+    "OBJ048 window"
+   ]
+  },
+  {
+   "scene_id": "scene0249_00",
+   "qid": "2692",
+   "type": "其他what/which",
+   "question": "What was placed close to the wall and the door?",
+   "refs": [
+    "trash can",
+    "folded table"
+   ],
+   "S2_post": "trash bin",
+   "L4": "trash can",
+   "related_list_entries": [
+    "OBJ000 trash can",
+    "OBJ006 trash can",
+    "OBJ007 trash can",
+    "OBJ009 trash can",
+    "OBJ027 trash can",
+    "OBJ029 trash can"
+   ]
+  },
+  {
+   "scene_id": "scene0338_00",
+   "qid": "3178",
+   "type": "其他what/which",
+   "question": "What sits near the wall to the right of some cardboard boxes?",
+   "refs": [
+    "copier",
+    "black cabinet"
+   ],
+   "S2_post": "shredder",
+   "L4": "copier",
+   "related_list_entries": [
+    "OBJ000 copier",
+    "OBJ020 copier",
+    "OBJ071 copier"
+   ]
+  },
+  {
+   "scene_id": "scene0338_00",
+   "qid": "3198",
+   "type": "位置",
+   "question": "Where are long rectangular cabinets located?",
+   "refs": [
+    "below counter",
+    "under and above counter along wall between mailboxes and recycling bin"
+   ],
+   "S2_post": "on wall above counter",
+   "L4": "above counter",
+   "related_list_entries": [
+    "OBJ007 counter",
+    "OBJ033 counter",
+    "OBJ037 counter",
+    "OBJ095 counter"
+   ]
+  },
+  {
+   "scene_id": "scene0342_00",
+   "qid": "3213",
+   "type": "其他what/which",
+   "question": "What is the second chair from the right in the first row in a conference room?",
+   "refs": [
+    "brown chair",
+    "brown chair"
+   ],
+   "S2_post": "",
+   "L4": "chair",
+   "related_list_entries": [
+    "OBJ001 chair",
+    "OBJ002 chair",
+    "OBJ004 chair",
+    "OBJ005 chair",
+    "OBJ006 chair",
+    "OBJ007 chair"
+   ]
+  },
+  {
+   "scene_id": "scene0342_00",
+   "qid": "3234",
+   "type": "其他what/which",
+   "question": "Which chair is at the second to the back row?",
+   "refs": [
+    "third chair from right",
+    "gray chair with brown arms"
+   ],
+   "S2_post": "",
+   "L4": "chair",
+   "related_list_entries": [
+    "OBJ001 chair",
+    "OBJ002 chair",
+    "OBJ004 chair",
+    "OBJ005 chair",
+    "OBJ006 chair",
+    "OBJ007 chair"
+   ]
+  },
+  {
+   "scene_id": "scene0351_00",
+   "qid": "3301",
+   "type": "颜色",
+   "question": "What color is the desk in the room?",
+   "refs": [
+    "light brown wooden color",
+    "tan"
+   ],
+   "S2_post": "beige",
+   "L4": "light brown",
+   "related_list_entries": [
+    "OBJ030 ceiling light",
+    "OBJ048 light"
+   ]
+  },
+  {
+   "scene_id": "scene0351_00",
+   "qid": "3329",
+   "type": "其他what/which",
+   "question": "What is the furthest monitor from the plant on the right side of the office desk?",
+   "refs": [
+    "black rectangular monitor",
+    "monitor nearest to window"
+   ],
+   "S2_post": "monitor 0",
+   "L4": "monitor",
+   "related_list_entries": [
+    "OBJ000 monitor",
+    "OBJ001 monitor",
+    "OBJ020 monitor",
+    "OBJ021 monitor",
+    "OBJ082 monitor",
+    "OBJ084 monitor"
+   ]
+  },
+  {
+   "scene_id": "scene0351_00",
+   "qid": "3335",
+   "type": "位置",
+   "question": "On what side of the monitors is a black keyboard located?",
+   "refs": [
+    "on front side",
+    "middle"
+   ],
+   "S2_post": "left",
+   "L4": "front",
+   "related_list_entries": []
+  },
+  {
+   "scene_id": "scene0389_00",
+   "qid": "3920",
+   "type": "位置",
+   "question": "Where is the black tv located?",
+   "refs": [
+    "on cabinet",
+    "above brown cabinet"
+   ],
+   "S2_post": "on dresser",
+   "L4": "on the cabinet",
+   "related_list_entries": [
+    "OBJ014 cabinet",
+    "OBJ024 cabinet"
+   ]
+  },
+  {
+   "scene_id": "scene0389_00",
+   "qid": "3927",
+   "type": "其他what/which",
+   "question": "What item is touching the wall and the floor and cannot be moved?",
+   "refs": [
+    "radiator",
+    "radiator"
+   ],
+   "S2_post": "air conditioner",
+   "L4": "radiator",
+   "related_list_entries": [
+    "OBJ000 radiator"
+   ]
+  },
+  {
+   "scene_id": "scene0414_00",
+   "qid": "4210",
+   "type": "其他what/which",
+   "question": "What is next to a row of chairs on the right side of the room?",
+   "refs": [
+    "trash can",
+    "backpack"
+   ],
+   "S2_post": "wall",
+   "L4": "trash can",
+   "related_list_entries": [
+    "OBJ044 trash can",
+    "OBJ093 trash can"
+   ]
+  },
+  {
+   "scene_id": "scene0435_00",
+   "qid": "4500",
+   "type": "其他what/which",
+   "question": "What shape is the object on the toilet?",
+   "refs": [
+    "folded rectangular shape",
+    "rectangular towel"
+   ],
+   "S2_post": "rectangle",
+   "L4": "rectangular",
+   "related_list_entries": []
+  }
+ ],
+ "examples_broke_refined": [
+  {
+   "scene_id": "scene0019_00",
+   "qid": "182",
+   "type": "其他what/which",
+   "question": "What sits left of the vending machine?",
+   "refs": [
+    "black couch",
+    "black couch"
+   ],
+   "S2_post": "couch",
+   "L4": "lamp",
+   "related_list_entries": [
+    "OBJ001 lamp",
+    "OBJ008 couch",
+    "OBJ063 sofa chair"
+   ]
+  },
+  {
+   "scene_id": "scene0019_00",
+   "qid": "204",
+   "type": "其他what/which",
+   "question": "What is close to tan wood door?",
+   "refs": [
+    "white cylinder trash can",
+    "trash can"
+   ],
+   "S2_post": "trash can",
+   "L4": "vending machine",
+   "related_list_entries": [
+    "OBJ000 trash can",
+    "OBJ005 trash can",
+    "OBJ011 trash can",
+    "OBJ012 trash can",
+    "OBJ025 washing machine",
+    "OBJ028 trash bin"
+   ]
+  },
+  {
+   "scene_id": "scene0064_00",
+   "qid": "775",
+   "type": "其他what/which",
+   "question": "What is next to a black couch in a room?",
+   "refs": [
+    "coffee table",
+    "bookshelf"
+   ],
+   "S2_post": "bookshelf",
+   "L4": "armchair",
+   "related_list_entries": [
+    "OBJ002 armchair",
+    "OBJ003 armchair",
+    "OBJ018 armchair",
+    "OBJ019 bookshelf",
+    "OBJ022 bookshelf",
+    "OBJ028 armchair"
+   ]
+  },
+  {
+   "scene_id": "scene0064_00",
+   "qid": "808",
+   "type": "其他what/which",
+   "question": "What would be on your right if you were sitting in the black loveseat facing the end table?",
+   "refs": [
+    "bookshelf",
+    "long short wooden brown bookshelf"
+   ],
+   "S2_post": "bookshelf",
+   "L4": "armchair",
+   "related_list_entries": [
+    "OBJ002 armchair",
+    "OBJ003 armchair",
+    "OBJ018 armchair",
+    "OBJ019 bookshelf",
+    "OBJ022 bookshelf",
+    "OBJ028 armchair"
+   ]
+  },
+  {
+   "scene_id": "scene0081_00",
+   "qid": "934",
+   "type": "其他what/which",
+   "question": "What is on the right side of the table?",
+   "refs": [
+    "red ottoman",
+    "ottoman"
+   ],
+   "S2_post": "ottoman",
+   "L4": "seat",
+   "related_list_entries": [
+    "OBJ004 seat",
+    "OBJ005 seat",
+    "OBJ011 ottoman",
+    "OBJ014 ottoman",
+    "OBJ096 seat"
+   ]
+  },
+  {
+   "scene_id": "scene0084_00",
+   "qid": "1083",
+   "type": "位置",
+   "question": "On what side of the other sink is the round oval sink located?",
+   "refs": [
+    "right",
+    "right side of sink"
+   ],
+   "S2_post": "right",
+   "L4": "left",
+   "related_list_entries": []
+  },
+  {
+   "scene_id": "scene0086_00",
+   "qid": "1101",
+   "type": "位置",
+   "question": "Where is the paper towel dispenser located?",
+   "refs": [
+    "above sink",
+    "near sinks"
+   ],
+   "S2_post": "on the wall above the sink",
+   "L4": "on the wall next to the sinks",
+   "related_list_entries": [
+    "OBJ000 sink",
+    "OBJ002 sink"
+   ]
+  },
+  {
+   "scene_id": "scene0100_00",
+   "qid": "1404",
+   "type": "颜色",
+   "question": "What color is the rug in the corner?",
+   "refs": [
+    "gray rug",
+    "grey"
+   ],
+   "S2_post": "gray",
+   "L4": "blue",
+   "related_list_entries": []
+  },
+  {
+   "scene_id": "scene0146_00",
+   "qid": "1595",
+   "type": "其他what/which",
+   "question": "What is left of the sink?",
+   "refs": [
+    "white toilet",
+    "rail and toilet"
+   ],
+   "S2_post": "toilet",
+   "L4": "mirror",
+   "related_list_entries": [
+    "OBJ002 mirror",
+    "OBJ003 toilet",
+    "OBJ006 toilet paper dispenser",
+    "OBJ022 toilet paper",
+    "OBJ031 toilet seat cover dispenser",
+    "OBJ045 toilet paper dispenser"
+   ]
+  },
+  {
+   "scene_id": "scene0164_00",
+   "qid": "1696",
+   "type": "其他what/which",
+   "question": "What is above the white oven?",
+   "refs": [
+    "brown kitchen cabinets",
+    "kitchen cabinets"
+   ],
+   "S2_post": "cabinet",
+   "L4": "range hood",
+   "related_list_entries": [
+    "OBJ000 range hood",
+    "OBJ003 kitchen cabinet",
+    "OBJ009 kitchen cabinet",
+    "OBJ011 kitchen cabinet",
+    "OBJ012 kitchen cabinet",
+    "OBJ017 kitchen cabinet"
+   ]
+  },
+  {
+   "scene_id": "scene0164_00",
+   "qid": "1719",
+   "type": "其他问句",
+   "question": "The kitchen cabinet is to the right of what object?",
+   "refs": [
+    "white picture",
+    "rectangular white refrigerator"
+   ],
+   "S2_post": "refrigerator",
+   "L4": "stove",
+   "related_list_entries": [
+    "OBJ004 refrigerator",
+    "OBJ015 stove"
+   ]
+  },
+  {
+   "scene_id": "scene0187_00",
+   "qid": "1829",
+   "type": "其他what/which",
+   "question": "What is on the right of the square seat?",
+   "refs": [
+    "brown coffee table",
+    "table"
+   ],
+   "S2_post": "table",
+   "L4": "backpack",
+   "related_list_entries": [
+    "OBJ000 backpack",
+    "OBJ001 table",
+    "OBJ003 table",
+    "OBJ006 table",
+    "OBJ008 coffee table",
+    "OBJ012 table"
+   ]
+  },
+  {
+   "scene_id": "scene0196_00",
+   "qid": "1907",
+   "type": "其他what/which",
+   "question": "What is to the left of the chair by the door?",
+   "refs": [
+    "trashcan",
+    "cylindrical black trash can"
+   ],
+   "S2_post": "trash can",
+   "L4": "door",
+   "related_list_entries": [
+    "OBJ002 trash can",
+    "OBJ022 door",
+    "OBJ050 trash can",
+    "OBJ061 trash can",
+    "OBJ076 door",
+    "OBJ087 trash can"
+   ]
+  },
+  {
+   "scene_id": "scene0221_00",
+   "qid": "2168",
+   "type": "其他what/which",
+   "question": "What is the object attached to the wall?",
+   "refs": [
+    "ironing board",
+    "painting"
+   ],
+   "S2_post": "ironing board",
+   "L4": "picture",
+   "related_list_entries": [
+    "OBJ002 picture",
+    "OBJ014 picture"
+   ]
+  },
+  {
+   "scene_id": "scene0231_00",
+   "qid": "2376",
+   "type": "位置",
+   "question": "Where is the kitchen cabinet?",
+   "refs": [
+    "above counter to left of range hood",
+    "in kitchen against walls"
+   ],
+   "S2_post": "wall",
+   "L4": "wall above sink",
+   "related_list_entries": [
+    "OBJ014 sink",
+    "OBJ015 sink"
+   ]
+  },
+  {
+   "scene_id": "scene0231_00",
+   "qid": "2394",
+   "type": "其他what/which",
+   "question": "What is the kitchen cabinet on the far wall on the right?",
+   "refs": [
+    "cabinet with 2 doors and drawer",
+    "cherry wood kitchen cabinet"
+   ],
+   "S2_post": "cabinet",
+   "L4": "glass-front cabinet",
+   "related_list_entries": [
+    "OBJ003 kitchen cabinet",
+    "OBJ011 kitchen cabinet",
+    "OBJ012 kitchen cabinet",
+    "OBJ018 kitchen cabinet",
+    "OBJ020 kitchen cabinet",
+    "OBJ025 kitchen cabinet"
+   ]
+  },
+  {
+   "scene_id": "scene0231_00",
+   "qid": "2414",
+   "type": "其他问句",
+   "question": "When entering the kitchen, what is the first cabinet on the right?",
+   "refs": [
+    "brown wooden cabinet on wall",
+    "brown cabinets under door"
+   ],
+   "S2_post": "cabinet",
+   "L4": "kitchen cabinet",
+   "related_list_entries": [
+    "OBJ003 kitchen cabinet",
+    "OBJ011 kitchen cabinet",
+    "OBJ012 kitchen cabinet",
+    "OBJ018 kitchen cabinet",
+    "OBJ020 kitchen cabinet",
+    "OBJ025 kitchen cabinet"
+   ]
+  },
+  {
+   "scene_id": "scene0231_00",
+   "qid": "2427",
+   "type": "其他what/which",
+   "question": "What is mounted on the wall above the trash can?",
+   "refs": [
+    "wall file organizer",
+    "colorful file rack"
+   ],
+   "S2_post": "file organizer",
+   "L4": "picture",
+   "related_list_entries": [
+    "OBJ002 picture",
+    "OBJ005 picture",
+    "OBJ021 picture",
+    "OBJ044 picture",
+    "OBJ093 picture"
+   ]
+  },
+  {
+   "scene_id": "scene0231_00",
+   "qid": "2433",
+   "type": "其他what/which",
+   "question": "What is the size of the cabinet above the refrigerator?",
+   "refs": [
+    "smaller than other cabinets",
+    "smaller than other cabinets"
+   ],
+   "S2_post": "small",
+   "L4": "0.3x0.8x0.4",
+   "related_list_entries": []
+  },
+  {
+   "scene_id": "scene0231_00",
+   "qid": "2465",
+   "type": "其他问句",
+   "question": "The armchair is located to the left of what?",
+   "refs": [
+    "to left of trash can and lamp",
+    "fireplace"
+   ],
+   "S2_post": "lamp",
+   "L4": "desk",
+   "related_list_entries": [
+    "OBJ035 desk",
+    "OBJ053 lamp",
+    "OBJ073 desk"
+   ]
+  },
+  {
+   "scene_id": "scene0307_00",
+   "qid": "2995",
+   "type": "其他问句",
+   "question": "How tall is the cabinet?",
+   "refs": [
+    "taller than refrigerator",
+    "tall"
+   ],
+   "S2_post": "tall",
+   "L4": "1.5 metres",
+   "related_list_entries": []
+  },
+  {
+   "scene_id": "scene0389_00",
+   "qid": "3932",
+   "type": "其他what/which",
+   "question": "What is to the left of the bed?",
+   "refs": [
+    "wooden nightstand",
+    "nightstand"
+   ],
+   "S2_post": "nightstand",
+   "L4": "radiator",
+   "related_list_entries": [
+    "OBJ000 radiator",
+    "OBJ003 nightstand",
+    "OBJ004 nightstand",
+    "OBJ095 nightstand"
+   ]
+  },
+  {
+   "scene_id": "scene0406_00",
+   "qid": "4053",
+   "type": "其他what/which",
+   "question": "What is below a sink?",
+   "refs": [
+    "towel",
+    "counter"
+   ],
+   "S2_post": "towel",
+   "L4": "bathroom vanity",
+   "related_list_entries": [
+    "OBJ008 towel",
+    "OBJ010 towel",
+    "OBJ011 towel",
+    "OBJ015 bathroom vanity",
+    "OBJ019 towel",
+    "OBJ023 towel"
+   ]
+  },
+  {
+   "scene_id": "scene0414_00",
+   "qid": "4150",
+   "type": "其他what/which",
+   "question": "What is next to the chair of the left of the doorway?",
+   "refs": [
+    "brown cabinet",
+    "brown cabinet"
+   ],
+   "S2_post": "cabinet",
+   "L4": "trash can",
+   "related_list_entries": [
+    "OBJ004 cabinet",
+    "OBJ044 trash can",
+    "OBJ055 cabinet",
+    "OBJ093 trash can"
+   ]
+  },
+  {
+   "scene_id": "scene0435_00",
+   "qid": "4496",
+   "type": "位置",
+   "question": "On what side of the left bed is the pillow located?",
+   "refs": [
+    "left and right side",
+    "northern side"
+   ],
+   "S2_post": "left",
+   "L4": "head",
+   "related_list_entries": []
+  },
+  {
+   "scene_id": "scene0435_00",
+   "qid": "4589",
+   "type": "其他what/which",
+   "question": "What is the size of the trash can?",
+   "refs": [
+    "small",
+    "small"
+   ],
+   "S2_post": "small",
+   "L4": "0.2x0.3x0.3",
+   "related_list_entries": []
+  },
+  {
+   "scene_id": "scene0435_00",
+   "qid": "4596",
+   "type": "位置",
+   "question": "In what part of the room is the mini fridge located?",
+   "refs": [
+    "left of sofa chair",
+    "west corner next to window curtains"
+   ],
+   "S2_post": "corner",
+   "L4": "corner near window",
+   "related_list_entries": []
+  }
+ ]
+}
