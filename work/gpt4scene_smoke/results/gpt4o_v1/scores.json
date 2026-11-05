@@ -1,0 +1,845 @@
+{
+  "conditions": {
+    "M_N_4": {
+      "n": 500,
+      "metrics": {
+        "EM1": 0.204,
+        "EM1_refined": 0.356,
+        "Bleu_1": 0.28940482033130377,
+        "Bleu_2": 0.2008987280998306,
+        "Bleu_3": 0.14516943420863662,
+        "Bleu_4": 1.635576884863378e-05,
+        "METEOR": 0.13468627988310314,
+        "ROUGE_L": 0.32873331110437587,
+        "CIDEr": 0.6882930215742552,
+        "strict_em": 0.2,
+        "EM1_corrected": 0.212
+      },
+      "usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 1063.986,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.128,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      },
+      "cost_usd": 1.3406225
+    },
+    "U_N_4": {
+      "n": 500,
+      "metrics": {
+        "EM1": 0.198,
+        "EM1_refined": 0.328,
+        "Bleu_1": 0.2857934964581662,
+        "Bleu_2": 0.1899285008417915,
+        "Bleu_3": 0.12671105193055615,
+        "Bleu_4": 1.2823193005433166e-05,
+        "METEOR": 0.1316073874603771,
+        "ROUGE_L": 0.31946609678109883,
+        "CIDEr": 0.6663161561303883,
+        "strict_em": 0.192,
+        "EM1_corrected": 0.206
+      },
+      "usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 1063.986,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.326,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      },
+      "cost_usd": 1.3416125
+    },
+    "M_N_8": {
+      "n": 500,
+      "metrics": {
+        "EM1": 0.22,
+        "EM1_refined": 0.386,
+        "Bleu_1": 0.3301178702536266,
+        "Bleu_2": 0.22836085700159214,
+        "Bleu_3": 0.16475340267264937,
+        "Bleu_4": 1.9337038418692857e-05,
+        "METEOR": 0.15084258689757682,
+        "ROUGE_L": 0.36611212248908614,
+        "CIDEr": 0.7533665255784111,
+        "strict_em": 0.226,
+        "EM1_corrected": 0.238
+      },
+      "usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 2083.986,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.134,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      },
+      "cost_usd": 2.6156525
+    },
+    "U_N_8": {
+      "n": 500,
+      "metrics": {
+        "EM1": 0.212,
+        "EM1_refined": 0.356,
+        "Bleu_1": 0.2964813745738837,
+        "Bleu_2": 0.1939746746439545,
+        "Bleu_3": 0.1365376275588905,
+        "Bleu_4": 1.7542710033986914e-05,
+        "METEOR": 0.14358495884402978,
+        "ROUGE_L": 0.34281514621654685,
+        "CIDEr": 0.7005226131777388,
+        "strict_em": 0.216,
+        "EM1_corrected": 0.226
+      },
+      "usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 2083.986,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.084,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      },
+      "cost_usd": 2.6154025
+    },
+    "M_B_4": {
+      "n": 500,
+      "metrics": {
+        "EM1": 0.23,
+        "EM1_refined": 0.374,
+        "Bleu_1": 0.3134116603805648,
+        "Bleu_2": 0.22846557379340257,
+        "Bleu_3": 0.17273194343974085,
+        "Bleu_4": 2.0408366776197882e-05,
+        "METEOR": 0.14704768953409522,
+        "ROUGE_L": 0.3558095320705657,
+        "CIDEr": 0.7551954662123619,
+        "strict_em": 0.23,
+        "EM1_corrected": 0.248
+      },
+      "usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 1318.986,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.084,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      },
+      "cost_usd": 1.6591525
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "n": 500,
+      "old": {
+        "EM1": 0.198,
+        "EM1_refined": 0.328,
+        "Bleu_1": 0.2857934964581662,
+        "Bleu_2": 0.1899285008417915,
+        "Bleu_3": 0.12671105193055615,
+        "Bleu_4": 1.2823193005433166e-05,
+        "METEOR": 0.1316073874603771,
+        "ROUGE_L": 0.31946609678109883,
+        "CIDEr": 0.6663161561303883,
+        "strict_em": 0.192,
+        "EM1_corrected": 0.206
+      },
+      "new": {
+        "EM1": 0.204,
+        "EM1_refined": 0.356,
+        "Bleu_1": 0.28940482033130377,
+        "Bleu_2": 0.2008987280998306,
+        "Bleu_3": 0.14516943420863662,
+        "Bleu_4": 1.635576884863378e-05,
+        "METEOR": 0.13468627988310314,
+        "ROUGE_L": 0.32873331110437587,
+        "CIDEr": 0.6882930215742552,
+        "strict_em": 0.2,
+        "EM1_corrected": 0.212
+      },
+      "delta": {
+        "EM1": 0.005999999999999978,
+        "EM1_refined": 0.02799999999999997,
+        "Bleu_1": 0.003611323873137562,
+        "Bleu_2": 0.01097022725803909,
+        "Bleu_3": 0.01845838227808047,
+        "Bleu_4": 3.532575843200615e-06,
+        "METEOR": 0.0030788924227260484,
+        "ROUGE_L": 0.00926721432327704,
+        "CIDEr": 0.0219768654438669,
+        "strict_em": 0.008000000000000007,
+        "EM1_corrected": 0.006000000000000005
+      },
+      "strict_em_ci95": [
+        -0.010000000000000009,
+        0.027999999999999997
+      ],
+      "mcnemar": {
+        "n": 500,
+        "both_correct": 86,
+        "baseline_only_correct": 10,
+        "new_only_correct": 14,
+        "both_wrong": 390,
+        "delta": 0.008,
+        "mcnemar_exact_two_sided_p": 0.5412561893463135
+      },
+      "bootstrap": {
+        "seed": 0,
+        "resamples": 1000
+      },
+      "old_usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 1063.986,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.326,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      },
+      "new_usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 1063.986,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.128,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      },
+      "holm_p": 0.9165166392922401
+    },
+    "H2": {
+      "n": 500,
+      "old": {
+        "EM1": 0.212,
+        "EM1_refined": 0.356,
+        "Bleu_1": 0.2964813745738837,
+        "Bleu_2": 0.1939746746439545,
+        "Bleu_3": 0.1365376275588905,
+        "Bleu_4": 1.7542710033986914e-05,
+        "METEOR": 0.14358495884402978,
+        "ROUGE_L": 0.34281514621654685,
+        "CIDEr": 0.7005226131777388,
+        "strict_em": 0.216,
+        "EM1_corrected": 0.226
+      },
+      "new": {
+        "EM1": 0.22,
+        "EM1_refined": 0.386,
+        "Bleu_1": 0.3301178702536266,
+        "Bleu_2": 0.22836085700159214,
+        "Bleu_3": 0.16475340267264937,
+        "Bleu_4": 1.9337038418692857e-05,
+        "METEOR": 0.15084258689757682,
+        "ROUGE_L": 0.36611212248908614,
+        "CIDEr": 0.7533665255784111,
+        "strict_em": 0.226,
+        "EM1_corrected": 0.238
+      },
+      "delta": {
+        "EM1": 0.008000000000000007,
+        "EM1_refined": 0.030000000000000027,
+        "Bleu_1": 0.03363649567974292,
+        "Bleu_2": 0.03438618235763766,
+        "Bleu_3": 0.028215775113758862,
+        "Bleu_4": 1.794328384705943e-06,
+        "METEOR": 0.007257628053547044,
+        "ROUGE_L": 0.023296976272539294,
+        "CIDEr": 0.05284391240067232,
+        "strict_em": 0.010000000000000009,
+        "EM1_corrected": 0.011999999999999983
+      },
+      "strict_em_ci95": [
+        -0.008000000000000007,
+        0.032
+      ],
+      "mcnemar": {
+        "n": 500,
+        "both_correct": 96,
+        "baseline_only_correct": 12,
+        "new_only_correct": 17,
+        "both_wrong": 375,
+        "delta": 0.01,
+        "mcnemar_exact_two_sided_p": 0.45825831964612007
+      },
+      "bootstrap": {
+        "seed": 0,
+        "resamples": 1000
+      },
+      "old_usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 2083.986,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.084,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      },
+      "new_usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 2083.986,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.134,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      },
+      "holm_p": 0.9165166392922401
+    },
+    "H3": {
+      "n_questions": 500,
+      "n_rows": 4000,
+      "reference": {
+        "model": "qwen3-vl-plus",
+        "markers": false,
+        "frames": 4
+      },
+      "cluster": "question",
+      "correlation": "exchangeable",
+      "covariance": "robust",
+      "status": "ok",
+      "model_x_markers": {
+        "log_or": 0.05077232537342378,
+        "odds_ratio": 1.052083333333334,
+        "ci95": [
+          0.8819516461120949,
+          1.2550340431442384
+        ],
+        "p": 0.5726470360147033
+      },
+      "model_x_markers_at_8": {
+        "log_or": 0.0691538404745406,
+        "odds_ratio": 1.071601052082634,
+        "ci95": [
+          0.9072398087473367,
+          1.2657390072092989
+        ],
+        "p": 0.41562375974493293
+      },
+      "coefficients": {
+        "intercept": {
+          "log_or": -1.231036874317441,
+          "odds_ratio": 0.29198966408268745,
+          "ci95": [
+            0.23678295709145114,
+            0.36006799213252505
+          ],
+          "p": 1.1373181765593333e-30
+        },
+        "model": {
+          "log_or": -0.20602981217587335,
+          "odds_ratio": 0.8138088145097689,
+          "ci95": [
+            0.6703445699983059,
+            0.9879766559091681
+          ],
+          "p": 0.037323045562803636
+        },
+        "markers": {
+          "log_or": -2.2173900663067776e-16,
+          "odds_ratio": 0.9999999999999998,
+          "ci95": [
+            0.8809395597227637,
+            1.135151655937332
+          ],
+          "p": 0.9999999999999972
+        },
+        "frames_8": {
+          "log_or": 0.06736099230226908,
+          "odds_ratio": 1.0696815552923136,
+          "ci95": [
+            0.9276070345757979,
+            1.2335165507405226
+          ],
+          "p": 0.35421761585877076
+        },
+        "model_x_markers": {
+          "log_or": 0.05077232537342378,
+          "odds_ratio": 1.052083333333334,
+          "ci95": [
+            0.8819516461120949,
+            1.2550340431442384
+          ],
+          "p": 0.5726470360147033
+        },
+        "model_x_frames_8": {
+          "log_or": 0.08057508152480247,
+          "odds_ratio": 1.0839102252196573,
+          "ci95": [
+            0.9176246226165036,
+            1.2803289573744685
+          ],
+          "p": 0.34299962216175817
+        },
+        "markers_x_frames_8": {
+          "log_or": -0.01106010212573852,
+          "odds_ratio": 0.9890008359364691,
+          "ci95": [
+            0.8587041883511546,
+            1.1390682225053335
+          ],
+          "p": 0.8780466787075324
+        },
+        "model_x_markers_x_frames_8": {
+          "log_or": 0.018381515101116817,
+          "odds_ratio": 1.0185514950488397,
+          "ci95": [
+            0.8361081958470064,
+            1.2408049020680356
+          ],
+          "p": 0.8551685586413766
+        }
+      }
+    }
+  },
+  "cross_model": {
+    "M_N_4": {
+      "n": 500,
+      "old": {
+        "EM1": 0.218,
+        "EM1_refined": 0.382,
+        "Bleu_1": 0.2527210441800206,
+        "Bleu_2": 0.17085186753612316,
+        "Bleu_3": 0.10462684928435731,
+        "Bleu_4": 1.3365696740645567e-05,
+        "METEOR": 0.12462921020409538,
+        "ROUGE_L": 0.32913263862967584,
+        "CIDEr": 0.6536744682828399,
+        "strict_em": 0.226,
+        "EM1_corrected": 0.236
+      },
+      "new": {
+        "EM1": 0.204,
+        "EM1_refined": 0.356,
+        "Bleu_1": 0.28940482033130377,
+        "Bleu_2": 0.2008987280998306,
+        "Bleu_3": 0.14516943420863662,
+        "Bleu_4": 1.635576884863378e-05,
+        "METEOR": 0.13468627988310314,
+        "ROUGE_L": 0.32873331110437587,
+        "CIDEr": 0.6882930215742552,
+        "strict_em": 0.2,
+        "EM1_corrected": 0.212
+      },
+      "delta": {
+        "EM1": -0.014000000000000012,
+        "EM1_refined": -0.026000000000000023,
+        "Bleu_1": 0.036683776151283154,
+        "Bleu_2": 0.030046860563707423,
+        "Bleu_3": 0.04054258492427931,
+        "Bleu_4": 2.990072107988214e-06,
+        "METEOR": 0.010057069679007755,
+        "ROUGE_L": -0.00039932752529997506,
+        "CIDEr": 0.03461855329141528,
+        "strict_em": -0.025999999999999995,
+        "EM1_corrected": -0.023999999999999994
+      },
+      "strict_em_ci95": [
+        -0.05205000000000001,
+        0.0020000000000000018
+      ],
+      "mcnemar": {
+        "n": 500,
+        "both_correct": 81,
+        "baseline_only_correct": 32,
+        "new_only_correct": 19,
+        "both_wrong": 368,
+        "delta": -0.026,
+        "mcnemar_exact_two_sided_p": 0.09191454981585423
+      },
+      "bootstrap": {
+        "seed": 0,
+        "resamples": 1000
+      },
+      "old_usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 821.014,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.706,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      },
+      "new_usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 1063.986,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.128,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      }
+    },
+    "U_N_4": {
+      "n": 500,
+      "old": {
+        "EM1": 0.214,
+        "EM1_refined": 0.392,
+        "Bleu_1": 0.2610802480310601,
+        "Bleu_2": 0.17592315553939564,
+        "Bleu_3": 0.1070749724138972,
+        "Bleu_4": 1.1715787133834121e-05,
+        "METEOR": 0.1272464558835331,
+        "ROUGE_L": 0.3294471270179007,
+        "CIDEr": 0.647309629154999,
+        "strict_em": 0.226,
+        "EM1_corrected": 0.23
+      },
+      "new": {
+        "EM1": 0.198,
+        "EM1_refined": 0.328,
+        "Bleu_1": 0.2857934964581662,
+        "Bleu_2": 0.1899285008417915,
+        "Bleu_3": 0.12671105193055615,
+        "Bleu_4": 1.2823193005433166e-05,
+        "METEOR": 0.1316073874603771,
+        "ROUGE_L": 0.31946609678109883,
+        "CIDEr": 0.6663161561303883,
+        "strict_em": 0.192,
+        "EM1_corrected": 0.206
+      },
+      "delta": {
+        "EM1": -0.015999999999999986,
+        "EM1_refined": -0.064,
+        "Bleu_1": 0.024713248427106094,
+        "Bleu_2": 0.01400534530239586,
+        "Bleu_3": 0.019636079516658952,
+        "Bleu_4": 1.107405871599045e-06,
+        "METEOR": 0.004360931576844002,
+        "ROUGE_L": -0.009981030236801858,
+        "CIDEr": 0.019006526975389293,
+        "strict_em": -0.034,
+        "EM1_corrected": -0.02400000000000002
+      },
+      "strict_em_ci95": [
+        -0.06605,
+        -0.003999999999999976
+      ],
+      "mcnemar": {
+        "n": 500,
+        "both_correct": 71,
+        "baseline_only_correct": 42,
+        "new_only_correct": 25,
+        "both_wrong": 362,
+        "delta": -0.034,
+        "mcnemar_exact_two_sided_p": 0.04980011429472864
+      },
+      "bootstrap": {
+        "seed": 0,
+        "resamples": 1000
+      },
+      "old_usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 821.014,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.628,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      },
+      "new_usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 1063.986,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.326,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      }
+    },
+    "M_N_8": {
+      "n": 500,
+      "old": {
+        "EM1": 0.222,
+        "EM1_refined": 0.396,
+        "Bleu_1": 0.26699153528549435,
+        "Bleu_2": 0.18762459060493325,
+        "Bleu_3": 0.13084767070209594,
+        "Bleu_4": 1.6909977846106638e-05,
+        "METEOR": 0.1330051595444787,
+        "ROUGE_L": 0.34629236274432784,
+        "CIDEr": 0.7047207733458908,
+        "strict_em": 0.236,
+        "EM1_corrected": 0.242
+      },
+      "new": {
+        "EM1": 0.22,
+        "EM1_refined": 0.386,
+        "Bleu_1": 0.3301178702536266,
+        "Bleu_2": 0.22836085700159214,
+        "Bleu_3": 0.16475340267264937,
+        "Bleu_4": 1.9337038418692857e-05,
+        "METEOR": 0.15084258689757682,
+        "ROUGE_L": 0.36611212248908614,
+        "CIDEr": 0.7533665255784111,
+        "strict_em": 0.226,
+        "EM1_corrected": 0.238
+      },
+      "delta": {
+        "EM1": -0.0020000000000000018,
+        "EM1_refined": -0.010000000000000009,
+        "Bleu_1": 0.06312633496813225,
+        "Bleu_2": 0.04073626639665889,
+        "Bleu_3": 0.03390573197055344,
+        "Bleu_4": 2.4270605725862185e-06,
+        "METEOR": 0.017837427353098123,
+        "ROUGE_L": 0.019819759744758303,
+        "CIDEr": 0.04864575223252032,
+        "strict_em": -0.009999999999999981,
+        "EM1_corrected": -0.0040000000000000036
+      },
+      "strict_em_ci95": [
+        -0.036000000000000004,
+        0.017999999999999988
+      ],
+      "mcnemar": {
+        "n": 500,
+        "both_correct": 92,
+        "baseline_only_correct": 26,
+        "new_only_correct": 21,
+        "both_wrong": 361,
+        "delta": -0.01,
+        "mcnemar_exact_two_sided_p": 0.5600646295802106
+      },
+      "bootstrap": {
+        "seed": 0,
+        "resamples": 1000
+      },
+      "old_usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 1597.014,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.684,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      },
+      "new_usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 2083.986,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.134,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      }
+    },
+    "U_N_8": {
+      "n": 500,
+      "old": {
+        "EM1": 0.222,
+        "EM1_refined": 0.398,
+        "Bleu_1": 0.26154845675103205,
+        "Bleu_2": 0.19205665023849144,
+        "Bleu_3": 0.15954829306825163,
+        "Bleu_4": 2.0473035141816085e-05,
+        "METEOR": 0.12897780856214766,
+        "ROUGE_L": 0.3413822514265157,
+        "CIDEr": 0.6778934893722597,
+        "strict_em": 0.238,
+        "EM1_corrected": 0.242
+      },
+      "new": {
+        "EM1": 0.212,
+        "EM1_refined": 0.356,
+        "Bleu_1": 0.2964813745738837,
+        "Bleu_2": 0.1939746746439545,
+        "Bleu_3": 0.1365376275588905,
+        "Bleu_4": 1.7542710033986914e-05,
+        "METEOR": 0.14358495884402978,
+        "ROUGE_L": 0.34281514621654685,
+        "CIDEr": 0.7005226131777388,
+        "strict_em": 0.216,
+        "EM1_corrected": 0.226
+      },
+      "delta": {
+        "EM1": -0.010000000000000009,
+        "EM1_refined": -0.04200000000000004,
+        "Bleu_1": 0.03493291782285163,
+        "Bleu_2": 0.0019180244054630424,
+        "Bleu_3": -0.023010665509361122,
+        "Bleu_4": -2.930325107829171e-06,
+        "METEOR": 0.014607150281882114,
+        "ROUGE_L": 0.0014328947900311695,
+        "CIDEr": 0.0226291238054791,
+        "strict_em": -0.021999999999999992,
+        "EM1_corrected": -0.015999999999999986
+      },
+      "strict_em_ci95": [
+        -0.055999999999999994,
+        0.008000000000000007
+      ],
+      "mcnemar": {
+        "n": 500,
+        "both_correct": 83,
+        "baseline_only_correct": 36,
+        "new_only_correct": 25,
+        "both_wrong": 356,
+        "delta": -0.022,
+        "mcnemar_exact_two_sided_p": 0.20003136851310313
+      },
+      "bootstrap": {
+        "seed": 0,
+        "resamples": 1000
+      },
+      "old_usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 1597.014,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.596,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      },
+      "new_usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 2083.986,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.084,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      }
+    },
+    "M_B_4": {
+      "n": 500,
+      "old": {
+        "EM1": 0.22,
+        "EM1_refined": 0.394,
+        "Bleu_1": 0.26359493566070025,
+        "Bleu_2": 0.17473143288372553,
+        "Bleu_3": 0.12357291007736468,
+        "Bleu_4": 1.5065135702000759e-05,
+        "METEOR": 0.129786129673129,
+        "ROUGE_L": 0.336260967571404,
+        "CIDEr": 0.677957127167682,
+        "strict_em": 0.23,
+        "EM1_corrected": 0.242
+      },
+      "new": {
+        "EM1": 0.23,
+        "EM1_refined": 0.374,
+        "Bleu_1": 0.3134116603805648,
+        "Bleu_2": 0.22846557379340257,
+        "Bleu_3": 0.17273194343974085,
+        "Bleu_4": 2.0408366776197882e-05,
+        "METEOR": 0.14704768953409522,
+        "ROUGE_L": 0.3558095320705657,
+        "CIDEr": 0.7551954662123619,
+        "strict_em": 0.23,
+        "EM1_corrected": 0.248
+      },
+      "delta": {
+        "EM1": 0.010000000000000009,
+        "EM1_refined": -0.020000000000000018,
+        "Bleu_1": 0.049816724719864536,
+        "Bleu_2": 0.05373414090967704,
+        "Bleu_3": 0.049159033362376175,
+        "Bleu_4": 5.343231074197123e-06,
+        "METEOR": 0.017261559860966225,
+        "ROUGE_L": 0.019548564499161702,
+        "CIDEr": 0.07723833904467992,
+        "strict_em": 0.0,
+        "EM1_corrected": 0.006000000000000005
+      },
+      "strict_em_ci95": [
+        -0.03,
+        0.03
+      ],
+      "mcnemar": {
+        "n": 500,
+        "both_correct": 85,
+        "baseline_only_correct": 30,
+        "new_only_correct": 30,
+        "both_wrong": 355,
+        "delta": 0.0,
+        "mcnemar_exact_two_sided_p": 1.0
+      },
+      "bootstrap": {
+        "seed": 0,
+        "resamples": 1000
+      },
+      "old_usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 996.966,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.744,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      },
+      "new_usage": {
+        "paired_n": 500,
+        "input_token_usage_known_n": 500,
+        "average_input_tokens": 1318.986,
+        "output_token_usage_known_n": 500,
+        "average_output_tokens": 2.084,
+        "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored."
+      }
+    }
+  },
+  "billing": {
+    "ledger": {
+      "updated_at": "2026-11-05T10:55:20.290+08:00",
+      "input_usd_per_million": 2.5,
+      "output_usd_per_million": 10.0,
+      "budget_usd": 12.0,
+      "spent_usd": 9.6515925,
+      "uncertain_reserve_usd": 0.0,
+      "inflight_reserve_usd": 0.0,
+      "queued_reserve_usd": 0.0,
+      "exposure_usd": 9.6515925,
+      "attempts_started": 2520,
+      "attempts_settled": 2520,
+      "unresolved_attempts": 0,
+      "stop_reason": null
+    },
+    "total_usage_cost_usd": 9.6515925,
+    "models": {
+      "gpt-4o-2024-08-06": 2520
+    },
+    "fingerprints": {
+      "fp_4c910a9acf": 331,
+      "fp_d44a43dee5": 92,
+      "fp_e85bcce457": 2097
+    },
+    "missing_fingerprint": 0,
+    "fingerprint_changed": true,
+    "cost_by_stage_condition": {
+      "4/M_N_4": 1.3406225,
+      "4/U_N_4": 1.3416125,
+      "8/M_N_8": 2.6156525,
+      "8/U_N_8": 2.6154025,
+      "bev/M_B_4": 1.6591525,
+      "pilot/M_N_4": 0.01339,
+      "pilot/M_N_8": 0.02618,
+      "pilot/U_N_4": 0.0134,
+      "pilot/U_N_8": 0.02618
+    }
+  },
+  "pairing": "successful intersection per pair; complete eight-arm questions for H3",
+  "marker_contrast": "marked minus unmarked",
+  "cross_model_contrast": "GPT-4o minus Qwen",
+  "metrics": {
+    "strict_em": "Unchanged symmetric run.score_answer normalization and exact match.",
+    "EM1": "Unchanged official EM@1: official prediction cleaning, original references.",
+    "EM1_refined": "Unchanged official whitespace-free bidirectional substring match; not semantic accuracy.",
+    "EM1_corrected": "Additional exact EM: official prediction cleaning; clean_answer applied to each reference.",
+    "language_metrics": "Unchanged upstream calc_scanqa_score and pycocoevalcap 1.2; raw metric scales, including CIDEr.",
+    "bootstrap": "1000 paired question resamples, NumPy default_rng(0), percentile 95% CI; identical indices in both arms. CIDEr corpus IDF recomputed in every resample. Not a scene-cluster CI.",
+    "by_type": "Question types use unchanged improve_v1_rules.classify; by-type full official metrics are point estimates. Overall metrics have bootstrap score and paired-delta intervals.",
+    "reasoning": "Only response.answer is scored. reasoning_content and raw response bodies are not analysis inputs."
+  },
+  "optional_checkpoint": {
+    "stage": "bev",
+    "updated_at": "2026-11-05T10:55:20.342+08:00",
+    "planned": 500,
+    "counts": {
+      "ok": 500
+    },
+    "pending": 0,
+    "complete": true,
+    "skipped": false,
+    "stop_reason": null,
+    "budget": {
+      "updated_at": "2026-11-05T10:55:20.342+08:00",
+      "input_usd_per_million": 2.5,
+      "output_usd_per_million": 10.0,
+      "budget_usd": 12.0,
+      "spent_usd": 9.6515925,
+      "uncertain_reserve_usd": 0.0,
+      "inflight_reserve_usd": 0.0,
+      "queued_reserve_usd": 0.0,
+      "exposure_usd": 9.6515925,
+      "attempts_started": 2520,
+      "attempts_settled": 2520,
+      "unresolved_attempts": 0,
+      "stop_reason": null
+    }
+  },
+  "preregistration_sha256": "b95239a03a2c50b0c00f61521c2a90742955b77dc0f428ccaa704e6e404e00de"
+}
