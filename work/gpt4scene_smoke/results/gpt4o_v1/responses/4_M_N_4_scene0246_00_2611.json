@@ -1,0 +1,89 @@
+{
+  "cell_id": "4_M_N_4_scene0246_00_2611",
+  "stage": "4",
+  "config": "M_N_4",
+  "scene_id": "scene0246_00",
+  "qid": 2611,
+  "prompt": "What color pillow is on the bed in front of the dark blue pillow? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0246_00/P_01_0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0246_00/P_11_938.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0246_00/P_22_1971.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0246_00/P_32_2910.jpg"
+  ],
+  "image_sha256": [
+    "a1a65797a31130f17621df723f59d9d9f80648ac3bf5d9acffc0f85c90f21ea8",
+    "0c60cc9e14faa2f2f1d5e3ed316e996f9fb9d4e28ee07d0812444d8df1060ccb",
+    "da4a858f69b78963900a62329940a3a88d509769c3533b7e55672e6aded192fd",
+    "f3352f13afd420d84f33a553ecaf38e7bca8a48300c92b57a0a9fb2f1d8480e6"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "c248279a440cf6186f75b4b52cb7495bdf419df1548a61ed8c2d3d4039b3b177",
+  "status": "ok",
+  "answer": "White",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1069,
+    "completion_tokens": 1,
+    "total_tokens": 1070,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghQkB6UFZ7QGZlB56DreI0zO51pM\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845430,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"White\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1069,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1070,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghQkB6UFZ7QGZlB56DreI0zO51pM",
+    "object": "chat.completion",
+    "created": 1793845430,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "White",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1069,
+      "completion_tokens": 1,
+      "total_tokens": 1070,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 2.934542582999711,
+  "completed_at": "2026-11-05T10:23:51.140+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/4_M_N_4_scene0246_00_2611_01.json"
+}

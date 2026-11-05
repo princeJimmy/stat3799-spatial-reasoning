@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_U_N_4_scene0246_00_2590",
+  "cell_sha256": "0b34eab26e7ba92c5d90e6fffdecff5f6059b61ea81f562d93767790404bcca9",
+  "stage": "4",
+  "config": "U_N_4",
+  "scene_id": "scene0246_00",
+  "qid": 2590,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:23:41.654+08:00",
+  "reserved_nanodollars": 15330000,
+  "reserved_cost_usd": 0.01533,
+  "request_body_sha256": "4bcba0de8b7d52da892a8b45c6bffb308f36446d10a292828adb513ec6f94e19",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1064,
+    "completion_tokens": 12,
+    "total_tokens": 1076,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "The images do not show a bathroom or a white towel.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghQdRvURMXmJyA0tZsLozff49CNh\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845423,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"The images do not show a bathroom or a white towel.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1064,\n    \"completion_tokens\": 12,\n    \"total_tokens\": 1076,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghQdRvURMXmJyA0tZsLozff49CNh",
+    "object": "chat.completion",
+    "created": 1793845423,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "The images do not show a bathroom or a white towel.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1064,
+      "completion_tokens": 12,
+      "total_tokens": 1076,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 2.9866165829998863,
+  "completed_at": "2026-11-05T10:23:44.647+08:00"
+}

@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_U_N_4_scene0316_00_3039",
+  "cell_sha256": "a31a1d999b6294373217ad6a727331ad5327d4af07d55a2b511271e7a3030ff0",
+  "stage": "4",
+  "config": "U_N_4",
+  "scene_id": "scene0316_00",
+  "qid": 3039,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:24:59.959+08:00",
+  "reserved_nanodollars": 15265000,
+  "reserved_cost_usd": 0.015265,
+  "request_body_sha256": "e8ff05448dbfe5f6cb80b5872df0acf0c24074778615a112319a363064d24a7b",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1060,
+    "completion_tokens": 6,
+    "total_tokens": 1066,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "The door is not visible.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghRutiGYBJS47WHY5ZpQ7xvZDwOQ\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845502,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"The door is not visible.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1060,\n    \"completion_tokens\": 6,\n    \"total_tokens\": 1066,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghRutiGYBJS47WHY5ZpQ7xvZDwOQ",
+    "object": "chat.completion",
+    "created": 1793845502,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "The door is not visible.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1060,
+      "completion_tokens": 6,
+      "total_tokens": 1066,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.0080184580001514,
+  "completed_at": "2026-11-05T10:25:02.973+08:00"
+}

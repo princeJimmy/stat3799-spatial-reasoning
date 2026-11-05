@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_M_N_4_scene0426_00_4356",
+  "cell_sha256": "05fcb34c55799261e1db35693772eabe091dac3a55b0f83c88572817697d0f9e",
+  "stage": "4",
+  "config": "M_N_4",
+  "scene_id": "scene0426_00",
+  "qid": 4356,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:28:10.946+08:00",
+  "reserved_nanodollars": 15277500,
+  "reserved_cost_usd": 0.0152775,
+  "request_body_sha256": "4c2a1c954562193b7049418dc7972f151e7606c8173e3611af4cd0e94fb369ab",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1061,
+    "completion_tokens": 7,
+    "total_tokens": 1068,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "The pillows are on a bed.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghUzYlCAPeaeDQ0QjC99U6jAQ6Cj\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845693,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"The pillows are on a bed.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1061,\n    \"completion_tokens\": 7,\n    \"total_tokens\": 1068,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghUzYlCAPeaeDQ0QjC99U6jAQ6Cj",
+    "object": "chat.completion",
+    "created": 1793845693,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "The pillows are on a bed.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1061,
+      "completion_tokens": 7,
+      "total_tokens": 1068,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 2.9824548750002577,
+  "completed_at": "2026-11-05T10:28:13.931+08:00"
+}

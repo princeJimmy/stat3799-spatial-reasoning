@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_M_N_4_scene0432_00_4488",
+  "cell_sha256": "98e81df905fc41d39dc3fec0edab29413df5c2a8469d7b6aabd93d2be82f5cd9",
+  "stage": "4",
+  "config": "M_N_4",
+  "scene_id": "scene0432_00",
+  "qid": 4488,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:28:48.661+08:00",
+  "reserved_nanodollars": 15357500,
+  "reserved_cost_usd": 0.0153575,
+  "request_body_sha256": "4f4ca0d57ae64a9a546fcae22616994dffd586f12842656eec685652c7b014dc",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1068,
+    "completion_tokens": 1,
+    "total_tokens": 1069,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Door",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghVbSNcvyI7aqVvmfU0g6btGJh31\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845731,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Door\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1068,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1069,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghVbSNcvyI7aqVvmfU0g6btGJh31",
+    "object": "chat.completion",
+    "created": 1793845731,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Door",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1068,
+      "completion_tokens": 1,
+      "total_tokens": 1069,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.104831790999924,
+  "completed_at": "2026-11-05T10:28:51.771+08:00"
+}

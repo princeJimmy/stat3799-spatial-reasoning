@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_U_N_4_scene0382_00_3908",
+  "cell_sha256": "7b35ebb2ba1df66532577198eb23d69e67f6de160e1fb94dfb6f04622e690333",
+  "stage": "4",
+  "config": "U_N_4",
+  "scene_id": "scene0382_00",
+  "qid": 3908,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:26:26.245+08:00",
+  "reserved_nanodollars": 15282500,
+  "reserved_cost_usd": 0.0152825,
+  "request_body_sha256": "39604a6676d9d460ee61acfa48cba68c4ce446e29e13f61737ba2f68934122d1",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1060,
+    "completion_tokens": 4,
+    "total_tokens": 1064,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "On the floor.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghTI46yyND6nkvr4qRRmZB4wd0di\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845588,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"On the floor.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1060,\n    \"completion_tokens\": 4,\n    \"total_tokens\": 1064,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghTI46yyND6nkvr4qRRmZB4wd0di",
+    "object": "chat.completion",
+    "created": 1793845588,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "On the floor.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1060,
+      "completion_tokens": 4,
+      "total_tokens": 1064,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 2.919417666999834,
+  "completed_at": "2026-11-05T10:26:29.169+08:00"
+}

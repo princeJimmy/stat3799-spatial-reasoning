@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_M_N_4_scene0221_00_2241",
+  "cell_sha256": "482ef74856901cd89922c402c18e1dcc1f0991902a45fcf3f5ee433475d9fa32",
+  "stage": "4",
+  "config": "M_N_4",
+  "scene_id": "scene0221_00",
+  "qid": 2241,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:22:06.202+08:00",
+  "reserved_nanodollars": 15355000,
+  "reserved_cost_usd": 0.015355,
+  "request_body_sha256": "2f60ee3b34b0ae113c0defd23cb9108c706b47575d59d12fc2ed5e0f9d99431a",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_d44a43dee5",
+  "usage": {
+    "prompt_tokens": 1068,
+    "completion_tokens": 1,
+    "total_tokens": 1069,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Wood",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghP6SAfjk2llY2yVpBOM9nh3BoyL\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845328,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Wood\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1068,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1069,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_d44a43dee5\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghP6SAfjk2llY2yVpBOM9nh3BoyL",
+    "object": "chat.completion",
+    "created": 1793845328,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Wood",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1068,
+      "completion_tokens": 1,
+      "total_tokens": 1069,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_d44a43dee5"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.1580099580000933,
+  "completed_at": "2026-11-05T10:22:09.368+08:00"
+}

@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_M_N_4_scene0342_00_3234",
+  "cell_sha256": "c50a5629bfa8772fe93fbc8f5f15e4be3a67e66b7fa1d777ada42f482d1ff14c",
+  "stage": "4",
+  "config": "M_N_4",
+  "scene_id": "scene0342_00",
+  "qid": 3234,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:25:37.700+08:00",
+  "reserved_nanodollars": 15320000,
+  "reserved_cost_usd": 0.01532,
+  "request_body_sha256": "63689c0204cb7bdc7e870e9705cd86617b00289332dab8789757801756693b2f",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1065,
+    "completion_tokens": 6,
+    "total_tokens": 1071,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Chair with a writing tablet.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghSVbe7n77XlR82amocdHAYS4Xdl\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845539,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Chair with a writing tablet.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1065,\n    \"completion_tokens\": 6,\n    \"total_tokens\": 1071,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghSVbe7n77XlR82amocdHAYS4Xdl",
+    "object": "chat.completion",
+    "created": 1793845539,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Chair with a writing tablet.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1065,
+      "completion_tokens": 6,
+      "total_tokens": 1071,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 2.939713041000232,
+  "completed_at": "2026-11-05T10:25:40.645+08:00"
+}

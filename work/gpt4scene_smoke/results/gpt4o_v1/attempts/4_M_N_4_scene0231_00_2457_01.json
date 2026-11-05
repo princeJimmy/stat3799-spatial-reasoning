@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_M_N_4_scene0231_00_2457",
+  "cell_sha256": "cc8cbc4b3e7fb6bab8aca74da100e029703d792e11427f86b76534cc57d6a9ce",
+  "stage": "4",
+  "config": "M_N_4",
+  "scene_id": "scene0231_00",
+  "qid": 2457,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:22:46.995+08:00",
+  "reserved_nanodollars": 15410000,
+  "reserved_cost_usd": 0.01541,
+  "request_body_sha256": "b043e220167061881d8bd17c302c4cc62adc30a9ce5f0e60272d6e97fa79069e",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1073,
+    "completion_tokens": 1,
+    "total_tokens": 1074,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Books",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghPl42UG9e3GcucOsLraITnDyjbH\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845369,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Books\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1073,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1074,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghPl42UG9e3GcucOsLraITnDyjbH",
+    "object": "chat.completion",
+    "created": 1793845369,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Books",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1073,
+      "completion_tokens": 1,
+      "total_tokens": 1074,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.1868222080001942,
+  "completed_at": "2026-11-05T10:22:50.188+08:00"
+}

@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_U_N_4_scene0307_00_2996",
+  "cell_sha256": "901809ea756e42331aa5a11f53173ab67be000d4af50ef796a8d174c1d0e8dcd",
+  "stage": "4",
+  "config": "U_N_4",
+  "scene_id": "scene0307_00",
+  "qid": 2996,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:24:53.092+08:00",
+  "reserved_nanodollars": 15290000,
+  "reserved_cost_usd": 0.01529,
+  "request_body_sha256": "9657b3d6c3958039170ddd4bd665b9e52c930ba7dd2c0bbe1e27f7c9f1925dba",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1063,
+    "completion_tokens": 10,
+    "total_tokens": 1073,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "The door is to the right of the sink.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghRnPTjFxPmYO8QgVi33Lm5Ok7I7\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845495,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"The door is to the right of the sink.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1063,\n    \"completion_tokens\": 10,\n    \"total_tokens\": 1073,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghRnPTjFxPmYO8QgVi33Lm5Ok7I7",
+    "object": "chat.completion",
+    "created": 1793845495,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "The door is to the right of the sink.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1063,
+      "completion_tokens": 10,
+      "total_tokens": 1073,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.204169292000188,
+  "completed_at": "2026-11-05T10:24:56.300+08:00"
+}

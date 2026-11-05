@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_M_N_4_scene0435_00_4598",
+  "cell_sha256": "670cab70d747e0386d065c5178597b5724ea4256d829af13e8b4fee9e2fe103b",
+  "stage": "4",
+  "config": "M_N_4",
+  "scene_id": "scene0435_00",
+  "qid": 4598,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:29:26.421+08:00",
+  "reserved_nanodollars": 15290000,
+  "reserved_cost_usd": 0.01529,
+  "request_body_sha256": "d7e2dddfe5c8fcb707f97dc4166271cc04122684996a894e25e2632f5b5e0473",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_4c910a9acf",
+  "usage": {
+    "prompt_tokens": 1061,
+    "completion_tokens": 2,
+    "total_tokens": 1063,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Bathtub",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghWCcVoaB2hSbfk7aIq8RSGUMGaK\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845768,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Bathtub\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1061,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1063,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_4c910a9acf\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghWCcVoaB2hSbfk7aIq8RSGUMGaK",
+    "object": "chat.completion",
+    "created": 1793845768,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Bathtub",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1061,
+      "completion_tokens": 2,
+      "total_tokens": 1063,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_4c910a9acf"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 2.9607237919999534,
+  "completed_at": "2026-11-05T10:29:29.386+08:00"
+}

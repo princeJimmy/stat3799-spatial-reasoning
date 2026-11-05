@@ -1,0 +1,89 @@
+{
+  "cell_id": "4_M_N_4_scene0435_00_4501",
+  "stage": "4",
+  "config": "M_N_4",
+  "scene_id": "scene0435_00",
+  "qid": 4501,
+  "prompt": "Where is the black chair closest to the viewer? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0435_00/P_01_0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0435_00/P_11_1038.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0435_00/P_22_2181.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0435_00/P_32_3220.jpg"
+  ],
+  "image_sha256": [
+    "cd0b239418a851c3fb633104560b802113be6e9fb61e74d6bb3a0dd8caa62123",
+    "504c8b12315d417a5f266e59f5f99d56597b9a7475c250d561e902bad1d9e576",
+    "1b644bc182bcc3dadde5cd4fe360e00a585ec51832f056dc0984e7348d113ce1",
+    "4f90ab946464b6e9225bde79e5abfd487d6dbe5fd02601f2861cdefb91d0af41"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "881e8709b98908d34d35379e146f8a37acc9459e07b7d14b3b8b27d3447edd96",
+  "status": "ok",
+  "answer": "First image",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_4c910a9acf",
+  "usage": {
+    "prompt_tokens": 1064,
+    "completion_tokens": 2,
+    "total_tokens": 1066,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghVhr8CL6LhCpminBnKbcZUrX5a7\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845737,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"First image\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1064,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1066,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_4c910a9acf\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghVhr8CL6LhCpminBnKbcZUrX5a7",
+    "object": "chat.completion",
+    "created": 1793845737,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "First image",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1064,
+      "completion_tokens": 2,
+      "total_tokens": 1066,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_4c910a9acf"
+  },
+  "http_status": 200,
+  "latency_seconds": 3.2792207079996842,
+  "completed_at": "2026-11-05T10:28:58.312+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/4_M_N_4_scene0435_00_4501_01.json"
+}

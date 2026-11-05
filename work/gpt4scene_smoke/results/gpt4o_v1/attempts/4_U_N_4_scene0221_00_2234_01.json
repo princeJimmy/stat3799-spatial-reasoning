@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_U_N_4_scene0221_00_2234",
+  "cell_sha256": "ce76019391bae9769babeeb2d4a3e74bbe20c119b12c6a936b06a1ff8cb14689",
+  "stage": "4",
+  "config": "U_N_4",
+  "scene_id": "scene0221_00",
+  "qid": 2234,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:22:02.348+08:00",
+  "reserved_nanodollars": 15325000,
+  "reserved_cost_usd": 0.015325,
+  "request_body_sha256": "6a107451dd80576e964baeb80e7bad2beba00ddc816ea7b0b2be0765a2bb65be",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1066,
+    "completion_tokens": 2,
+    "total_tokens": 1068,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Bathroom sink",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghP3F1aHW9sy9fq0p0YJ1JMWhShr\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845325,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Bathroom sink\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1066,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1068,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghP3F1aHW9sy9fq0p0YJ1JMWhShr",
+    "object": "chat.completion",
+    "created": 1793845325,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Bathroom sink",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1066,
+      "completion_tokens": 2,
+      "total_tokens": 1068,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.8228545419997317,
+  "completed_at": "2026-11-05T10:22:06.178+08:00"
+}

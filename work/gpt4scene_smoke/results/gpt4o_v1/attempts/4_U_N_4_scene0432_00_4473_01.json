@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_U_N_4_scene0432_00_4473",
+  "cell_sha256": "fb8aec893f7c355abf682f3608e4b519c7d12d1f060cbf2006066b0e347f0246",
+  "stage": "4",
+  "config": "U_N_4",
+  "scene_id": "scene0432_00",
+  "qid": 4473,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:28:42.018+08:00",
+  "reserved_nanodollars": 15310000,
+  "reserved_cost_usd": 0.01531,
+  "request_body_sha256": "84619cb91f2da03c3b17d0463ef14a13a8bb1fae5a863ca0d42c60913f5ddd72",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_4c910a9acf",
+  "usage": {
+    "prompt_tokens": 1063,
+    "completion_tokens": 5,
+    "total_tokens": 1068,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Chair with circular pattern.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghVUSIjqs92oMb4zIfpzVtmFMSNa\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845724,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Chair with circular pattern.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1063,\n    \"completion_tokens\": 5,\n    \"total_tokens\": 1068,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_4c910a9acf\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghVUSIjqs92oMb4zIfpzVtmFMSNa",
+    "object": "chat.completion",
+    "created": 1793845724,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Chair with circular pattern.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1063,
+      "completion_tokens": 5,
+      "total_tokens": 1068,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_4c910a9acf"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.2564805829997567,
+  "completed_at": "2026-11-05T10:28:45.281+08:00"
+}

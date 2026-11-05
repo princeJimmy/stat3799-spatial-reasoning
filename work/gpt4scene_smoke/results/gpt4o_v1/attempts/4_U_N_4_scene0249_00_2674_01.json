@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_U_N_4_scene0249_00_2674",
+  "cell_sha256": "ec4526f1a1c6441572cc6b23d99e2e4a219e2e0fcfad81dd48213374ec8844d2",
+  "stage": "4",
+  "config": "U_N_4",
+  "scene_id": "scene0249_00",
+  "qid": 2674,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:24:00.850+08:00",
+  "reserved_nanodollars": 15375000,
+  "reserved_cost_usd": 0.015375,
+  "request_body_sha256": "8a316abcd602c33c60e9087d9f5271a1b246537c0e2dd256ddde4fd060f738d1",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_4c910a9acf",
+  "usage": {
+    "prompt_tokens": 1070,
+    "completion_tokens": 2,
+    "total_tokens": 1072,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Small table",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghQxQJFNNt1plhP9acXbskaDYNlY\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845443,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Small table\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1070,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1072,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_4c910a9acf\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghQxQJFNNt1plhP9acXbskaDYNlY",
+    "object": "chat.completion",
+    "created": 1793845443,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Small table",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1070,
+      "completion_tokens": 2,
+      "total_tokens": 1072,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_4c910a9acf"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.209717458999876,
+  "completed_at": "2026-11-05T10:24:04.065+08:00"
+}

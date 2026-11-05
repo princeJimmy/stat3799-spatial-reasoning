@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_U_N_4_scene0406_00_4037",
+  "cell_sha256": "0b3982d85729c863489f29eef12fd2ce57b83fd8a71ba7d5b34a6c0543939528",
+  "stage": "4",
+  "config": "U_N_4",
+  "scene_id": "scene0406_00",
+  "qid": 4037,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:26:57.633+08:00",
+  "reserved_nanodollars": 15280000,
+  "reserved_cost_usd": 0.01528,
+  "request_body_sha256": "d5fe0ad238236757a85e68da53fa7426d00f5fc79fa09cb5a9a8a868ea95da79",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1060,
+    "completion_tokens": 1,
+    "total_tokens": 1061,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Bathroom",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghToBOgSxo67sf8HH1f2yfmVdS1M\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845620,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Bathroom\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1060,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1061,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghToBOgSxo67sf8HH1f2yfmVdS1M",
+    "object": "chat.completion",
+    "created": 1793845620,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Bathroom",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1060,
+      "completion_tokens": 1,
+      "total_tokens": 1061,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.1599505839999438,
+  "completed_at": "2026-11-05T10:27:00.798+08:00"
+}

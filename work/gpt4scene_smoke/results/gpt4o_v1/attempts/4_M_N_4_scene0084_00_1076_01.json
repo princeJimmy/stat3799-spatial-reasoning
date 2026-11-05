@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_M_N_4_scene0084_00_1076",
+  "cell_sha256": "bcd5afb82b51ab97358a2c50a1370c1cc2432567d2ff6d2751713e3ef83b4319",
+  "stage": "4",
+  "config": "M_N_4",
+  "scene_id": "scene0084_00",
+  "qid": 1076,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:18:01.395+08:00",
+  "reserved_nanodollars": 15370000,
+  "reserved_cost_usd": 0.01537,
+  "request_body_sha256": "2f1714d49b0c890f18d1f5f9def2be23ec9094a02871324f23bab3438e520d6c",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1067,
+    "completion_tokens": 4,
+    "total_tokens": 1071,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "On the counter.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghL9aatjagTWOyJ0Tk08n5yp532Z\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845083,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"On the counter.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1067,\n    \"completion_tokens\": 4,\n    \"total_tokens\": 1071,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghL9aatjagTWOyJ0Tk08n5yp532Z",
+    "object": "chat.completion",
+    "created": 1793845083,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "On the counter.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1067,
+      "completion_tokens": 4,
+      "total_tokens": 1071,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 2.8187772910000604,
+  "completed_at": "2026-11-05T10:18:04.218+08:00"
+}

@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_M_N_4_scene0231_00_2376",
+  "cell_sha256": "fd1be6a6f5b0353c0d7d2a5a1ceea7efe8a5d49254ae870ede5ab0682ff89553",
+  "stage": "4",
+  "config": "M_N_4",
+  "scene_id": "scene0231_00",
+  "qid": 2376,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:22:16.126+08:00",
+  "reserved_nanodollars": 15280000,
+  "reserved_cost_usd": 0.01528,
+  "request_body_sha256": "2e7a5aa6efd31d2b1c2024f9df6ca7039eb3f77ecf64b5d885e0750e22f03f25",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1060,
+    "completion_tokens": 7,
+    "total_tokens": 1067,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Kitchen cabinet is above the countertop.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghPHIx7SWjJYyXkQoTKWwRqm2o2F\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845339,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Kitchen cabinet is above the countertop.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1060,\n    \"completion_tokens\": 7,\n    \"total_tokens\": 1067,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghPHIx7SWjJYyXkQoTKWwRqm2o2F",
+    "object": "chat.completion",
+    "created": 1793845339,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Kitchen cabinet is above the countertop.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1060,
+      "completion_tokens": 7,
+      "total_tokens": 1067,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 4.546742125000037,
+  "completed_at": "2026-11-05T10:22:20.677+08:00"
+}

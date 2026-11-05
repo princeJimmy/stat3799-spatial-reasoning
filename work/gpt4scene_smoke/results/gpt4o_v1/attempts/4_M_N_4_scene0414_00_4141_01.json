@@ -1,0 +1,74 @@
+{
+  "cell_id": "4_M_N_4_scene0414_00_4141",
+  "cell_sha256": "5622286e1ca8ebef183d769b4266ad7e10e8f89feebcebc9ec06f833a6579eb0",
+  "stage": "4",
+  "config": "M_N_4",
+  "scene_id": "scene0414_00",
+  "qid": 4141,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:27:08.447+08:00",
+  "reserved_nanodollars": 15340000,
+  "reserved_cost_usd": 0.01534,
+  "request_body_sha256": "e961b36846cdd0d5657466377c57a711bdebb4c21f08a6738d0ec8c377b4f18c",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1066,
+    "completion_tokens": 2,
+    "total_tokens": 1068,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Backpack",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghTynj6le5OjKgTGXR7HOD9mCSxR\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845630,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Backpack\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1066,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1068,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghTynj6le5OjKgTGXR7HOD9mCSxR",
+    "object": "chat.completion",
+    "created": 1793845630,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Backpack",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1066,
+      "completion_tokens": 2,
+      "total_tokens": 1068,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.050055291999797,
+  "completed_at": "2026-11-05T10:27:11.503+08:00"
+}
