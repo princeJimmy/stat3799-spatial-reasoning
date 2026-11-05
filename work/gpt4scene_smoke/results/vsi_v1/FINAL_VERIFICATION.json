@@ -1,0 +1,47 @@
+{
+  "verified_at": "2026-11-06T01:35:28.224855+08:00",
+  "states": {
+    "pilot": {
+      "ok": 100
+    },
+    "test": {
+      "ok": 4829,
+      "transport_failure": 1
+    }
+  },
+  "actual_attempts": 5071,
+  "attempt_errors": {
+    "ConnectionError": 126,
+    "ReadTimeout": 13,
+    "SSLError": 3
+  },
+  "unresolved_attempts": 0,
+  "pytest": {
+    "initial_vsi_suite": 22,
+    "isolated_file_count": 49,
+    "passed": 403,
+    "subtests": 276
+  },
+  "frozen_sources_images_and_request_plans_verified": true,
+  "prohibited_tracked_files": 0,
+  "scoring_commit": "4e2eb3c926a8b1038b44b4f120e91f6eebf60171",
+  "budget": {
+    "updated_at": "2026-11-05T17:29:49.756248+00:00",
+    "budget_cny": 40,
+    "reserved_cny": 14.362758,
+    "budget_exposure_cny": 14.362758,
+    "original_cumulative_reservation_cny": 32.194799,
+    "known_settled_cny": 13.403163,
+    "uncertain_reserve_cny": 0.959595,
+    "uncertain_includes_inflight": true,
+    "completed_uncertain_reserve_cny": 0.959595,
+    "inflight_worst_case_cny": 0.0,
+    "inflight_attempts": 0,
+    "attempts_started": 5071,
+    "stop_reason": null,
+    "input_cny_per_million": 1,
+    "output_cny_per_million": 10,
+    "model": "qwen3-vl-plus"
+  },
+  "statistical_outputs_unchanged": true
+}
