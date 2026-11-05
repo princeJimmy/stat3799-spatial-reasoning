@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0084_00_983",
+  "cell_sha256": "3e9d054db1d8441b743ff6e0225f157794f0d731ab098d2b6555f1b95f8f7000",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0084_00",
+  "qid": 983,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:48:54.527+08:00",
+  "reserved_nanodollars": 18905000,
+  "reserved_cost_usd": 0.018905,
+  "request_body_sha256": "9c0c239813d0c835f01c5d9b68e8d27e23d2810cd1018619d0b9c72a1457cc32",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1316,
+    "completion_tokens": 2,
+    "total_tokens": 1318,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Left room",
+  "raw_response": "{\n  \"id\": \"chatcmpl-Eghp2uS2ge0kk3jSFWLM2L7FoHcO8\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846936,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Left room\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1316,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1318,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-Eghp2uS2ge0kk3jSFWLM2L7FoHcO8",
+    "object": "chat.completion",
+    "created": 1793846936,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Left room",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1316,
+      "completion_tokens": 2,
+      "total_tokens": 1318,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.2279855420001695,
+  "completed_at": "2026-11-05T10:48:57.758+08:00"
+}

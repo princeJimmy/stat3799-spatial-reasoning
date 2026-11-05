@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0208_00_2143",
+  "cell_sha256": "26a4b444abd9939bb7d5f24b326fec80fc8996905232b2ba53baa335e9c8e87c",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0208_00",
+  "qid": 2143,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:51:10.952+08:00",
+  "reserved_nanodollars": 17195000,
+  "reserved_cost_usd": 0.017195,
+  "request_body_sha256": "0897d8f63818952f5588c814ecacde9b5ea52c94ddeb2d90a95b3f99827110a0",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1316,
+    "completion_tokens": 2,
+    "total_tokens": 1318,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Bookshelf",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghrFDJU0AMS7jmw8pKUZ8KxDgIq3\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847073,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Bookshelf\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1316,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1318,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghrFDJU0AMS7jmw8pKUZ8KxDgIq3",
+    "object": "chat.completion",
+    "created": 1793847073,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Bookshelf",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1316,
+      "completion_tokens": 2,
+      "total_tokens": 1318,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.4333337079997364,
+  "completed_at": "2026-11-05T10:51:14.389+08:00"
+}

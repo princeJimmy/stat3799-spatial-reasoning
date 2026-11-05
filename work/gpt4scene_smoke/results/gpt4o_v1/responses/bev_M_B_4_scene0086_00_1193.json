@@ -1,0 +1,91 @@
+{
+  "cell_id": "bev_M_B_4_scene0086_00_1193",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0086_00",
+  "qid": 1193,
+  "prompt": "What is above the sink? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0086_00/P_00_scene0086_00_3D_with_text.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0086_00/P_01_0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0086_00/P_11_453.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0086_00/P_22_951.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0086_00/P_32_1404.jpg"
+  ],
+  "image_sha256": [
+    "700bde22f49d388d09e5fd91b01a205a3977b38b3a9a1047ec942cd7de87af87",
+    "9c642e6d60f39b804f1ade6b1201ff7fbe15969bc7beffd12d9c0f8ce4e793f3",
+    "5d84104606ac906587480c156298245ff87cee16f22fcdc3ff9a803b8b0646ba",
+    "c32f14b640e14f5b78bd96d3a3871503129132eb50268de63c52780778f63037",
+    "9d8c8dee7fbcc356098004879dd069cd224d5fbc09538a7ea0ca520eec22db14"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "0c3cc0a2f3464e5a3d4d398d80617c2fdcdbca5b6a8285ec25bc30c63c6bd440",
+  "status": "ok",
+  "answer": "Soap dispenser",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1315,
+    "completion_tokens": 2,
+    "total_tokens": 1317,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghpagXySOlzNpgd3NArEgYue3ZF9\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846970,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Soap dispenser\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1315,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1317,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghpagXySOlzNpgd3NArEgYue3ZF9",
+    "object": "chat.completion",
+    "created": 1793846970,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Soap dispenser",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1315,
+      "completion_tokens": 2,
+      "total_tokens": 1317,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 3.5064824999999473,
+  "completed_at": "2026-11-05T10:49:31.565+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/bev_M_B_4_scene0086_00_1193_01.json"
+}

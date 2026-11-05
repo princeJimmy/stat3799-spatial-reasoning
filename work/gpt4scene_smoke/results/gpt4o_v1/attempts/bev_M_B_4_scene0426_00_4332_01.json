@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0426_00_4332",
+  "cell_sha256": "0b10691e5aa0230f7f8e0f1e7969c8c13ca4fe9c05d4964392eaaf758d3a2210",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0426_00",
+  "qid": 4332,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:54:26.115+08:00",
+  "reserved_nanodollars": 17382500,
+  "reserved_cost_usd": 0.0173825,
+  "request_body_sha256": "f4af492f3d33b4877cdc6e79997350e23e510c334235d5a945708511c566fd11",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1331,
+    "completion_tokens": 1,
+    "total_tokens": 1332,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Keyboard",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghuOnHjra6nEalo0eOG3KVp6ikSf\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847268,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Keyboard\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1331,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1332,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghuOnHjra6nEalo0eOG3KVp6ikSf",
+    "object": "chat.completion",
+    "created": 1793847268,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Keyboard",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1331,
+      "completion_tokens": 1,
+      "total_tokens": 1332,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.3114470000000438,
+  "completed_at": "2026-11-05T10:54:29.432+08:00"
+}

@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0277_00_2877",
+  "cell_sha256": "60e2e1334f7f7c60c877acf9964f2fa37e72080a4bdec8a6fd1170d7381cfeed",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0277_00",
+  "qid": 2877,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:52:41.343+08:00",
+  "reserved_nanodollars": 18080000,
+  "reserved_cost_usd": 0.01808,
+  "request_body_sha256": "1d41a595a8c4777fbd1992cbe376fc3d34e09a706776d66b975e36aef6391f8d",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1320,
+    "completion_tokens": 2,
+    "total_tokens": 1322,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Wheels",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghshlUaghT18Dh9zgFEeGCmjwVaA\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847163,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Wheels\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1320,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1322,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghshlUaghT18Dh9zgFEeGCmjwVaA",
+    "object": "chat.completion",
+    "created": 1793847163,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Wheels",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1320,
+      "completion_tokens": 2,
+      "total_tokens": 1322,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.06009025000003,
+  "completed_at": "2026-11-05T10:52:44.408+08:00"
+}

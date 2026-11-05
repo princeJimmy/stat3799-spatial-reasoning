@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0084_00_1088",
+  "cell_sha256": "11646d77bd871d7688d325d1228628e52a65c793482d58fea9fc4d0fb6046921",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0084_00",
+  "qid": 1088,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:49:14.106+08:00",
+  "reserved_nanodollars": 18885000,
+  "reserved_cost_usd": 0.018885,
+  "request_body_sha256": "8f41e5f902c559e4aefd40dae2070e1ff6d2cce23d64c361634bdc629c335d23",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1315,
+    "completion_tokens": 2,
+    "total_tokens": 1317,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Toilet",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghpMArJwUDhe85Rxk4t2myJW2eAn\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846956,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Toilet\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1315,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1317,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghpMArJwUDhe85Rxk4t2myJW2eAn",
+    "object": "chat.completion",
+    "created": 1793846956,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Toilet",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1315,
+      "completion_tokens": 2,
+      "total_tokens": 1317,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.036634916999901,
+  "completed_at": "2026-11-05T10:49:17.148+08:00"
+}

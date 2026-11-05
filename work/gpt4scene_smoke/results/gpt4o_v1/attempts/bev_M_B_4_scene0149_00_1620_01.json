@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0149_00_1620",
+  "cell_sha256": "aa12bd8b945ae5672e3fa680f0a27cbb615836a3adbadf64b9e77e42ca146599",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0149_00",
+  "qid": 1620,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:50:13.658+08:00",
+  "reserved_nanodollars": 18055000,
+  "reserved_cost_usd": 0.018055,
+  "request_body_sha256": "c0dbc768e734fcee7c3fff21a6b21495e419deacac31c92f3a2bacd462b8cea2",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1318,
+    "completion_tokens": 3,
+    "total_tokens": 1321,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Refrigerator",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghqKimeooObA1YpYzjZXZIPFXhYo\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847016,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Refrigerator\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1318,\n    \"completion_tokens\": 3,\n    \"total_tokens\": 1321,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghqKimeooObA1YpYzjZXZIPFXhYo",
+    "object": "chat.completion",
+    "created": 1793847016,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Refrigerator",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 3,
+      "total_tokens": 1321,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.5542842499999097,
+  "completed_at": "2026-11-05T10:50:17.218+08:00"
+}

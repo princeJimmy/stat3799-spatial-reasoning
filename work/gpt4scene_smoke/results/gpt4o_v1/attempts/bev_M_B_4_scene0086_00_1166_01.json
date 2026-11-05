@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0086_00_1166",
+  "cell_sha256": "2c5cb79f30f2de53aa937f42ab4d4dcaa7832729e490467a1c43c670d923148c",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0086_00",
+  "qid": 1166,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:49:24.663+08:00",
+  "reserved_nanodollars": 18887500,
+  "reserved_cost_usd": 0.0188875,
+  "request_body_sha256": "76b4dc8ac56b1cc2e7fe5bbed9ec9f3b30b3626f57b8ab6c9c5e1a122735789f",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1315,
+    "completion_tokens": 4,
+    "total_tokens": 1319,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Near the sinks.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghpW3nkuhcKG2VGumcaLwBdPsdmI\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846966,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Near the sinks.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1315,\n    \"completion_tokens\": 4,\n    \"total_tokens\": 1319,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghpW3nkuhcKG2VGumcaLwBdPsdmI",
+    "object": "chat.completion",
+    "created": 1793846966,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Near the sinks.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1315,
+      "completion_tokens": 4,
+      "total_tokens": 1319,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.129315041999689,
+  "completed_at": "2026-11-05T10:49:27.797+08:00"
+}

@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0064_00_762",
+  "cell_sha256": "5b4dfc267cb43e5966f97e33a14f4e540f192bb6a5f9c0432c7d7b1ad3b364b4",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0064_00",
+  "qid": 762,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:48:15.112+08:00",
+  "reserved_nanodollars": 18945000,
+  "reserved_cost_usd": 0.018945,
+  "request_body_sha256": "24510b2bd2a11734d518642553306bcb1a02625a06937b9e189f4a01ba53aa64",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1321,
+    "completion_tokens": 3,
+    "total_tokens": 1324,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Brown armchair",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghoRhIpziMPe6Cre6eExTxLJwWWY\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846899,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Brown armchair\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1321,\n    \"completion_tokens\": 3,\n    \"total_tokens\": 1324,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghoRhIpziMPe6Cre6eExTxLJwWWY",
+    "object": "chat.completion",
+    "created": 1793846899,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Brown armchair",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1321,
+      "completion_tokens": 3,
+      "total_tokens": 1324,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 4.906274375000066,
+  "completed_at": "2026-11-05T10:48:20.023+08:00"
+}

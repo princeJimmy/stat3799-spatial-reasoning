@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0086_00_1140",
+  "cell_sha256": "2821f3d339811f8c637ca8643b5f5d298bf7b9562ee16575bb53dfc7e5c21a30",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0086_00",
+  "qid": 1140,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:49:21.162+08:00",
+  "reserved_nanodollars": 18947500,
+  "reserved_cost_usd": 0.0189475,
+  "request_body_sha256": "8f57357e9b4cda9da5c0609310d6ecd8f437d853b6641f1911c93e15bd0b7f22",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1321,
+    "completion_tokens": 3,
+    "total_tokens": 1324,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Paper towel dispenser",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghpTzByAWNJYGgMHliuVNHBpZ1J0\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846963,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Paper towel dispenser\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1321,\n    \"completion_tokens\": 3,\n    \"total_tokens\": 1324,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghpTzByAWNJYGgMHliuVNHBpZ1J0",
+    "object": "chat.completion",
+    "created": 1793846963,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Paper towel dispenser",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1321,
+      "completion_tokens": 3,
+      "total_tokens": 1324,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.4550097500004995,
+  "completed_at": "2026-11-05T10:49:24.622+08:00"
+}

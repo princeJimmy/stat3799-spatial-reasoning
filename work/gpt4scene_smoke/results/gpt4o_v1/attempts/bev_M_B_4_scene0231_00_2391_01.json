@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0231_00_2391",
+  "cell_sha256": "b522c5ade24f910fe7698e9b0fb754c9f0333068bd4215de21f838a97b4e10dd",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0231_00",
+  "qid": 2391,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:51:32.398+08:00",
+  "reserved_nanodollars": 18047500,
+  "reserved_cost_usd": 0.0180475,
+  "request_body_sha256": "10db5bdb0adb673782adf57dac00a8a6e4041b6beca68bb2e648eb2237f9ce0b",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1317,
+    "completion_tokens": 2,
+    "total_tokens": 1319,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Living room",
+  "raw_response": "{\n  \"id\": \"chatcmpl-Eghra6ZVbt6v5uLYCrJugbH8vL8E6\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847094,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Living room\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1317,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1319,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-Eghra6ZVbt6v5uLYCrJugbH8vL8E6",
+    "object": "chat.completion",
+    "created": 1793847094,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Living room",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1317,
+      "completion_tokens": 2,
+      "total_tokens": 1319,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.252245541000775,
+  "completed_at": "2026-11-05T10:51:35.655+08:00"
+}

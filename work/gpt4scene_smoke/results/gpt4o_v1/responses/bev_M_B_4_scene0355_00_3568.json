@@ -1,0 +1,91 @@
+{
+  "cell_id": "bev_M_B_4_scene0355_00_3568",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0355_00",
+  "qid": 3568,
+  "prompt": "What colors are on the fabric of a chair? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0355_00/P_00_scene0355_00_3D_with_text.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0355_00/P_01_0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0355_00/P_11_361.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0355_00/P_22_760.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0355_00/P_32_1121.jpg"
+  ],
+  "image_sha256": [
+    "6ed7c37458666cfe5f185e159c044ed4d86d16a011b31dd23aac3d5b570bfa2d",
+    "08f92567ebc2d9b2e9e2216d0d460c81e3b1b03b342f07a994f0fbc5220e2351",
+    "c905922b389e5c36587bf5dc8c4b6a0a1d797a69642bef176d67141cc860bc0e",
+    "9ba496cdba2d666f4c836396d549825d7821a1340ea678ddc839c72bcb6c6d1b",
+    "8291098014f39c680696ac58016a15f998c846ccc16a2b56fbc3cf90e504c870"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "6791ef2125dff100ea3fe7805f91214413447a763b2bec4ef6c42cd5210695c0",
+  "status": "ok",
+  "answer": "Brown and beige.",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1319,
+    "completion_tokens": 4,
+    "total_tokens": 1323,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghtP70V9JvXM0Qlwyx2XaIBI4U5P\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847207,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Brown and beige.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1319,\n    \"completion_tokens\": 4,\n    \"total_tokens\": 1323,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghtP70V9JvXM0Qlwyx2XaIBI4U5P",
+    "object": "chat.completion",
+    "created": 1793847207,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Brown and beige.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1319,
+      "completion_tokens": 4,
+      "total_tokens": 1323,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 3.672100292000323,
+  "completed_at": "2026-11-05T10:53:28.430+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/bev_M_B_4_scene0355_00_3568_01.json"
+}

@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0169_00_1826",
+  "cell_sha256": "33954241ab827dde2989a84fc410e4c16ceaab74ac9563f2f60d832389ee9534",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0169_00",
+  "qid": 1826,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:50:40.291+08:00",
+  "reserved_nanodollars": 17270000,
+  "reserved_cost_usd": 0.01727,
+  "request_body_sha256": "09bb35546f91c2ec8c03a3b23c440024fa70dbda2bf3fa9eedaf0b8dad5d665d",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1321,
+    "completion_tokens": 4,
+    "total_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Near the wall.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghqlBBcCFtybrMDtvBWz3PXa3xIA\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847043,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Near the wall.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1321,\n    \"completion_tokens\": 4,\n    \"total_tokens\": 1325,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghqlBBcCFtybrMDtvBWz3PXa3xIA",
+    "object": "chat.completion",
+    "created": 1793847043,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Near the wall.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1321,
+      "completion_tokens": 4,
+      "total_tokens": 1325,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 4.328504666999834,
+  "completed_at": "2026-11-05T10:50:44.623+08:00"
+}

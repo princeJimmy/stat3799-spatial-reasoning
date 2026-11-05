@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0088_00_1214",
+  "cell_sha256": "04454f0b1802e337d9064ff2da6d6963842143527d15ed6e4e5a5a7f58a6018b",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0088_00",
+  "qid": 1214,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:49:31.739+08:00",
+  "reserved_nanodollars": 17182500,
+  "reserved_cost_usd": 0.0171825,
+  "request_body_sha256": "d426f3dc96eea2a10c9355ad540dd197324029e95fcb348f7290b66f7c807e68",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1316,
+    "completion_tokens": 1,
+    "total_tokens": 1317,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Glass",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghpelgHw4TTFi4mSbwFOJMUYJddj\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846974,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Glass\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1316,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1317,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghpelgHw4TTFi4mSbwFOJMUYJddj",
+    "object": "chat.completion",
+    "created": 1793846974,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Glass",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1316,
+      "completion_tokens": 1,
+      "total_tokens": 1317,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.0244586660001005,
+  "completed_at": "2026-11-05T10:49:34.768+08:00"
+}

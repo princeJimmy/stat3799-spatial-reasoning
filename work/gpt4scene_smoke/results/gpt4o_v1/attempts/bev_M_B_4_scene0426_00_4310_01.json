@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0426_00_4310",
+  "cell_sha256": "5733ab91a7104b5f4ce0c5f2d143ffa535fc4be2db0e0bc24e873f97c57cffd5",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0426_00",
+  "qid": 4310,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:54:22.649+08:00",
+  "reserved_nanodollars": 17272500,
+  "reserved_cost_usd": 0.0172725,
+  "request_body_sha256": "4d4a57df7d95e670f237798ecaef23c90bfd6c4fbc016465aa3ed1665bab5284",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1324,
+    "completion_tokens": 2,
+    "total_tokens": 1326,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Plastic containers",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghuLQGBaNo5Ggt3i3G4f5kHmfSMo\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847265,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Plastic containers\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1324,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1326,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghuLQGBaNo5Ggt3i3G4f5kHmfSMo",
+    "object": "chat.completion",
+    "created": 1793847265,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Plastic containers",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1324,
+      "completion_tokens": 2,
+      "total_tokens": 1326,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.084256957999969,
+  "completed_at": "2026-11-05T10:54:25.739+08:00"
+}

@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0100_00_1432",
+  "cell_sha256": "2ca6b826b779dd9e04e5eefc039085507ef13fdfab76e99721d4a212ba2cba2f",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0100_00",
+  "qid": 1432,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:49:53.371+08:00",
+  "reserved_nanodollars": 17220000,
+  "reserved_cost_usd": 0.01722,
+  "request_body_sha256": "8b929ae5351f197813f3985e3282991713a0d1fac2271d38fa98db409c4be434",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1318,
+    "completion_tokens": 3,
+    "total_tokens": 1321,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Towel rack",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghpzJPhFenQhp1PdwEpyDXCcf7R0\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846995,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Towel rack\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1318,\n    \"completion_tokens\": 3,\n    \"total_tokens\": 1321,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghpzJPhFenQhp1PdwEpyDXCcf7R0",
+    "object": "chat.completion",
+    "created": 1793846995,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Towel rack",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 3,
+      "total_tokens": 1321,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.195911915999204,
+  "completed_at": "2026-11-05T10:49:56.573+08:00"
+}

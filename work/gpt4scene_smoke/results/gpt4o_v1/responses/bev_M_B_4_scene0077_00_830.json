@@ -1,0 +1,91 @@
+{
+  "cell_id": "bev_M_B_4_scene0077_00_830",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0077_00",
+  "qid": 830,
+  "prompt": "What type of window is above the counter on the right side? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0077_00/P_00_scene0077_00_3D_with_text.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0077_00/P_01_0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0077_00/P_11_191.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0077_00/P_22_402.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0077_00/P_32_593.jpg"
+  ],
+  "image_sha256": [
+    "675744b20a23de8cb0c317c8b5becc4020ba3a88f91ccee85806ab89f50130e8",
+    "e66bbf37d9e6561803eaade193fd8b6db6c207cd3b3ba9885d2dc8ae4835a194",
+    "a8e91e5b760f6eda71dbb3bc50e86381cc7f60063326941eeb4265979bfef205",
+    "165b046671db401e811547cd544472af40384a3275d3538d9bb4f0248a1e0970",
+    "7220185798b99f7d3be4efa1cfdd1d2bf898e957b16d309c38c6981d04a949fd"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "556f96b6f794c491e01afe5b51664ffd499e519002563910819db5f98a858928",
+  "status": "ok",
+  "answer": "Blinds",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1322,
+    "completion_tokens": 2,
+    "total_tokens": 1324,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghoissQwGlLIlbE7daLQZgEIbQ8o\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846916,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Blinds\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1322,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1324,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghoissQwGlLIlbE7daLQZgEIbQ8o",
+    "object": "chat.completion",
+    "created": 1793846916,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Blinds",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1322,
+      "completion_tokens": 2,
+      "total_tokens": 1324,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 2.968217458000254,
+  "completed_at": "2026-11-05T10:48:37.085+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/bev_M_B_4_scene0077_00_830_01.json"
+}

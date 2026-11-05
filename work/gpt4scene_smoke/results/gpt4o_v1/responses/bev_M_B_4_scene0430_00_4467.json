@@ -1,0 +1,91 @@
+{
+  "cell_id": "bev_M_B_4_scene0430_00_4467",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0430_00",
+  "qid": 4467,
+  "prompt": "Where is the meeting room chair from the right corner of the table? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0430_00/P_00_scene0430_00_3D_with_text.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0430_00/P_01_0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0430_00/P_11_731.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0430_00/P_22_1536.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0430_00/P_32_2267.jpg"
+  ],
+  "image_sha256": [
+    "7a01de4ca0cab56308293fa8e720ed8431d5985c99ecd8d3425981c60ba79416",
+    "c6774e210ada62c99ec79bdc44957cd33d41399eab17c4fd7325292e04d6b4e7",
+    "3a02516fdf1bafc4eb029bc6398835436bca889d9689c91eb229d10886d35865",
+    "ab00d9f9a2c3657b8f50704bdfa96826c704896473aa5ffabf991f6f861f7e48",
+    "5b49355461421993a09a2fa305ebec34057f77a2ae36d54d7a5beeb8404c16d9"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "0e85a55c91d2eb01664fc1d6f33b6a1cd09c58bd93c1439a718259d81cc9b186",
+  "status": "ok",
+  "answer": "Near the door.",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_d44a43dee5",
+  "usage": {
+    "prompt_tokens": 1323,
+    "completion_tokens": 4,
+    "total_tokens": 1327,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-Eghuf5BI3GFXqsH1oFRDq1Uw2Ce8n\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847285,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Near the door.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1323,\n    \"completion_tokens\": 4,\n    \"total_tokens\": 1327,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_d44a43dee5\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-Eghuf5BI3GFXqsH1oFRDq1Uw2Ce8n",
+    "object": "chat.completion",
+    "created": 1793847285,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Near the door.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1323,
+      "completion_tokens": 4,
+      "total_tokens": 1327,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_d44a43dee5"
+  },
+  "http_status": 200,
+  "latency_seconds": 3.334720292000384,
+  "completed_at": "2026-11-05T10:54:46.225+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/bev_M_B_4_scene0430_00_4467_01.json"
+}

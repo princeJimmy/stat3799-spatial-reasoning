@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0196_00_1943",
+  "cell_sha256": "43e10611ac2c7f7ac752382660b8c781e1667f107feedaae4533dd5c33b77c24",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0196_00",
+  "qid": 1943,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:50:59.857+08:00",
+  "reserved_nanodollars": 17190000,
+  "reserved_cost_usd": 0.01719,
+  "request_body_sha256": "f5d64c18a61f23fd04bdd9a0355db20eace11d1985223da7cc6ccfc929123048",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1316,
+    "completion_tokens": 4,
+    "total_tokens": 1320,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Cylindrical",
+  "raw_response": "{\n  \"id\": \"chatcmpl-Eghr4MgQ9zklMZUryDGCT0J4KmNSn\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847062,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Cylindrical\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1316,\n    \"completion_tokens\": 4,\n    \"total_tokens\": 1320,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-Eghr4MgQ9zklMZUryDGCT0J4KmNSn",
+    "object": "chat.completion",
+    "created": 1793847062,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Cylindrical",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1316,
+      "completion_tokens": 4,
+      "total_tokens": 1320,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.114931166000133,
+  "completed_at": "2026-11-05T10:51:02.977+08:00"
+}

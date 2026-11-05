@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0426_00_4283",
+  "cell_sha256": "c8deb8bace2a34d16f0c3a0045462c55d7aed15514b87772f2e9b9b485aa42a2",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0426_00",
+  "qid": 4283,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:54:14.860+08:00",
+  "reserved_nanodollars": 17202500,
+  "reserved_cost_usd": 0.0172025,
+  "request_body_sha256": "ad872b5368436cc57f7ff5d87366b81e6d3be55bcb9577fe367d2acedd85a691",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1317,
+    "completion_tokens": 1,
+    "total_tokens": 1318,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Bed",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghuDXAExM4A1dWbzctSpnnXZDfPo\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847257,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Bed\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1317,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1318,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghuDXAExM4A1dWbzctSpnnXZDfPo",
+    "object": "chat.completion",
+    "created": 1793847257,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Bed",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1317,
+      "completion_tokens": 1,
+      "total_tokens": 1318,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.218039332999979,
+  "completed_at": "2026-11-05T10:54:18.082+08:00"
+}

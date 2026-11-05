@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0187_00_1830",
+  "cell_sha256": "09dc3fa38f33ab447dd5e92d7ba96d36a5ecd485c8a5d71ba459cd993d40360d",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0187_00",
+  "qid": 1830,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:50:44.636+08:00",
+  "reserved_nanodollars": 18085000,
+  "reserved_cost_usd": 0.018085,
+  "request_body_sha256": "9e6dc4de9e7c520c9eef0c042735a6116bd09928fa343120d9cfb280049087d2",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1321,
+    "completion_tokens": 2,
+    "total_tokens": 1323,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Orange stool",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghqpzIwuZv91DOu1l131PyauKp7P\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847047,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Orange stool\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1321,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1323,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghqpzIwuZv91DOu1l131PyauKp7P",
+    "object": "chat.completion",
+    "created": 1793847047,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Orange stool",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1321,
+      "completion_tokens": 2,
+      "total_tokens": 1323,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.159513458999754,
+  "completed_at": "2026-11-05T10:50:47.800+08:00"
+}

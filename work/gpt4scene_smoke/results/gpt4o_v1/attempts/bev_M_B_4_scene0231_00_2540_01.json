@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0231_00_2540",
+  "cell_sha256": "c0fb0085afa475cad3781260b80a0cdb8dc48ad2bc35e94c87889bb263db50a6",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0231_00",
+  "qid": 2540,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:52:01.362+08:00",
+  "reserved_nanodollars": 18055000,
+  "reserved_cost_usd": 0.018055,
+  "request_body_sha256": "6aad13c3cc96f3a1084589c4d4c15f4dced71c83b1b286af052e2046e5c8410d",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1318,
+    "completion_tokens": 2,
+    "total_tokens": 1320,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Window blinds",
+  "raw_response": "{\n  \"id\": \"chatcmpl-Eghs3JyGVlWEfllrQ8wWk0KzXos5l\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847123,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Window blinds\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1318,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1320,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-Eghs3JyGVlWEfllrQ8wWk0KzXos5l",
+    "object": "chat.completion",
+    "created": 1793847123,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Window blinds",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 2,
+      "total_tokens": 1320,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.188532249999298,
+  "completed_at": "2026-11-05T10:52:04.555+08:00"
+}

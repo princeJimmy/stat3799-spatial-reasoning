@@ -1,0 +1,91 @@
+{
+  "cell_id": "bev_M_B_4_scene0441_00_4661",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0441_00",
+  "qid": 4661,
+  "prompt": "What is the first thing on the left of the bathroom stall door? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0441_00/P_00_scene0441_00_3D_with_text.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0441_00/P_01_0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0441_00/P_11_242.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0441_00/P_22_510.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/baseline_v1/inputs/scene0441_00/P_32_752.jpg"
+  ],
+  "image_sha256": [
+    "434f0c4e2efe541b7fb627efa57b38425e9e55d2da4a6b4084a6a68f9fff16b0",
+    "5d96c846da32808efd0531ff41a950050e4e421ee61dfd1054e659568ea3ada1",
+    "2aea4b5ff936c9b1b8f7831b9dc3044d688bde6f6a88a962319a44a21da88cfd",
+    "3226725d67dcbdf17e0f0c2cddd0175008c1f4c456f97c1647535b0ca1444fc7",
+    "c7f2e7d5cd6cb36282a9c7336ac836b4c91d912291e05482d2496e36f9dbcc93"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "310a4f21aa039818f0635f0c32af1aa684fd9c4bb801e8790b22cf6bbe4eb577",
+  "status": "ok",
+  "answer": "Sink",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1323,
+    "completion_tokens": 1,
+    "total_tokens": 1324,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghvD8BGEjTJUAlXdvoHdhwAyxVnl\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847319,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Sink\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1323,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1324,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghvD8BGEjTJUAlXdvoHdhwAyxVnl",
+    "object": "chat.completion",
+    "created": 1793847319,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Sink",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1323,
+      "completion_tokens": 1,
+      "total_tokens": 1324,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 3.215180500000315,
+  "completed_at": "2026-11-05T10:55:20.090+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/bev_M_B_4_scene0441_00_4661_01.json"
+}

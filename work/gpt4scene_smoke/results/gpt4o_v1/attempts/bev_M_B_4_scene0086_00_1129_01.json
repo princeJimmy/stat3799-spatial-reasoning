@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0086_00_1129",
+  "cell_sha256": "667c0d2ab523510264410d2ce4969377fa3e38a71bc72414a0b256fa7a282aec",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0086_00",
+  "qid": 1129,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:49:17.766+08:00",
+  "reserved_nanodollars": 18882500,
+  "reserved_cost_usd": 0.0188825,
+  "request_body_sha256": "34e29ad84c3d91991ac5002681bebb5a87726cdcadc9c90e33c5936b5753c60c",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1315,
+    "completion_tokens": 2,
+    "total_tokens": 1317,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Bathroom stalls",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghpQDduIjAYZECCBqizP44TvLKkF\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846960,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Bathroom stalls\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1315,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1317,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghpQDduIjAYZECCBqizP44TvLKkF",
+    "object": "chat.completion",
+    "created": 1793846960,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Bathroom stalls",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1315,
+      "completion_tokens": 2,
+      "total_tokens": 1317,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.3594395000000077,
+  "completed_at": "2026-11-05T10:49:21.131+08:00"
+}

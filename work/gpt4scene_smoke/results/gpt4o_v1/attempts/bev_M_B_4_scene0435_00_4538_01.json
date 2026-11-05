@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0435_00_4538",
+  "cell_sha256": "65679b6e1b530eb7dce72e81435eedf7f3f94bcce5cc6b52143422c6eeed69f8",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0435_00",
+  "qid": 4538,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:54:57.029+08:00",
+  "reserved_nanodollars": 18955000,
+  "reserved_cost_usd": 0.018955,
+  "request_body_sha256": "c7ffd39fc2cb1dc9e40f5d92c29b4eb91e0386d512684d4f80e39cc788049f0a",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1321,
+    "completion_tokens": 2,
+    "total_tokens": 1323,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Black bag",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghutRtZY0QZCM8YHNSm3B82pMty1\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847299,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Black bag\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1321,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1323,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghutRtZY0QZCM8YHNSm3B82pMty1",
+    "object": "chat.completion",
+    "created": 1793847299,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Black bag",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1321,
+      "completion_tokens": 2,
+      "total_tokens": 1323,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.1462277079999694,
+  "completed_at": "2026-11-05T10:55:00.180+08:00"
+}

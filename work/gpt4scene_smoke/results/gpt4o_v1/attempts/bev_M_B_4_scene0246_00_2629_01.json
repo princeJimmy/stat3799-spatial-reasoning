@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0246_00_2629",
+  "cell_sha256": "7bc55e348d82a4ad61b9ddb6829c4ea655073810fc566d62841897cb4747a89e",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0246_00",
+  "qid": 2629,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:52:15.236+08:00",
+  "reserved_nanodollars": 17207500,
+  "reserved_cost_usd": 0.0172075,
+  "request_body_sha256": "49ed106a0e6a80da4b94945e55c7d097a7b805c6a80653424fa2ae8b8e5d75fe",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1318,
+    "completion_tokens": 3,
+    "total_tokens": 1321,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "The bed.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghsHWpWKSohMXjMo2KHxMD5EATF1\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847137,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"The bed.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1318,\n    \"completion_tokens\": 3,\n    \"total_tokens\": 1321,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghsHWpWKSohMXjMo2KHxMD5EATF1",
+    "object": "chat.completion",
+    "created": 1793847137,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "The bed.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 3,
+      "total_tokens": 1321,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 2.9126412499999788,
+  "completed_at": "2026-11-05T10:52:18.154+08:00"
+}

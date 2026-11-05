@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0426_00_4275",
+  "cell_sha256": "c1ccdd2bd35c0b4e1e48a61793921be192d14473934f8077e939a642bcd15706",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0426_00",
+  "qid": 4275,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:54:14.858+08:00",
+  "reserved_nanodollars": 17257500,
+  "reserved_cost_usd": 0.0172575,
+  "request_body_sha256": "cef9693257c8997cde6174408119d60d8d7452eb14d959d6ff99e8cbec3687f9",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1321,
+    "completion_tokens": 4,
+    "total_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Near the closet.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghuD0av62UqRr6Zkdt0C4K7vhtj2\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847257,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Near the closet.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1321,\n    \"completion_tokens\": 4,\n    \"total_tokens\": 1325,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghuD0av62UqRr6Zkdt0C4K7vhtj2",
+    "object": "chat.completion",
+    "created": 1793847257,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Near the closet.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1321,
+      "completion_tokens": 4,
+      "total_tokens": 1325,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.389441000000261,
+  "completed_at": "2026-11-05T10:54:18.252+08:00"
+}

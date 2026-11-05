@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0131_00_1436",
+  "cell_sha256": "c0c7adc461e9447f445b2e9979127aa7e25f1686bba6fb2345f61c339379d675",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0131_00",
+  "qid": 1436,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:49:53.374+08:00",
+  "reserved_nanodollars": 18915000,
+  "reserved_cost_usd": 0.018915,
+  "request_body_sha256": "b2ed7de222ffb32cec2266cc8ea9a82e1c620fa75829b23dd92c38f1b4f55143",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1317,
+    "completion_tokens": 3,
+    "total_tokens": 1320,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Two chairs.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-Eghpzn38N3fAIFvxAUozyMrrdOkZ8\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846995,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Two chairs.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1317,\n    \"completion_tokens\": 3,\n    \"total_tokens\": 1320,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-Eghpzn38N3fAIFvxAUozyMrrdOkZ8",
+    "object": "chat.completion",
+    "created": 1793846995,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Two chairs.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1317,
+      "completion_tokens": 3,
+      "total_tokens": 1320,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.1077345829999103,
+  "completed_at": "2026-11-05T10:49:56.486+08:00"
+}

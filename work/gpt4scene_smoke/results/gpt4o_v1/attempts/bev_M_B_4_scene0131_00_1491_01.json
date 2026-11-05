@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0131_00_1491",
+  "cell_sha256": "1efcec7969e40c7c0540bdf99d871f0a05eb7c56ce1ac0855cd189dddde0026c",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0131_00",
+  "qid": 1491,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:50:00.042+08:00",
+  "reserved_nanodollars": 18952500,
+  "reserved_cost_usd": 0.0189525,
+  "request_body_sha256": "77ca902c207669df5f76386316bc42b06f622b26ebedf3249aa4cd052fad1bc6",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1320,
+    "completion_tokens": 2,
+    "total_tokens": 1322,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Power strip",
+  "raw_response": "{\n  \"id\": \"chatcmpl-Eghq61GkPCQ0o35IVjsyofIz3Ffmy\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847002,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Power strip\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1320,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1322,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-Eghq61GkPCQ0o35IVjsyofIz3Ffmy",
+    "object": "chat.completion",
+    "created": 1793847002,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Power strip",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1320,
+      "completion_tokens": 2,
+      "total_tokens": 1322,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.0388329590005014,
+  "completed_at": "2026-11-05T10:50:03.086+08:00"
+}

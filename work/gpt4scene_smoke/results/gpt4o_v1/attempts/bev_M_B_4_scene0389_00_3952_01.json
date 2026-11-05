@@ -1,0 +1,74 @@
+{
+  "cell_id": "bev_M_B_4_scene0389_00_3952",
+  "cell_sha256": "6f9bebe5176f22788c121b267cb4517bfd4f07ea36fa7544d944fa785537e992",
+  "stage": "bev",
+  "config": "M_B_4",
+  "scene_id": "scene0389_00",
+  "qid": 3952,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:53:45.574+08:00",
+  "reserved_nanodollars": 18050000,
+  "reserved_cost_usd": 0.01805,
+  "request_body_sha256": "2714438452ec8529ab81b3f01420b9997aef07883b2c467209a7319df18a6fc1",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1318,
+    "completion_tokens": 2,
+    "total_tokens": 1320,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Mini fridge",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghtjX5WZcY04953zX8wI2kLzXA18\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793847227,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Mini fridge\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1318,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1320,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1152,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghtjX5WZcY04953zX8wI2kLzXA18",
+    "object": "chat.completion",
+    "created": 1793847227,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Mini fridge",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 2,
+      "total_tokens": 1320,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.0502610000003187,
+  "completed_at": "2026-11-05T10:53:48.630+08:00"
+}
