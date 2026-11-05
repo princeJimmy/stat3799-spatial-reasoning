@@ -1,0 +1,74 @@
+{
+  "cell_id": "8_M_N_8_scene0231_00_2393",
+  "cell_sha256": "08bca637ec314e918464f68e0db5cac2098513b1b3ff1f32ea3d37c3a6effc54",
+  "stage": "8",
+  "config": "M_N_8",
+  "scene_id": "scene0231_00",
+  "qid": 2393,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:38:48.820+08:00",
+  "reserved_nanodollars": 26357500,
+  "reserved_cost_usd": 0.0263575,
+  "request_body_sha256": "db3160f777143528a389e5322c36d52c123fe4b8083d6bea113826aa5450fc12",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_4c910a9acf",
+  "usage": {
+    "prompt_tokens": 2082,
+    "completion_tokens": 2,
+    "total_tokens": 2084,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Kitchen counter",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghfHqXplkov9G706pwXlE0A6iv6O\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846331,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Kitchen counter\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 2082,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 2084,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_4c910a9acf\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghfHqXplkov9G706pwXlE0A6iv6O",
+    "object": "chat.completion",
+    "created": 1793846331,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Kitchen counter",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2082,
+      "completion_tokens": 2,
+      "total_tokens": 2084,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_4c910a9acf"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.9730107499999576,
+  "completed_at": "2026-11-05T10:38:52.799+08:00"
+}

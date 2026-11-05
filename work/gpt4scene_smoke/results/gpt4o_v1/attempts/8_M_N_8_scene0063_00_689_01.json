@@ -1,0 +1,74 @@
+{
+  "cell_id": "8_M_N_8_scene0063_00_689",
+  "cell_sha256": "876017f1606c387abe1d479ab6fb412416a8327cf19de3004f24aea342724b78",
+  "stage": "8",
+  "config": "M_N_8",
+  "scene_id": "scene0063_00",
+  "qid": 689,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:30:43.938+08:00",
+  "reserved_nanodollars": 26387500,
+  "reserved_cost_usd": 0.0263875,
+  "request_body_sha256": "951a05666866788783463562463c1ac35e6c05ee014002366b3f592242e4c5d5",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_4c910a9acf",
+  "usage": {
+    "prompt_tokens": 2086,
+    "completion_tokens": 1,
+    "total_tokens": 2087,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Chair",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghXS6Cp3eU5u8zT5ku8wT0vnIycQ\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845846,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Chair\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 2086,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 2087,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1920,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_4c910a9acf\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghXS6Cp3eU5u8zT5ku8wT0vnIycQ",
+    "object": "chat.completion",
+    "created": 1793845846,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Chair",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2086,
+      "completion_tokens": 1,
+      "total_tokens": 2087,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_4c910a9acf"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 4.317522332999943,
+  "completed_at": "2026-11-05T10:30:48.262+08:00"
+}

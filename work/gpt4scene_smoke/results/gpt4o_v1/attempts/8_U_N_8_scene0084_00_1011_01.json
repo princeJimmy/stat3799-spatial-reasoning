@@ -1,0 +1,74 @@
+{
+  "cell_id": "8_U_N_8_scene0084_00_1011",
+  "cell_sha256": "44dff50d4f8d9bc9b4d86640f36a3a7168e88dbd1dfecb1125bf378b40aba7ea",
+  "stage": "8",
+  "config": "U_N_8",
+  "scene_id": "scene0084_00",
+  "qid": 1011,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:32:44.804+08:00",
+  "reserved_nanodollars": 26335000,
+  "reserved_cost_usd": 0.026335,
+  "request_body_sha256": "f90715949a3b0eea063b95092102d87430f9572bd0ae53a782a0c000cf66a0e8",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 2082,
+    "completion_tokens": 1,
+    "total_tokens": 2083,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Sink",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghZPTXXyl5FqE1sbaa0Vp7k8gFgH\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845967,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Sink\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 2082,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 2083,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1920,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghZPTXXyl5FqE1sbaa0Vp7k8gFgH",
+    "object": "chat.completion",
+    "created": 1793845967,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Sink",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2082,
+      "completion_tokens": 1,
+      "total_tokens": 2083,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.442970709000292,
+  "completed_at": "2026-11-05T10:32:48.253+08:00"
+}

@@ -1,0 +1,74 @@
+{
+  "cell_id": "8_M_N_8_scene0231_00_2459",
+  "cell_sha256": "54d3561f4f457fc82e4051bae9a6a56eb4878ad31e7c798d8c80806083bd3700",
+  "stage": "8",
+  "config": "M_N_8",
+  "scene_id": "scene0231_00",
+  "qid": 2459,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:39:16.030+08:00",
+  "reserved_nanodollars": 26435000,
+  "reserved_cost_usd": 0.026435,
+  "request_body_sha256": "46a9dbc42f02f70fdca3206542ccbd49a877644d2c56fa7916a58ef241ca2cf7",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 2093,
+    "completion_tokens": 9,
+    "total_tokens": 2102,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "The doorknob is not visible.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghfiVXpMNOAfON9hta4kxtL8iO80\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846358,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"The doorknob is not visible.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 2093,\n    \"completion_tokens\": 9,\n    \"total_tokens\": 2102,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1920,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghfiVXpMNOAfON9hta4kxtL8iO80",
+    "object": "chat.completion",
+    "created": 1793846358,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "The doorknob is not visible.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2093,
+      "completion_tokens": 9,
+      "total_tokens": 2102,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.795835375000024,
+  "completed_at": "2026-11-05T10:39:19.831+08:00"
+}

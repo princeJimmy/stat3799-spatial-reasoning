@@ -1,0 +1,74 @@
+{
+  "cell_id": "8_U_N_8_scene0430_00_4467",
+  "cell_sha256": "2c06779d2e3a6c60983d3e9e2c5541a2de4e1938ca98d387021c3fc085e5435f",
+  "stage": "8",
+  "config": "U_N_8",
+  "scene_id": "scene0430_00",
+  "qid": 4467,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:46:11.249+08:00",
+  "reserved_nanodollars": 26425000,
+  "reserved_cost_usd": 0.026425,
+  "request_body_sha256": "3f40da28e7b4df127c1be9004859f2bff87023f379703f348c469af03cdcb3da",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 2088,
+    "completion_tokens": 4,
+    "total_tokens": 2092,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Against the wall.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghmPhWYdUE7XNy0VZYH0RI0iAgFb\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846773,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Against the wall.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 2088,\n    \"completion_tokens\": 4,\n    \"total_tokens\": 2092,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1920,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghmPhWYdUE7XNy0VZYH0RI0iAgFb",
+    "object": "chat.completion",
+    "created": 1793846773,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Against the wall.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2088,
+      "completion_tokens": 4,
+      "total_tokens": 2092,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.3726493750000373,
+  "completed_at": "2026-11-05T10:46:14.627+08:00"
+}

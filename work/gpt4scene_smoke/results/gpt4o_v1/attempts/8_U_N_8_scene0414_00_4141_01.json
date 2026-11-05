@@ -1,0 +1,74 @@
+{
+  "cell_id": "8_U_N_8_scene0414_00_4141",
+  "cell_sha256": "9e32a56014e949c1378f9fe66e9d87f65e6a47a8c55e64529cf73b5b63ef278f",
+  "stage": "8",
+  "config": "U_N_8",
+  "scene_id": "scene0414_00",
+  "qid": 4141,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:44:26.925+08:00",
+  "reserved_nanodollars": 26390000,
+  "reserved_cost_usd": 0.02639,
+  "request_body_sha256": "c626cdd5bd138ece0b6267a8f46ec2495b9de266aa2bb257bfe75199a9aef597",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 2086,
+    "completion_tokens": 2,
+    "total_tokens": 2088,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Red bag",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghkjuSBCnYESIZauiZOXPAeMLdPd\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846669,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Red bag\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 2086,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 2088,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1920,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghkjuSBCnYESIZauiZOXPAeMLdPd",
+    "object": "chat.completion",
+    "created": 1793846669,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Red bag",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2086,
+      "completion_tokens": 2,
+      "total_tokens": 2088,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.5589483329995346,
+  "completed_at": "2026-11-05T10:44:30.488+08:00"
+}

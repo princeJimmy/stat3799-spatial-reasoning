@@ -1,0 +1,74 @@
+{
+  "cell_id": "8_U_N_8_scene0131_00_1471",
+  "cell_sha256": "40ed3c318e868383184594cae76164edb5ca6df679e5c0125a8c6be213579a4d",
+  "stage": "8",
+  "config": "U_N_8",
+  "scene_id": "scene0131_00",
+  "qid": 1471,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:35:04.029+08:00",
+  "reserved_nanodollars": 26392500,
+  "reserved_cost_usd": 0.0263925,
+  "request_body_sha256": "a9ed9453aaf1c5907cd184e5ff114ed0f02afa20b9bd34f046b4ad34da175cdc",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 2087,
+    "completion_tokens": 2,
+    "total_tokens": 2089,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Whiteboard",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghbeL5Jn7PJU1DYFPX0ZLeMoO5PE\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846106,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Whiteboard\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 2087,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 2089,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1920,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghbeL5Jn7PJU1DYFPX0ZLeMoO5PE",
+    "object": "chat.completion",
+    "created": 1793846106,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Whiteboard",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2087,
+      "completion_tokens": 2,
+      "total_tokens": 2089,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.409262499999386,
+  "completed_at": "2026-11-05T10:35:07.442+08:00"
+}

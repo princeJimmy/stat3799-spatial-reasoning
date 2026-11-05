@@ -1,0 +1,74 @@
+{
+  "cell_id": "8_U_N_8_scene0430_00_4415",
+  "cell_sha256": "26f1cffc6fc6a4355a4f5ffc020e91d7f992d0c3e74c957eff2a7e3af5d6d869",
+  "stage": "8",
+  "config": "U_N_8",
+  "scene_id": "scene0430_00",
+  "qid": 4415,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:45:59.522+08:00",
+  "reserved_nanodollars": 26342500,
+  "reserved_cost_usd": 0.0263425,
+  "request_body_sha256": "9d1adf9ae57431159d322dc366f7b4dd1bd26c9b28761742148784b98c0366e5",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 2082,
+    "completion_tokens": 2,
+    "total_tokens": 2084,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Facing away",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghmEiZBfW1qJgRkp2bKrRjEhwkAi\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846762,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Facing away\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 2082,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 2084,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1920,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghmEiZBfW1qJgRkp2bKrRjEhwkAi",
+    "object": "chat.completion",
+    "created": 1793846762,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Facing away",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2082,
+      "completion_tokens": 2,
+      "total_tokens": 2084,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.7045612080000865,
+  "completed_at": "2026-11-05T10:46:03.233+08:00"
+}

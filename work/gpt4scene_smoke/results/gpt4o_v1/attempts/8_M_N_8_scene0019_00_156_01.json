@@ -1,0 +1,74 @@
+{
+  "cell_id": "8_M_N_8_scene0019_00_156",
+  "cell_sha256": "e26d00f8ad33662727fa3b1598f032f726b13109ba56bab9bfeeaad83ea66e84",
+  "stage": "8",
+  "config": "M_N_8",
+  "scene_id": "scene0019_00",
+  "qid": 156,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:30:20.160+08:00",
+  "reserved_nanodollars": 26385000,
+  "reserved_cost_usd": 0.026385,
+  "request_body_sha256": "96f313c7e559c01d5a85e855f318f3ed4d5706ee9770876b519b2a5cf3b1314e",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 2085,
+    "completion_tokens": 2,
+    "total_tokens": 2087,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Hallway",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghX4J8C8VYAx23Bl1xqqDnSuVMaP\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845822,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Hallway\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 2085,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 2087,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1920,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghX4J8C8VYAx23Bl1xqqDnSuVMaP",
+    "object": "chat.completion",
+    "created": 1793845822,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Hallway",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2085,
+      "completion_tokens": 2,
+      "total_tokens": 2087,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.3092611250003756,
+  "completed_at": "2026-11-05T10:30:23.474+08:00"
+}

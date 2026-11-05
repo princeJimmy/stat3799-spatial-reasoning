@@ -1,0 +1,74 @@
+{
+  "cell_id": "8_U_N_8_scene0187_00_1871",
+  "cell_sha256": "d33df3e97873e8878583013c3b1d392e717e3a106641f8495973a0f531a86b40",
+  "stage": "8",
+  "config": "U_N_8",
+  "scene_id": "scene0187_00",
+  "qid": 1871,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:36:55.176+08:00",
+  "reserved_nanodollars": 26340000,
+  "reserved_cost_usd": 0.02634,
+  "request_body_sha256": "22534dfd57471ea1ec37fddea6e042e1fd0b7cfbcb70e452df0eae2eb58ced32",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 2081,
+    "completion_tokens": 3,
+    "total_tokens": 2084,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Chair and stool",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghdRx13RIjZQHGXpzy3bbqLTLLpw\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846217,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Chair and stool\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 2081,\n    \"completion_tokens\": 3,\n    \"total_tokens\": 2084,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1920,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghdRx13RIjZQHGXpzy3bbqLTLLpw",
+    "object": "chat.completion",
+    "created": 1793846217,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Chair and stool",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2081,
+      "completion_tokens": 3,
+      "total_tokens": 2084,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.756656790999841,
+  "completed_at": "2026-11-05T10:36:58.938+08:00"
+}

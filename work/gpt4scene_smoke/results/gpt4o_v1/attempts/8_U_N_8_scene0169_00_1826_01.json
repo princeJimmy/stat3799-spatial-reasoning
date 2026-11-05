@@ -1,0 +1,74 @@
+{
+  "cell_id": "8_U_N_8_scene0169_00_1826",
+  "cell_sha256": "22af74393bb022e7eb987ee33e74bbdc7849c0ff5da96b0130a35503b6b94223",
+  "stage": "8",
+  "config": "U_N_8",
+  "scene_id": "scene0169_00",
+  "qid": 1826,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:36:42.890+08:00",
+  "reserved_nanodollars": 26407500,
+  "reserved_cost_usd": 0.0264075,
+  "request_body_sha256": "78385f16293b1ae8d327a4bde851eb227dbead113cda023e64c441def775ead4",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 2086,
+    "completion_tokens": 2,
+    "total_tokens": 2088,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Meeting room",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghdFzYyCsg0lHe76gCjYXeThpuLg\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793846205,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Meeting room\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 2086,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 2088,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1920,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghdFzYyCsg0lHe76gCjYXeThpuLg",
+    "object": "chat.completion",
+    "created": 1793846205,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Meeting room",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2086,
+      "completion_tokens": 2,
+      "total_tokens": 2088,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.52071262499976,
+  "completed_at": "2026-11-05T10:36:46.415+08:00"
+}

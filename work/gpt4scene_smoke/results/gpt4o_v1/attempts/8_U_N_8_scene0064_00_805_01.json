@@ -1,0 +1,74 @@
+{
+  "cell_id": "8_U_N_8_scene0064_00_805",
+  "cell_sha256": "85e1069c99cbdee1103f7103ff4a3832d57539d3e4c66c422548d73d35b93fda",
+  "stage": "8",
+  "config": "U_N_8",
+  "scene_id": "scene0064_00",
+  "qid": 805,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:31:23.877+08:00",
+  "reserved_nanodollars": 26342500,
+  "reserved_cost_usd": 0.0263425,
+  "request_body_sha256": "211cf8048cc5a3de985f365d6c75e1dac9858a058a76d07d871af2a40856ec09",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 2082,
+    "completion_tokens": 2,
+    "total_tokens": 2084,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Coffee table",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghY6YyKb4S4uk5xuNBqXE8W3r6uv\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845886,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Coffee table\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 2082,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 2084,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1920,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghY6YyKb4S4uk5xuNBqXE8W3r6uv",
+    "object": "chat.completion",
+    "created": 1793845886,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Coffee table",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2082,
+      "completion_tokens": 2,
+      "total_tokens": 2084,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.969662834000701,
+  "completed_at": "2026-11-05T10:31:27.852+08:00"
+}

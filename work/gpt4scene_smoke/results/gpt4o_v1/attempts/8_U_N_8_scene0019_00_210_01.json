@@ -1,0 +1,74 @@
+{
+  "cell_id": "8_U_N_8_scene0019_00_210",
+  "cell_sha256": "5c4d472af124482a7ebe335c260be6963f03a55ae5ca419e4fdbdb80d0662671",
+  "stage": "8",
+  "config": "U_N_8",
+  "scene_id": "scene0019_00",
+  "qid": 210,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:30:36.469+08:00",
+  "reserved_nanodollars": 26370000,
+  "reserved_cost_usd": 0.02637,
+  "request_body_sha256": "3926de561d110476be96b93d12326bda52d51de83c02f04df25988dfb46936d4",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 2084,
+    "completion_tokens": 3,
+    "total_tokens": 2087,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Vending machine",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghXLz32Q6XiBPyir1XhLBNJD5FEV\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845839,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Vending machine\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 2084,\n    \"completion_tokens\": 3,\n    \"total_tokens\": 2087,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1920,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghXLz32Q6XiBPyir1XhLBNJD5FEV",
+    "object": "chat.completion",
+    "created": 1793845839,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Vending machine",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2084,
+      "completion_tokens": 3,
+      "total_tokens": 2087,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.3796235830000114,
+  "completed_at": "2026-11-05T10:30:39.853+08:00"
+}

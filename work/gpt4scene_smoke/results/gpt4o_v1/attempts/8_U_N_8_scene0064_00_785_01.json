@@ -1,0 +1,74 @@
+{
+  "cell_id": "8_U_N_8_scene0064_00_785",
+  "cell_sha256": "75aa05b3e23bf733209dd183827fb32fec1e2492676b0cdfb32ba7aa345e8943",
+  "stage": "8",
+  "config": "U_N_8",
+  "scene_id": "scene0064_00",
+  "qid": 785,
+  "attempt": 1,
+  "started_at": "2026-11-05T10:31:16.026+08:00",
+  "reserved_nanodollars": 26342500,
+  "reserved_cost_usd": 0.0263425,
+  "request_body_sha256": "591e21b8d59380f987b66a8c6d749216f797e627d4ce9737fd0fb8e0c0e22974",
+  "content_order": "images then text",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 2081,
+    "completion_tokens": 2,
+    "total_tokens": 2083,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Armchairs",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghXyJU9Z335F4u1EOOlbsg8icbHA\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793845878,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Armchairs\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 2081,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 2083,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 1920,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghXyJU9Z335F4u1EOOlbsg8icbHA",
+    "object": "chat.completion",
+    "created": 1793845878,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Armchairs",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2081,
+      "completion_tokens": 2,
+      "total_tokens": 2083,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.511418459000197,
+  "completed_at": "2026-11-05T10:31:19.542+08:00"
+}
