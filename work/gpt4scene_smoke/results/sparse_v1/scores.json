@@ -1,0 +1,1310 @@
+{
+  "models": {
+    "gpt4o": {
+      "conditions": {
+        "M_N_4": {
+          "n": 500,
+          "metrics": {
+            "strict_em": 0.2,
+            "EM1": 0.204,
+            "EM1_corrected": 0.212,
+            "EM1_refined": 0.356,
+            "ROUGE_L": 0.32873331110437587,
+            "CIDEr": 0.6882930215742552,
+            "count_v2": 0.0
+          },
+          "usage": {
+            "paired_n": 500,
+            "input_token_usage_known_n": 500,
+            "average_input_tokens": 1063.986,
+            "output_token_usage_known_n": 500,
+            "average_output_tokens": 2.128,
+            "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+            "average_latency_seconds": 3.122259320518004,
+            "latency_known_n": 500
+          },
+          "count_n": 21,
+          "average_markers_per_frame": 5.3645
+        },
+        "U_N_4": {
+          "n": 500,
+          "metrics": {
+            "strict_em": 0.192,
+            "EM1": 0.198,
+            "EM1_corrected": 0.206,
+            "EM1_refined": 0.328,
+            "ROUGE_L": 0.31946609678109883,
+            "CIDEr": 0.6663161561303883,
+            "count_v2": 0.0
+          },
+          "usage": {
+            "paired_n": 500,
+            "input_token_usage_known_n": 500,
+            "average_input_tokens": 1063.986,
+            "output_token_usage_known_n": 500,
+            "average_output_tokens": 2.326,
+            "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+            "average_latency_seconds": 3.0887604586779953,
+            "latency_known_n": 500
+          },
+          "count_n": 21,
+          "average_markers_per_frame": 0.0
+        },
+        "S5_4": {
+          "n": 500,
+          "metrics": {
+            "strict_em": 0.2,
+            "EM1": 0.206,
+            "EM1_corrected": 0.214,
+            "EM1_refined": 0.348,
+            "ROUGE_L": 0.3226347299133973,
+            "CIDEr": 0.6702844937300857,
+            "count_v2": 0.0
+          },
+          "usage": {
+            "paired_n": 500,
+            "input_token_usage_known_n": 500,
+            "average_input_tokens": 1063.986,
+            "output_token_usage_known_n": 500,
+            "average_output_tokens": 2.074,
+            "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+            "average_latency_seconds": 3.1358808880699582,
+            "latency_known_n": 500
+          },
+          "count_n": 21,
+          "average_markers_per_frame": 2.486
+        },
+        "Q5_4": {
+          "n": 500,
+          "metrics": {
+            "strict_em": 0.202,
+            "EM1": 0.202,
+            "EM1_corrected": 0.212,
+            "EM1_refined": 0.35,
+            "ROUGE_L": 0.3210160594259082,
+            "CIDEr": 0.6786179048799084,
+            "count_v2": 0.0
+          },
+          "usage": {
+            "paired_n": 500,
+            "input_token_usage_known_n": 500,
+            "average_input_tokens": 1063.986,
+            "output_token_usage_known_n": 500,
+            "average_output_tokens": 2.128,
+            "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+            "average_latency_seconds": 3.1526515246640083,
+            "latency_known_n": 500
+          },
+          "count_n": 21,
+          "average_markers_per_frame": 0.8005
+        }
+      },
+      "hypotheses": {
+        "H1": {
+          "n": 500,
+          "baseline": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.192,
+              "EM1": 0.198,
+              "EM1_corrected": 0.206,
+              "EM1_refined": 0.328,
+              "ROUGE_L": 0.31946609678109883,
+              "CIDEr": 0.6663161561303883,
+              "count_v2": 0.0
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 1063.986,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.326,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 3.0887604586779953,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "new": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.2,
+              "EM1": 0.206,
+              "EM1_corrected": 0.214,
+              "EM1_refined": 0.348,
+              "ROUGE_L": 0.3226347299133973,
+              "CIDEr": 0.6702844937300857,
+              "count_v2": 0.0
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 1063.986,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.074,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 3.1358808880699582,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "delta": {
+            "strict_em": 0.008000000000000007,
+            "ROUGE_L": 0.0031686331322984818,
+            "CIDEr": 0.003968337599697391
+          },
+          "ci95": {
+            "strict_em": [
+              -0.011999999999999983,
+              0.03
+            ],
+            "ROUGE_L": [
+              -0.020305476559765282,
+              0.024465053524149242
+            ],
+            "CIDEr": [
+              -0.05501559070868223,
+              0.06126451265626295
+            ]
+          },
+          "mcnemar": {
+            "n": 500,
+            "both_correct": 83,
+            "baseline_only_correct": 13,
+            "new_only_correct": 17,
+            "both_wrong": 387,
+            "delta": 0.008,
+            "mcnemar_exact_two_sided_p": 0.5846647117286922
+          },
+          "p": {
+            "strict_em": 0.5846647117286922,
+            "ROUGE_L": 0.7942057942057942,
+            "CIDEr": 0.8961038961038961
+          },
+          "matched_subset": false,
+          "holm_p": {
+            "strict_em": 1.0,
+            "ROUGE_L": 1.0,
+            "CIDEr": 1.0
+          }
+        },
+        "H2": {
+          "n": 500,
+          "baseline": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.2,
+              "EM1": 0.204,
+              "EM1_corrected": 0.212,
+              "EM1_refined": 0.356,
+              "ROUGE_L": 0.32873331110437587,
+              "CIDEr": 0.6882930215742552,
+              "count_v2": 0.0
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 1063.986,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.128,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 3.122259320518004,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "new": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.2,
+              "EM1": 0.206,
+              "EM1_corrected": 0.214,
+              "EM1_refined": 0.348,
+              "ROUGE_L": 0.3226347299133973,
+              "CIDEr": 0.6702844937300857,
+              "count_v2": 0.0
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 1063.986,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.074,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 3.1358808880699582,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "delta": {
+            "strict_em": 0.0,
+            "ROUGE_L": -0.006098581190978558,
+            "CIDEr": -0.01800852784416951
+          },
+          "ci95": {
+            "strict_em": [
+              -0.016000000000000014,
+              0.015999999999999986
+            ],
+            "ROUGE_L": [
+              -0.025291586916354154,
+              0.010210628151380543
+            ],
+            "CIDEr": [
+              -0.06440678776078852,
+              0.025028926325328094
+            ]
+          },
+          "mcnemar": {
+            "n": 500,
+            "both_correct": 92,
+            "baseline_only_correct": 8,
+            "new_only_correct": 8,
+            "both_wrong": 392,
+            "delta": 0.0,
+            "mcnemar_exact_two_sided_p": 1.0
+          },
+          "p": {
+            "strict_em": 1.0,
+            "ROUGE_L": 0.5214785214785215,
+            "CIDEr": 0.4245754245754246
+          },
+          "matched_subset": false,
+          "holm_p": {
+            "strict_em": 1.0,
+            "ROUGE_L": 1.0,
+            "CIDEr": 1.0
+          }
+        },
+        "H3": {
+          "n": 500,
+          "baseline": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.192,
+              "EM1": 0.198,
+              "EM1_corrected": 0.206,
+              "EM1_refined": 0.328,
+              "ROUGE_L": 0.31946609678109883,
+              "CIDEr": 0.6663161561303883,
+              "count_v2": 0.0
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 1063.986,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.326,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 3.0887604586779953,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "new": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.202,
+              "EM1": 0.202,
+              "EM1_corrected": 0.212,
+              "EM1_refined": 0.35,
+              "ROUGE_L": 0.3210160594259082,
+              "CIDEr": 0.6786179048799084,
+              "count_v2": 0.0
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 1063.986,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.128,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 3.1526515246640083,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "delta": {
+            "strict_em": 0.010000000000000009,
+            "ROUGE_L": 0.0015499626448093884,
+            "CIDEr": 0.012301748749520058
+          },
+          "ci95": {
+            "strict_em": [
+              -0.010050000000000005,
+              0.027999999999999997
+            ],
+            "ROUGE_L": [
+              -0.021349440305496393,
+              0.023583524226725716
+            ],
+            "CIDEr": [
+              -0.04966073208628923,
+              0.07575108961163202
+            ]
+          },
+          "mcnemar": {
+            "n": 500,
+            "both_correct": 85,
+            "baseline_only_correct": 11,
+            "new_only_correct": 16,
+            "both_wrong": 388,
+            "delta": 0.01,
+            "mcnemar_exact_two_sided_p": 0.44206833839416504
+          },
+          "p": {
+            "strict_em": 0.44206833839416504,
+            "ROUGE_L": 0.8821178821178821,
+            "CIDEr": 0.6973026973026973
+          },
+          "matched_subset": false,
+          "holm_p": {
+            "strict_em": 1.0,
+            "ROUGE_L": 1.0,
+            "CIDEr": 1.0
+          }
+        },
+        "H4": {
+          "n": 500,
+          "baseline": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.2,
+              "EM1": 0.204,
+              "EM1_corrected": 0.212,
+              "EM1_refined": 0.356,
+              "ROUGE_L": 0.32873331110437587,
+              "CIDEr": 0.6882930215742552,
+              "count_v2": 0.0
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 1063.986,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.128,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 3.122259320518004,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "new": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.202,
+              "EM1": 0.202,
+              "EM1_corrected": 0.212,
+              "EM1_refined": 0.35,
+              "ROUGE_L": 0.3210160594259082,
+              "CIDEr": 0.6786179048799084,
+              "count_v2": 0.0
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 1063.986,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.128,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 3.1526515246640083,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "delta": {
+            "strict_em": 0.0020000000000000018,
+            "ROUGE_L": -0.0077172516784676515,
+            "CIDEr": -0.009675116694346841
+          },
+          "ci95": {
+            "strict_em": [
+              -0.017999999999999988,
+              0.01999999999999999
+            ],
+            "ROUGE_L": [
+              -0.02997748983900947,
+              0.011459711661327377
+            ],
+            "CIDEr": [
+              -0.06662410790126155,
+              0.04456918436684108
+            ]
+          },
+          "mcnemar": {
+            "n": 500,
+            "both_correct": 88,
+            "baseline_only_correct": 12,
+            "new_only_correct": 13,
+            "both_wrong": 387,
+            "delta": 0.002,
+            "mcnemar_exact_two_sided_p": 1.0
+          },
+          "p": {
+            "strict_em": 1.0,
+            "ROUGE_L": 0.5164835164835165,
+            "CIDEr": 0.7542457542457542
+          },
+          "matched_subset": false,
+          "holm_p": {
+            "strict_em": 1.0,
+            "ROUGE_L": 1.0,
+            "CIDEr": 1.0
+          }
+        }
+      },
+      "exploratory_Q5_matched": {
+        "H3": {
+          "n": 390,
+          "baseline": {
+            "n": 390,
+            "metrics": {
+              "strict_em": 0.1794871794871795,
+              "EM1": 0.1794871794871795,
+              "EM1_corrected": 0.18974358974358974,
+              "EM1_refined": 0.3128205128205128,
+              "ROUGE_L": 0.310954173454109,
+              "CIDEr": 0.6430204001329084,
+              "count_v2": 0.0
+            },
+            "usage": {
+              "paired_n": 390,
+              "input_token_usage_known_n": 390,
+              "average_input_tokens": 1064.1871794871795,
+              "output_token_usage_known_n": 390,
+              "average_output_tokens": 2.3333333333333335,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 3.0944673679589694,
+              "latency_known_n": 390
+            },
+            "count_n": 20
+          },
+          "new": {
+            "n": 390,
+            "metrics": {
+              "strict_em": 0.2,
+              "EM1": 0.18974358974358974,
+              "EM1_corrected": 0.20256410256410257,
+              "EM1_refined": 0.33589743589743587,
+              "ROUGE_L": 0.3159375041438563,
+              "CIDEr": 0.6640846718828427,
+              "count_v2": 0.0
+            },
+            "usage": {
+              "paired_n": 390,
+              "input_token_usage_known_n": 390,
+              "average_input_tokens": 1064.1871794871795,
+              "output_token_usage_known_n": 390,
+              "average_output_tokens": 2.1153846153846154,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 3.1424130776769044,
+              "latency_known_n": 390
+            },
+            "count_n": 20
+          },
+          "delta": {
+            "strict_em": 0.020512820512820523,
+            "ROUGE_L": 0.004983330689747323,
+            "CIDEr": 0.021064271749934305
+          },
+          "ci95": {
+            "strict_em": [
+              -0.002564102564102555,
+              0.046153846153846156
+            ],
+            "ROUGE_L": [
+              -0.020938554405281893,
+              0.0341850633047008
+            ],
+            "CIDEr": [
+              -0.055016114316510656,
+              0.10279884169577531
+            ]
+          },
+          "mcnemar": {
+            "n": 390,
+            "both_correct": 62,
+            "baseline_only_correct": 8,
+            "new_only_correct": 16,
+            "both_wrong": 304,
+            "delta": 0.020512820512820513,
+            "mcnemar_exact_two_sided_p": 0.15158963203430176
+          },
+          "p": {
+            "strict_em": 0.15158963203430176,
+            "ROUGE_L": 0.7022977022977023,
+            "CIDEr": 0.5744255744255744
+          },
+          "matched_subset": true
+        },
+        "H4": {
+          "n": 390,
+          "baseline": {
+            "n": 390,
+            "metrics": {
+              "strict_em": 0.18974358974358974,
+              "EM1": 0.18461538461538463,
+              "EM1_corrected": 0.19487179487179487,
+              "EM1_refined": 0.33589743589743587,
+              "ROUGE_L": 0.31390334827717475,
+              "CIDEr": 0.6488730253671893,
+              "count_v2": 0.0
+            },
+            "usage": {
+              "paired_n": 390,
+              "input_token_usage_known_n": 390,
+              "average_input_tokens": 1064.1871794871795,
+              "output_token_usage_known_n": 390,
+              "average_output_tokens": 2.1307692307692307,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 3.111678810156416,
+              "latency_known_n": 390
+            },
+            "count_n": 20
+          },
+          "new": {
+            "n": 390,
+            "metrics": {
+              "strict_em": 0.2,
+              "EM1": 0.18974358974358974,
+              "EM1_corrected": 0.20256410256410257,
+              "EM1_refined": 0.33589743589743587,
+              "ROUGE_L": 0.3159375041438563,
+              "CIDEr": 0.6640846718828427,
+              "count_v2": 0.0
+            },
+            "usage": {
+              "paired_n": 390,
+              "input_token_usage_known_n": 390,
+              "average_input_tokens": 1064.1871794871795,
+              "output_token_usage_known_n": 390,
+              "average_output_tokens": 2.1153846153846154,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 3.1424130776769044,
+              "latency_known_n": 390
+            },
+            "count_n": 20
+          },
+          "delta": {
+            "strict_em": 0.010256410256410275,
+            "ROUGE_L": 0.002034155866681542,
+            "CIDEr": 0.015211646515653432
+          },
+          "ci95": {
+            "strict_em": [
+              -0.012820512820512803,
+              0.030833333333333275
+            ],
+            "ROUGE_L": [
+              -0.023373025893115736,
+              0.026429437071962197
+            ],
+            "CIDEr": [
+              -0.050602894554664136,
+              0.08271682394737156
+            ]
+          },
+          "mcnemar": {
+            "n": 390,
+            "both_correct": 66,
+            "baseline_only_correct": 8,
+            "new_only_correct": 12,
+            "both_wrong": 304,
+            "delta": 0.010256410256410256,
+            "mcnemar_exact_two_sided_p": 0.5034446716308594
+          },
+          "p": {
+            "strict_em": 0.5034446716308594,
+            "ROUGE_L": 0.8811188811188811,
+            "CIDEr": 0.6543456543456544
+          },
+          "matched_subset": true
+        }
+      }
+    },
+    "qwen": {
+      "conditions": {
+        "M_N_4": {
+          "n": 500,
+          "metrics": {
+            "strict_em": 0.226,
+            "EM1": 0.218,
+            "EM1_corrected": 0.236,
+            "EM1_refined": 0.382,
+            "ROUGE_L": 0.32913263862967584,
+            "CIDEr": 0.6536744682828399,
+            "count_v2": 0.47619047619047616
+          },
+          "usage": {
+            "paired_n": 500,
+            "input_token_usage_known_n": 500,
+            "average_input_tokens": 821.014,
+            "output_token_usage_known_n": 500,
+            "average_output_tokens": 2.706,
+            "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+            "average_latency_seconds": 2.523796343861981,
+            "latency_known_n": 500
+          },
+          "count_n": 21,
+          "average_markers_per_frame": 5.3645
+        },
+        "U_N_4": {
+          "n": 500,
+          "metrics": {
+            "strict_em": 0.226,
+            "EM1": 0.214,
+            "EM1_corrected": 0.23,
+            "EM1_refined": 0.392,
+            "ROUGE_L": 0.3294471270179007,
+            "CIDEr": 0.647309629154999,
+            "count_v2": 0.5238095238095238
+          },
+          "usage": {
+            "paired_n": 500,
+            "input_token_usage_known_n": 500,
+            "average_input_tokens": 821.014,
+            "output_token_usage_known_n": 500,
+            "average_output_tokens": 2.628,
+            "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+            "average_latency_seconds": 2.323068434770023,
+            "latency_known_n": 500
+          },
+          "count_n": 21,
+          "average_markers_per_frame": 0.0
+        },
+        "S5_4": {
+          "n": 500,
+          "metrics": {
+            "strict_em": 0.218,
+            "EM1": 0.214,
+            "EM1_corrected": 0.23,
+            "EM1_refined": 0.384,
+            "ROUGE_L": 0.32441557833695545,
+            "CIDEr": 0.6521443650918052,
+            "count_v2": 0.5714285714285714
+          },
+          "usage": {
+            "paired_n": 500,
+            "input_token_usage_known_n": 500,
+            "average_input_tokens": 821.014,
+            "output_token_usage_known_n": 500,
+            "average_output_tokens": 2.622,
+            "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+            "average_latency_seconds": 11.124866748446003,
+            "latency_known_n": 500
+          },
+          "count_n": 21,
+          "average_markers_per_frame": 2.486
+        },
+        "Q5_4": {
+          "n": 500,
+          "metrics": {
+            "strict_em": 0.234,
+            "EM1": 0.218,
+            "EM1_corrected": 0.236,
+            "EM1_refined": 0.388,
+            "ROUGE_L": 0.3244869740884968,
+            "CIDEr": 0.6523802851129934,
+            "count_v2": 0.6190476190476191
+          },
+          "usage": {
+            "paired_n": 500,
+            "input_token_usage_known_n": 500,
+            "average_input_tokens": 821.014,
+            "output_token_usage_known_n": 500,
+            "average_output_tokens": 2.576,
+            "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+            "average_latency_seconds": 10.602871692630027,
+            "latency_known_n": 500
+          },
+          "count_n": 21,
+          "average_markers_per_frame": 0.8005
+        }
+      },
+      "hypotheses": {
+        "H1": {
+          "n": 500,
+          "baseline": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.226,
+              "EM1": 0.214,
+              "EM1_corrected": 0.23,
+              "EM1_refined": 0.392,
+              "ROUGE_L": 0.3294471270179007,
+              "CIDEr": 0.647309629154999,
+              "count_v2": 0.5238095238095238
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 821.014,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.628,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 2.323068434770023,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "new": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.218,
+              "EM1": 0.214,
+              "EM1_corrected": 0.23,
+              "EM1_refined": 0.384,
+              "ROUGE_L": 0.32441557833695545,
+              "CIDEr": 0.6521443650918052,
+              "count_v2": 0.5714285714285714
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 821.014,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.622,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 11.124866748446003,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "delta": {
+            "strict_em": -0.008000000000000007,
+            "ROUGE_L": -0.0050315486809452414,
+            "CIDEr": 0.004834735936806167
+          },
+          "ci95": {
+            "strict_em": [
+              -0.027999999999999997,
+              0.01200000000000001
+            ],
+            "ROUGE_L": [
+              -0.025780760014113148,
+              0.016487338452681462
+            ],
+            "CIDEr": [
+              -0.04824344286088088,
+              0.055603657587435754
+            ]
+          },
+          "mcnemar": {
+            "n": 500,
+            "both_correct": 97,
+            "baseline_only_correct": 16,
+            "new_only_correct": 12,
+            "both_wrong": 375,
+            "delta": -0.008,
+            "mcnemar_exact_two_sided_p": 0.5715881884098053
+          },
+          "p": {
+            "strict_em": 0.5715881884098053,
+            "ROUGE_L": 0.6723276723276723,
+            "CIDEr": 0.8611388611388612
+          },
+          "matched_subset": false,
+          "holm_p": {
+            "strict_em": 1.0,
+            "ROUGE_L": 1.0,
+            "CIDEr": 1.0
+          }
+        },
+        "H2": {
+          "n": 500,
+          "baseline": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.226,
+              "EM1": 0.218,
+              "EM1_corrected": 0.236,
+              "EM1_refined": 0.382,
+              "ROUGE_L": 0.32913263862967584,
+              "CIDEr": 0.6536744682828399,
+              "count_v2": 0.47619047619047616
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 821.014,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.706,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 2.523796343861981,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "new": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.218,
+              "EM1": 0.214,
+              "EM1_corrected": 0.23,
+              "EM1_refined": 0.384,
+              "ROUGE_L": 0.32441557833695545,
+              "CIDEr": 0.6521443650918052,
+              "count_v2": 0.5714285714285714
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 821.014,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.622,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 11.124866748446003,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "delta": {
+            "strict_em": -0.008000000000000007,
+            "ROUGE_L": -0.004717060292720399,
+            "CIDEr": -0.0015301031910347485
+          },
+          "ci95": {
+            "strict_em": [
+              -0.03,
+              0.01200000000000001
+            ],
+            "ROUGE_L": [
+              -0.026794330733803176,
+              0.01593953615663505
+            ],
+            "CIDEr": [
+              -0.054756673235611,
+              0.047940366861309654
+            ]
+          },
+          "mcnemar": {
+            "n": 500,
+            "both_correct": 97,
+            "baseline_only_correct": 16,
+            "new_only_correct": 12,
+            "both_wrong": 375,
+            "delta": -0.008,
+            "mcnemar_exact_two_sided_p": 0.5715881884098053
+          },
+          "p": {
+            "strict_em": 0.5715881884098053,
+            "ROUGE_L": 0.6933066933066933,
+            "CIDEr": 0.9430569430569431
+          },
+          "matched_subset": false,
+          "holm_p": {
+            "strict_em": 1.0,
+            "ROUGE_L": 1.0,
+            "CIDEr": 1.0
+          }
+        },
+        "H3": {
+          "n": 500,
+          "baseline": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.226,
+              "EM1": 0.214,
+              "EM1_corrected": 0.23,
+              "EM1_refined": 0.392,
+              "ROUGE_L": 0.3294471270179007,
+              "CIDEr": 0.647309629154999,
+              "count_v2": 0.5238095238095238
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 821.014,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.628,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 2.323068434770023,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "new": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.234,
+              "EM1": 0.218,
+              "EM1_corrected": 0.236,
+              "EM1_refined": 0.388,
+              "ROUGE_L": 0.3244869740884968,
+              "CIDEr": 0.6523802851129934,
+              "count_v2": 0.6190476190476191
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 821.014,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.576,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 10.602871692630027,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "delta": {
+            "strict_em": 0.008000000000000007,
+            "ROUGE_L": -0.004960152929403883,
+            "CIDEr": 0.0050706559579943855
+          },
+          "ci95": {
+            "strict_em": [
+              -0.008000000000000007,
+              0.025999999999999995
+            ],
+            "ROUGE_L": [
+              -0.02139284575744746,
+              0.011667660774196271
+            ],
+            "CIDEr": [
+              -0.03640917039593793,
+              0.048196586357160356
+            ]
+          },
+          "mcnemar": {
+            "n": 500,
+            "both_correct": 106,
+            "baseline_only_correct": 7,
+            "new_only_correct": 11,
+            "both_wrong": 376,
+            "delta": 0.008,
+            "mcnemar_exact_two_sided_p": 0.480682373046875
+          },
+          "p": {
+            "strict_em": 0.480682373046875,
+            "ROUGE_L": 0.6093906093906094,
+            "CIDEr": 0.8261738261738262
+          },
+          "matched_subset": false,
+          "holm_p": {
+            "strict_em": 1.0,
+            "ROUGE_L": 1.0,
+            "CIDEr": 1.0
+          }
+        },
+        "H4": {
+          "n": 500,
+          "baseline": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.226,
+              "EM1": 0.218,
+              "EM1_corrected": 0.236,
+              "EM1_refined": 0.382,
+              "ROUGE_L": 0.32913263862967584,
+              "CIDEr": 0.6536744682828399,
+              "count_v2": 0.47619047619047616
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 821.014,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.706,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 2.523796343861981,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "new": {
+            "n": 500,
+            "metrics": {
+              "strict_em": 0.234,
+              "EM1": 0.218,
+              "EM1_corrected": 0.236,
+              "EM1_refined": 0.388,
+              "ROUGE_L": 0.3244869740884968,
+              "CIDEr": 0.6523802851129934,
+              "count_v2": 0.6190476190476191
+            },
+            "usage": {
+              "paired_n": 500,
+              "input_token_usage_known_n": 500,
+              "average_input_tokens": 821.014,
+              "output_token_usage_known_n": 500,
+              "average_output_tokens": 2.576,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 10.602871692630027,
+              "latency_known_n": 500
+            },
+            "count_n": 21
+          },
+          "delta": {
+            "strict_em": 0.008000000000000007,
+            "ROUGE_L": -0.00464566454117904,
+            "CIDEr": -0.00129418316984653
+          },
+          "ci95": {
+            "strict_em": [
+              -0.01200000000000001,
+              0.03
+            ],
+            "ROUGE_L": [
+              -0.023869403436280596,
+              0.01629220971924804
+            ],
+            "CIDEr": [
+              -0.054579155064895385,
+              0.05434151610863311
+            ]
+          },
+          "mcnemar": {
+            "n": 500,
+            "both_correct": 99,
+            "baseline_only_correct": 14,
+            "new_only_correct": 18,
+            "both_wrong": 369,
+            "delta": 0.008,
+            "mcnemar_exact_two_sided_p": 0.5966148958541453
+          },
+          "p": {
+            "strict_em": 0.5966148958541453,
+            "ROUGE_L": 0.6593406593406593,
+            "CIDEr": 0.9600399600399601
+          },
+          "matched_subset": false,
+          "holm_p": {
+            "strict_em": 1.0,
+            "ROUGE_L": 1.0,
+            "CIDEr": 1.0
+          }
+        }
+      },
+      "exploratory_Q5_matched": {
+        "H3": {
+          "n": 390,
+          "baseline": {
+            "n": 390,
+            "metrics": {
+              "strict_em": 0.2128205128205128,
+              "EM1": 0.19487179487179487,
+              "EM1_corrected": 0.2153846153846154,
+              "EM1_refined": 0.3641025641025641,
+              "ROUGE_L": 0.30887318475434355,
+              "CIDEr": 0.6044479878550701,
+              "count_v2": 0.5
+            },
+            "usage": {
+              "paired_n": 390,
+              "input_token_usage_known_n": 390,
+              "average_input_tokens": 821.225641025641,
+              "output_token_usage_known_n": 390,
+              "average_output_tokens": 2.6487179487179486,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 2.3544073372897634,
+              "latency_known_n": 390
+            },
+            "count_n": 20
+          },
+          "new": {
+            "n": 390,
+            "metrics": {
+              "strict_em": 0.2230769230769231,
+              "EM1": 0.2,
+              "EM1_corrected": 0.2230769230769231,
+              "EM1_refined": 0.358974358974359,
+              "ROUGE_L": 0.3044370912551079,
+              "CIDEr": 0.6167003892100005,
+              "count_v2": 0.6
+            },
+            "usage": {
+              "paired_n": 390,
+              "input_token_usage_known_n": 390,
+              "average_input_tokens": 821.225641025641,
+              "output_token_usage_known_n": 390,
+              "average_output_tokens": 2.5846153846153848,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 10.63269676351284,
+              "latency_known_n": 390
+            },
+            "count_n": 20
+          },
+          "delta": {
+            "strict_em": 0.010256410256410275,
+            "ROUGE_L": -0.004436093499235683,
+            "CIDEr": 0.012252401354930331
+          },
+          "ci95": {
+            "strict_em": [
+              -0.012820512820512775,
+              0.03076923076923077
+            ],
+            "ROUGE_L": [
+              -0.024207607185356365,
+              0.016580851190165204
+            ],
+            "CIDEr": [
+              -0.03304841858974941,
+              0.06491192499691305
+            ]
+          },
+          "mcnemar": {
+            "n": 390,
+            "both_correct": 77,
+            "baseline_only_correct": 6,
+            "new_only_correct": 10,
+            "both_wrong": 297,
+            "delta": 0.010256410256410256,
+            "mcnemar_exact_two_sided_p": 0.454498291015625
+          },
+          "p": {
+            "strict_em": 0.454498291015625,
+            "ROUGE_L": 0.6703296703296703,
+            "CIDEr": 0.6413586413586414
+          },
+          "matched_subset": true
+        },
+        "H4": {
+          "n": 390,
+          "baseline": {
+            "n": 390,
+            "metrics": {
+              "strict_em": 0.21794871794871795,
+              "EM1": 0.20512820512820512,
+              "EM1_corrected": 0.22564102564102564,
+              "EM1_refined": 0.3435897435897436,
+              "ROUGE_L": 0.31108575522998017,
+              "CIDEr": 0.6215665180856549,
+              "count_v2": 0.45
+            },
+            "usage": {
+              "paired_n": 390,
+              "input_token_usage_known_n": 390,
+              "average_input_tokens": 821.225641025641,
+              "output_token_usage_known_n": 390,
+              "average_output_tokens": 2.682051282051282,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 2.4720631552743213,
+              "latency_known_n": 390
+            },
+            "count_n": 20
+          },
+          "new": {
+            "n": 390,
+            "metrics": {
+              "strict_em": 0.2230769230769231,
+              "EM1": 0.2,
+              "EM1_corrected": 0.2230769230769231,
+              "EM1_refined": 0.358974358974359,
+              "ROUGE_L": 0.3044370912551079,
+              "CIDEr": 0.6167003892100005,
+              "count_v2": 0.6
+            },
+            "usage": {
+              "paired_n": 390,
+              "input_token_usage_known_n": 390,
+              "average_input_tokens": 821.225641025641,
+              "output_token_usage_known_n": 390,
+              "average_output_tokens": 2.5846153846153848,
+              "note": "Means use common-successful paired rows with known usage; output usage may include provider-billed thinking tokens, but thinking text is never scored.",
+              "average_latency_seconds": 10.63269676351284,
+              "latency_known_n": 390
+            },
+            "count_n": 20
+          },
+          "delta": {
+            "strict_em": 0.005128205128205138,
+            "ROUGE_L": -0.006648663974872293,
+            "CIDEr": -0.0048661288756544074
+          },
+          "ci95": {
+            "strict_em": [
+              -0.020512820512820495,
+              0.03076923076923077
+            ],
+            "ROUGE_L": [
+              -0.030785341527215033,
+              0.017360353690100076
+            ],
+            "CIDEr": [
+              -0.0709095480874172,
+              0.058604507888696915
+            ]
+          },
+          "mcnemar": {
+            "n": 390,
+            "both_correct": 74,
+            "baseline_only_correct": 11,
+            "new_only_correct": 13,
+            "both_wrong": 292,
+            "delta": 0.005128205128205128,
+            "mcnemar_exact_two_sided_p": 0.8388197422027588
+          },
+          "p": {
+            "strict_em": 0.8388197422027588,
+            "ROUGE_L": 0.5784215784215784,
+            "CIDEr": 0.9050949050949051
+          },
+          "matched_subset": true
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "resamples": 1000,
+    "seed": 0,
+    "unit": "question",
+    "corpus_cider": "recomputed"
+  },
+  "primary_metric": "strict_em",
+  "holm": "each model × metric family has four preregistered hypotheses",
+  "secondary_p": "1000 within-question label swaps, seed0, plus-one correction; full paired corpus IDF fixed",
+  "billing": {
+    "gpt4o": {
+      "ledger": {
+        "updated_at": "2026-11-05T16:54:25.342+08:00",
+        "model": "gpt4o",
+        "currency": "USD",
+        "input_per_million": 2.5,
+        "output_per_million": 10.0,
+        "cap": 4.5,
+        "spent": 2.707765,
+        "unknown_reserve": 0.0,
+        "inflight_reserve": 0.0,
+        "queued_reserve": 0.0,
+        "exposure": 2.707765,
+        "attempts_started": 1010,
+        "attempts_settled": 1010,
+        "stop_reason": null
+      },
+      "attempts": 1010,
+      "retries": 0
+    },
+    "qwen": {
+      "ledger": {
+        "updated_at": "2026-11-05T18:00:37.736+08:00",
+        "model": "qwen",
+        "currency": "CNY",
+        "input_per_million": 1.0,
+        "output_per_million": 10.0,
+        "cap": 5.0,
+        "spent": 0.855462,
+        "unknown_reserve": 0.007656,
+        "inflight_reserve": 0.0,
+        "queued_reserve": 0.0,
+        "exposure": 0.863118,
+        "attempts_started": 1011,
+        "attempts_settled": 1011,
+        "stop_reason": null
+      },
+      "attempts": 1011,
+      "retries": 1
+    }
+  },
+  "system_fingerprints": {
+    "fp_e85bcce457": 847,
+    "fp_4c910a9acf": 151,
+    "fp_d44a43dee5": 12
+  },
+  "historical_gpt4o_fingerprints": {
+    "fp_e85bcce457": 805,
+    "fp_4c910a9acf": 116,
+    "fp_d44a43dee5": 79
+  },
+  "scoring_manifest_sha256": "8e1b208cddb7e35b63e241a27ff879e5d2e4d97d76fd472fbee94e94529727bf"
+}
