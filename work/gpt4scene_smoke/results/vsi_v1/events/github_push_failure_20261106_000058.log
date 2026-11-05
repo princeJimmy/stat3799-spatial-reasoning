@@ -1,0 +1,42 @@
+....................                                                     [100%]
+20 passed in 0.38s
+Frozen files verified; running pilot first
+pilot exit 0 log pilot_20261105_231218_169804.log
+To https://github.com/princeJimmy/stat3799-spatial-reasoning.git
+   3becdba4f..ac7f786aa  HEAD -> main
+Published ac7f786aae7dd0d3f1d25cced0bf8740df7cea1a Record VSI pilot checkpoint (exit 0)
+To https://github.com/princeJimmy/stat3799-spatial-reasoning.git
+   ac7f786aa..2a1ddd884  HEAD -> main
+Published 2a1ddd8841295489cbeaa9800f82e7a0badc2fef Record VSI pilot parsing and cost gate
+Test counts {'pending': 4830}
+test exit 0 log test_20261105_231916_594063.log
+To https://github.com/princeJimmy/stat3799-spatial-reasoning.git
+   2a1ddd884..5d84b3f3e  HEAD -> main
+Published 5d84b3f3eaac20151bf790d0e0cb7b2b3dfbc1c4 Record VSI test checkpoint (exit 0)
+Test counts {'ok': 500, 'pending': 4330}
+test exit 0 log test_20261105_232517_102118.log
+To https://github.com/princeJimmy/stat3799-spatial-reasoning.git
+   5d84b3f3e..e3742b9c8  HEAD -> main
+Published e3742b9c88c6f898007559b0b6517b57c2e9d5cb Record VSI test checkpoint (exit 0)
+Test counts {'ok': 1000, 'pending': 3830}
+test exit 0 log test_20261105_234036_137332.log
+remote: Internal Server Error        
+remote: Request ID E970:1C0AD8:3EC715:5D29F0:6AECA837        
+remote: Time 2026-11-05T16:00:58Z
+To https://github.com/princeJimmy/stat3799-spatial-reasoning.git
+ ! [remote rejected]     HEAD -> main (Internal Server Error)
+error: failed to push some refs to 'https://github.com/princeJimmy/stat3799-spatial-reasoning.git'
+Traceback (most recent call last):
+  File "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/vsi_v1_workflow.py", line 128, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/vsi_v1_workflow.py", line 116, in main
+    code=run_chunk('test')
+         ^^^^^^^^^^^^^^^^^
+  File "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/vsi_v1_workflow.py", line 89, in run_chunk
+    publish(f'Record VSI {stage} checkpoint (exit {result.returncode})')
+  File "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/vsi_v1_workflow.py", line 65, in publish
+    subprocess.run(['git','-C',str(REPO),'push','origin','HEAD:main'],check=True)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', '-C', '/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计', 'push', 'origin', 'HEAD:main']' returned non-zero exit status 1.

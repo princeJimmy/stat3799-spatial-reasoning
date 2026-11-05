@@ -1,0 +1,7 @@
+# GitHub 发布故障后的运行恢复
+
+正式1500格完成后，GitHub连续三次拒绝同一本地提交0b35753aa67481b09f030881edb55e98a8aa9fd0：首次Internal Server Error，后两次fatal error in commit_refs_rules。远端main仍为e3742b9c88c6f898007559b0b6517b57c2e9d5cb。原始工作流退出，无在途格、无未知完成格。原始日志保存于events/。
+
+为执行用户要求的其余3330格，新增vsi_v1_recovery.py，仅将发布改为每批先完成安全扫描和本地git commit，再尝试普通fast-forward push；服务端推送失败留存记录并继续下一批。远端分支分叉、不明完成、冻结校验、模型访问和预算停止仍阻止继续；不会强推或修改GitHub权限/规则。预注册已经在任何模型请求之前推送，仍保持原字节。
+
+该步骤不修改任何原有代码、清单、图片、参数、提示、统计或结果；调用仍由被冻结的vsi_v1_runtime.py执行，完成格不重发，含重试总预算仍为40元。恢复入口及其测试、原运行入口、原题单的SHA256另存PUBLICATION_RECOVERY_FROZEN.json，在每批前校验。22项本实验离线测试通过。
