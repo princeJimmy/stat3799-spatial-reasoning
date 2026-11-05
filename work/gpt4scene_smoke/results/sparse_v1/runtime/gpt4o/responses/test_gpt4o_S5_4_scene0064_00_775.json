@@ -1,0 +1,89 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0064_00_775",
+  "model": "gpt-4o-2024-08-06",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0064_00",
+  "qid": 775,
+  "prompt": "What is next to a black couch in a room? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0064_00/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0064_00/382.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0064_00/802.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0064_00/1184.jpg"
+  ],
+  "image_sha256": [
+    "6021a238f9d7c34080c210a4b808d494955df0a1bcc46e0c5c554f8e4d20c631",
+    "fc0f9df685791fe5a8b26ce8679c88a320011d17a69a19abacfe8de8e3205658",
+    "731c2fa5d9e4bd6812d69b8b7a7505fc61481f063c5316382b815cb82019eea7",
+    "a81eec8a450d3540ba56a212e913064e0b3427615e44770330214fc62704a250"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "845be376e4518e6d5c3a89b465479e117cc59c99463a6a8b73a0020a1f9b62b8",
+  "status": "ok",
+  "answer": "Bookshelf",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1065,
+    "completion_tokens": 2,
+    "total_tokens": 1067,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnJHRZD9flZkYDqGnJvDJONzt5sv\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868031,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Bookshelf\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1065,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1067,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnJHRZD9flZkYDqGnJvDJONzt5sv",
+    "object": "chat.completion",
+    "created": 1793868031,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Bookshelf",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1065,
+      "completion_tokens": 2,
+      "total_tokens": 1067,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 3.4878163749999658,
+  "completed_at": "2026-11-05T16:40:31.742+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_gpt4o_S5_4_scene0064_00_775_01.json"
+}

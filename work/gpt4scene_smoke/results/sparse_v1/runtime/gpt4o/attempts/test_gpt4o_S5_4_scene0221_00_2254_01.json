@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0221_00_2254",
+  "cell_sha256": "a25fa27e6b093b93f1df71b1e2f709f98a9cbbd007ada7e5e6439be4a171bd78",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0221_00",
+  "qid": 2254,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:46:45.885+08:00",
+  "reserved_nanounits": 15300000,
+  "currency": "USD",
+  "request_body_sha256": "6abb3b7a86192a1871d57eb7bf8b02ebffc792068b9e846f96f813445ffda298",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1062,
+    "completion_tokens": 4,
+    "total_tokens": 1066,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Near the TV.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnPMzrxh1hvH1N3egZ2rVbmNj1bU\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868408,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Near the TV.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1062,\n    \"completion_tokens\": 4,\n    \"total_tokens\": 1066,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnPMzrxh1hvH1N3egZ2rVbmNj1bU",
+    "object": "chat.completion",
+    "created": 1793868408,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Near the TV.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1062,
+      "completion_tokens": 4,
+      "total_tokens": 1066,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.0688856249998935,
+  "completed_at": "2026-11-05T16:46:48.960+08:00"
+}

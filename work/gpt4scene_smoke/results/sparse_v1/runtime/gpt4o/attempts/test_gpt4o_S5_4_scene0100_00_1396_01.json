@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0100_00_1396",
+  "cell_sha256": "ceae260406d3684ac81d914ce53d78003e5076576d3421aa37827fc013aed073",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0100_00",
+  "qid": 1396,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:43:27.454+08:00",
+  "reserved_nanounits": 15402500,
+  "currency": "USD",
+  "request_body_sha256": "95a23b648fc7277452ac6de92524a47da25fa2761d3339c7de80de69c05adc10",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_4c910a9acf",
+  "usage": {
+    "prompt_tokens": 1072,
+    "completion_tokens": 2,
+    "total_tokens": 1074,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Towel",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnM9jWejp4YFMYSkei3tdUdjeDRD\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868209,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Towel\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1072,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1074,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_4c910a9acf\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnM9jWejp4YFMYSkei3tdUdjeDRD",
+    "object": "chat.completion",
+    "created": 1793868209,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Towel",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1072,
+      "completion_tokens": 2,
+      "total_tokens": 1074,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_4c910a9acf"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.2967989159988065,
+  "completed_at": "2026-11-05T16:43:30.758+08:00"
+}

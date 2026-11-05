@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_Q5_4_scene0086_00_1123",
+  "cell_sha256": "8b7bee9bbdb09006dae4ee40bd5e6bacc47379bb531c14cf507b62e1fd2b7b2b",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0086_00",
+  "qid": 1123,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:42:20.617+08:00",
+  "reserved_nanounits": 15415000,
+  "currency": "USD",
+  "request_body_sha256": "9d12b1bba919c360ce50214a62695122935a306eac46c840ca9f3892f9f1ba1f",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1072,
+    "completion_tokens": 2,
+    "total_tokens": 1074,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Soap dispenser",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnL4oa42p6D7ACKcRVt0cR09wvP7\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868142,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Soap dispenser\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1072,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1074,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnL4oa42p6D7ACKcRVt0cR09wvP7",
+    "object": "chat.completion",
+    "created": 1793868142,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Soap dispenser",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1072,
+      "completion_tokens": 2,
+      "total_tokens": 1074,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.0359535829993547,
+  "completed_at": "2026-11-05T16:42:23.659+08:00"
+}

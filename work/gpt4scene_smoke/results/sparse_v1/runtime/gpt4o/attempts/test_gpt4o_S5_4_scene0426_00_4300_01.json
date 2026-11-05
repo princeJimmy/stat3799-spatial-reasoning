@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0426_00_4300",
+  "cell_sha256": "a4a1e93fa1d32adef79eb2a5f0a7013011288df28d6be01a0d237d85c87640f1",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0426_00",
+  "qid": 4300,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:52:24.672+08:00",
+  "reserved_nanounits": 15340000,
+  "currency": "USD",
+  "request_body_sha256": "d0dfb79dfa5ba7030056332238964f727cfd258cdba307ed90e5e9771877801b",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1065,
+    "completion_tokens": 3,
+    "total_tokens": 1068,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Cartoon fish",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnUoFQqPLi7C6keVzNeHif66UY4g\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868746,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Cartoon fish\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1065,\n    \"completion_tokens\": 3,\n    \"total_tokens\": 1068,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnUoFQqPLi7C6keVzNeHif66UY4g",
+    "object": "chat.completion",
+    "created": 1793868746,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Cartoon fish",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1065,
+      "completion_tokens": 3,
+      "total_tokens": 1068,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.077904583000418,
+  "completed_at": "2026-11-05T16:52:27.756+08:00"
+}

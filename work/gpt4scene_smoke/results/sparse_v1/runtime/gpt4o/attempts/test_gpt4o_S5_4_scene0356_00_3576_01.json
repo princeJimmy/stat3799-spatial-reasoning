@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0356_00_3576",
+  "cell_sha256": "092f306bb47d1df82e54b7017c872cff9236badf9be5f196258d9bbd1eaf4935",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0356_00",
+  "qid": 3576,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:50:34.150+08:00",
+  "reserved_nanounits": 15292500,
+  "currency": "USD",
+  "request_body_sha256": "0b9cff5b82e5884d836ab0024989f69c6a5b90c247b0454a51f051769823603b",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_4c910a9acf",
+  "usage": {
+    "prompt_tokens": 1061,
+    "completion_tokens": 4,
+    "total_tokens": 1065,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "On the desk.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnT2f3f7eUxleWTwBzQX2mzL8Qco\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868636,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"On the desk.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1061,\n    \"completion_tokens\": 4,\n    \"total_tokens\": 1065,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_4c910a9acf\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnT2f3f7eUxleWTwBzQX2mzL8Qco",
+    "object": "chat.completion",
+    "created": 1793868636,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "On the desk.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1061,
+      "completion_tokens": 4,
+      "total_tokens": 1065,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_4c910a9acf"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.162212499999441,
+  "completed_at": "2026-11-05T16:50:37.371+08:00"
+}

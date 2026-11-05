@@ -1,0 +1,89 @@
+{
+  "cell_id": "test_gpt4o_Q5_4_scene0193_00_1878",
+  "model": "gpt-4o-2024-08-06",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0193_00",
+  "qid": 1878,
+  "prompt": "What is the purpose of the patio door? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0193_00/be49dc854cf08109c9cae634f07dddbd360cfd40f2d4a93d0258c1c6a48d0894/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0193_00/be49dc854cf08109c9cae634f07dddbd360cfd40f2d4a93d0258c1c6a48d0894/226.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0193_00/be49dc854cf08109c9cae634f07dddbd360cfd40f2d4a93d0258c1c6a48d0894/476.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0193_00/be49dc854cf08109c9cae634f07dddbd360cfd40f2d4a93d0258c1c6a48d0894/702.jpg"
+  ],
+  "image_sha256": [
+    "4798b80b590db8c65d8a48003240025cf536dd327357543a4191491a9911ddef",
+    "dcd23dd2178810525a82da25c320b7b986b392bc769e3a8db52d581db4579add",
+    "5187a1c1609ec1ad8d059c5815158c47f04a32b1eb6426490f438c0f9606cd3f",
+    "e79ba8e85fe1bd95df38fd209757d95f71b6ad42c870fab99b97c266d1dfc009"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "08e7be0156de84281ebf267b52229e17e7fe6f88d4a6964e82ca781063f9f692",
+  "status": "ok",
+  "answer": "Access",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1063,
+    "completion_tokens": 1,
+    "total_tokens": 1064,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnO8LSbauoh9Y6x6K2S0Ny2RsxLJ\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868332,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Access\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1063,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1064,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnO8LSbauoh9Y6x6K2S0Ny2RsxLJ",
+    "object": "chat.completion",
+    "created": 1793868332,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Access",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1063,
+      "completion_tokens": 1,
+      "total_tokens": 1064,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 2.866003625000303,
+  "completed_at": "2026-11-05T16:45:32.834+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_gpt4o_Q5_4_scene0193_00_1878_01.json"
+}

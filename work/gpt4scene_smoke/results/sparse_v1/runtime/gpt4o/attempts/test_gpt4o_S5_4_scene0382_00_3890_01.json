@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0382_00_3890",
+  "cell_sha256": "04b6faff0f65bdd366056f22106b902390628f9410c1ad7668028d68a556b989",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0382_00",
+  "qid": 3890,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:50:57.581+08:00",
+  "reserved_nanounits": 15372500,
+  "currency": "USD",
+  "request_body_sha256": "5043bc194447e225ce8fb66dfb2a1fe6467bfa9e024b3b276304a14cb7172433",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_4c910a9acf",
+  "usage": {
+    "prompt_tokens": 1067,
+    "completion_tokens": 1,
+    "total_tokens": 1068,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Left",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnTPBn0rY23NifJj9boVaSp3RxiK\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868659,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Left\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1067,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1068,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_4c910a9acf\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnTPBn0rY23NifJj9boVaSp3RxiK",
+    "object": "chat.completion",
+    "created": 1793868659,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Left",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1067,
+      "completion_tokens": 1,
+      "total_tokens": 1068,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_4c910a9acf"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.428244958000505,
+  "completed_at": "2026-11-05T16:51:01.015+08:00"
+}

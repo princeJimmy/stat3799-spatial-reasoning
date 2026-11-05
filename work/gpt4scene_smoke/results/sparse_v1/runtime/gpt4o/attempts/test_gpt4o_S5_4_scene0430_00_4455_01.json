@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0430_00_4455",
+  "cell_sha256": "d2199f454bebb6f65084f1ae89e8b75f244a5be81e60d281789ff3852fc96d17",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0430_00",
+  "qid": 4455,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:53:13.766+08:00",
+  "reserved_nanounits": 15347500,
+  "currency": "USD",
+  "request_body_sha256": "7a0de5bbaffdeebb74a62282f37c9e52cc1c9c59c4ce8e8f2a293f63601ad49e",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_4c910a9acf",
+  "usage": {
+    "prompt_tokens": 1065,
+    "completion_tokens": 5,
+    "total_tokens": 1070,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Away from the table.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnVc2fowYrIiwhKn2LEx38y8vg2Y\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868796,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Away from the table.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1065,\n    \"completion_tokens\": 5,\n    \"total_tokens\": 1070,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_4c910a9acf\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnVc2fowYrIiwhKn2LEx38y8vg2Y",
+    "object": "chat.completion",
+    "created": 1793868796,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Away from the table.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1065,
+      "completion_tokens": 5,
+      "total_tokens": 1070,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_4c910a9acf"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.091340332999607,
+  "completed_at": "2026-11-05T16:53:16.861+08:00"
+}

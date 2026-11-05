@@ -1,0 +1,89 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0221_00_2159",
+  "model": "gpt-4o-2024-08-06",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0221_00",
+  "qid": 2159,
+  "prompt": "Where is the white pillow placed? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0221_00/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0221_00/309.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0221_00/650.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0221_00/960.jpg"
+  ],
+  "image_sha256": [
+    "fd18d13407f61b7a5ad1eed9990e36f5b5f62fbeccd08e85610afc4298fdbfbf",
+    "9deb6fcdc9d95844a703dec836689600752a264403d7564bbd467f3a197febb5",
+    "66bf77aff765fef2108ab40ca3cde3810a152409c8baf068169bca2134aefa0d",
+    "848fa5980f2dca4b6b39ef24dde5858eb6cd3d173a9ed9bbd67042b866ebc66f"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "b85f630a4ee4d8d6f097917e3c7532d224cfa589cc1a45f079479b6678434756",
+  "status": "ok",
+  "answer": "On the bed.",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1061,
+    "completion_tokens": 4,
+    "total_tokens": 1065,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnOxfGGzWjCcLWoUdLFT40BcjG4S\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868383,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"On the bed.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1061,\n    \"completion_tokens\": 4,\n    \"total_tokens\": 1065,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnOxfGGzWjCcLWoUdLFT40BcjG4S",
+    "object": "chat.completion",
+    "created": 1793868383,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "On the bed.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1061,
+      "completion_tokens": 4,
+      "total_tokens": 1065,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 2.97189249999974,
+  "completed_at": "2026-11-05T16:46:24.184+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_gpt4o_S5_4_scene0221_00_2159_01.json"
+}

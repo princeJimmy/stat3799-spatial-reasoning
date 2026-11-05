@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0221_00_2241",
+  "cell_sha256": "852bf6e6786339747d2952589ecce899c1f845556def415a29c7fdc5482d5ca7",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0221_00",
+  "qid": 2241,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:46:41.822+08:00",
+  "reserved_nanounits": 15355000,
+  "currency": "USD",
+  "request_body_sha256": "e073d0fa12b79637eda10c9d2153f7d3a9ef03c14eba302519bbfce3465f9791",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1068,
+    "completion_tokens": 1,
+    "total_tokens": 1069,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Wood",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnPIw4xMafBtg3UB6HexxJYnaRnm\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868404,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Wood\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1068,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1069,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnPIw4xMafBtg3UB6HexxJYnaRnm",
+    "object": "chat.completion",
+    "created": 1793868404,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Wood",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1068,
+      "completion_tokens": 1,
+      "total_tokens": 1069,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 4.008587707998231,
+  "completed_at": "2026-11-05T16:46:45.837+08:00"
+}

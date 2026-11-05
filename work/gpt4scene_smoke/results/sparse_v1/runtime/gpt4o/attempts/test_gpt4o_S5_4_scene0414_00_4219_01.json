@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0414_00_4219",
+  "cell_sha256": "991e0452ced1e74bd7b0ac35cc05eaef8917e21c9634b2d646863e74bb05674a",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0414_00",
+  "qid": 4219,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:52:07.235+08:00",
+  "reserved_nanounits": 15347500,
+  "currency": "USD",
+  "request_body_sha256": "195264cd8203bf182fda0cd21c74cd89ce3d312bbafe40cbfa62ea2b563473f8",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1066,
+    "completion_tokens": 9,
+    "total_tokens": 1075,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "There is no picture on the far wall.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnUXIBLreImdXS3J9qvga6I07pDj\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868729,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"There is no picture on the far wall.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1066,\n    \"completion_tokens\": 9,\n    \"total_tokens\": 1075,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnUXIBLreImdXS3J9qvga6I07pDj",
+    "object": "chat.completion",
+    "created": 1793868729,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "There is no picture on the far wall.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1066,
+      "completion_tokens": 9,
+      "total_tokens": 1075,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 2.972138166998775,
+  "completed_at": "2026-11-05T16:52:10.211+08:00"
+}

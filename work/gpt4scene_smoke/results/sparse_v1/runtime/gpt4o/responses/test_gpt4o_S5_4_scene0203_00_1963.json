@@ -1,0 +1,89 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0203_00_1963",
+  "model": "gpt-4o-2024-08-06",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0203_00",
+  "qid": 1963,
+  "prompt": "What color is the armchair on the left of the room? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0203_00/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0203_00/462.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0203_00/972.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0203_00/1434.jpg"
+  ],
+  "image_sha256": [
+    "eccc0ad5bcad7d41d9601240a381df2e24d40593c8b39e84da57fed5dfc0bda4",
+    "5a84278a3d02bf03bae9e5ef7b5b9c9757fcf453cfd413d1f2c5bf66fc03d447",
+    "66b56f1ac80d5cb14b606c3fd8a3897839acf4e5273054b821e70fcefb245ec9",
+    "e895bc940eb09c4fdcc11a641566d14b75b0702cc4efc0488fc8dad06ae40a2b"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "7e5e65bf38b5ac30d7b5b8f12a513f950af7d98af7644aaf4bee771eb12a0d33",
+  "status": "ok",
+  "answer": "Gray",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1067,
+    "completion_tokens": 1,
+    "total_tokens": 1068,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnOaI8dD64wui6K4Cv417sZPRCq9\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868360,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Gray\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1067,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1068,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnOaI8dD64wui6K4Cv417sZPRCq9",
+    "object": "chat.completion",
+    "created": 1793868360,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Gray",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1067,
+      "completion_tokens": 1,
+      "total_tokens": 1068,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 2.952958415999092,
+  "completed_at": "2026-11-05T16:46:01.133+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_gpt4o_S5_4_scene0203_00_1963_01.json"
+}

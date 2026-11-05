@@ -1,0 +1,89 @@
+{
+  "cell_id": "test_gpt4o_Q5_4_scene0351_00_3335",
+  "model": "gpt-4o-2024-08-06",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0351_00",
+  "qid": 3335,
+  "prompt": "On what side of the monitors is a black keyboard located? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0351_00/8b7b44c3d4f81bbbda66f7d32e3bcd04f08beab750efde56b4e5db072dcce7de/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0351_00/8b7b44c3d4f81bbbda66f7d32e3bcd04f08beab750efde56b4e5db072dcce7de/463.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0351_00/8b7b44c3d4f81bbbda66f7d32e3bcd04f08beab750efde56b4e5db072dcce7de/974.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0351_00/8b7b44c3d4f81bbbda66f7d32e3bcd04f08beab750efde56b4e5db072dcce7de/1437.jpg"
+  ],
+  "image_sha256": [
+    "88eeadd68ae5018572d0dd7da373b6a5c44a42940b4cc08355108270fd6c79e0",
+    "21e4a3fab695dc2a42c1fe2fcc00b77aeeb2d10c389ce35534a20fe7c4e80481",
+    "d5aa43f06a35cb3ff225011aeac1ed04217cc5dbc4c0ab6e6ad92ce1c1ac9694",
+    "554f12919415a656e2cb343cc1513cffe234289bd572e5521933e7d47f81a86b"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "3a48775b1e1721e395386d1057aa28282b9810d4b7f83f1b640d5088094d9ed6",
+  "status": "ok",
+  "answer": "Left",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1066,
+    "completion_tokens": 1,
+    "total_tokens": 1067,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnSvNfWnKIBlNvPv4qjHtgGYKPiW\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868629,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Left\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1066,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1067,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnSvNfWnKIBlNvPv4qjHtgGYKPiW",
+    "object": "chat.completion",
+    "created": 1793868629,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Left",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1066,
+      "completion_tokens": 1,
+      "total_tokens": 1067,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 2.980069499999445,
+  "completed_at": "2026-11-05T16:50:30.653+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_gpt4o_Q5_4_scene0351_00_3335_01.json"
+}

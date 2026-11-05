@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_Q5_4_scene0351_00_3296",
+  "cell_sha256": "005de8901e3f65e456e702fd55801d19fb595b4e7aab75ddab6691b18459b25a",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0351_00",
+  "qid": 3296,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:50:17.458+08:00",
+  "reserved_nanounits": 15305000,
+  "currency": "USD",
+  "request_body_sha256": "3798172a74edd8df956f1a04617db33ee4e7aa2558ad481c8accfb683cd40c1a",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1062,
+    "completion_tokens": 1,
+    "total_tokens": 1063,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Bottle",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnSlCSwaU7SeDY6uRYuoJwtrZ5jN\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868619,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Bottle\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1062,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1063,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnSlCSwaU7SeDY6uRYuoJwtrZ5jN",
+    "object": "chat.completion",
+    "created": 1793868619,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Bottle",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1062,
+      "completion_tokens": 1,
+      "total_tokens": 1063,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.0912715000013122,
+  "completed_at": "2026-11-05T16:50:20.553+08:00"
+}

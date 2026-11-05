@@ -1,0 +1,89 @@
+{
+  "cell_id": "test_gpt4o_Q5_4_scene0084_00_1061",
+  "model": "gpt-4o-2024-08-06",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0084_00",
+  "qid": 1061,
+  "prompt": "In what part of the shower is the seat located? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0084_00/34b6ba5fd952fac21d470c432ec0bb967a0dfacd27f694baf316f6c0cf8827aa/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0084_00/34b6ba5fd952fac21d470c432ec0bb967a0dfacd27f694baf316f6c0cf8827aa/625.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0084_00/34b6ba5fd952fac21d470c432ec0bb967a0dfacd27f694baf316f6c0cf8827aa/1314.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0084_00/34b6ba5fd952fac21d470c432ec0bb967a0dfacd27f694baf316f6c0cf8827aa/1939.jpg"
+  ],
+  "image_sha256": [
+    "50c777b864133f4174d10adacc791c38a838278ed3b5033b2dd6d1e0ae91445e",
+    "ee0b71bc8030fe3d72e0c15f98fdc294d5e5f77417ff646459b2215207448b5e",
+    "9d53bc366c0653ea9eb9acd465d2bf7985c5ef79f08ce58987c00d1b3f341618",
+    "b9fdbed6d1b11c5f24f0bcb47ae558b850be1830436d1dea1f639b47b2c9f1cf"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "1717c5d44e0e08296c21b2db62ccf1592bb585e9457994f32322b6145b2f2622",
+  "status": "ok",
+  "answer": "There is no shower in the images.",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1065,
+    "completion_tokens": 8,
+    "total_tokens": 1073,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnKefQYKCQzhyjs33wDpFH4HCc3Y\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868116,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"There is no shower in the images.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1065,\n    \"completion_tokens\": 8,\n    \"total_tokens\": 1073,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnKefQYKCQzhyjs33wDpFH4HCc3Y",
+    "object": "chat.completion",
+    "created": 1793868116,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "There is no shower in the images.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1065,
+      "completion_tokens": 8,
+      "total_tokens": 1073,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 3.468969333000132,
+  "completed_at": "2026-11-05T16:41:57.504+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_gpt4o_Q5_4_scene0084_00_1061_01.json"
+}

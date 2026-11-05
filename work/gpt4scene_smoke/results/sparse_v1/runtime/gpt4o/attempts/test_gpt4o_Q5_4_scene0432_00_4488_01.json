@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_Q5_4_scene0432_00_4488",
+  "cell_sha256": "4fc7a1c124e3e952b3b7fa3d065bc53fda178e9212a98bc5e1721e80442f6c27",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0432_00",
+  "qid": 4488,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:53:24.208+08:00",
+  "reserved_nanounits": 15357500,
+  "currency": "USD",
+  "request_body_sha256": "9d3d8a7ecc95d3b2c567aa9527233a3f16691d7b8ab7d8e5b5fac5d79f5dd525",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1068,
+    "completion_tokens": 1,
+    "total_tokens": 1069,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Door",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnVmnUQmOGhq2BZdQHAdFoM3LW5O\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868806,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Door\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1068,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1069,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnVmnUQmOGhq2BZdQHAdFoM3LW5O",
+    "object": "chat.completion",
+    "created": 1793868806,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Door",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1068,
+      "completion_tokens": 1,
+      "total_tokens": 1069,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 2.8400971249993745,
+  "completed_at": "2026-11-05T16:53:27.053+08:00"
+}

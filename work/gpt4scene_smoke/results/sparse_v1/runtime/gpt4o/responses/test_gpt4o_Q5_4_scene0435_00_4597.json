@@ -1,0 +1,89 @@
+{
+  "cell_id": "test_gpt4o_Q5_4_scene0435_00_4597",
+  "model": "gpt-4o-2024-08-06",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0435_00",
+  "qid": 4597,
+  "prompt": "What is in between the curtains? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0435_00/864f8c77efa11bb2acb06a40ff34a8676bc712904f5d8bda4227f2191d3902ed/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0435_00/864f8c77efa11bb2acb06a40ff34a8676bc712904f5d8bda4227f2191d3902ed/1038.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0435_00/864f8c77efa11bb2acb06a40ff34a8676bc712904f5d8bda4227f2191d3902ed/2181.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0435_00/864f8c77efa11bb2acb06a40ff34a8676bc712904f5d8bda4227f2191d3902ed/3220.jpg"
+  ],
+  "image_sha256": [
+    "bf3cab1eed4a3ae68b9af71c785ed052f654b80688812fe591149d32b1d69f7b",
+    "472abc2fdd42ecd351ff3b624076883d1eb3e327022553addbe6ff6e358a63b1",
+    "a74b65be55744a09da04750e990b48bec608039d47037dab1f674fd74f0d6f57",
+    "b0303eebc06be6df5b1034b5d7c52b3952f64a0c81052c69763272f915e11f1a"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "6642f2397a48769766eded46bc1c16ac527afd7e249a4d536176d97e9a05da76",
+  "status": "ok",
+  "answer": "Plastic bag",
+  "system_fingerprint": "fp_4c910a9acf",
+  "usage": {
+    "prompt_tokens": 1061,
+    "completion_tokens": 2,
+    "total_tokens": 1063,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnWKSNoTXAm0lhuGN9lBtFvDGItN\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868840,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Plastic bag\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1061,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1063,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_4c910a9acf\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnWKSNoTXAm0lhuGN9lBtFvDGItN",
+    "object": "chat.completion",
+    "created": 1793868840,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Plastic bag",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1061,
+      "completion_tokens": 2,
+      "total_tokens": 1063,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_4c910a9acf"
+  },
+  "http_status": 200,
+  "latency_seconds": 3.220325750000484,
+  "completed_at": "2026-11-05T16:54:01.042+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_gpt4o_Q5_4_scene0435_00_4597_01.json"
+}

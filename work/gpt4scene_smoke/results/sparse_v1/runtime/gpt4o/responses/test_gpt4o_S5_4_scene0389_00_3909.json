@@ -1,0 +1,89 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0389_00_3909",
+  "model": "gpt-4o-2024-08-06",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0389_00",
+  "qid": 3909,
+  "prompt": "What type of bed is in the middle of the room? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0389_00/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0389_00/448.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0389_00/942.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0389_00/1391.jpg"
+  ],
+  "image_sha256": [
+    "788e122be65c43e9225ba88df243d548ef9e9f6e07064403d64b373874556d69",
+    "0f91c231ee4520b298410821dd31abd41d8c3d656273b2278722330c39f32d21",
+    "94cc1c7c40c6fdc32fbc866d0d7b1b6361433bbe2e019d088060799cd821ccae",
+    "f5e786dcd006e79d29d4bf5494d024bef3e973df30887d1ecbedbccd927561a9"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "35cd07b862a4fcc4b43d059d4bc9ad3bb071b578a71ec688477b4c33fa1d123a",
+  "status": "ok",
+  "answer": "The images do not show a bed in the middle of the room.",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1066,
+    "completion_tokens": 14,
+    "total_tokens": 1080,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnTWbJ2P8puH4eyUnEOJwUr9iefD\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868666,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"The images do not show a bed in the middle of the room.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1066,\n    \"completion_tokens\": 14,\n    \"total_tokens\": 1080,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnTWbJ2P8puH4eyUnEOJwUr9iefD",
+    "object": "chat.completion",
+    "created": 1793868666,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "The images do not show a bed in the middle of the room.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1066,
+      "completion_tokens": 14,
+      "total_tokens": 1080,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 2.832896249999976,
+  "completed_at": "2026-11-05T16:51:07.595+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_gpt4o_S5_4_scene0389_00_3909_01.json"
+}

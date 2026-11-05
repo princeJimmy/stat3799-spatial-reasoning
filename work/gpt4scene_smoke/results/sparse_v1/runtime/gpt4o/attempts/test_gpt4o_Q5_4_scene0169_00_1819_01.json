@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_Q5_4_scene0169_00_1819",
+  "cell_sha256": "ff27a8aa2a7f36219070f981546b2bf2b15d5b2bf6d73a2b56d389276eeb45e0",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0169_00",
+  "qid": 1819,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:45:08.762+08:00",
+  "reserved_nanounits": 15320000,
+  "currency": "USD",
+  "request_body_sha256": "a2eb81a1881a433b8ebff7b96212749b6b6ad0100ea62922660e5282ce0a7b0d",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1063,
+    "completion_tokens": 8,
+    "total_tokens": 1071,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "There is no picture above the counter.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnNn9z3a9MtfT9CUAE6fF1Ko9cVL\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868311,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"There is no picture above the counter.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1063,\n    \"completion_tokens\": 8,\n    \"total_tokens\": 1071,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnNn9z3a9MtfT9CUAE6fF1Ko9cVL",
+    "object": "chat.completion",
+    "created": 1793868311,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "There is no picture above the counter.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1063,
+      "completion_tokens": 8,
+      "total_tokens": 1071,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.204042458000913,
+  "completed_at": "2026-11-05T16:45:11.973+08:00"
+}

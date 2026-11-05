@@ -1,0 +1,89 @@
+{
+  "cell_id": "test_gpt4o_Q5_4_scene0081_00_914",
+  "model": "gpt-4o-2024-08-06",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0081_00",
+  "qid": 914,
+  "prompt": "Where is the couch located? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0081_00/ae0bf75afc825df83b13e2ce8dfddb69cbbd61465435fce3aa7616439e516164/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0081_00/ae0bf75afc825df83b13e2ce8dfddb69cbbd61465435fce3aa7616439e516164/93.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0081_00/ae0bf75afc825df83b13e2ce8dfddb69cbbd61465435fce3aa7616439e516164/196.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0081_00/ae0bf75afc825df83b13e2ce8dfddb69cbbd61465435fce3aa7616439e516164/289.jpg"
+  ],
+  "image_sha256": [
+    "9430d884ca16ad82431f4c86df1734738ee22870f295289c86c013681e9a664a",
+    "2590640e9dfa0319a5b1fb4a4a43221625baaeb88a96bd2a6d64486bda50bcb6",
+    "8373f13e4979e8acad47818de01915f870e1aa70ac12ddd08fe8f1ac344711a1",
+    "672bc9772861ceeb78d476eedfd3c2114114f6cc95bebb8c60fce72af0e96b05"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "30762e8fb78e87ee6f83ed6c416b0e5b52aaf49c22f6c6c6964c34913acbf09c",
+  "status": "ok",
+  "answer": "Cafeteria",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1060,
+    "completion_tokens": 4,
+    "total_tokens": 1064,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnK0wPpT9XZh6YUuYsui7uj2XUnz\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868076,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Cafeteria\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1060,\n    \"completion_tokens\": 4,\n    \"total_tokens\": 1064,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnK0wPpT9XZh6YUuYsui7uj2XUnz",
+    "object": "chat.completion",
+    "created": 1793868076,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Cafeteria",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1060,
+      "completion_tokens": 4,
+      "total_tokens": 1064,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 2.8841547920001176,
+  "completed_at": "2026-11-05T16:41:17.681+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_gpt4o_Q5_4_scene0081_00_914_01.json"
+}

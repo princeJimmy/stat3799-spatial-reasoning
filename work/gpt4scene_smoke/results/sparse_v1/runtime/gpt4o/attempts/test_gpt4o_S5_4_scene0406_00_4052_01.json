@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0406_00_4052",
+  "cell_sha256": "956bf9f39ce9a4ec2f88aabe780c754bffd5af1da4d44388a82783d88db99ab3",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0406_00",
+  "qid": 4052,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:51:37.834+08:00",
+  "reserved_nanounits": 15257500,
+  "currency": "USD",
+  "request_body_sha256": "be6ffe36800283d8f4518338a9c85438e6d8d40a67f6f750cece1f067c7c34f9",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1060,
+    "completion_tokens": 3,
+    "total_tokens": 1063,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Toiletries",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnU31qR2YnqkbifeuyOOfEHUT5wp\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868699,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Toiletries\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1060,\n    \"completion_tokens\": 3,\n    \"total_tokens\": 1063,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnU31qR2YnqkbifeuyOOfEHUT5wp",
+    "object": "chat.completion",
+    "created": 1793868699,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Toiletries",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1060,
+      "completion_tokens": 3,
+      "total_tokens": 1063,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 2.6044311669993476,
+  "completed_at": "2026-11-05T16:51:40.443+08:00"
+}

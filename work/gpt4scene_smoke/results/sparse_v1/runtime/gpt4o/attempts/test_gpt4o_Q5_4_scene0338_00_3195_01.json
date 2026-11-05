@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_Q5_4_scene0338_00_3195",
+  "cell_sha256": "8a18199f0e02166ec7499671a1c0bf8a60ea3ccd1065146d09506d286258bcc7",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0338_00",
+  "qid": 3195,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:50:03.671+08:00",
+  "reserved_nanounits": 15317500,
+  "currency": "USD",
+  "request_body_sha256": "1b810213efe7c7688e1e3a56204e2d9e8d5fb9df73ac4d56aefc8cdfe25f597e",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_d44a43dee5",
+  "usage": {
+    "prompt_tokens": 1061,
+    "completion_tokens": 5,
+    "total_tokens": 1066,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "Next to the door.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnSYeA6Bg7uzHzd0pQQc9NoYrE6u\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868606,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Next to the door.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1061,\n    \"completion_tokens\": 5,\n    \"total_tokens\": 1066,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_d44a43dee5\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnSYeA6Bg7uzHzd0pQQc9NoYrE6u",
+    "object": "chat.completion",
+    "created": 1793868606,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Next to the door.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1061,
+      "completion_tokens": 5,
+      "total_tokens": 1066,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_d44a43dee5"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.161447667000175,
+  "completed_at": "2026-11-05T16:50:06.840+08:00"
+}

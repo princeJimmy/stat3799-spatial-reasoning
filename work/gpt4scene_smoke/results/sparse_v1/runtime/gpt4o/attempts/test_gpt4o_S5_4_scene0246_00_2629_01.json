@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0246_00_2629",
+  "cell_sha256": "6d998f0900f77abe0ecda6f0fd54b9b73f2b06ab615ff890f5aeac6f69af735a",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0246_00",
+  "qid": 2629,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:48:17.010+08:00",
+  "reserved_nanounits": 15295000,
+  "currency": "USD",
+  "request_body_sha256": "b954a026c3cb288494046fc1c1fa282fbfe5098f9ebe7c4f8f2edaf4f50ffefc",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1063,
+    "completion_tokens": 10,
+    "total_tokens": 1073,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "The toilet is to the right of the bed.",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnQpJoNsmzsYBDhgTzchC9A3qebi\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868499,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"The toilet is to the right of the bed.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1063,\n    \"completion_tokens\": 10,\n    \"total_tokens\": 1073,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnQpJoNsmzsYBDhgTzchC9A3qebi",
+    "object": "chat.completion",
+    "created": 1793868499,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "The toilet is to the right of the bed.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1063,
+      "completion_tokens": 10,
+      "total_tokens": 1073,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 3.4836551250009506,
+  "completed_at": "2026-11-05T16:48:20.497+08:00"
+}

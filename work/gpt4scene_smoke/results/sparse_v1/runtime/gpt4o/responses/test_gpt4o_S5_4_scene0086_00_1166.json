@@ -1,0 +1,89 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0086_00_1166",
+  "model": "gpt-4o-2024-08-06",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0086_00",
+  "qid": 1166,
+  "prompt": "Where is the trash located? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0086_00/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0086_00/453.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0086_00/951.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0086_00/1404.jpg"
+  ],
+  "image_sha256": [
+    "b1e5f189775aa63a8a03932a164fb36ece7cce6a65992060e4dd9b7be25bfee5",
+    "23940bbc92d16e11de70cd59855ef4fdb5f3f3919dbf2e0e0866b8b05f120e83",
+    "1cb0962437a7f455c54d0179ea72b12d74f3e45914c858aad1df8f5027475023",
+    "948cb84eebb6fe3ca312fe60a930ba0646e0657d5617a4b7ebd0b5d14ef94805"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "8717be9718ff7ce7bf4613a01eb09c8349408f488d94c92c72e62b3073ea2857",
+  "status": "ok",
+  "answer": "Near the sinks.",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1060,
+    "completion_tokens": 4,
+    "total_tokens": 1064,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnLMIfXiHR6DdNNBmdoqGR6FQxZQ\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868160,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Near the sinks.\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1060,\n    \"completion_tokens\": 4,\n    \"total_tokens\": 1064,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnLMIfXiHR6DdNNBmdoqGR6FQxZQ",
+    "object": "chat.completion",
+    "created": 1793868160,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Near the sinks.",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1060,
+      "completion_tokens": 4,
+      "total_tokens": 1064,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 3.498923499999364,
+  "completed_at": "2026-11-05T16:42:41.009+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_gpt4o_S5_4_scene0086_00_1166_01.json"
+}

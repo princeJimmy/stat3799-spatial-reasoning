@@ -1,0 +1,73 @@
+{
+  "cell_id": "test_gpt4o_S5_4_scene0131_00_1456",
+  "cell_sha256": "f58b2a48b997938ff3a558adbabe64b2baadb4f656b347c15794aab7c6994382",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0131_00",
+  "qid": 1456,
+  "attempt": 1,
+  "started_at": "2026-11-05T16:43:40.467+08:00",
+  "reserved_nanounits": 15380000,
+  "currency": "USD",
+  "request_body_sha256": "1ab8cc6a0631058b4f6041318e9aecc8f0fe487251e599e0b065e07bd47dabb1",
+  "status": "ok",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1069,
+    "completion_tokens": 1,
+    "total_tokens": 1070,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "answer": "One",
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnMM80GRxbLMfXK2jmdSGCVEiitr\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868222,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"One\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1069,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1070,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnMM80GRxbLMfXK2jmdSGCVEiitr",
+    "object": "chat.completion",
+    "created": 1793868222,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "One",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1069,
+      "completion_tokens": 1,
+      "total_tokens": 1070,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 2.868258334001439,
+  "completed_at": "2026-11-05T16:43:43.339+08:00"
+}

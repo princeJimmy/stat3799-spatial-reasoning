@@ -1,0 +1,89 @@
+{
+  "cell_id": "test_gpt4o_Q5_4_scene0064_00_808",
+  "model": "gpt-4o-2024-08-06",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0064_00",
+  "qid": 808,
+  "prompt": "What would be on your right if you were sitting in the black loveseat facing the end table? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0064_00/0add75264d2e0893d84341cea68c148ef44200c21ec921457a0ef0ca13e790ec/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0064_00/0add75264d2e0893d84341cea68c148ef44200c21ec921457a0ef0ca13e790ec/382.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0064_00/0add75264d2e0893d84341cea68c148ef44200c21ec921457a0ef0ca13e790ec/802.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0064_00/0add75264d2e0893d84341cea68c148ef44200c21ec921457a0ef0ca13e790ec/1184.jpg"
+  ],
+  "image_sha256": [
+    "51e6008b93dc1856b09afb3a23686b003dd4d92edc77c2c144d674d35c44988a",
+    "00693ce6b3c81f373cf5ca656d8ae1358c9114fc6a615c7b9a525be784ed0da2",
+    "9f96a53c06bcae621dafdf44fef749b8030f7ba162b5d9b9306107ff1e4a8f62",
+    "f8509dd4c7325c8b68dade798c4fde1de5b01583e5f5c14908b9ca2f5062829a"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "24ced9d92820447c25abc67834cfd48f67a11ea45449a3efe339638e8abf75c0",
+  "status": "ok",
+  "answer": "Bookshelves",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1073,
+    "completion_tokens": 2,
+    "total_tokens": 1075,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnJZfzdjCPXbvJ7WG9QiL6AATf4T\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793868049,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Bookshelves\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1073,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1075,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnJZfzdjCPXbvJ7WG9QiL6AATf4T",
+    "object": "chat.completion",
+    "created": 1793868049,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Bookshelves",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1073,
+      "completion_tokens": 2,
+      "total_tokens": 1075,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 2.9191654170008405,
+  "completed_at": "2026-11-05T16:40:49.626+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_gpt4o_Q5_4_scene0064_00_808_01.json"
+}
