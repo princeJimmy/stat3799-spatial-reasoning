@@ -1,0 +1,67 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0146_00_1598",
+  "cell_sha256": "bee7e97499bf0831c68f7c45cc93e1f270f6805dc282e9cefedb063a454a189a",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0146_00",
+  "qid": 1598,
+  "attempt": 1,
+  "started_at": "2026-11-05T17:12:38.096+08:00",
+  "reserved_nanounits": 7652000,
+  "currency": "CNY",
+  "request_body_sha256": "2655ace08eb7bbb59ca9b607b8a9706a78e18a1ec43bafff889ecc6ce2863074",
+  "status": "ok",
+  "model": "qwen3-vl-plus",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 819,
+    "completion_tokens": 5,
+    "total_tokens": 824,
+    "completion_tokens_details": {
+      "text_tokens": 5
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 43,
+      "cached_tokens": 0
+    }
+  },
+  "answer": "toilet paper dispenser",
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"toilet paper dispenser\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":819,\"completion_tokens\":5,\"total_tokens\":824,\"completion_tokens_details\":{\"text_tokens\":5},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":43,\"cached_tokens\":0}},\"created\":1793869965,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-14fcaa27-2029-9bc0-8852-811b8065f195\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "toilet paper dispenser",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 819,
+      "completion_tokens": 5,
+      "total_tokens": 824,
+      "completion_tokens_details": {
+        "text_tokens": 5
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 43,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793869965,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-14fcaa27-2029-9bc0-8852-811b8065f195"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 6.949111707999691,
+  "completed_at": "2026-11-05T17:12:45.051+08:00"
+}

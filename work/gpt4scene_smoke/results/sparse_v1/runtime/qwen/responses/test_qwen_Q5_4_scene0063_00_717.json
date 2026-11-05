@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0063_00_717",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0063_00",
+  "qid": 717,
+  "prompt": "Where does the silver microwave set? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0063_00/5cf3ee4540361dd81b4a2ea8422f89527d58c6a8bc15354c278c95fc7ae13ea0/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0063_00/5cf3ee4540361dd81b4a2ea8422f89527d58c6a8bc15354c278c95fc7ae13ea0/263.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0063_00/5cf3ee4540361dd81b4a2ea8422f89527d58c6a8bc15354c278c95fc7ae13ea0/553.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0063_00/5cf3ee4540361dd81b4a2ea8422f89527d58c6a8bc15354c278c95fc7ae13ea0/816.jpg"
+  ],
+  "image_sha256": [
+    "0ae69b5b59b57e9d1ffdf189d8c37a0426ab7d32a4cb89a4ce521c490bd05804",
+    "b2cee2c5bfe670e9a4c34a45afa5ba302c031a56a9bcec408257084ede7fbb40",
+    "b5e48a32e90ff99e6d0a3db0f430ee0c4c8ff7924972fd0fefb5033eaed33ed4",
+    "e17c2ceb98edf5baaccccddd3d520eff4e9ffe9f3807c496c2df694049ae7568"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "1e319b2164d3d10ba14ed83c3538f81357cbaf3745fa9d51190d11cb9ed810a1",
+  "status": "ok",
+  "answer": "table",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 818,
+    "completion_tokens": 2,
+    "total_tokens": 820,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 42,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"table\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":818,\"completion_tokens\":2,\"total_tokens\":820,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":42,\"cached_tokens\":0}},\"created\":1793869133,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-082dd79d-d246-94c6-8217-87fa5b49edeb\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "table",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 818,
+      "completion_tokens": 2,
+      "total_tokens": 820,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 42,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793869133,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-082dd79d-d246-94c6-8217-87fa5b49edeb"
+  },
+  "http_status": 200,
+  "latency_seconds": 15.432070500000918,
+  "completed_at": "2026-11-05T16:58:53.240+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0063_00_717_01.json"
+}

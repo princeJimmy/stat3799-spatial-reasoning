@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_S5_4_scene0086_00_1198",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0086_00",
+  "qid": 1198,
+  "prompt": "Where is the trash can located in the bathroom? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0086_00/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0086_00/453.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0086_00/951.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0086_00/1404.jpg"
+  ],
+  "image_sha256": [
+    "b1e5f189775aa63a8a03932a164fb36ece7cce6a65992060e4dd9b7be25bfee5",
+    "23940bbc92d16e11de70cd59855ef4fdb5f3f3919dbf2e0e0866b8b05f120e83",
+    "1cb0962437a7f455c54d0179ea72b12d74f3e45914c858aad1df8f5027475023",
+    "948cb84eebb6fe3ca312fe60a930ba0646e0657d5617a4b7ebd0b5d14ef94805"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "22cd5d2294af781c47be38b4e68f29de77ab5ba8dd35048a2b6937a75a3394c1",
+  "status": "ok",
+  "answer": "None",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 821,
+    "completion_tokens": 2,
+    "total_tokens": 823,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 45,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"None\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":821,\"completion_tokens\":2,\"total_tokens\":823,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":45,\"cached_tokens\":384}},\"created\":1793869666,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-64b83dfe-ffbc-9db8-b9a2-4bc67c02412d\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "None",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 821,
+      "completion_tokens": 2,
+      "total_tokens": 823,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 45,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793869666,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-64b83dfe-ffbc-9db8-b9a2-4bc67c02412d"
+  },
+  "http_status": 200,
+  "latency_seconds": 8.066897709000841,
+  "completed_at": "2026-11-05T17:07:46.230+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_S5_4_scene0086_00_1198_01.json"
+}

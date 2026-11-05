@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0064_00_775",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0064_00",
+  "qid": 775,
+  "prompt": "What is next to a black couch in a room? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0064_00/4452aaa7fcd9352a37756a57c95d1d2fc937480323ff243ee58d317dbfd6c606/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0064_00/4452aaa7fcd9352a37756a57c95d1d2fc937480323ff243ee58d317dbfd6c606/382.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0064_00/4452aaa7fcd9352a37756a57c95d1d2fc937480323ff243ee58d317dbfd6c606/802.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0064_00/4452aaa7fcd9352a37756a57c95d1d2fc937480323ff243ee58d317dbfd6c606/1184.jpg"
+  ],
+  "image_sha256": [
+    "6b061993014f401105da4fa97bde00b50c67b02b647bcf18fe5f9897d90c419e",
+    "3d5937e4576fc420f4a129d3b2bc8b35f9278bc34e6b513c2e3c3ac0d195b07a",
+    "8757354811e60c8078400a4c57e7587a8de16b62aff02d5b5b9ae388fd97fb3a",
+    "6f7e8e65fbcdbec544fb4ed95a3a53e2fb88fcb755cca028a280059e394df7f7"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "09faf57c4df9aa6523c308170eaa0ee741a51415070abb56acb430d518bc93d6",
+  "status": "ok",
+  "answer": "bookshelf",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 822,
+    "completion_tokens": 3,
+    "total_tokens": 825,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 46,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"bookshelf\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":822,\"completion_tokens\":3,\"total_tokens\":825,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":46,\"cached_tokens\":0}},\"created\":1793869217,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-6ebf15fb-168b-9543-90d3-ac05166288b5\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "bookshelf",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 822,
+      "completion_tokens": 3,
+      "total_tokens": 825,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 46,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793869217,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-6ebf15fb-168b-9543-90d3-ac05166288b5"
+  },
+  "http_status": 200,
+  "latency_seconds": 16.607582375001584,
+  "completed_at": "2026-11-05T17:00:17.248+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0064_00_775_01.json"
+}

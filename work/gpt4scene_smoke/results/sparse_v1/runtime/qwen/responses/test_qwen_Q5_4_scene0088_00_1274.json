@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0088_00_1274",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0088_00",
+  "qid": 1274,
+  "prompt": "What type of door is in the room? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0088_00/03d489c8a6ab1b208ea5dc277970e14f62017421e0625a51de8641e91326f875/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0088_00/03d489c8a6ab1b208ea5dc277970e14f62017421e0625a51de8641e91326f875/347.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0088_00/03d489c8a6ab1b208ea5dc277970e14f62017421e0625a51de8641e91326f875/729.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0088_00/03d489c8a6ab1b208ea5dc277970e14f62017421e0625a51de8641e91326f875/1076.jpg"
+  ],
+  "image_sha256": [
+    "5b54b056dabb5a69f5f62f2e8b78cc3211da1a5518d4b8996e851444e3e79ea7",
+    "5e2d92ea9445bccef648391b6ab39dfa489e29074eb2426728a5e34d13b53583",
+    "f44cdb4ccb7c1c7fbc149cd045d24da6c4c009d9ea99cf73b790544104bfc3d8",
+    "771297fee9dd5041e7eceacd570e0dd00d32401e03661056143ebf00a4450bdb"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "fbdb01512d4c2ee77be596f6726264e6c1a0885f1194f81d71c18dbb54c92013",
+  "status": "ok",
+  "answer": "glass door",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 820,
+    "completion_tokens": 3,
+    "total_tokens": 823,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 44,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"glass door\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":820,\"completion_tokens\":3,\"total_tokens\":823,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":44,\"cached_tokens\":384}},\"created\":1793869734,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-b706b0af-02b8-9847-8874-f9906d9d71ba\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "glass door",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 820,
+      "completion_tokens": 3,
+      "total_tokens": 823,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 44,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793869734,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-b706b0af-02b8-9847-8874-f9906d9d71ba"
+  },
+  "http_status": 200,
+  "latency_seconds": 7.515280209001503,
+  "completed_at": "2026-11-05T17:08:54.411+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0088_00_1274_01.json"
+}

@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_S5_4_scene0231_00_2433",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0231_00",
+  "qid": 2433,
+  "prompt": "What is the size of the cabinet above the refrigerator? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0231_00/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0231_00/1408.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0231_00/2958.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0231_00/4367.jpg"
+  ],
+  "image_sha256": [
+    "94ecac261207bae36a0ea08e6fc8da91a6b1682c11a6e91b061ddf630f366876",
+    "35f0a09a7a871a5bb67541b903dc4b0fcf8c3835c3efa41afc86fc899705777e",
+    "345a18d8ee168b0ae629b1543977ab8df04b4a89419a166e157139473c2a025b",
+    "092c1485df84bb4d5b59d50323c3f16befde6283a288eafe4b6d7cd519742868"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "5a9ee5f73e1d29ea3dc21dbf1132afda870ae1bfba9a08bf11d1d83a8c9f4de4",
+  "status": "ok",
+  "answer": "small",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 822,
+    "completion_tokens": 2,
+    "total_tokens": 824,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 46,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"small\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":822,\"completion_tokens\":2,\"total_tokens\":824,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":46,\"cached_tokens\":384}},\"created\":1793870563,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-664ce3f5-7453-97fd-b75b-503a46879017\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "small",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 822,
+      "completion_tokens": 2,
+      "total_tokens": 824,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 46,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793870563,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-664ce3f5-7453-97fd-b75b-503a46879017"
+  },
+  "http_status": 200,
+  "latency_seconds": 10.907445666000058,
+  "completed_at": "2026-11-05T17:22:42.949+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_S5_4_scene0231_00_2433_01.json"
+}

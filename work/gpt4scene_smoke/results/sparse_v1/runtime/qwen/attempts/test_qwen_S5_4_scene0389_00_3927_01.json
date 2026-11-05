@@ -1,0 +1,67 @@
+{
+  "cell_id": "test_qwen_S5_4_scene0389_00_3927",
+  "cell_sha256": "5a366d1fae2998b130ef880041a687e4f0741ce691a4538a6811dc936494bf65",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0389_00",
+  "qid": 3927,
+  "attempt": 1,
+  "started_at": "2026-11-05T17:39:40.461+08:00",
+  "reserved_nanounits": 7684000,
+  "currency": "CNY",
+  "request_body_sha256": "7400d36b9b4b4c1a9eb74fd37294f893e9dd533dd0c355bf372dc32a043da70f",
+  "status": "ok",
+  "model": "qwen3-vl-plus",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 825,
+    "completion_tokens": 3,
+    "total_tokens": 828,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 49,
+      "cached_tokens": 384
+    }
+  },
+  "answer": "air conditioner",
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"air conditioner\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":825,\"completion_tokens\":3,\"total_tokens\":828,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":49,\"cached_tokens\":384}},\"created\":1793871588,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-8b451371-8608-9f75-aff0-516f86e900ee\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "air conditioner",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 825,
+      "completion_tokens": 3,
+      "total_tokens": 828,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 49,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793871588,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-8b451371-8608-9f75-aff0-516f86e900ee"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 7.716782000001331,
+  "completed_at": "2026-11-05T17:39:48.184+08:00"
+}

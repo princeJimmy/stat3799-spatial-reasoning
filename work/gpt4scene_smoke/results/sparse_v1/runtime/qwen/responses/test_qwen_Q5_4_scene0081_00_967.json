@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0081_00_967",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0081_00",
+  "qid": 967,
+  "prompt": "What type of couch is by the table at an angle? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0081_00/162d9af04f9430e30a331089718a03d91a6416185423ead1b2d8e4e703a6933c/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0081_00/162d9af04f9430e30a331089718a03d91a6416185423ead1b2d8e4e703a6933c/93.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0081_00/162d9af04f9430e30a331089718a03d91a6416185423ead1b2d8e4e703a6933c/196.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0081_00/162d9af04f9430e30a331089718a03d91a6416185423ead1b2d8e4e703a6933c/289.jpg"
+  ],
+  "image_sha256": [
+    "af7478a726c53e00aaa954f2d035c5d7cc83093b54ec0928d6f58ecd32ef4641",
+    "f0323af12a37e8699f773052e6c38f1125eebbb2f670d85e459575d9526e027f",
+    "85a0d782716531459be659ee8ede57d2f74145a556bc05314736193a029f1727",
+    "0323ce528c2d85f0493b2498529f730ec926b32471b5b701beb777b6fc07cab6"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "59947b02fef967dbb8d463081377b5c5cdab3c9b384d5bbcb3b0e91576294675",
+  "status": "ok",
+  "answer": "booth",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 823,
+    "completion_tokens": 3,
+    "total_tokens": 826,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 47,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"booth\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":823,\"completion_tokens\":3,\"total_tokens\":826,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":47,\"cached_tokens\":0}},\"created\":1793869418,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-d4cc8abb-97c1-9e07-9e76-5e62b769a0e4\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "booth",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 823,
+      "completion_tokens": 3,
+      "total_tokens": 826,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 47,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793869418,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-d4cc8abb-97c1-9e07-9e76-5e62b769a0e4"
+  },
+  "http_status": 200,
+  "latency_seconds": 7.932074166999882,
+  "completed_at": "2026-11-05T17:03:38.252+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0081_00_967_01.json"
+}

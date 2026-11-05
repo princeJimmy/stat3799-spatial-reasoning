@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0086_00_1134",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0086_00",
+  "qid": 1134,
+  "prompt": "What is a white toilet bowl placed under? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0086_00/726cb831f87250eb61e275b11238b8bccb2f38af661907eede84d9b3402cdcfb/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0086_00/726cb831f87250eb61e275b11238b8bccb2f38af661907eede84d9b3402cdcfb/453.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0086_00/726cb831f87250eb61e275b11238b8bccb2f38af661907eede84d9b3402cdcfb/951.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0086_00/726cb831f87250eb61e275b11238b8bccb2f38af661907eede84d9b3402cdcfb/1404.jpg"
+  ],
+  "image_sha256": [
+    "f470bd97f0546c6400783ac769d592eafc722ad2035bf1849cd79660f9968e9e",
+    "39f48d42194f8f90e6e998a4cb566334d9ecd22a7c3d9354581cbb2a8578b599",
+    "7665ba33182579670ebff1b688acf7b75d0eaba9f2e75ec2d0cf89017c920197",
+    "c0e27a64285be6dcdf0a92726ce1629c4b576a0c8d9f59b55a2eec664bfc44a6"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "24fc7bc2bc780d39b598af3abd5700af169703ee1ee0ec46a2b713234d948bba",
+  "status": "ok",
+  "answer": "paper towel dispenser",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 820,
+    "completion_tokens": 4,
+    "total_tokens": 824,
+    "completion_tokens_details": {
+      "text_tokens": 4
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 44,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"paper towel dispenser\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":820,\"completion_tokens\":4,\"total_tokens\":824,\"completion_tokens_details\":{\"text_tokens\":4},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":44,\"cached_tokens\":384}},\"created\":1793869613,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-ebeb3f5d-db26-95da-b73d-6842478b6a48\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "paper towel dispenser",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 820,
+      "completion_tokens": 4,
+      "total_tokens": 824,
+      "completion_tokens_details": {
+        "text_tokens": 4
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 44,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793869613,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-ebeb3f5d-db26-95da-b73d-6842478b6a48"
+  },
+  "http_status": 200,
+  "latency_seconds": 7.45590408300086,
+  "completed_at": "2026-11-05T17:06:53.271+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0086_00_1134_01.json"
+}

@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0081_00_922",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0081_00",
+  "qid": 922,
+  "prompt": "What is up against a red wall? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0081_00/45e006ef0a6e3672d0f1dd100098373f793232053e9a03e4ed5b2fef13644331/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0081_00/45e006ef0a6e3672d0f1dd100098373f793232053e9a03e4ed5b2fef13644331/93.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0081_00/45e006ef0a6e3672d0f1dd100098373f793232053e9a03e4ed5b2fef13644331/196.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0081_00/45e006ef0a6e3672d0f1dd100098373f793232053e9a03e4ed5b2fef13644331/289.jpg"
+  ],
+  "image_sha256": [
+    "c241f20705a02d6f493d8ccbfeaf23b5a4e64570894ce9099f93ef330aa1aa2e",
+    "8ca72180a94ed77efa322a123b304fa5339e2b2a850a0b92427784d20d167324",
+    "4f8bf494ad67534e49154203477833fa6f42c339b3e57a8b3026c2819c8f4703",
+    "7fc08f48e18dd03991e4cfd8305dfc30ab82f59af33b073ab0f270441590999c"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "987cad578233fc1cb8debf09c8cd2777edd7e55eb0b357c164c547d203d206db",
+  "status": "ok",
+  "answer": "bench",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 819,
+    "completion_tokens": 2,
+    "total_tokens": 821,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 43,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"bench\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":819,\"completion_tokens\":2,\"total_tokens\":821,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":43,\"cached_tokens\":0}},\"created\":1793869370,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-4ed81fe5-d5cf-9a06-b136-92e996ff7030\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "bench",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 819,
+      "completion_tokens": 2,
+      "total_tokens": 821,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 43,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793869370,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-4ed81fe5-d5cf-9a06-b136-92e996ff7030"
+  },
+  "http_status": 200,
+  "latency_seconds": 6.687334916001419,
+  "completed_at": "2026-11-05T17:02:49.950+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0081_00_922_01.json"
+}

@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0221_00_2212",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0221_00",
+  "qid": 2212,
+  "prompt": "What type of pillow is at the top of the bed? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0221_00/f394878e92ee44842166960ad7435df3ef51a990f90eea368ba4344a19bf70ee/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0221_00/f394878e92ee44842166960ad7435df3ef51a990f90eea368ba4344a19bf70ee/309.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0221_00/f394878e92ee44842166960ad7435df3ef51a990f90eea368ba4344a19bf70ee/650.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0221_00/f394878e92ee44842166960ad7435df3ef51a990f90eea368ba4344a19bf70ee/960.jpg"
+  ],
+  "image_sha256": [
+    "73412f0e7826e5f104560207dced683a685225c272f540fbf1f213637f585e53",
+    "791e50e7c79cbfafd29074ff6a4c7fd6bab4b29cb2fc440352203aab05554b2d",
+    "69f7046536136333d56bae3359c9ee135de47a69874bbd1503a53b0d1757f58f",
+    "5bf928b63c796fe95028abf020dbb2b3cc838886d57bce528f13d9e91314c32e"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "d5ab5ee9efd66025b5c2c8c130ea3beab6b96ebb87b3e69536b8d56267968123",
+  "status": "ok",
+  "answer": "king pillow",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 823,
+    "completion_tokens": 3,
+    "total_tokens": 826,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 47,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"king pillow\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":823,\"completion_tokens\":3,\"total_tokens\":826,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":47,\"cached_tokens\":0}},\"created\":1793870436,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-998b1124-69a1-92bf-8408-c1f8fc35dc50\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "king pillow",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 823,
+      "completion_tokens": 3,
+      "total_tokens": 826,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 47,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793870436,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-998b1124-69a1-92bf-8408-c1f8fc35dc50"
+  },
+  "http_status": 200,
+  "latency_seconds": 9.332152790999316,
+  "completed_at": "2026-11-05T17:20:35.869+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0221_00_2212_01.json"
+}

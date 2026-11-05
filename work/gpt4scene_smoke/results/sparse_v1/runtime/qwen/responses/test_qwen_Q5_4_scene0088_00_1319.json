@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0088_00_1319",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0088_00",
+  "qid": 1319,
+  "prompt": "What do you do in the room? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0088_00/5bd79bc21fd2c6e299bc278ab851772e0d08a170cb6b6428f6ba6dba2a2d048e/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0088_00/5bd79bc21fd2c6e299bc278ab851772e0d08a170cb6b6428f6ba6dba2a2d048e/347.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0088_00/5bd79bc21fd2c6e299bc278ab851772e0d08a170cb6b6428f6ba6dba2a2d048e/729.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0088_00/5bd79bc21fd2c6e299bc278ab851772e0d08a170cb6b6428f6ba6dba2a2d048e/1076.jpg"
+  ],
+  "image_sha256": [
+    "5b54b056dabb5a69f5f62f2e8b78cc3211da1a5518d4b8996e851444e3e79ea7",
+    "5e2d92ea9445bccef648391b6ab39dfa489e29074eb2426728a5e34d13b53583",
+    "f44cdb4ccb7c1c7fbc149cd045d24da6c4c009d9ea99cf73b790544104bfc3d8",
+    "771297fee9dd5041e7eceacd570e0dd00d32401e03661056143ebf00a4450bdb"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "06af64b187960b9117dda229c341a4436c28664c017849d7a0a38bcbeef0fe30",
+  "status": "ok",
+  "answer": " meeting",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 819,
+    "completion_tokens": 2,
+    "total_tokens": 821,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 43,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\" meeting\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":819,\"completion_tokens\":2,\"total_tokens\":821,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":43,\"cached_tokens\":384}},\"created\":1793869807,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-7cc7d4bf-a984-9f11-b9cf-e2f05d3dd5bb\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": " meeting",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 819,
+      "completion_tokens": 2,
+      "total_tokens": 821,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 43,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793869807,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-7cc7d4bf-a984-9f11-b9cf-e2f05d3dd5bb"
+  },
+  "http_status": 200,
+  "latency_seconds": 23.25184637500024,
+  "completed_at": "2026-11-05T17:10:07.041+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0088_00_1319_01.json"
+}

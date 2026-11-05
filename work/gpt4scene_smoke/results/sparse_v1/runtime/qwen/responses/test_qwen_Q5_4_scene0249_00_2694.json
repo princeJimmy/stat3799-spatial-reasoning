@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0249_00_2694",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0249_00",
+  "qid": 2694,
+  "prompt": "What is folded and placed against the wall above the black chair? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0249_00/6cc752ab4922b2fde176409b4c8f0f8999fb56cc585abf29696db19fdf3bcc33/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0249_00/6cc752ab4922b2fde176409b4c8f0f8999fb56cc585abf29696db19fdf3bcc33/867.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0249_00/6cc752ab4922b2fde176409b4c8f0f8999fb56cc585abf29696db19fdf3bcc33/1822.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0249_00/6cc752ab4922b2fde176409b4c8f0f8999fb56cc585abf29696db19fdf3bcc33/2689.jpg"
+  ],
+  "image_sha256": [
+    "708c00f1d887081d588e43b23b980bea2223aae1c3a8d31334c349600342fde9",
+    "941fb96a8c30817118a53283561ad0fb7740c935ace9abcd1938dbcc4c0498a5",
+    "4d89fee156b9e78a6bfe95db7962bbbc4562442cf3f40b840e9ee2eab6568338",
+    "a89174826c611885074f00271dda7baa62f5414bbce56fa2a6f2f4e4cbdb82f5"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "79a4a5ee02249cbdf01d41e937bc8f93e9242d785c922aec6a84175f70f42bd5",
+  "status": "ok",
+  "answer": " table",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 824,
+    "completion_tokens": 2,
+    "total_tokens": 826,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 48,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\" table\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":824,\"completion_tokens\":2,\"total_tokens\":826,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":48,\"cached_tokens\":384}},\"created\":1793870871,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-601e923a-99f0-9d8b-a033-226c493ad065\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": " table",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 824,
+      "completion_tokens": 2,
+      "total_tokens": 826,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 48,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793870871,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-601e923a-99f0-9d8b-a033-226c493ad065"
+  },
+  "http_status": 200,
+  "latency_seconds": 12.108440916999825,
+  "completed_at": "2026-11-05T17:27:51.809+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0249_00_2694_01.json"
+}

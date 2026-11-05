@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0435_00_4555",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0435_00",
+  "qid": 4555,
+  "prompt": "What is the lamp in between two beds on top of? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0435_00/341c8d0f5102aacc21d5aa7ee2b85bca5e6c7a3f4795256ce93777a1343ac5fa/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0435_00/341c8d0f5102aacc21d5aa7ee2b85bca5e6c7a3f4795256ce93777a1343ac5fa/1038.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0435_00/341c8d0f5102aacc21d5aa7ee2b85bca5e6c7a3f4795256ce93777a1343ac5fa/2181.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0435_00/341c8d0f5102aacc21d5aa7ee2b85bca5e6c7a3f4795256ce93777a1343ac5fa/3220.jpg"
+  ],
+  "image_sha256": [
+    "b819487cc0d1d75621e250da124aa45aed5c06c05b0427ae4fa6367c99fe0d05",
+    "8ae186fe0d153a1528716204228b27f9e6808751a69759780a5fe48056ae3699",
+    "f61f15b6210ab94c041f6cc67b7f828dad7a67b236246e0fa5587725a589be77",
+    "b0303eebc06be6df5b1034b5d7c52b3952f64a0c81052c69763272f915e11f1a"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "c4fd61ec0613ff2b9d1829e35224081df190f7cca881a9efcd02eb869b00b0cc",
+  "status": "ok",
+  "answer": "nightstand",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 823,
+    "completion_tokens": 3,
+    "total_tokens": 826,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 47,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"nightstand\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":823,\"completion_tokens\":3,\"total_tokens\":826,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":47,\"cached_tokens\":0}},\"created\":1793872732,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-da16da56-5d86-93ec-a345-294e84107b8c\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "nightstand",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 823,
+      "completion_tokens": 3,
+      "total_tokens": 826,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 47,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793872732,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-da16da56-5d86-93ec-a345-294e84107b8c"
+  },
+  "http_status": 200,
+  "latency_seconds": 6.617102750000413,
+  "completed_at": "2026-11-05T17:58:52.723+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0435_00_4555_01.json"
+}

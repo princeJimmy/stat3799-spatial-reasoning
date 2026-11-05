@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_S5_4_scene0196_00_1927",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0196_00",
+  "qid": 1927,
+  "prompt": "How many rectangular table are put together to make up the table near the door? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0196_00/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0196_00/609.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0196_00/1279.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0196_00/1888.jpg"
+  ],
+  "image_sha256": [
+    "8b5a89a99637a56d93446c23520e7ead2b0e5502c5943be74147496c581265ca",
+    "50cfc108bfc94a1ca3107bc917601745fa6663d146f7e5329a59801318c606a5",
+    "952730d20488b98d874690ffe3d97d9abd8988e47b533d206d8ef48d17c501e9",
+    "4f9032001a16edaa298fabdcf95bbf64e2d7f68953fd8fac129eb7125aa38908"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "ae5c744f070245fe6e6c6c6e581c704c5b63d7fbd203f1aebc75fb3f86d429d6",
+  "status": "ok",
+  "answer": "2",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 827,
+    "completion_tokens": 2,
+    "total_tokens": 829,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 51,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"2\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":827,\"completion_tokens\":2,\"total_tokens\":829,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":51,\"cached_tokens\":384}},\"created\":1793870271,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-928c4407-2ac0-9107-8f61-10ece17ca580\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "2",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 827,
+      "completion_tokens": 2,
+      "total_tokens": 829,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 51,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793870271,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-928c4407-2ac0-9107-8f61-10ece17ca580"
+  },
+  "http_status": 200,
+  "latency_seconds": 8.493587957998898,
+  "completed_at": "2026-11-05T17:17:51.102+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_S5_4_scene0196_00_1927_01.json"
+}

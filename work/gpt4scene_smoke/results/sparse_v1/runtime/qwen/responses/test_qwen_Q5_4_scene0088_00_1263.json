@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0088_00_1263",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0088_00",
+  "qid": 1263,
+  "prompt": "In what part of the room is the whiteboard located? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0088_00/bcf4b1efc4a97a0e79ce8a08131c3e89b817f7f4a04c94e9c5db4f6f615b07c4/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0088_00/bcf4b1efc4a97a0e79ce8a08131c3e89b817f7f4a04c94e9c5db4f6f615b07c4/347.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0088_00/bcf4b1efc4a97a0e79ce8a08131c3e89b817f7f4a04c94e9c5db4f6f615b07c4/729.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0088_00/bcf4b1efc4a97a0e79ce8a08131c3e89b817f7f4a04c94e9c5db4f6f615b07c4/1076.jpg"
+  ],
+  "image_sha256": [
+    "5b54b056dabb5a69f5f62f2e8b78cc3211da1a5518d4b8996e851444e3e79ea7",
+    "5e2d92ea9445bccef648391b6ab39dfa489e29074eb2426728a5e34d13b53583",
+    "f44cdb4ccb7c1c7fbc149cd045d24da6c4c009d9ea99cf73b790544104bfc3d8",
+    "4ceef6785754bfb6bd4d803b6c567913ea420f2d3d2307278f347d4899038af8"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "8e6886819b627d5419e0f561de4b40fc2b3e0243efe313a63c6e57a28d2f52ea",
+  "status": "ok",
+  "answer": "front",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 823,
+    "completion_tokens": 2,
+    "total_tokens": 825,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 47,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"front\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":823,\"completion_tokens\":2,\"total_tokens\":825,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":47,\"cached_tokens\":0}},\"created\":1793869726,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-59ea411b-2672-95f2-ae7d-3c535a79fd70\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "front",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 823,
+      "completion_tokens": 2,
+      "total_tokens": 825,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 47,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793869726,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-59ea411b-2672-95f2-ae7d-3c535a79fd70"
+  },
+  "http_status": 200,
+  "latency_seconds": 13.102535624999291,
+  "completed_at": "2026-11-05T17:08:46.842+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0088_00_1263_01.json"
+}

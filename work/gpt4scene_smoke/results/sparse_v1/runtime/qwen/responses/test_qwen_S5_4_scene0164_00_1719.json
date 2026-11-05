@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_S5_4_scene0164_00_1719",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0164_00",
+  "qid": 1719,
+  "prompt": "The kitchen cabinet is to the right of what object? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0164_00/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0164_00/597.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0164_00/1254.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0164_00/1851.jpg"
+  ],
+  "image_sha256": [
+    "4b8740c20f7ac309650a8bf8f404a46437404bd82aed7873c96deced6ecb6b69",
+    "70dfa88b586e9632abcc9d2dd6d43bd827ca7ab503ca446ba91c0d10196d7c5d",
+    "c9115be0a3bda56563607c9f14e0eeca06158814f248fc9739deb9e9ac165bf1",
+    "9c6c39a10b360ec1e7bafdb9ba0f590838f79f659b9f2a09a401cc5873b0bd90"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "7cdea1caa40ef8201c3f9b2c894fa3d6aef1cd56fbc6487e304c69edf51fab46",
+  "status": "ok",
+  "answer": "stove",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 822,
+    "completion_tokens": 3,
+    "total_tokens": 825,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 46,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"stove\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":822,\"completion_tokens\":3,\"total_tokens\":825,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":46,\"cached_tokens\":384}},\"created\":1793870088,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-0a84293b-cae3-955f-b924-73235fe8ed29\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "stove",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 822,
+      "completion_tokens": 3,
+      "total_tokens": 825,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 46,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793870088,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-0a84293b-cae3-955f-b924-73235fe8ed29"
+  },
+  "http_status": 200,
+  "latency_seconds": 7.209659082998769,
+  "completed_at": "2026-11-05T17:14:48.355+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_S5_4_scene0164_00_1719_01.json"
+}

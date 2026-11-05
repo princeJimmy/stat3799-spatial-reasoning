@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0342_00_3227",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0342_00",
+  "qid": 3227,
+  "prompt": "What is in the front of the room with a chalk board behind it? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0342_00/d5faf18450cf1481f88cb207535d647474819d624f41d568bb7d346984890e8e/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0342_00/d5faf18450cf1481f88cb207535d647474819d624f41d568bb7d346984890e8e/294.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0342_00/d5faf18450cf1481f88cb207535d647474819d624f41d568bb7d346984890e8e/618.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0342_00/d5faf18450cf1481f88cb207535d647474819d624f41d568bb7d346984890e8e/913.jpg"
+  ],
+  "image_sha256": [
+    "4a04448b5b42f0e90a6c94ba4da7a5efcf0c874a14c1c906af55ad11534b7ef2",
+    "3beb164e3e8e1cce7ebc13b7480943dfc33227e1bb0cfc6eefd93f7841ee3779",
+    "e59391ed9bbee15771c0ff032b420a93f403065076278429c6ca5cb808f74974",
+    "a0240def7189ae862e19d826c30de462dc325a2131fc2ab70e63e25c57670f60"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "a09d2153646869e6c45d9fa251f9559d9b20cc32c7d339405f83ec1158b052e7",
+  "status": "ok",
+  "answer": "table",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 826,
+    "completion_tokens": 2,
+    "total_tokens": 828,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 50,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"table\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":826,\"completion_tokens\":2,\"total_tokens\":828,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":50,\"cached_tokens\":0}},\"created\":1793871192,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-cf169285-5a70-921b-8cf3-73a822948340\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "table",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 826,
+      "completion_tokens": 2,
+      "total_tokens": 828,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 50,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793871192,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-cf169285-5a70-921b-8cf3-73a822948340"
+  },
+  "http_status": 200,
+  "latency_seconds": 8.998172292000163,
+  "completed_at": "2026-11-05T17:33:12.149+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0342_00_3227_01.json"
+}

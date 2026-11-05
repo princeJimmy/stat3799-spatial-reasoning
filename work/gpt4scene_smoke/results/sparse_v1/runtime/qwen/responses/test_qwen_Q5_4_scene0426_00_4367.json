@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0426_00_4367",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0426_00",
+  "qid": 4367,
+  "prompt": "What instrument is located at the top of the bed on the right hand side of the table? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0426_00/8e3c67480ab51f2a3b8b6fb3bf2cbd7d1ec302b731493dbbb7f28504e1768dac/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0426_00/8e3c67480ab51f2a3b8b6fb3bf2cbd7d1ec302b731493dbbb7f28504e1768dac/730.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0426_00/8e3c67480ab51f2a3b8b6fb3bf2cbd7d1ec302b731493dbbb7f28504e1768dac/1533.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0426_00/8e3c67480ab51f2a3b8b6fb3bf2cbd7d1ec302b731493dbbb7f28504e1768dac/2263.jpg"
+  ],
+  "image_sha256": [
+    "e25a48559488ba8dfd89dd4649555dc57fb10b29c42a6f466e6f0814712c35ed",
+    "f9ce019e3710c7b9812ffca2e6ad823d2588244dee5f77d61e234edc85a0c05a",
+    "80071aa340011f393ad48accd72ae50b0c8f1f627c66d80a6f31ce53ca287b9a",
+    "89fb04841ae7c9a103e2ba806d424206d7c0b82bbc2aea5df34cb6f9deedb7f8"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "8edb3b16c092bf01d3687ab8f1935f1acaea316616634d39d796dcb22ba73b95",
+  "status": "ok",
+  "answer": "keyboard",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 830,
+    "completion_tokens": 2,
+    "total_tokens": 832,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 54,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"keyboard\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":830,\"completion_tokens\":2,\"total_tokens\":832,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":54,\"cached_tokens\":0}},\"created\":1793872289,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-4963ee49-02f9-9f6f-98b9-031784fa27b6\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "keyboard",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 830,
+      "completion_tokens": 2,
+      "total_tokens": 832,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 54,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793872289,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-4963ee49-02f9-9f6f-98b9-031784fa27b6"
+  },
+  "http_status": 200,
+  "latency_seconds": 10.67021958299847,
+  "completed_at": "2026-11-05T17:51:29.684+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0426_00_4367_01.json"
+}

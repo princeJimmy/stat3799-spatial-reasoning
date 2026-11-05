@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0277_00_2877",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0277_00",
+  "qid": 2877,
+  "prompt": "What is at the bottom of a black desk chair? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0277_00/440a246369ed8042711dd223099b9aaa27e7ffe8ee8bff49f7737cb86c3663c2/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0277_00/440a246369ed8042711dd223099b9aaa27e7ffe8ee8bff49f7737cb86c3663c2/364.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0277_00/440a246369ed8042711dd223099b9aaa27e7ffe8ee8bff49f7737cb86c3663c2/766.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0277_00/440a246369ed8042711dd223099b9aaa27e7ffe8ee8bff49f7737cb86c3663c2/1130.jpg"
+  ],
+  "image_sha256": [
+    "cb00104ebefb8307fc081de5dbc9aad33e46d787ca057bff81f5e751f9ae456e",
+    "fe685de3c9778cb766e94243118daf9399b7e2f7b31611b684329d1ccda9f0dd",
+    "9fb6c6c9db1e3e9fb21eb53d71e66981cda94ad3512ce9f0ea8392194b40c6ef",
+    "5b17bd130f08c6f0637da8845a0f58dfd982878bba482d1de11116195c0bf3e4"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "ed8f10f6df8c80db2b588fcc9fd19dd589887767d570980a4ad7943dbddb4345",
+  "status": "ok",
+  "answer": " wheels",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 822,
+    "completion_tokens": 2,
+    "total_tokens": 824,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 46,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\" wheels\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":822,\"completion_tokens\":2,\"total_tokens\":824,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":46,\"cached_tokens\":0}},\"created\":1793870951,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-89ee718d-c1ec-9e9e-a6d9-b2c03dd9b18d\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": " wheels",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 822,
+      "completion_tokens": 2,
+      "total_tokens": 824,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 46,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793870951,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-89ee718d-c1ec-9e9e-a6d9-b2c03dd9b18d"
+  },
+  "http_status": 200,
+  "latency_seconds": 18.45848258299884,
+  "completed_at": "2026-11-05T17:29:11.269+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0277_00_2877_01.json"
+}

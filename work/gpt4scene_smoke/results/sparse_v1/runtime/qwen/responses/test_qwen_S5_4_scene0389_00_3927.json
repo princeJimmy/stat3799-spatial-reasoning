@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_S5_4_scene0389_00_3927",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0389_00",
+  "qid": 3927,
+  "prompt": "What item is touching the wall and the floor and cannot be moved? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0389_00/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0389_00/448.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0389_00/942.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0389_00/1391.jpg"
+  ],
+  "image_sha256": [
+    "788e122be65c43e9225ba88df243d548ef9e9f6e07064403d64b373874556d69",
+    "0f91c231ee4520b298410821dd31abd41d8c3d656273b2278722330c39f32d21",
+    "94cc1c7c40c6fdc32fbc866d0d7b1b6361433bbe2e019d088060799cd821ccae",
+    "f5e786dcd006e79d29d4bf5494d024bef3e973df30887d1ecbedbccd927561a9"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "5a366d1fae2998b130ef880041a687e4f0741ce691a4538a6811dc936494bf65",
+  "status": "ok",
+  "answer": "air conditioner",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 825,
+    "completion_tokens": 3,
+    "total_tokens": 828,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 49,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"air conditioner\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":825,\"completion_tokens\":3,\"total_tokens\":828,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":49,\"cached_tokens\":384}},\"created\":1793871588,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-8b451371-8608-9f75-aff0-516f86e900ee\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "air conditioner",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 825,
+      "completion_tokens": 3,
+      "total_tokens": 828,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 49,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793871588,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-8b451371-8608-9f75-aff0-516f86e900ee"
+  },
+  "http_status": 200,
+  "latency_seconds": 7.716782000001331,
+  "completed_at": "2026-11-05T17:39:48.184+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_S5_4_scene0389_00_3927_01.json"
+}

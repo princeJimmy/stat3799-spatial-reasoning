@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0149_00_1647",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0149_00",
+  "qid": 1647,
+  "prompt": "What is located near the kitchen cupboard? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0149_00/62dfb1bc39592cb39c58b666fb7548cb22d08b4954a43a13aa4ac4a6ce3bcb5d/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0149_00/62dfb1bc39592cb39c58b666fb7548cb22d08b4954a43a13aa4ac4a6ce3bcb5d/446.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0149_00/62dfb1bc39592cb39c58b666fb7548cb22d08b4954a43a13aa4ac4a6ce3bcb5d/938.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0149_00/62dfb1bc39592cb39c58b666fb7548cb22d08b4954a43a13aa4ac4a6ce3bcb5d/1385.jpg"
+  ],
+  "image_sha256": [
+    "e414879a873222a5a76bb8df6cd38bd4c57686679691cd868b05b1a5db6ea8cf",
+    "01a54afba2d9f09ca81e444442478adc9941929e8f2340d1ef58e0a307ee7507",
+    "cad1918eff9807da2a508ba07bb928969b7945d1b6e32ea7621e7494088d2ba5",
+    "1f3e38e33d30588f98f606880bf1eac9c4f91f1368fa4bdb980b1d3aa905bd09"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "a1f3b0f8d135cd4e547251abcf6285227d32e60fbb752754f6cc2e4411151037",
+  "status": "ok",
+  "answer": "dishwasher",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 819,
+    "completion_tokens": 3,
+    "total_tokens": 822,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 43,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"dishwasher\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":819,\"completion_tokens\":3,\"total_tokens\":822,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":43,\"cached_tokens\":384}},\"created\":1793870029,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-e50c30fc-c7bf-9f54-9fd7-bec2e70ad9a5\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "dishwasher",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 819,
+      "completion_tokens": 3,
+      "total_tokens": 822,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 43,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793870029,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-e50c30fc-c7bf-9f54-9fd7-bec2e70ad9a5"
+  },
+  "http_status": 200,
+  "latency_seconds": 8.80344041599892,
+  "completed_at": "2026-11-05T17:13:49.516+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0149_00_1647_01.json"
+}

@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0277_00_2852",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0277_00",
+  "qid": 2852,
+  "prompt": "How many trash cans are present in front of the radiator? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0277_00/d74f75dda114e941406228c4cde41f6d40880974d2b98d9fd0b6a67407a25482/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0277_00/d74f75dda114e941406228c4cde41f6d40880974d2b98d9fd0b6a67407a25482/364.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0277_00/d74f75dda114e941406228c4cde41f6d40880974d2b98d9fd0b6a67407a25482/766.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0277_00/d74f75dda114e941406228c4cde41f6d40880974d2b98d9fd0b6a67407a25482/1130.jpg"
+  ],
+  "image_sha256": [
+    "944edb2f2f7d984c36fe31b7b25c852a9be4b82d0ef92f9ea08fab22308a7cf8",
+    "fe685de3c9778cb766e94243118daf9399b7e2f7b31611b684329d1ccda9f0dd",
+    "7a62be3bbf67f714c53bb0e9c7ab93ca5bad9e003969fbe3b62cb6d51d56bbb1",
+    "98615b801ab7bf7d4d65de92090ce301656a1623405426c45ccf0ed2f71903d2"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "f43261150764b4180c45eedcf150b39975c6e008798390fece5b33089b98d562",
+  "status": "ok",
+  "answer": "2",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 823,
+    "completion_tokens": 2,
+    "total_tokens": 825,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 47,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"2\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":823,\"completion_tokens\":2,\"total_tokens\":825,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":47,\"cached_tokens\":0}},\"created\":1793870924,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-bbc9e43e-c8c3-9cb3-ad7d-5f9ad5b7148a\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "2",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 823,
+      "completion_tokens": 2,
+      "total_tokens": 825,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 47,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793870924,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-bbc9e43e-c8c3-9cb3-ad7d-5f9ad5b7148a"
+  },
+  "http_status": 200,
+  "latency_seconds": 9.262800791999325,
+  "completed_at": "2026-11-05T17:28:44.269+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0277_00_2852_01.json"
+}

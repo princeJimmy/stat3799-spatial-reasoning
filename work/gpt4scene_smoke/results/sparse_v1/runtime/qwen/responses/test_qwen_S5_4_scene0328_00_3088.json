@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_S5_4_scene0328_00_3088",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0328_00",
+  "qid": 3088,
+  "prompt": "What do the knobs on the brown wooden unit have? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0328_00/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0328_00/447.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0328_00/940.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0328_00/1387.jpg"
+  ],
+  "image_sha256": [
+    "b63f7c71a283b791bc6cbd29508bf2980cdeb8c48ebd22a8dad9e4de1cc7ac38",
+    "b21669f3e530f7c9d42667da42fe53de8ee926404d3c7ec9cf7c3107d4daffad",
+    "bc31c4158d9b722905882c5b2924103e30e5782f692dba30486e4bf69377dc37",
+    "16fac133175108b381df6cff536b87afb285aba0087ec1bca8f2a800376f2277"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "c58fd6a0a8bb52df50c263be97eca07d155f48224ebf2e3c4e14fd4bcda798cd",
+  "status": "ok",
+  "answer": "tags",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 822,
+    "completion_tokens": 2,
+    "total_tokens": 824,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 46,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"tags\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":822,\"completion_tokens\":2,\"total_tokens\":824,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":46,\"cached_tokens\":384}},\"created\":1793871083,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-93319793-5d97-98c9-a6d6-d8a6fb23a301\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "tags",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 822,
+      "completion_tokens": 2,
+      "total_tokens": 824,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 46,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793871083,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-93319793-5d97-98c9-a6d6-d8a6fb23a301"
+  },
+  "http_status": 200,
+  "latency_seconds": 6.033924375000424,
+  "completed_at": "2026-11-05T17:31:23.720+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_S5_4_scene0328_00_3088_01.json"
+}

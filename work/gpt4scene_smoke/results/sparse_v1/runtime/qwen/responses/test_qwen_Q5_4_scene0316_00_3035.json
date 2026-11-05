@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0316_00_3035",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0316_00",
+  "qid": 3035,
+  "prompt": "Where is the brown armchair located on the left? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0316_00/b6ec8d4186b6850cb3390af1b9563953cdcfcbead6ab3ead72e8df01bf80d9b3/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0316_00/b6ec8d4186b6850cb3390af1b9563953cdcfcbead6ab3ead72e8df01bf80d9b3/244.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0316_00/b6ec8d4186b6850cb3390af1b9563953cdcfcbead6ab3ead72e8df01bf80d9b3/512.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0316_00/b6ec8d4186b6850cb3390af1b9563953cdcfcbead6ab3ead72e8df01bf80d9b3/756.jpg"
+  ],
+  "image_sha256": [
+    "715cbda9323adf803c89e1f34dd5ec4ab267c9279fe469cde6c922d1d12575a3",
+    "ee067ba7e6af67a91bf888dec9f14389c969a2f49be2d3f22ad8c0e43332abdc",
+    "c0ae4a2aca8c225865a94e54e5ea288f975e371d588f46fa05bf5d45be3c20c4",
+    "c7c5c9fa63398f090444686e784d4e7e2f07c59c932350ebc214b2c3e19f254c"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "0f1cd726e296368f4e860f39bd371a7c4709e98edffbd3e1db9312e794c07553",
+  "status": "ok",
+  "answer": "bottom left",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 822,
+    "completion_tokens": 3,
+    "total_tokens": 825,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 46,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"bottom left\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":822,\"completion_tokens\":3,\"total_tokens\":825,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":46,\"cached_tokens\":0}},\"created\":1793871025,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-bc1bc23c-a158-9e67-b4fe-361b4684bd83\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "bottom left",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 822,
+      "completion_tokens": 3,
+      "total_tokens": 825,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 46,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793871025,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-bc1bc23c-a158-9e67-b4fe-361b4684bd83"
+  },
+  "http_status": 200,
+  "latency_seconds": 7.758046041000853,
+  "completed_at": "2026-11-05T17:30:25.362+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0316_00_3035_01.json"
+}

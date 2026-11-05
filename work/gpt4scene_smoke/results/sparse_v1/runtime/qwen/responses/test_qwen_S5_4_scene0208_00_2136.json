@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_S5_4_scene0208_00_2136",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "S5_4",
+  "scene_id": "scene0208_00",
+  "qid": 2136,
+  "prompt": "Where is the rack stand located on a similar rack stand? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0208_00/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0208_00/758.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0208_00/1592.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/S5/scene0208_00/2350.jpg"
+  ],
+  "image_sha256": [
+    "610644461e9a932f03285382f72a61687b32799012930c188943b943c584bd3b",
+    "e4c34747f31e042d5e9479f4f35da070161068f571b669688627f1e971f97dbc",
+    "51abb972f9f19f2019e02f30f1c303b569732381a02449f44a343e24f5873b4d",
+    "5e762fb1b0b2dddde23adaca1cda15e5a060c8ff05487a6b88bc8a28b086d2d0"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "2f1bb1e4358d0e724ebdf72188e40bfdd460195ce63117e92e1ba85e3ace0c12",
+  "status": "ok",
+  "answer": "left",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 823,
+    "completion_tokens": 2,
+    "total_tokens": 825,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 47,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"left\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":823,\"completion_tokens\":2,\"total_tokens\":825,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":47,\"cached_tokens\":384}},\"created\":1793870347,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-fbdaf35f-971f-9f54-a29a-d661e50a98ea\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "left",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 823,
+      "completion_tokens": 2,
+      "total_tokens": 825,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 47,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793870347,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-fbdaf35f-971f-9f54-a29a-d661e50a98ea"
+  },
+  "http_status": 200,
+  "latency_seconds": 10.812582833001215,
+  "completed_at": "2026-11-05T17:19:06.920+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_S5_4_scene0208_00_2136_01.json"
+}

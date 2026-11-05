@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0316_00_3042",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0316_00",
+  "qid": 3042,
+  "prompt": "What is placed on top of a table in the corner? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0316_00/1f5ec1a1d3a0592bf0d81fdb099717f6ac43fc0e70ab6090dd410cdac4421c4a/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0316_00/1f5ec1a1d3a0592bf0d81fdb099717f6ac43fc0e70ab6090dd410cdac4421c4a/244.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0316_00/1f5ec1a1d3a0592bf0d81fdb099717f6ac43fc0e70ab6090dd410cdac4421c4a/512.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0316_00/1f5ec1a1d3a0592bf0d81fdb099717f6ac43fc0e70ab6090dd410cdac4421c4a/756.jpg"
+  ],
+  "image_sha256": [
+    "715cbda9323adf803c89e1f34dd5ec4ab267c9279fe469cde6c922d1d12575a3",
+    "5d6d1ff1c72691525e870ea2da1bc13426e0a4d653f8aee004a6a940eac99f1d",
+    "c0ae4a2aca8c225865a94e54e5ea288f975e371d588f46fa05bf5d45be3c20c4",
+    "7d2a244bf78af785716d914046bcbfd3537dfacc2a4fe4fdffb9e491e550e6fa"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "aaa038e5c40c0384652c72629e0ed4207a0c4469ba731cf8e13e79ab74ee9685",
+  "status": "ok",
+  "answer": "vase",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 823,
+    "completion_tokens": 3,
+    "total_tokens": 826,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 47,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"vase\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":823,\"completion_tokens\":3,\"total_tokens\":826,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":47,\"cached_tokens\":0}},\"created\":1793871047,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-25f2b838-dbdd-9034-b1d0-32a2247f1d5d\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "vase",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 823,
+      "completion_tokens": 3,
+      "total_tokens": 826,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 47,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793871047,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-25f2b838-dbdd-9034-b1d0-32a2247f1d5d"
+  },
+  "http_status": 200,
+  "latency_seconds": 9.868693000000349,
+  "completed_at": "2026-11-05T17:30:47.073+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0316_00_3042_01.json"
+}

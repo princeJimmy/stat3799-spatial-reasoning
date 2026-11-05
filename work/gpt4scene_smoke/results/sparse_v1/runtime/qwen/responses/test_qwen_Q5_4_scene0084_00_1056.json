@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0084_00_1056",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0084_00",
+  "qid": 1056,
+  "prompt": "What is behind the shower curtain? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0084_00/99b6bfa3654c76920cb44b21de33a4bb9ec3a0f71cb327078ae1603b1aeddbb3/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0084_00/99b6bfa3654c76920cb44b21de33a4bb9ec3a0f71cb327078ae1603b1aeddbb3/625.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0084_00/99b6bfa3654c76920cb44b21de33a4bb9ec3a0f71cb327078ae1603b1aeddbb3/1314.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0084_00/99b6bfa3654c76920cb44b21de33a4bb9ec3a0f71cb327078ae1603b1aeddbb3/1939.jpg"
+  ],
+  "image_sha256": [
+    "50c777b864133f4174d10adacc791c38a838278ed3b5033b2dd6d1e0ae91445e",
+    "9088a6e96d0f158e62b1a30eff30d131d8c870919667057273676ad31dac5494",
+    "9d53bc366c0653ea9eb9acd465d2bf7985c5ef79f08ce58987c00d1b3f341618",
+    "b9fdbed6d1b11c5f24f0bcb47ae558b850be1830436d1dea1f639b47b2c9f1cf"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "2583cc0432c052f955fa866175b228b4392cb386442dfc116057b7846db3bf3e",
+  "status": "ok",
+  "answer": "toilet",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 818,
+    "completion_tokens": 3,
+    "total_tokens": 821,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 42,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"toilet\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":818,\"completion_tokens\":3,\"total_tokens\":821,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":42,\"cached_tokens\":0}},\"created\":1793869478,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-939e4212-b111-94c9-9ee8-6e4883038735\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "toilet",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 818,
+      "completion_tokens": 3,
+      "total_tokens": 821,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 42,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793869478,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-939e4212-b111-94c9-9ee8-6e4883038735"
+  },
+  "http_status": 200,
+  "latency_seconds": 10.271268208000038,
+  "completed_at": "2026-11-05T17:04:38.797+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0084_00_1056_01.json"
+}

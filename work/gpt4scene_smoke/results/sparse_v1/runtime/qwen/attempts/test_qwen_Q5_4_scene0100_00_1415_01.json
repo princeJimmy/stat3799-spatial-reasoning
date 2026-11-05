@@ -1,0 +1,67 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0100_00_1415",
+  "cell_sha256": "58c944ee2b829e0afbf290274106a4b5686e7f0e188f9142bb4deb1bb4f78499",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0100_00",
+  "qid": 1415,
+  "attempt": 1,
+  "started_at": "2026-11-05T17:10:35.634+08:00",
+  "reserved_nanounits": 7657000,
+  "currency": "CNY",
+  "request_body_sha256": "fb50171a1dc52c72338bcbdea390727510fc108f1f4c618dc7031745f8ded11d",
+  "status": "ok",
+  "model": "qwen3-vl-plus",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 820,
+    "completion_tokens": 3,
+    "total_tokens": 823,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 44,
+      "cached_tokens": 0
+    }
+  },
+  "answer": "towel",
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"towel\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":820,\"completion_tokens\":3,\"total_tokens\":823,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":44,\"cached_tokens\":0}},\"created\":1793869845,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-4fbcd7cc-5a62-9ef0-9948-18b240e7cd72\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "towel",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 820,
+      "completion_tokens": 3,
+      "total_tokens": 823,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 44,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793869845,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-4fbcd7cc-5a62-9ef0-9948-18b240e7cd72"
+  },
+  "http_status": 200,
+  "retry_allowed": false,
+  "latency_seconds": 9.410242416999608,
+  "completed_at": "2026-11-05T17:10:45.050+08:00"
+}

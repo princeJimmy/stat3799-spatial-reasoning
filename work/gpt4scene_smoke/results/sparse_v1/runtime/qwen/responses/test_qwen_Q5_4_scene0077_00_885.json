@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0077_00_885",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0077_00",
+  "qid": 885,
+  "prompt": "What are to the right of the copier? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0077_00/31bf1fb131e52bd44eff10e35829a7343fd62b069d8b09506491967f77e5876b/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0077_00/31bf1fb131e52bd44eff10e35829a7343fd62b069d8b09506491967f77e5876b/191.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0077_00/31bf1fb131e52bd44eff10e35829a7343fd62b069d8b09506491967f77e5876b/402.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0077_00/31bf1fb131e52bd44eff10e35829a7343fd62b069d8b09506491967f77e5876b/593.jpg"
+  ],
+  "image_sha256": [
+    "a17eaa52018e0985f4263762d6af4df15f15a94dce6a58c11781eeda7f2c032e",
+    "f4c51145176447a9803ab2710f5d559702e4e788f898f7c4e06c17b074de45dc",
+    "4085b6307dfd16132245251bc63f976d76fa096b811606f7c998781025da67ce",
+    "12d35bf84873b603fae7d6627eae465381d65a8814869d3364d2cfab3cc0f73b"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "208e80ab04fa1ef5b1f79e2ebdfc61101fe9af52c69c93dbb6966758ee7f571f",
+  "status": "ok",
+  "answer": "trash can",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 821,
+    "completion_tokens": 3,
+    "total_tokens": 824,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 45,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"trash can\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":821,\"completion_tokens\":3,\"total_tokens\":824,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":45,\"cached_tokens\":0}},\"created\":1793869351,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-1b3bcd88-1700-9ade-8a62-017f90edadcf\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "trash can",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 821,
+      "completion_tokens": 3,
+      "total_tokens": 824,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 45,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793869351,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-1b3bcd88-1700-9ade-8a62-017f90edadcf"
+  },
+  "http_status": 200,
+  "latency_seconds": 9.409478625000702,
+  "completed_at": "2026-11-05T17:02:30.872+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0077_00_885_01.json"
+}

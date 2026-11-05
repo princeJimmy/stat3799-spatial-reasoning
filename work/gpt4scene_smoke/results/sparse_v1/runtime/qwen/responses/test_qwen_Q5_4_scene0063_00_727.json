@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0063_00_727",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0063_00",
+  "qid": 727,
+  "prompt": "What is the brown chair next to? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0063_00/244335c70e60b35e2793050f9f982f1d5e5a489ddbd251d28ea4532c4bcf9b97/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0063_00/244335c70e60b35e2793050f9f982f1d5e5a489ddbd251d28ea4532c4bcf9b97/263.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0063_00/244335c70e60b35e2793050f9f982f1d5e5a489ddbd251d28ea4532c4bcf9b97/553.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0063_00/244335c70e60b35e2793050f9f982f1d5e5a489ddbd251d28ea4532c4bcf9b97/816.jpg"
+  ],
+  "image_sha256": [
+    "ae54fac08d26e12ec3f6d84bb788db07ae9ff11d66cf919710120925f717b048",
+    "b2cee2c5bfe670e9a4c34a45afa5ba302c031a56a9bcec408257084ede7fbb40",
+    "b5e48a32e90ff99e6d0a3db0f430ee0c4c8ff7924972fd0fefb5033eaed33ed4",
+    "e17c2ceb98edf5baaccccddd3d520eff4e9ffe9f3807c496c2df694049ae7568"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "31ce68978e9ecf9c9081cf51c454cd1fc56e956077ae3615d0920052c4a830b0",
+  "status": "ok",
+  "answer": "table",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 819,
+    "completion_tokens": 2,
+    "total_tokens": 821,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 43,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"table\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":819,\"completion_tokens\":2,\"total_tokens\":821,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":43,\"cached_tokens\":384}},\"created\":1793869163,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-5340f568-2e70-9b6b-9c5c-a34b8857f139\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "table",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 819,
+      "completion_tokens": 2,
+      "total_tokens": 821,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 43,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793869163,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-5340f568-2e70-9b6b-9c5c-a34b8857f139"
+  },
+  "http_status": 200,
+  "latency_seconds": 12.743773707999935,
+  "completed_at": "2026-11-05T16:59:23.773+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0063_00_727_01.json"
+}

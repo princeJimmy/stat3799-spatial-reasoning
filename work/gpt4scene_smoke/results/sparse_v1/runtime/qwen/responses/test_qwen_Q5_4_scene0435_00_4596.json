@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0435_00_4596",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0435_00",
+  "qid": 4596,
+  "prompt": "In what part of the room is the mini fridge located? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0435_00/b3e909800c8f73b0b05c33f6014315a3e0b0e129a376cdedab83222889b1bcc9/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0435_00/b3e909800c8f73b0b05c33f6014315a3e0b0e129a376cdedab83222889b1bcc9/1038.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0435_00/b3e909800c8f73b0b05c33f6014315a3e0b0e129a376cdedab83222889b1bcc9/2181.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0435_00/b3e909800c8f73b0b05c33f6014315a3e0b0e129a376cdedab83222889b1bcc9/3220.jpg"
+  ],
+  "image_sha256": [
+    "9819a4ac15613582cbb416cba1efebbf94d248b4ecb851bda79d2fc073d00c9a",
+    "472abc2fdd42ecd351ff3b624076883d1eb3e327022553addbe6ff6e358a63b1",
+    "f61f15b6210ab94c041f6cc67b7f828dad7a67b236246e0fa5587725a589be77",
+    "b0303eebc06be6df5b1034b5d7c52b3952f64a0c81052c69763272f915e11f1a"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "31d551b118ba3077d542bc89b463f2690e632deddfc4bc539931684dec4f14e8",
+  "status": "ok",
+  "answer": "corner",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 823,
+    "completion_tokens": 2,
+    "total_tokens": 825,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 47,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"corner\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":823,\"completion_tokens\":2,\"total_tokens\":825,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":47,\"cached_tokens\":0}},\"created\":1793872775,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-1cb60f84-6c72-9192-b0eb-0759658e6a20\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "corner",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 823,
+      "completion_tokens": 2,
+      "total_tokens": 825,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 47,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793872775,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-1cb60f84-6c72-9192-b0eb-0759658e6a20"
+  },
+  "http_status": 200,
+  "latency_seconds": 8.999520166000366,
+  "completed_at": "2026-11-05T17:59:35.182+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0435_00_4596_01.json"
+}

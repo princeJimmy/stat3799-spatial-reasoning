@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0406_00_3999",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0406_00",
+  "qid": 3999,
+  "prompt": "Where is the white bath towel hanging on the side of the tub? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0406_00/16e072e6d5780f34d7ccfb7e45a7a7347078f436f30a1ad688da2d82ae4191e7/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0406_00/16e072e6d5780f34d7ccfb7e45a7a7347078f436f30a1ad688da2d82ae4191e7/448.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0406_00/16e072e6d5780f34d7ccfb7e45a7a7347078f436f30a1ad688da2d82ae4191e7/941.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0406_00/16e072e6d5780f34d7ccfb7e45a7a7347078f436f30a1ad688da2d82ae4191e7/1390.jpg"
+  ],
+  "image_sha256": [
+    "a9fb55c19a0c0d62ee00999a9cd36e3d6f46d56b37c4d86219555d78f53da0c9",
+    "16606df6b25426a5abf007b1d11b7f63923131dd41371ae77b5361fb5eb18e8e",
+    "29434937d9f1457c77ef6316820cea91e1ec019160b64c6e755e6b97ec9bb23b",
+    "d7bd1856a1aed355df46f396d0f789b6b92fb7ec00a920e2b5f887ccc7045cbd"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "ec96c4be9d09301443f3a6be9b0af742d1f15f1ee158d6914ec292bbdad21bda",
+  "status": "ok",
+  "answer": "on the tub edge",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 825,
+    "completion_tokens": 5,
+    "total_tokens": 830,
+    "completion_tokens_details": {
+      "text_tokens": 5
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 49,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"on the tub edge\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":825,\"completion_tokens\":5,\"total_tokens\":830,\"completion_tokens_details\":{\"text_tokens\":5},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":49,\"cached_tokens\":0}},\"created\":1793871736,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-a57c09b7-ca3f-9669-b3e9-7213f620902d\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "on the tub edge",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 825,
+      "completion_tokens": 5,
+      "total_tokens": 830,
+      "completion_tokens_details": {
+        "text_tokens": 5
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 49,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793871736,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-a57c09b7-ca3f-9669-b3e9-7213f620902d"
+  },
+  "http_status": 200,
+  "latency_seconds": 11.082826709000074,
+  "completed_at": "2026-11-05T17:42:16.057+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0406_00_3999_01.json"
+}

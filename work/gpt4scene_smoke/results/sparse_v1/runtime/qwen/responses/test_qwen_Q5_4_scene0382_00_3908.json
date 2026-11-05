@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0382_00_3908",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0382_00",
+  "qid": 3908,
+  "prompt": "Where is the mattress located? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0382_00/1e9d99b64e357bb877222008584994bda9234ed608ebd2afdfddd4d89660eb49/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0382_00/1e9d99b64e357bb877222008584994bda9234ed608ebd2afdfddd4d89660eb49/358.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0382_00/1e9d99b64e357bb877222008584994bda9234ed608ebd2afdfddd4d89660eb49/752.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0382_00/1e9d99b64e357bb877222008584994bda9234ed608ebd2afdfddd4d89660eb49/1111.jpg"
+  ],
+  "image_sha256": [
+    "a8bc22d009c5360d04c7f3555166acacdad8b13e93113c03cc1b386d628473fb",
+    "f7a9d4d85b4c46c711d573aa87b31b42399ad68dee2ad6e9f2fccb5cfe754209",
+    "3ea989a3a22bc26fc4bb893d60e005d8ff60d8c7763273eda065cd06c5debe04",
+    "84ae7fb85e322ab97ef389af66c99c20be99bbbded95bf8698b8eb51a04761cb"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "a524460a45e2bf1285912b4ff05477094e99fad4fa54d8ef21bd74e2e3a806eb",
+  "status": "ok",
+  "answer": "floor",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 817,
+    "completion_tokens": 2,
+    "total_tokens": 819,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 41,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"floor\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":817,\"completion_tokens\":2,\"total_tokens\":819,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":41,\"cached_tokens\":0}},\"created\":1793871527,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-282d996a-3e3b-9b15-9b72-9cf125e7398d\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "floor",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 817,
+      "completion_tokens": 2,
+      "total_tokens": 819,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 41,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793871527,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-282d996a-3e3b-9b15-9b72-9cf125e7398d"
+  },
+  "http_status": 200,
+  "latency_seconds": 5.992501540999001,
+  "completed_at": "2026-11-05T17:38:46.874+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0382_00_3908_01.json"
+}

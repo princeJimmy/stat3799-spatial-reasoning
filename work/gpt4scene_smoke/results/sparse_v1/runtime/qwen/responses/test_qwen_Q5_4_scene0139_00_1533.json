@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0139_00_1533",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0139_00",
+  "qid": 1533,
+  "prompt": "Where is the square white bin located? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0139_00/1149ca501d6e4b545cd80cee85a001e603a6c5fbf4363a2d4da1bf68bd58442a/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0139_00/1149ca501d6e4b545cd80cee85a001e603a6c5fbf4363a2d4da1bf68bd58442a/429.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0139_00/1149ca501d6e4b545cd80cee85a001e603a6c5fbf4363a2d4da1bf68bd58442a/902.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0139_00/1149ca501d6e4b545cd80cee85a001e603a6c5fbf4363a2d4da1bf68bd58442a/1332.jpg"
+  ],
+  "image_sha256": [
+    "c2b7753419fba99e3cacd39a90555627bd3a5f6afd5d08b10349592e96914a53",
+    "e27d4c7807f4769962492bee0ba41aeb505ad9b68a8094a5e176150346bae2b7",
+    "91103ee32a85e78bdfbb6b185e6ffd3918d92b112f0b6c96fc8e38ea5c5adbec",
+    "93343cc33d99b94743ffb781367f6767a6b3c5ed1af9d2f990462324e2bd4ec5"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "ad6bd866d0c342d2d4a66124be677b41c807af3de207baaf06ea315cad5ff192",
+  "status": "ok",
+  "answer": "under sink",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 819,
+    "completion_tokens": 3,
+    "total_tokens": 822,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 43,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"under sink\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":819,\"completion_tokens\":3,\"total_tokens\":822,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":43,\"cached_tokens\":384}},\"created\":1793869945,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-fdf2c223-15a0-9bfe-9509-cf85cedec163\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "under sink",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 819,
+      "completion_tokens": 3,
+      "total_tokens": 822,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 43,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793869945,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-fdf2c223-15a0-9bfe-9509-cf85cedec163"
+  },
+  "http_status": 200,
+  "latency_seconds": 10.844727833000434,
+  "completed_at": "2026-11-05T17:12:25.350+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0139_00_1533_01.json"
+}

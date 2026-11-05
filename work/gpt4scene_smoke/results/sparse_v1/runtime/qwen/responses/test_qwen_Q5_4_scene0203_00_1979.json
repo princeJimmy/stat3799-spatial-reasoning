@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0203_00_1979",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0203_00",
+  "qid": 1979,
+  "prompt": "What color is the top of the table? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0203_00/3dc0b1c89a7727c0423b3c3912974e1e4e93810aec0a2d6e29e9063fc6d023a8/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0203_00/3dc0b1c89a7727c0423b3c3912974e1e4e93810aec0a2d6e29e9063fc6d023a8/462.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0203_00/3dc0b1c89a7727c0423b3c3912974e1e4e93810aec0a2d6e29e9063fc6d023a8/972.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0203_00/3dc0b1c89a7727c0423b3c3912974e1e4e93810aec0a2d6e29e9063fc6d023a8/1434.jpg"
+  ],
+  "image_sha256": [
+    "c1e04dd0fba68cd03b34d8ab819e38aff66e322aada3ff4e2c0684ace75af571",
+    "5a84278a3d02bf03bae9e5ef7b5b9c9757fcf453cfd413d1f2c5bf66fc03d447",
+    "92c9dfb97ef913e0a5492151fcd5d21559425f2700be3544d9299cdf2a3b4035",
+    "e895bc940eb09c4fdcc11a641566d14b75b0702cc4efc0488fc8dad06ae40a2b"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "1005f78f6afa18c02746652d54d62eb887e406119b78d3eacfa4352294559abf",
+  "status": "ok",
+  "answer": "black",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 820,
+    "completion_tokens": 2,
+    "total_tokens": 822,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 44,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"black\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":820,\"completion_tokens\":2,\"total_tokens\":822,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":44,\"cached_tokens\":0}},\"created\":1793870300,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-538f8611-6d64-9471-84cc-9af862c1e65e\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "black",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 820,
+      "completion_tokens": 2,
+      "total_tokens": 822,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 44,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793870300,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-538f8611-6d64-9471-84cc-9af862c1e65e"
+  },
+  "http_status": 200,
+  "latency_seconds": 7.4610085420008545,
+  "completed_at": "2026-11-05T17:18:20.379+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0203_00_1979_01.json"
+}

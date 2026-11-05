@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0077_00_846",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0077_00",
+  "qid": 846,
+  "prompt": "On what side of the room is the window in the office located? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0077_00/5f31b2e849ee3be06f719d04ccefe91a8f948d1f10c1c43ff72645a267529761/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0077_00/5f31b2e849ee3be06f719d04ccefe91a8f948d1f10c1c43ff72645a267529761/191.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0077_00/5f31b2e849ee3be06f719d04ccefe91a8f948d1f10c1c43ff72645a267529761/402.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0077_00/5f31b2e849ee3be06f719d04ccefe91a8f948d1f10c1c43ff72645a267529761/593.jpg"
+  ],
+  "image_sha256": [
+    "6a82e4abc25188f0a8b738fe3c02fc7b4046741dc67d8e61cc99c610871e2ad1",
+    "9b816c9623f6c6cb2f22d3487753e4ba1fa2d0de1ae7e0823a6decf88f2efd78",
+    "4085b6307dfd16132245251bc63f976d76fa096b811606f7c998781025da67ce",
+    "143e9bb4e605e878057f8ef496247283e3f6f38a99e3ba42e50eebf4676fc238"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "46a9ecdacbb39c50e170af711014a6b1799b664ae36825cc06d79b5fbaef43fa",
+  "status": "ok",
+  "answer": "left",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 825,
+    "completion_tokens": 2,
+    "total_tokens": 827,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 49,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"left\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":825,\"completion_tokens\":2,\"total_tokens\":827,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":49,\"cached_tokens\":0}},\"created\":1793869324,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-b0b1904a-ed47-9de7-83c2-6d2121ef5daa\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "left",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 825,
+      "completion_tokens": 2,
+      "total_tokens": 827,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 49,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793869324,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-b0b1904a-ed47-9de7-83c2-6d2121ef5daa"
+  },
+  "http_status": 200,
+  "latency_seconds": 8.655920749999495,
+  "completed_at": "2026-11-05T17:02:04.420+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0077_00_846_01.json"
+}

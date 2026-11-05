@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0153_00_1681",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0153_00",
+  "qid": 1681,
+  "prompt": "What is the shape of the bathroom cabinet on the left corner of the bathroom? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0153_00/7de5636aeddbfa0db4cf3bf0661fc5267f120894038760d21f13f77f9859bf5b/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0153_00/7de5636aeddbfa0db4cf3bf0661fc5267f120894038760d21f13f77f9859bf5b/184.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0153_00/7de5636aeddbfa0db4cf3bf0661fc5267f120894038760d21f13f77f9859bf5b/387.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0153_00/7de5636aeddbfa0db4cf3bf0661fc5267f120894038760d21f13f77f9859bf5b/571.jpg"
+  ],
+  "image_sha256": [
+    "1c33fd3c5728dfc6d6efe1f241a5b2dc3eecc81f0a24cf8d15754fcee3e79875",
+    "28715e160bd6f6648141d15da6fc7d1d106fc75f241cd5f0f15ec5495c34c78f",
+    "d52b94f292b9dc247c1b94a9d960f6fe9f1622a270b386a26ed2b94796ebc5d2",
+    "0a5fc389b41c839f267192abb1cdc095a7660d549bb33a009a834ef251c0e9d5"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "b97ce35ba965c7adcbe98a14fc796daa4f11a689b806decc9f018431f418caa3",
+  "status": "ok",
+  "answer": "rectangular",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 827,
+    "completion_tokens": 3,
+    "total_tokens": 830,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 51,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"rectangular\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":827,\"completion_tokens\":3,\"total_tokens\":830,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":51,\"cached_tokens\":0}},\"created\":1793870054,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-4b11a893-04d5-9fb7-9f8c-b3fcf1401f18\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "rectangular",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 827,
+      "completion_tokens": 3,
+      "total_tokens": 830,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 51,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793870054,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-4b11a893-04d5-9fb7-9f8c-b3fcf1401f18"
+  },
+  "http_status": 200,
+  "latency_seconds": 7.453227791000245,
+  "completed_at": "2026-11-05T17:14:13.937+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0153_00_1681_01.json"
+}

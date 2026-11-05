@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0169_00_1826",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0169_00",
+  "qid": 1826,
+  "prompt": "Where is the black plastic chair with a metal frame located? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0169_00/32377cc1f9f9beb4a87843aa2da15f43498d229c050517d68dbb88be9f542af4/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0169_00/32377cc1f9f9beb4a87843aa2da15f43498d229c050517d68dbb88be9f542af4/645.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0169_00/32377cc1f9f9beb4a87843aa2da15f43498d229c050517d68dbb88be9f542af4/1355.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0169_00/32377cc1f9f9beb4a87843aa2da15f43498d229c050517d68dbb88be9f542af4/2000.jpg"
+  ],
+  "image_sha256": [
+    "ac971eaf40feca1780b0e1f3d4baddabef49fb583c74b08d00d7b1f70bdb4db9",
+    "f5345fab04a60c595bb4246a76716000ab2f24ff58d302691febe9b43478c5fc",
+    "fbf0b051470fb4723eca776b962aa1f46a880351424de8e05f3ad34af043102c",
+    "a0e65d7b552fbe219baba0be6fd8df959fcfb2554ffc2613f4dcb2fd0a6d1897"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "85a079fe0c5b64e00a0dd440e951b8ec029434f533ec552cc8ffb391c87746fc",
+  "status": "ok",
+  "answer": "near the wall",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 823,
+    "completion_tokens": 4,
+    "total_tokens": 827,
+    "completion_tokens_details": {
+      "text_tokens": 4
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 47,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"near the wall\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":823,\"completion_tokens\":4,\"total_tokens\":827,\"completion_tokens_details\":{\"text_tokens\":4},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":47,\"cached_tokens\":0}},\"created\":1793870156,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-a7b356b1-27a8-9305-ba5f-7ea0c33d32bf\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "near the wall",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 823,
+      "completion_tokens": 4,
+      "total_tokens": 827,
+      "completion_tokens_details": {
+        "text_tokens": 4
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 47,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793870156,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-a7b356b1-27a8-9305-ba5f-7ea0c33d32bf"
+  },
+  "http_status": 200,
+  "latency_seconds": 5.121706249999988,
+  "completed_at": "2026-11-05T17:15:56.802+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0169_00_1826_01.json"
+}

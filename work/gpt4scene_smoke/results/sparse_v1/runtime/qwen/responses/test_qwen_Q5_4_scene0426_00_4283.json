@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0426_00_4283",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0426_00",
+  "qid": 4283,
+  "prompt": "What is the white pillow next to? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0426_00/f75f966f845b2ec23fe67cfe164ad471103e18b1f325c508b644e5d03dcfe508/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0426_00/f75f966f845b2ec23fe67cfe164ad471103e18b1f325c508b644e5d03dcfe508/730.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0426_00/f75f966f845b2ec23fe67cfe164ad471103e18b1f325c508b644e5d03dcfe508/1533.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0426_00/f75f966f845b2ec23fe67cfe164ad471103e18b1f325c508b644e5d03dcfe508/2263.jpg"
+  ],
+  "image_sha256": [
+    "6ec8def9d7a02b920d32e3158aa535fb42aaf4504a2920136b28c811bb43ccee",
+    "f9ce019e3710c7b9812ffca2e6ad823d2588244dee5f77d61e234edc85a0c05a",
+    "80071aa340011f393ad48accd72ae50b0c8f1f627c66d80a6f31ce53ca287b9a",
+    "89fb04841ae7c9a103e2ba806d424206d7c0b82bbc2aea5df34cb6f9deedb7f8"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "def67e541dd8ef6c77fec4e3f42f7a3dceb4edb390059cc84e0f103a1a993800",
+  "status": "ok",
+  "answer": "bed",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 819,
+    "completion_tokens": 2,
+    "total_tokens": 821,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 43,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"bed\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":819,\"completion_tokens\":2,\"total_tokens\":821,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":43,\"cached_tokens\":0}},\"created\":1793872097,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-93920a9e-7289-92f5-b45f-72ae8511bd48\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "bed",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 819,
+      "completion_tokens": 2,
+      "total_tokens": 821,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 43,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793872097,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-93920a9e-7289-92f5-b45f-72ae8511bd48"
+  },
+  "http_status": 200,
+  "latency_seconds": 19.570662709000317,
+  "completed_at": "2026-11-05T17:48:17.025+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0426_00_4283_01.json"
+}

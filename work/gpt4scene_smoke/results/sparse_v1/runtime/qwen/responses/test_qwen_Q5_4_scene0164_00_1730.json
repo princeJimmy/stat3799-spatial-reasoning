@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0164_00_1730",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0164_00",
+  "qid": 1730,
+  "prompt": "Where is the tan counter located? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0164_00/43c8645079f0af12b17854cd583ec1d836c63247397a59032d7d142569b9acb5/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0164_00/43c8645079f0af12b17854cd583ec1d836c63247397a59032d7d142569b9acb5/597.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0164_00/43c8645079f0af12b17854cd583ec1d836c63247397a59032d7d142569b9acb5/1254.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0164_00/43c8645079f0af12b17854cd583ec1d836c63247397a59032d7d142569b9acb5/1851.jpg"
+  ],
+  "image_sha256": [
+    "763a218cc30d3a14f4c3c4400618f23b6b9689ae508df2c2bc290c4722c13167",
+    "70dfa88b586e9632abcc9d2dd6d43bd827ca7ab503ca446ba91c0d10196d7c5d",
+    "5f6e7d84cdfee133e878c0e19bc4f094e814a75c79097eb2097be2f2daf1eb6e",
+    "448dc6ef0393c3d455153573d266d2c5451d13a6fd7696b0ee1cc6368f796073"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "7e2a62b7437a07f1948650113d563db0079b910a55e0d0481cd249ec8b802d17",
+  "status": "ok",
+  "answer": "left",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 818,
+    "completion_tokens": 2,
+    "total_tokens": 820,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 42,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"left\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":818,\"completion_tokens\":2,\"total_tokens\":820,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":42,\"cached_tokens\":384}},\"created\":1793870104,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-728412fa-8fd0-9af7-9bcb-86e44bd4e3f0\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "left",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 818,
+      "completion_tokens": 2,
+      "total_tokens": 820,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 42,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793870104,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-728412fa-8fd0-9af7-9bcb-86e44bd4e3f0"
+  },
+  "http_status": 200,
+  "latency_seconds": 12.15312108299986,
+  "completed_at": "2026-11-05T17:15:04.738+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0164_00_1730_01.json"
+}

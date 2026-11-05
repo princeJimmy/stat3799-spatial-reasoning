@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0196_00_1943",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0196_00",
+  "qid": 1943,
+  "prompt": "What shape is the trash can? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0196_00/ff1c74add7154b136f47afd688ee72d49548e8d2205966047ab5bf5d8f590498/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0196_00/ff1c74add7154b136f47afd688ee72d49548e8d2205966047ab5bf5d8f590498/609.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0196_00/ff1c74add7154b136f47afd688ee72d49548e8d2205966047ab5bf5d8f590498/1279.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0196_00/ff1c74add7154b136f47afd688ee72d49548e8d2205966047ab5bf5d8f590498/1888.jpg"
+  ],
+  "image_sha256": [
+    "d275d4751998f8c0fe2b282f44e5288169b21214748ddc77fc4cb643a2a06b2d",
+    "00f5bb4b5be989d44fd216d7f1f6a778e95b2d9c8f7c2b287b086fdd0432eae3",
+    "952730d20488b98d874690ffe3d97d9abd8988e47b533d206d8ef48d17c501e9",
+    "4f9032001a16edaa298fabdcf95bbf64e2d7f68953fd8fac129eb7125aa38908"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "fd2df43ce6d74a3d984b4274327b5001d77b42dda9f2f3116e07117d3694fa1d",
+  "status": "ok",
+  "answer": "cylinder",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 818,
+    "completion_tokens": 3,
+    "total_tokens": 821,
+    "completion_tokens_details": {
+      "text_tokens": 3
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 42,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"cylinder\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":818,\"completion_tokens\":3,\"total_tokens\":821,\"completion_tokens_details\":{\"text_tokens\":3},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":42,\"cached_tokens\":0}},\"created\":1793870284,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-30203f40-361f-9747-b2a6-f4eb5d4f1760\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "cylinder",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 818,
+      "completion_tokens": 3,
+      "total_tokens": 821,
+      "completion_tokens_details": {
+        "text_tokens": 3
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 42,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793870284,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-30203f40-361f-9747-b2a6-f4eb5d4f1760"
+  },
+  "http_status": 200,
+  "latency_seconds": 9.868091291000383,
+  "completed_at": "2026-11-05T17:18:04.196+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0196_00_1943_01.json"
+}

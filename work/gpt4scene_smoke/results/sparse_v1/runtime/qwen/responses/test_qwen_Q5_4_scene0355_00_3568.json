@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0355_00_3568",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0355_00",
+  "qid": 3568,
+  "prompt": "What colors are on the fabric of a chair? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0355_00/dc3b0d63d032a2d887f8c315276d7938660b6bb42f1cc2fc2044df89680518d1/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0355_00/dc3b0d63d032a2d887f8c315276d7938660b6bb42f1cc2fc2044df89680518d1/361.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0355_00/dc3b0d63d032a2d887f8c315276d7938660b6bb42f1cc2fc2044df89680518d1/760.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0355_00/dc3b0d63d032a2d887f8c315276d7938660b6bb42f1cc2fc2044df89680518d1/1121.jpg"
+  ],
+  "image_sha256": [
+    "169e135e6031e0c1027ef3b687200f0d3d2c5e62ebf9f87eab27376a79a352ee",
+    "f4191cac7ae668a30f441c577f46c061ec83c1b14de2e13a478b58b5f9f8cf22",
+    "63c101837e70fe0c4a4c26b2a04d302f1b844b8032a2e421f71aef1bc9a6281e",
+    "8291098014f39c680696ac58016a15f998c846ccc16a2b56fbc3cf90e504c870"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "247c3741baa54c3c5cdfc68f4eef5c6b2846b5d6dfd2751fdbdb59f3bf2905d1",
+  "status": "ok",
+  "answer": "brown, blue, yellow",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 821,
+    "completion_tokens": 6,
+    "total_tokens": 827,
+    "completion_tokens_details": {
+      "text_tokens": 6
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 45,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"brown, blue, yellow\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":821,\"completion_tokens\":6,\"total_tokens\":827,\"completion_tokens_details\":{\"text_tokens\":6},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":45,\"cached_tokens\":0}},\"created\":1793871393,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-5311eab7-926a-9a62-8be4-e7f8b62c25fe\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "brown, blue, yellow",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 821,
+      "completion_tokens": 6,
+      "total_tokens": 827,
+      "completion_tokens_details": {
+        "text_tokens": 6
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 45,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793871393,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-5311eab7-926a-9a62-8be4-e7f8b62c25fe"
+  },
+  "http_status": 200,
+  "latency_seconds": 16.366512083001,
+  "completed_at": "2026-11-05T17:36:33.680+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0355_00_3568_01.json"
+}

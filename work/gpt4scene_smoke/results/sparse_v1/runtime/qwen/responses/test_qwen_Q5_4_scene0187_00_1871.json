@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0187_00_1871",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0187_00",
+  "qid": 1871,
+  "prompt": "What is the coffee table between? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0187_00/9d96985ecaae873fb1da11cedf1a66d190d18d2a66fd4b9a6b913bf31755c82e/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0187_00/9d96985ecaae873fb1da11cedf1a66d190d18d2a66fd4b9a6b913bf31755c82e/719.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0187_00/9d96985ecaae873fb1da11cedf1a66d190d18d2a66fd4b9a6b913bf31755c82e/1510.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0187_00/9d96985ecaae873fb1da11cedf1a66d190d18d2a66fd4b9a6b913bf31755c82e/2230.jpg"
+  ],
+  "image_sha256": [
+    "a2fea008df68a9dfe8fcb57ccf1785baa1f5987856d7f80818a4df1e3d942df0",
+    "18240027ec4b9df338e84822bd637d73dffe31fe98af91de29c471b7532b5036",
+    "8fb5342b2f3156fc384812167f92097d433bd5f617d452c38e065aed5568f73c",
+    "9001b57dd7c8a2dcdb7f0da8b75b2cf5b6942c783ff3306da1658dc97d5f2dfa"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "234dce929b8a5718c435fa4fc5534e4fd5cd8979bea0c4f18de38364de31ad42",
+  "status": "ok",
+  "answer": "chair and table",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 818,
+    "completion_tokens": 4,
+    "total_tokens": 822,
+    "completion_tokens_details": {
+      "text_tokens": 4
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 42,
+      "cached_tokens": 384
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"chair and table\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":818,\"completion_tokens\":4,\"total_tokens\":822,\"completion_tokens_details\":{\"text_tokens\":4},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":42,\"cached_tokens\":384}},\"created\":1793870182,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-6625df33-96a8-9b97-b98a-fb7dbd69e66c\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "chair and table",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 818,
+      "completion_tokens": 4,
+      "total_tokens": 822,
+      "completion_tokens_details": {
+        "text_tokens": 4
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 42,
+        "cached_tokens": 384
+      }
+    },
+    "created": 1793870182,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-6625df33-96a8-9b97-b98a-fb7dbd69e66c"
+  },
+  "http_status": 200,
+  "latency_seconds": 6.3157155830012925,
+  "completed_at": "2026-11-05T17:16:22.262+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0187_00_1871_01.json"
+}

@@ -1,0 +1,83 @@
+{
+  "cell_id": "test_qwen_Q5_4_scene0084_00_975",
+  "model": "qwen3-vl-plus",
+  "stage": "test",
+  "config": "Q5_4",
+  "scene_id": "scene0084_00",
+  "qid": 975,
+  "prompt": "What type of trash can is under the counter top? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0084_00/25c6ded854d768a0febdf5d87ee1073ea87c85660de4698b1e69b6c389305f59/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0084_00/25c6ded854d768a0febdf5d87ee1073ea87c85660de4698b1e69b6c389305f59/625.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0084_00/25c6ded854d768a0febdf5d87ee1073ea87c85660de4698b1e69b6c389305f59/1314.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/rendered/Q5/scene0084_00/25c6ded854d768a0febdf5d87ee1073ea87c85660de4698b1e69b6c389305f59/1939.jpg"
+  ],
+  "image_sha256": [
+    "f1819d91ef9d72474fbd6e8640a3118b7a7772704aee9a417b4378f40e8b7730",
+    "98962b7d7160d92a0d87573a29c3537564b5d9c2655ec4e89f1fbb422d591651",
+    "68e582fc2ea51b0ecafa939dac4ac36d831e8a14fd727068daabc9664dea2591",
+    "021e2dbc7493441f28df3cc7ef183ccf13515d5d140b5935e9fff2498360006b"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "543ceddb4a0e249f5b4f0ae3112a3d2423ecba821bcc3cfd703a683a3749fdb4",
+  "status": "ok",
+  "answer": "waste basket",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 822,
+    "completion_tokens": 4,
+    "total_tokens": 826,
+    "completion_tokens_details": {
+      "text_tokens": 4
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 46,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"waste basket\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":822,\"completion_tokens\":4,\"total_tokens\":826,\"completion_tokens_details\":{\"text_tokens\":4},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":46,\"cached_tokens\":0}},\"created\":1793869538,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-44f3ff2f-108e-9eef-8ff7-70aa7a318896\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "waste basket",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 822,
+      "completion_tokens": 4,
+      "total_tokens": 826,
+      "completion_tokens_details": {
+        "text_tokens": 4
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 46,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793869538,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-44f3ff2f-108e-9eef-8ff7-70aa7a318896"
+  },
+  "http_status": 200,
+  "latency_seconds": 8.804745833000197,
+  "completed_at": "2026-11-05T17:05:38.604+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/test_qwen_Q5_4_scene0084_00_975_01.json"
+}
