@@ -1,0 +1,89 @@
+{
+  "cell_id": "pilot_U_N_4_scene0353_00_3401",
+  "stage": "pilot",
+  "config": "U_N_4",
+  "scene_id": "scene0353_00",
+  "qid": 3401,
+  "prompt": "What is between the two beds? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/gpt4o_v1/dev_unmarked/scene0353_00/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/gpt4o_v1/dev_unmarked/scene0353_00/946.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/gpt4o_v1/dev_unmarked/scene0353_00/1986.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/gpt4o_v1/dev_unmarked/scene0353_00/2932.jpg"
+  ],
+  "image_sha256": [
+    "b4c38b33dbd6e24d4d110e30a8519c89bacc8888f84c95461d4c71959a171c18",
+    "12537df75bd6026cfcf495b728b19cbf6f902e48443e860ffa4624068bcd1288",
+    "6d93494edb03533563d34986138161d1778ab58f438f6e810e4816660b323edc",
+    "55a8ff24c7b2af51d70554a0e953322f02f2b1dba2a78965101418dd927dd046"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "f79b026a9ce7f68c8fd7e5ed1d6c010fa8618a8aad675863f584d68d75b90df3",
+  "status": "ok",
+  "answer": "Desk",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1061,
+    "completion_tokens": 1,
+    "total_tokens": 1062,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghIcc0SdTtfx3jHMESJHbGowYAul\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793844926,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Desk\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1061,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1062,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghIcc0SdTtfx3jHMESJHbGowYAul",
+    "object": "chat.completion",
+    "created": 1793844926,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Desk",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1061,
+      "completion_tokens": 1,
+      "total_tokens": 1062,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 3.627422917000331,
+  "completed_at": "2026-11-05T10:15:27.090+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/pilot_U_N_4_scene0353_00_3401_01.json"
+}

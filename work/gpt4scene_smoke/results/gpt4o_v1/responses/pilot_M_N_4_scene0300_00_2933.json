@@ -1,0 +1,89 @@
+{
+  "cell_id": "pilot_M_N_4_scene0300_00_2933",
+  "stage": "pilot",
+  "config": "M_N_4",
+  "scene_id": "scene0300_00",
+  "qid": 2933,
+  "prompt": "The chair in the center of the room sits in front of what? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/improve_v1/inputs/scene0300_00/P_01_0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/improve_v1/inputs/scene0300_00/P_11_554.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/improve_v1/inputs/scene0300_00/P_22_1164.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/improve_v1/inputs/scene0300_00/P_32_1718.jpg"
+  ],
+  "image_sha256": [
+    "b3d91cea1483ab2a8d00bd8f4e84374962b62aafd349072560825cd5aa68c1f8",
+    "86f9b535b18830487968d278820294a56282bc1be56d12de75296dfd8b95b719",
+    "af6e6f8d148adad49d458b0598fb1d6de42bc0ab36c2d2ba81a3ecd9e32137b1",
+    "6b2c22334cff87072cc7b43c2818d874dbeb7e5ca8ac84d9644a5b969081046f"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "b4a6eb028271e28389cfcf4bdd4028bd6070a06d1c03aab389f64385fc1267ac",
+  "status": "ok",
+  "answer": "Desk",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1068,
+    "completion_tokens": 1,
+    "total_tokens": 1069,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EghINsPlLY3lmx2FhoSks1BHa12M8\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793844911,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Desk\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1068,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1069,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EghINsPlLY3lmx2FhoSks1BHa12M8",
+    "object": "chat.completion",
+    "created": 1793844911,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Desk",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1068,
+      "completion_tokens": 1,
+      "total_tokens": 1069,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 4.4907297499999,
+  "completed_at": "2026-11-05T10:15:12.054+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/pilot_M_N_4_scene0300_00_2933_01.json"
+}
