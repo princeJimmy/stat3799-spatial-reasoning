@@ -1,0 +1,83 @@
+{
+  "cell_id": "pilot_qwen_S5_4_scene0207_00_2052",
+  "model": "qwen3-vl-plus",
+  "stage": "pilot",
+  "config": "S5_4",
+  "scene_id": "scene0207_00",
+  "qid": 2052,
+  "prompt": "What opens into the bathroom and is in front of the sink? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/dev_rendered/S5_4/scene0207_00/f20357884e6b90bf3bac77337ea97d3025d33411f42d4e28756ad49a727af687/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/dev_rendered/S5_4/scene0207_00/f20357884e6b90bf3bac77337ea97d3025d33411f42d4e28756ad49a727af687/630.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/dev_rendered/S5_4/scene0207_00/f20357884e6b90bf3bac77337ea97d3025d33411f42d4e28756ad49a727af687/1324.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/dev_rendered/S5_4/scene0207_00/f20357884e6b90bf3bac77337ea97d3025d33411f42d4e28756ad49a727af687/1955.jpg"
+  ],
+  "image_sha256": [
+    "f1b26b7fb374e6283bc92853b4214bc15b531b5d9e29e9441cd84bcd255d767d",
+    "d0c24d66f3a2b5ce7216dc805fa3a03c6f7d8722f7140fb04cf4974f1ccfb885",
+    "8abaa19471d71fae01748c5b3f1c0348b2c3964cbf75ed365453d205393623fb",
+    "3aaa08000617e2364f1eea8f0f0a4d743ffe0639a3139b274c4274e558f82d8a"
+  ],
+  "generation": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "max_tokens": 256
+  },
+  "cell_sha256": "632094f41619dfb5364dc11a3875ee483f6c8133b6711fb73bdc3ab016b99fe3",
+  "status": "ok",
+  "answer": "door",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 824,
+    "completion_tokens": 2,
+    "total_tokens": 826,
+    "completion_tokens_details": {
+      "text_tokens": 2
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 776,
+      "text_tokens": 48,
+      "cached_tokens": 0
+    }
+  },
+  "raw_response": "{\"choices\":[{\"message\":{\"content\":\"door\",\"reasoning_content\":\"\",\"role\":\"assistant\"},\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null}],\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":824,\"completion_tokens\":2,\"total_tokens\":826,\"completion_tokens_details\":{\"text_tokens\":2},\"prompt_tokens_details\":{\"image_tokens\":776,\"text_tokens\":48,\"cached_tokens\":0}},\"created\":1793867941,\"system_fingerprint\":null,\"model\":\"qwen3-vl-plus\",\"id\":\"chatcmpl-66fe35c1-77a0-997e-b6ce-636fa8f0f485\"}",
+  "response_json": {
+    "choices": [
+      {
+        "message": {
+          "content": "door",
+          "reasoning_content": "",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 824,
+      "completion_tokens": 2,
+      "total_tokens": 826,
+      "completion_tokens_details": {
+        "text_tokens": 2
+      },
+      "prompt_tokens_details": {
+        "image_tokens": 776,
+        "text_tokens": 48,
+        "cached_tokens": 0
+      }
+    },
+    "created": 1793867941,
+    "system_fingerprint": null,
+    "model": "qwen3-vl-plus",
+    "id": "chatcmpl-66fe35c1-77a0-997e-b6ce-636fa8f0f485"
+  },
+  "http_status": 200,
+  "latency_seconds": 11.034132792001401,
+  "completed_at": "2026-11-05T16:39:01.133+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/pilot_qwen_S5_4_scene0207_00_2052_01.json"
+}

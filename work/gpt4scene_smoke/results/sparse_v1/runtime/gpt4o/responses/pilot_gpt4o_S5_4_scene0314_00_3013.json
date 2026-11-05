@@ -1,0 +1,89 @@
+{
+  "cell_id": "pilot_gpt4o_S5_4_scene0314_00_3013",
+  "model": "gpt-4o-2024-08-06",
+  "stage": "pilot",
+  "config": "S5_4",
+  "scene_id": "scene0314_00",
+  "qid": 3013,
+  "prompt": "Where is the office chair pushed in front of a monitor? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/dev_rendered/S5_4/scene0314_00/036e5c34141e43581297d11a7cad216aef2e1ca606d77d671ce20cfe3f591505/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/dev_rendered/S5_4/scene0314_00/036e5c34141e43581297d11a7cad216aef2e1ca606d77d671ce20cfe3f591505/294.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/dev_rendered/S5_4/scene0314_00/036e5c34141e43581297d11a7cad216aef2e1ca606d77d671ce20cfe3f591505/618.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/dev_rendered/S5_4/scene0314_00/036e5c34141e43581297d11a7cad216aef2e1ca606d77d671ce20cfe3f591505/912.jpg"
+  ],
+  "image_sha256": [
+    "5a447059e28316253720220e335499664cbdb8847f1fcda5034082cc3f657bca",
+    "0c5037111d1c9fcfba1c78343e3af0cf44fde6683ef01aa262746a317884c753",
+    "22c6bcb94e1bcee107ba5f7d3edce8fd837d3da3e8f38107465e2e610c5f07c0",
+    "796aaa918c3ca0ae3e11a221d7e5ddcc1850d6bbc705841c5897e31d8d083ca2"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "7c9b12db0abdc8bd3ce2b2a48a03ee58fa21b2fccf71bc2b0388cdca080ce7dd",
+  "status": "ok",
+  "answer": "Third image",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1066,
+    "completion_tokens": 2,
+    "total_tokens": 1068,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnHZvlNfsMUN7lfNfTwrtN89wtFV\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793867925,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Third image\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1066,\n    \"completion_tokens\": 2,\n    \"total_tokens\": 1068,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnHZvlNfsMUN7lfNfTwrtN89wtFV",
+    "object": "chat.completion",
+    "created": 1793867925,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Third image",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1066,
+      "completion_tokens": 2,
+      "total_tokens": 1068,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 3.0887338329994236,
+  "completed_at": "2026-11-05T16:38:46.329+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/pilot_gpt4o_S5_4_scene0314_00_3013_01.json"
+}

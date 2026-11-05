@@ -1,0 +1,89 @@
+{
+  "cell_id": "pilot_gpt4o_S5_4_scene0207_00_2052",
+  "model": "gpt-4o-2024-08-06",
+  "stage": "pilot",
+  "config": "S5_4",
+  "scene_id": "scene0207_00",
+  "qid": 2052,
+  "prompt": "What opens into the bathroom and is in front of the sink? Answer the question using a single word or phrase. Answer in a short English word or phrase. Do not answer using an object ID.",
+  "images": [
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/dev_rendered/S5_4/scene0207_00/f20357884e6b90bf3bac77337ea97d3025d33411f42d4e28756ad49a727af687/0.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/dev_rendered/S5_4/scene0207_00/f20357884e6b90bf3bac77337ea97d3025d33411f42d4e28756ad49a727af687/630.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/dev_rendered/S5_4/scene0207_00/f20357884e6b90bf3bac77337ea97d3025d33411f42d4e28756ad49a727af687/1324.jpg",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/sparse_v1/dev_rendered/S5_4/scene0207_00/f20357884e6b90bf3bac77337ea97d3025d33411f42d4e28756ad49a727af687/1955.jpg"
+  ],
+  "image_sha256": [
+    "f1b26b7fb374e6283bc92853b4214bc15b531b5d9e29e9441cd84bcd255d767d",
+    "d0c24d66f3a2b5ce7216dc805fa3a03c6f7d8722f7140fb04cf4974f1ccfb885",
+    "8abaa19471d71fae01748c5b3f1c0348b2c3964cbf75ed365453d205393623fb",
+    "3aaa08000617e2364f1eea8f0f0a4d743ffe0639a3139b274c4274e558f82d8a"
+  ],
+  "generation": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "seed": 0
+  },
+  "cell_sha256": "aa2d18c397cc8be321952fadb6afa947fd1ea1355a909a07df7b39b5688c0ed3",
+  "status": "ok",
+  "answer": "Door",
+  "system_fingerprint": "fp_e85bcce457",
+  "usage": {
+    "prompt_tokens": 1067,
+    "completion_tokens": 1,
+    "total_tokens": 1068,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "raw_response": "{\n  \"id\": \"chatcmpl-EgnHW2hxiTpvfW36hQzmY82OlXH1V\",\n  \"object\": \"chat.completion\",\n  \"created\": 1793867922,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"Door\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 1067,\n    \"completion_tokens\": 1,\n    \"total_tokens\": 1068,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_e85bcce457\"\n}\n",
+  "response_json": {
+    "id": "chatcmpl-EgnHW2hxiTpvfW36hQzmY82OlXH1V",
+    "object": "chat.completion",
+    "created": 1793867922,
+    "model": "gpt-4o-2024-08-06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Door",
+          "refusal": null,
+          "annotations": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1067,
+      "completion_tokens": 1,
+      "total_tokens": 1068,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "service_tier": "default",
+    "system_fingerprint": "fp_e85bcce457"
+  },
+  "http_status": 200,
+  "latency_seconds": 4.342770416000349,
+  "completed_at": "2026-11-05T16:38:42.738+08:00",
+  "attempts": 1,
+  "raw_response_file": "attempts/pilot_gpt4o_S5_4_scene0207_00_2052_01.json"
+}
