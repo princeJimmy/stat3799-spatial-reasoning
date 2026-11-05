@@ -1,0 +1,7 @@
+# vsi_v1 离线验证
+
+模型调用前：新增20项pytest全部通过，覆盖输入图数/顺序、相同提示、种子0抽题、官方评分对照、配对排除、参考答案访问门禁、假响应、429重试/降并发、预算停止、未知完成不重发、冻结哈希以及发布过滤。
+
+额外运行当前目录全部test_*.py：同一pytest进程中399通过、2失败、276子测试通过。失败为test_gpt4o_v1_analysis.py::test_official_scoring_paired_difference_and_resampling与test_sparse_v1_analysis.py::test_corpus_cider_bootstrap_and_exploratory_intersection，均是旧PTBTokenizer模块缓存保留了之前测试已删除的临时目录，报FileNotFoundError。保留这次检查记录，不修改旧代码；全仓终检改为逐测试文件独立pytest进程，避免跨文件模块缓存污染。
+
+独立进程复验：全部48个根目录测试文件均通过，共401项pytest、276项子测试。两项曾失败的旧评分测试在独立进程中均通过；没有修改旧文件。完整日志：offline_pytest_all.log。

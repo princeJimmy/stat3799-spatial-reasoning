@@ -1,0 +1,114 @@
+{
+  "vsi": {
+    "repo": "nyu-visionx/VSI-Bench",
+    "revision": "3a6a1cf9ac54c403509b15260897cc6ddc41b408",
+    "configuration": "debiased",
+    "fallback_to_full": false
+  },
+  "images": {
+    "repo": "alexzyqi/GPT4Scene-All",
+    "revision": "fd67d4e70c4ef8b623924c97251df09810406d90",
+    "archives": {
+      "images_2D": {
+        "file": "images_2D.zip",
+        "size": 7649852374,
+        "lfs_sha256": "1baeb7ae7e69cfa291aecfb0f2485d122ddc9f1b4ba905e16771f908f9d49a49"
+      },
+      "images_3D": {
+        "file": "images_3D.zip",
+        "size": 101709572,
+        "lfs_sha256": "1ea7138140a5e0a4d934d3610e22c12560d4afdc916925bc26fec55dc336ffc6"
+      }
+    }
+  },
+  "annotations": {
+    "repo": "alexzyqi/GPT4Scene-Val-Annotation",
+    "revision": "6e141f4a6fa8c1f42dd83fcd7d686786cc7ddfa3"
+  },
+  "official_scorer": {
+    "repo": "vision-x-nyu/thinking-in-space",
+    "revision": "51e089c3ae69b9435e9489058610f5b3964c56a8"
+  },
+  "files": [
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/nyu-visionx__VSI-Bench/test_debiased.parquet",
+      "bytes": 85343,
+      "sha256": "dd4fcb087f724652f9f178af4ff6ebf2be1eb11bf7ffba51ce2b8396329ee9e1"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/alexzyqi__GPT4Scene-Val-Annotation/selected_images_mark_3D_val_32.json",
+      "bytes": 365321,
+      "sha256": "3f7f7ab26b943cc10debd96c313a6fb7cfa29351dca3e021c311bf1de795d3b3"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/metadata_sources/GPT4Scene-Val-Annotation_scannet_mask3d_val_attributes.pt",
+      "bytes": 1248362,
+      "sha256": "158c45db828ad3d047eedb07a7f25957a1bfd02c0d97e2e19391f0796ce92a71"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/mask3d_scene_index.json",
+      "bytes": 4992,
+      "sha256": "cdface290ede090556f5cac367c2a291fb93fc3dd30659a7e3e072735f403e12"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/nyu-visionx__VSI-Bench/README.md",
+      "bytes": 11527,
+      "sha256": "9dc4eabf3d92545a6f972734c76be0a94b4117605e4e3cc7ee3bd564c00f1aaf"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/catalog/alexzyqi__GPT4Scene-All.json",
+      "bytes": 1347,
+      "sha256": "bdedb352b9fa4d968234bc39595c488bd7037a5c3f61df5258bead90166b498a"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/catalog/alexzyqi__GPT4Scene-All_tree.json",
+      "bytes": 1231,
+      "sha256": "ca2f3aac69bccb06a372624fbbd4bbadd4ccefecb33e2f1113051ebe9a8b558f"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/catalog/alexzyqi__GPT4Scene-Val-Annotation.json",
+      "bytes": 1726,
+      "sha256": "281e8faba00f500f846b99d0c3fd5b2e0be20a41481429f4bf1079be26659b51"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/catalog/alexzyqi__GPT4Scene-Val-Annotation_tree.json",
+      "bytes": 1927,
+      "sha256": "cad1878fed4cb8ab7100540ca1ea68977fe8ee88f313130cdaefe7ea025541ee"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/catalog/alexzyqi__GPT4Scene-Val-Dataset.json",
+      "bytes": 41,
+      "sha256": "65842e3d84e6b7f62a470c85204e80b953bb8f944e9b69813130a9d7f3eaa1d8"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/catalog/nyu-visionx__VSI-Bench.json",
+      "bytes": 2049,
+      "sha256": "baa4bb4ab08240c518e9a943c4f84efd2c42093ea83f929d4d4a40dcc80657d4"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/catalog/nyu-visionx__VSI-Bench_tree.json",
+      "bytes": 1994,
+      "sha256": "c288c5ffcf9e0bd6a93f7eb9f641db7451823c6bf090d4d5ad08d619e96680bb"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/zip_index/images_2D.json",
+      "bytes": 9764406,
+      "sha256": "3dcc5937273535bde3650f37d3faefba17e0fbf6c9751147d266003a86aaac5e"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/zip_index/images_2D_receipt.json",
+      "bytes": 1619,
+      "sha256": "7ab5dddf3e2ab23ef29a320e8a17f85832dc64d11fabf3419b3cc38228a2c31c"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/zip_index/images_3D.json",
+      "bytes": 283203,
+      "sha256": "ccc4654618f1038f2c74d6d1fd660ad5813b4c4f55d51249ba3113f601ca8a15"
+    },
+    {
+      "path": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/zip_index/images_3D_receipt.json",
+      "bytes": 643,
+      "sha256": "8be0458e96d74ebbfbef6c1075c19838ebc3ba4532780d57de3a147569a5cb6d"
+    }
+  ]
+}
