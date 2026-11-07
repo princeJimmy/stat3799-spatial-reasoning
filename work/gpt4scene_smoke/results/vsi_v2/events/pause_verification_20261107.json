@@ -1,0 +1,26 @@
+{
+  "at": "2026-11-07T10:28:17.400807+00:00",
+  "test_counts": {
+    "ok": 468,
+    "unknown_dispatch": 4,
+    "pending": 2378
+  },
+  "pilot_counts": {
+    "ok": 50
+  },
+  "frozen_original_sources_and_images_valid": true,
+  "original_records_and_summaries_preserved": true,
+  "reference_answers_read": false,
+  "api_calls": 0,
+  "new_public_records": {
+    "attempt_starts": 235,
+    "attempts": 231,
+    "batches": 1,
+    "responses": 218
+  },
+  "tests": {
+    "passed": 44,
+    "failed": 0,
+    "command": "results/gpt4o_v1/deps/venv/bin/python -B -m pytest -q -p no:cacheprovider test_vsi_v2_resume.py test_vsi_v2_runtime.py test_vsi_v2_offline.py test_vsi_v2_analysis.py test_vsi_v2_workflow.py test_vsi_v1_scoring.py"
+  }
+}
