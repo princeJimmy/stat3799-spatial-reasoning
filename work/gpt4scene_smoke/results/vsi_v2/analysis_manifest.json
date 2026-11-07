@@ -1,0 +1,32 @@
+{
+  "sources": {
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/vsi_v2_analysis.py": "c5b593b9a378aef5e4c2a21e8be7e16d62a5e7d4606b5f49a7701a413bdc32b4",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/test_vsi_v2_analysis.py": "389b7780d2a041c8d7a6b7a5bda7c2ffab879608293a6ba948095711de56b136",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/vsi_v1_analysis.py": "a3a2721adf4493a2f1bb073c97cc8eef2d1650b48be7daaa731ab65c1de651c9",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/vsi_v1_scoring.py": "1da52784d3408e241e1c19c8e9bb3e1f8cc899543bebb8c0c6407e73a8b825cd",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/test_vsi_v1_scoring.py": "38d9e9ac39b85f3f9dcc5912a2c392fddc60dc994a81e299e51e8fd2be3603cc",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/nyu-visionx__VSI-Bench/test_debiased.parquet": "dd4fcb087f724652f9f178af4ff6ebf2be1eb11bf7ffba51ce2b8396329ee9e1",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v2/local_data/test_pruned.parquet": "b029b219535db754c49b967a1739eb878078796eae3bc8b1252ea9d55cd7f5cc",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/local_data/official_vsibench_utils.py": "aac580331be9e4c5e40db38341d67e5f478ec5fa05a3dfe2517e117240d0019e"
+  },
+  "bootstrap": 1000,
+  "permutations": 10000,
+  "seed": 0,
+  "primary": [
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "tost": {
+    "method": "paired t TOST",
+    "alpha": 0.05,
+    "bounds": [
+      -0.03,
+      0.03
+    ],
+    "p": "max(two one-sided p-values)",
+    "implementation": "statsmodels.stats.weightstats.ttost_paired",
+    "ci": "90% paired t confidence interval"
+  },
+  "reference_access": "Only after every registered test cell is terminal and every attempt start is settled."
+}

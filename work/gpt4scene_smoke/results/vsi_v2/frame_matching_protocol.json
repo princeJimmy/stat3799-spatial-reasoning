@@ -1,0 +1,42 @@
+{
+  "protocol": {
+    "version": 1,
+    "probe_positions": [
+      0,
+      16,
+      31
+    ],
+    "identity_median_threshold": 0.8,
+    "match_threshold": 0.6,
+    "maximum_unmatched_rate": 0.05,
+    "radius_frames": 60,
+    "zero_based": true,
+    "resize_width": 320,
+    "diagnostic_resampling": "PIL BILINEAR",
+    "common_shape": "centre crop to minimum height; no warp",
+    "ssim": {
+      "channel_axis": 2,
+      "data_range": 255,
+      "win_size": 7,
+      "gaussian_weights": false,
+      "use_sample_covariance": true
+    },
+    "exclusion": "marker_removal.find_markers at original resolution; circles r+4 and cluster bounding boxes +4; NEAREST mask resize; dilate 3px; omit 3px image border",
+    "search": "If scene probe median <0.8, search every frame at k+-60. In confirmed scenes, any individual direct score <0.6 is also searched within k+-60 before declaring unmatched.",
+    "tie_break": "highest SSIM, then closest to original k, then earliest index",
+    "uniform": "numpy.rint(numpy.linspace(0, total_frames-1, 32)).astype(int)",
+    "model_image_resampling": "RGB, PIL NEAREST, long edge 512, JPEG quality 95",
+    "denominator": "all 46 old scenes x 32 selected frames = 1472; also report 45 scenes with new questions",
+    "stop": "If >5% unmatched, stop without model calls; do not broaden the search or replace questions."
+  },
+  "sources": {
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/vsi_v2_frames.py": "dbdf657d71fb2ad9fe054aeacfcc99ce1c51b8b748b57d30cc7b730a5b019c57",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/vsi_v2_prepare.py": "3ad1d164ab127bfa96399724adb92e006f92e6c48eee561c7357237bc08ca1ee",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/vsi_v2_download.py": "3bdb8bdf83d38691a23ebd01fde32b6ff979d4d92aaa85d3358e413f50517cc8",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/test_vsi_v2_offline.py": "6448786720c111dbe42663f8021cafcf316310f543b153d5d84eda06090285bf",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/marker_removal.py": "c977051803c5d2bd9795e14f7a343794a1a69aa78f292d62b9d4b6d34157c476",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v2/selection.json": "9667bfb06c2b8840afbaba3650deab2cd3672213e7d09b736383fcee462a1287",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/input_manifest.json": "b20f888edb48c71ec6950c42b8c53df88c5959175204aefe26046bc7c783aa01",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/asset_manifest.json": "209b5d2f5cd5280590a62b66af0cac0501a1c604465da15d22d01e3e402c75a8"
+  }
+}
