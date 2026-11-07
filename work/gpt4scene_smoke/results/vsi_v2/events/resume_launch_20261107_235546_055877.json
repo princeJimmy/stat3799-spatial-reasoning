@@ -1,0 +1,29 @@
+{
+  "at": "2026-11-07T23:55:46.060475+08:00",
+  "pid": 2710,
+  "previous_pid": 39194,
+  "log": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v2/workflow_resume_20261107_235546_055877.log",
+  "gate": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v2/.resume_gate_20261107_235546_055877.lock",
+  "command": [
+    "/usr/bin/nohup",
+    "/usr/bin/caffeinate",
+    "-dimsu",
+    "/bin/sh",
+    "-c",
+    "while [ ! -f \"$1\" ]; do sleep 1; done; exec \"$2\" -u -B \"$3\" workflow --resume-interrupted",
+    "vsi-v2-resume-gate",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v2/.resume_gate_20261107_235546_055877.lock",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/gpt4o_v1/deps/venv/bin/python",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/vsi_v2_resume.py"
+  ],
+  "budget_cny": 30,
+  "concurrency": 4,
+  "launch_method": "nohup+caffeinate -dimsu; no HTTP until metadata publication gate opens",
+  "explicit_resume": true,
+  "interruption_recovery": true,
+  "append_only_pause_note": true,
+  "pause_note_before_sha256": "7812e6a5243615eea70062058158593e86ff1707d8665b6d93235facf9d236d8",
+  "pause_note_after_sha256": "571940017b2ff0674e944c96a22df36ececd32ae8c212ce8a5a6a8c8cf719f0b",
+  "prior_manifest_sha256": "b412410a62b071af9732f74a1ef20c1bd067541b87b707d1634e676121e606bf",
+  "scientific_sources_unchanged": true
+}

@@ -37,3 +37,5 @@
 results/gpt4o_v1/deps/venv/bin/python -B vsi_v2_resume.py start --resume-interrupted
 ```
 该命令会使用nohup+caffeinate、并发4、预算30元，写入新的run.pid和日志；先保留未知完成记录，再依原尝试上限继续。当前保持暂停，不自动重启。
+
+恢复时间：2026-11-07T23:55:46.060475+08:00（Asia/Hong_Kong）；用户明确通知续跑，后台 PID 2710，并发4，预算¥30；从468/2850格继续，4次中断尝试按原重试上限处理，旧记录和未知费用预留保留。
