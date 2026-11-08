@@ -1,0 +1,81 @@
+{
+  "at": "2026-11-08T15:28:22.773630+08:00",
+  "status": "stopped_at_pilot_budget_gate",
+  "selected_model": "qwen3.6-plus-2026-04-02",
+  "selection_checks": "a-d passed; only first new candidate called",
+  "frozen_pilot_and_test_sources_images_verified": true,
+  "preregistration_sha256": "90775487202bd968a85911ee95c651ad7c35edb438018f17b99c6b5e91cd0d3c",
+  "prior_result_files_unchanged": 152,
+  "initial_readme_archive_sha256": "0529e85075fab89bd1055023b86415d3dfc9a84481939e5c53474c1bfccd6926",
+  "pilot_cells": 40,
+  "pilot_requests": 43,
+  "pilot_retries": 3,
+  "pilot_http200": 40,
+  "pilot_connection_errors": 3,
+  "missing_attempt_results": [],
+  "formal_requests": 0,
+  "all_api_post_attempts": 50,
+  "pilot_usage": {
+    "prompt_tokens": 189592,
+    "completion_tokens": 382
+  },
+  "total_known_usage_cny": 0.396346,
+  "total_unknown_reserve_cny": 6.059638,
+  "total_exposure_cny": 6.455984000000001,
+  "pilot_gate": {
+    "passed": false,
+    "invalid": 2,
+    "total": 40,
+    "invalid_rate": 0.05,
+    "invalid_cells": [
+      {
+        "cell_id": "pilot_T_0_scene0231_00_3695",
+        "status": "ok",
+        "parse_valid": false,
+        "finish_reason": "length"
+      },
+      {
+        "cell_id": "pilot_T_0_scene0658_00_3785",
+        "status": "ok",
+        "parse_valid": false,
+        "finish_reason": "stop"
+      }
+    ],
+    "projected_test_cny": 21.874776,
+    "projected_total_cny": 28.33076,
+    "threshold_cny": 27,
+    "budget_cny": 30,
+    "prior_and_pilot_exposure_cny": 6.455984000000001,
+    "returned_models": [
+      "qwen3.6-plus-2026-04-02"
+    ],
+    "conditions": {
+      "M_N_32": {
+        "n": 10,
+        "mean_prompt_tokens": 6291.8,
+        "mean_completion_tokens": 2.8
+      },
+      "U_N_32": {
+        "n": 10,
+        "mean_prompt_tokens": 6291.8,
+        "mean_completion_tokens": 2.8
+      },
+      "R_G32": {
+        "n": 10,
+        "mean_prompt_tokens": 6291.8,
+        "mean_completion_tokens": 2.8
+      },
+      "T_0": {
+        "n": 10,
+        "mean_prompt_tokens": 83.8,
+        "mean_completion_tokens": 29.8
+      }
+    }
+  },
+  "all_test_files": 58,
+  "all_tests_passed": 458,
+  "workflow_pid": 18152,
+  "caffeinate_pid": 18154,
+  "process_exit_observed": true,
+  "scoring_performed": false
+}
