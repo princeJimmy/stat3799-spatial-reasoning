@@ -1,0 +1,56 @@
+{
+  "recorded_at": "2026-11-08T04:23:51.800129+00:00",
+  "stage": "0_model_availability",
+  "stopped": true,
+  "reason": "requested_model_unavailable_on_existing_beijing_endpoint",
+  "formal_requests": 0,
+  "pilot_experiment_requests": 0,
+  "capability_requests": 2,
+  "manual_retries": 0,
+  "unfinished_attempts": [],
+  "price_verified": false,
+  "confirmed_usage_cost_cny": null,
+  "conservative_reserve_cny": 2,
+  "budget_cny": 30,
+  "models_catalog_http_status": 200,
+  "catalog_qwen_vl_max_ids": [],
+  "attempts": [
+    {
+      "cell_id": "capability_qwen-vl-max-2025-08-13_4890",
+      "attempt": 1,
+      "started_at": "2026-11-08T04:21:58.178935+00:00",
+      "http_status": 403,
+      "status": "transport_failure",
+      "error": {
+        "message": "Access denied",
+        "id": "5bfdeeb1-3a47-951f-8bda-d03598544146",
+        "type": "access_denied",
+        "code": "access_denied"
+      },
+      "returned_model": null,
+      "usage": null,
+      "latency_seconds": 1.4368107919999602,
+      "attempt_file": "results/vsi_v3/model_check/attempts/capability_qwen-vl-max-2025-08-13_4890_1.json",
+      "sha256": "7e4bfea222f92e80b556bf17116cedc0f8fb99c51457d0c86f45c826172e3909"
+    },
+    {
+      "cell_id": "capability_qwen-vl-max_4890",
+      "attempt": 1,
+      "started_at": "2026-11-08T04:22:20.664281+00:00",
+      "http_status": 404,
+      "status": "transport_failure",
+      "error": {
+        "message": "Model not exist.",
+        "id": "2d854a5a-b3dc-9be6-b33d-dc4af9e07142",
+        "type": "invalid_request_error",
+        "code": "model_not_found"
+      },
+      "returned_model": null,
+      "usage": null,
+      "latency_seconds": 5.63552533300026,
+      "attempt_file": "results/vsi_v3/model_check/attempts/capability_qwen-vl-max_4890_1.json",
+      "sha256": "5fc8608db44c1e9a4ac71b52ad3fdf0c003ffc54bccb8da9b93452139edd08b3"
+    }
+  ],
+  "requires_model_availability_resolution": true
+}
