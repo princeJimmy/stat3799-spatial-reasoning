@@ -1,0 +1,76 @@
+{
+  "paused_at": "2026-11-08T20:34:57.740796+08:00",
+  "reason": "用户需要断网",
+  "completed": 812,
+  "total": 2280,
+  "final_failures": 0,
+  "counts": {
+    "q3_RL": {
+      "ok": 204,
+      "not_started": 366
+    },
+    "q3_TL": {
+      "ok": 203,
+      "not_started": 367
+    },
+    "q36_RL": {
+      "ok": 202,
+      "retryable_pending": 1,
+      "not_started": 367
+    },
+    "q36_TL": {
+      "ok": 203,
+      "not_started": 367
+    }
+  },
+  "not_started": 1467,
+  "unfinished_cells": [
+    {
+      "cell_id": "stage1_q36_RL_scene0426_00_4268",
+      "attempt": 1,
+      "status": "transport_failure",
+      "error_type": "ConnectionError",
+      "http_status": null,
+      "retry_allowed": true,
+      "started_at": "2026-11-08T12:31:52.174873+00:00",
+      "latency_seconds": 101.01575358300033,
+      "uncertain_reserve_microcny": 30202
+    }
+  ],
+  "unknown_attempts": [],
+  "attempts_started": 914,
+  "attempts_with_results": 914,
+  "budget": {
+    "updated_at": "2026-11-08T12:33:33.195596+00:00",
+    "budget_cny": 38,
+    "reserved_cny": 9.563291,
+    "budget_exposure_cny": 9.563291,
+    "original_cumulative_reservation_cny": 15.681114,
+    "known_settled_cny": 8.737837,
+    "uncertain_reserve_cny": 0.825454,
+    "uncertain_includes_inflight": true,
+    "completed_uncertain_reserve_cny": 0.825454,
+    "inflight_worst_case_cny": 0.0,
+    "inflight_attempts": 0,
+    "attempts_started": 914,
+    "stop_reason": "signal_15",
+    "prices": {
+      "q3": [
+        1,
+        10
+      ],
+      "q36": [
+        2,
+        12
+      ]
+    },
+    "scope": "new vsi_objlist_v1 attempts only; historical controls not charged again"
+  },
+  "processes_exited": [
+    33628,
+    33630,
+    36492
+  ],
+  "scoring_performed": false,
+  "answers_analyzed": false
+}
