@@ -70,3 +70,5 @@ list_only为T+L−T_0；images_given_list为R+L−T+L；跨模型差为q36的H1�
 场景沿用vsi_v2；结果不代表新场景泛化。文本中坐标说明继承objlist_v1，未用ScanNet真值校正。
 
 按AMENDMENT.md将预算提高至¥48，并恢复阶段2；两个阶段使用合并队列、总并发6（大量429降4）。题目、条件、假设、评分及统计方法均未改变，修订前未评分。
+
+输出完整性补充：qwen3.6-plus的M+L有80/570个答案无法解析，其中71个的finish_reason为length；T+L有235/570个无法解析，其中234个为length。qwen3-vl-plus的T+L有19个无法解析，其余条件见[OUTPUT_QA.md](OUTPUT_QA.md)。这些输出保留原官方评分，未剔除或重跑；解读结果时需考虑固定max_tokens=256下的截断。
