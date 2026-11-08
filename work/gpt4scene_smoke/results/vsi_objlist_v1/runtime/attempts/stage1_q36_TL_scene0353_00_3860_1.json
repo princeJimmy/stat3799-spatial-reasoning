@@ -1,0 +1,55 @@
+{
+  "cell_id": "stage1_q36_TL_scene0353_00_3860",
+  "cell_sha256": "0ff97f3c858e92a3ea7e9c3f5a231deab4b257c31c6e1288c367dc248ea3c74b",
+  "config": "q36_TL",
+  "stage": "stage1",
+  "phase": "stage1",
+  "scene_id": "scene0353_00",
+  "qid": 3860,
+  "attempt": 1,
+  "started_at": "2026-11-08T12:20:12.919145+00:00",
+  "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_objlist_v1/local_data/runtime/requests/stage1_q36_TL_scene0353_00_3860.json",
+  "reserved_cost_microcny": 14654,
+  "reserved_cost_cny": 0.014654,
+  "original_reserve_microcny": 14654,
+  "settled_known_microcny": 10360,
+  "uncertain_reserve_microcny": 0,
+  "http_status": 200,
+  "raw_response": "{\"id\":\"chatcmpl-e6b1a809-ef32-9af7-abf4-69462c1f29a4\",\"object\":\"chat.completion\",\"created\":1794140414,\"model\":\"qwen3.6-plus-2026-04-02\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"To determine the first-time appearance order, we look for the object with the lowest ID (earliest in the list) for each category:\\n\\n1.  **backpack**: The first occurrence is **OBJ018** (x=-0.7, y=1.2, z=0.1).\\n2.  **closet**: The first occurrence labeled as \\\"closet\\\" or \\\"closet wall\\\" is **OBJ047** (closet wall, x=1.3, y=-0.8, z=1.4). Note: OBJ081 is also a closet, but appears later.\\n3.  **refrigerator**: The object labeled \\\"mini fridge\\\" is **OBJ010** (x=0.5, y=0.0, z=0.4). In object detection contexts, \\\"mini fridge\\\" falls under the refrigerator category.\\n4.  **door**: The first occurrence is **OBJ089** (x=0.5, y=-1.6, z=0.9). Note: OBJ008 is a \\\"doorframe\\\", which is structurally distinct from a \\\"door\\\" object in many datasets, but even if\"},\"finish_reason\":\"length\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":3644,\"total_tokens\":3900,\"completion_tokens\":256}}",
+  "exact_api_key_redacted": false,
+  "raw_response_redaction": "exact runtime API key only; all other fields retained",
+  "response_json": {
+    "id": "chatcmpl-e6b1a809-ef32-9af7-abf4-69462c1f29a4",
+    "object": "chat.completion",
+    "created": 1794140414,
+    "model": "qwen3.6-plus-2026-04-02",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "To determine the first-time appearance order, we look for the object with the lowest ID (earliest in the list) for each category:\n\n1.  **backpack**: The first occurrence is **OBJ018** (x=-0.7, y=1.2, z=0.1).\n2.  **closet**: The first occurrence labeled as \"closet\" or \"closet wall\" is **OBJ047** (closet wall, x=1.3, y=-0.8, z=1.4). Note: OBJ081 is also a closet, but appears later.\n3.  **refrigerator**: The object labeled \"mini fridge\" is **OBJ010** (x=0.5, y=0.0, z=0.4). In object detection contexts, \"mini fridge\" falls under the refrigerator category.\n4.  **door**: The first occurrence is **OBJ089** (x=0.5, y=-1.6, z=0.9). Note: OBJ008 is a \"doorframe\", which is structurally distinct from a \"door\" object in many datasets, but even if"
+        },
+        "finish_reason": "length",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3644,
+      "total_tokens": 3900,
+      "completion_tokens": 256
+    }
+  },
+  "usage": {
+    "prompt_tokens": 3644,
+    "total_tokens": 3900,
+    "completion_tokens": 256
+  },
+  "latency_seconds": 6.728345040995919,
+  "status": "ok",
+  "answer": "To determine the first-time appearance order, we look for the object with the lowest ID (earliest in the list) for each category:\n\n1.  **backpack**: The first occurrence is **OBJ018** (x=-0.7, y=1.2, z=0.1).\n2.  **closet**: The first occurrence labeled as \"closet\" or \"closet wall\" is **OBJ047** (closet wall, x=1.3, y=-0.8, z=1.4). Note: OBJ081 is also a closet, but appears later.\n3.  **refrigerator**: The object labeled \"mini fridge\" is **OBJ010** (x=0.5, y=0.0, z=0.4). In object detection contexts, \"mini fridge\" falls under the refrigerator category.\n4.  **door**: The first occurrence is **OBJ089** (x=0.5, y=-1.6, z=0.9). Note: OBJ008 is a \"doorframe\", which is structurally distinct from a \"door\" object in many datasets, but even if",
+  "reasoning_content": null,
+  "response_id": "chatcmpl-e6b1a809-ef32-9af7-abf4-69462c1f29a4",
+  "finish_reason": "length",
+  "retry_allowed": false
+}
