@@ -1,0 +1,70 @@
+{
+  "cell_id": "test_M_N_32_scene0316_00_4967",
+  "cell_sha256": "1a822f26c38b702a903b452daf27de476db1c0461ffa0c8769b89ae974665d58",
+  "config": "M_N_32",
+  "stage": "test",
+  "phase": "test",
+  "scene_id": "scene0316_00",
+  "qid": 4967,
+  "attempt": 1,
+  "started_at": "2026-11-08T09:31:22.412182+00:00",
+  "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v3/local_data/experiment/runtime/requests/test_M_N_32_scene0316_00_4967.json",
+  "reserved_cost_microcny": 20700,
+  "reserved_cost_cny": 0.0207,
+  "original_reserve_microcny": 20700,
+  "settled_known_microcny": 15862,
+  "uncertain_reserve_microcny": 0,
+  "http_status": 200,
+  "raw_response": "{\"id\":\"chatcmpl-3f353777-5b90-9317-a319-4b7d1e422676\",\"object\":\"chat.completion\",\"created\":1794130285,\"model\":\"qwen3.6-plus-2026-04-02\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"\",\"content\":\"To navigate from the starting position to the final destination, let's break down the path:\\n\\n1.  **Start:** You are at the door (labeled 1 in some images) facing the brown single-seat sofa (labeled 2).\\n2.  **Action 1:** \\\"Go forward until the brown single-seat sofa.\\\" This brings you close to object 2.\\n3.  **Action 2:** To continue towards the rest of the room and eventually loop back to the chair by the water fountain, you need to change direction. Looking at the layout, the seating area with the two-seater sofa (object 3) is to the left of the single-seat sofa. So, you must turn to face that direction. Therefore, the action is **Turn Left**.\\n4.  **Action 3:** \\\"Go forward until passing by the brown two-seats sofa.\\\" After turning left, you move past the ottomans/two-seater (object 3).\\n5.  **Action 4:** Now you have passed the seating area and need to head back towards the wall with the water fountains and the chair (object 0). The water fountains are on the wall opposite or adjacent to the seating area\"},\"finish_reason\":\"length\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":6395,\"total_tokens\":6651,\"completion_tokens\":256,\"prompt_tokens_details\":{\"image_tokens\":6208,\"text_tokens\":187},\"completion_tokens_details\":{\"text_tokens\":256}}}",
+  "exact_api_key_redacted": false,
+  "raw_response_redaction": "exact runtime API key only; all other fields retained",
+  "response_json": {
+    "id": "chatcmpl-3f353777-5b90-9317-a319-4b7d1e422676",
+    "object": "chat.completion",
+    "created": 1794130285,
+    "model": "qwen3.6-plus-2026-04-02",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "To navigate from the starting position to the final destination, let's break down the path:\n\n1.  **Start:** You are at the door (labeled 1 in some images) facing the brown single-seat sofa (labeled 2).\n2.  **Action 1:** \"Go forward until the brown single-seat sofa.\" This brings you close to object 2.\n3.  **Action 2:** To continue towards the rest of the room and eventually loop back to the chair by the water fountain, you need to change direction. Looking at the layout, the seating area with the two-seater sofa (object 3) is to the left of the single-seat sofa. So, you must turn to face that direction. Therefore, the action is **Turn Left**.\n4.  **Action 3:** \"Go forward until passing by the brown two-seats sofa.\" After turning left, you move past the ottomans/two-seater (object 3).\n5.  **Action 4:** Now you have passed the seating area and need to head back towards the wall with the water fountains and the chair (object 0). The water fountains are on the wall opposite or adjacent to the seating area"
+        },
+        "finish_reason": "length",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6395,
+      "total_tokens": 6651,
+      "completion_tokens": 256,
+      "prompt_tokens_details": {
+        "image_tokens": 6208,
+        "text_tokens": 187
+      },
+      "completion_tokens_details": {
+        "text_tokens": 256
+      }
+    }
+  },
+  "usage": {
+    "prompt_tokens": 6395,
+    "total_tokens": 6651,
+    "completion_tokens": 256,
+    "prompt_tokens_details": {
+      "image_tokens": 6208,
+      "text_tokens": 187
+    },
+    "completion_tokens_details": {
+      "text_tokens": 256
+    }
+  },
+  "latency_seconds": 8.613404540999909,
+  "status": "ok",
+  "answer": "To navigate from the starting position to the final destination, let's break down the path:\n\n1.  **Start:** You are at the door (labeled 1 in some images) facing the brown single-seat sofa (labeled 2).\n2.  **Action 1:** \"Go forward until the brown single-seat sofa.\" This brings you close to object 2.\n3.  **Action 2:** To continue towards the rest of the room and eventually loop back to the chair by the water fountain, you need to change direction. Looking at the layout, the seating area with the two-seater sofa (object 3) is to the left of the single-seat sofa. So, you must turn to face that direction. Therefore, the action is **Turn Left**.\n4.  **Action 3:** \"Go forward until passing by the brown two-seats sofa.\" After turning left, you move past the ottomans/two-seater (object 3).\n5.  **Action 4:** Now you have passed the seating area and need to head back towards the wall with the water fountains and the chair (object 0). The water fountains are on the wall opposite or adjacent to the seating area",
+  "reasoning_content": "",
+  "response_id": "chatcmpl-3f353777-5b90-9317-a319-4b7d1e422676",
+  "finish_reason": "length",
+  "retry_allowed": false
+}
