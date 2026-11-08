@@ -1,0 +1,112 @@
+{
+  "at": "2026-11-08T04:31:59.096453+00:00",
+  "selected": null,
+  "outcomes": [
+    {
+      "candidate": "qwen2.5-vl-72b-instruct",
+      "requested_model": "qwen2.5-vl-72b-instruct",
+      "priority": 1,
+      "cell_id": "model_selection_01_qwen2.5-vl-72b-instruct_4890",
+      "http_status": 403,
+      "status": "transport_failure",
+      "error": {
+        "message": "Access denied",
+        "id": "40aa7aed-ce51-9465-8b68-50f898200dc4",
+        "type": "access_denied",
+        "code": "access_denied"
+      },
+      "error_type": null,
+      "error_message": null,
+      "usage": null,
+      "returned_model": null,
+      "answer": null,
+      "parsed_answer": null,
+      "finish_reason": null,
+      "images_sent": 32,
+      "passed": false,
+      "latency_seconds": 1.4481232090001868,
+      "correctness_checked": false
+    },
+    {
+      "candidate": "qwen-vl-max-latest",
+      "requested_model": "qwen-vl-max-latest",
+      "priority": 2,
+      "cell_id": "model_selection_02_qwen-vl-max-latest_4890",
+      "http_status": 403,
+      "status": "transport_failure",
+      "error": {
+        "message": "Access denied",
+        "id": "b1e8ae09-e132-9fb8-88a0-8a91cd0f380e",
+        "type": "access_denied",
+        "code": "access_denied"
+      },
+      "error_type": null,
+      "error_message": null,
+      "usage": null,
+      "returned_model": null,
+      "answer": null,
+      "parsed_answer": null,
+      "finish_reason": null,
+      "images_sent": 32,
+      "passed": false,
+      "latency_seconds": 5.771013292000134,
+      "correctness_checked": false
+    },
+    {
+      "candidate": "qwen3-vl-235b-a22b-instruct",
+      "requested_model": "qwen3-vl-235b-a22b-instruct",
+      "priority": 3,
+      "cell_id": "model_selection_03_qwen3-vl-235b-a22b-instruct_4890",
+      "http_status": 404,
+      "status": "transport_failure",
+      "error": {
+        "message": "Model not exist.",
+        "id": "5a18f450-97a0-9497-a1f3-6b90e09eec09",
+        "type": "invalid_request_error",
+        "code": "model_not_found"
+      },
+      "error_type": null,
+      "error_message": null,
+      "usage": null,
+      "returned_model": null,
+      "answer": null,
+      "parsed_answer": null,
+      "finish_reason": null,
+      "images_sent": 32,
+      "passed": false,
+      "latency_seconds": 1.5962041670009057,
+      "correctness_checked": false
+    },
+    {
+      "candidate": "qwen3-vl-flash",
+      "requested_model": "qwen3-vl-flash",
+      "priority": 4,
+      "cell_id": "model_selection_04_qwen3-vl-flash_4890",
+      "http_status": 404,
+      "status": "transport_failure",
+      "error": {
+        "message": "Model not exist.",
+        "id": "e346335f-fa7c-9e06-937e-32c0d0f99cdc",
+        "type": "invalid_request_error",
+        "code": "model_not_found"
+      },
+      "error_type": null,
+      "error_message": null,
+      "usage": null,
+      "returned_model": null,
+      "answer": null,
+      "parsed_answer": null,
+      "finish_reason": null,
+      "images_sent": 32,
+      "passed": false,
+      "latency_seconds": 2.742489000000205,
+      "correctness_checked": false
+    }
+  ],
+  "formal_requests": 0,
+  "priority_only": true,
+  "scored_questions": 0,
+  "ground_truth_read": false,
+  "stopped_after_first_eligible_model": false,
+  "all_candidates_unavailable": true
+}

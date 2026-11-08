@@ -1,0 +1,14 @@
+..........                                                               [100%]
+=============================== warnings summary ===============================
+test_objlist_v1_analysis.py::ObjectListAnalysisTests::test_fake_dev_workflow_writes_selection_and_keeps_failures_separate
+test_objlist_v1_analysis.py::ObjectListAnalysisTests::test_paired_bootstrap_count_and_corrected_em_are_additional
+  /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/literature_code/GPT4Scene-and-VLN-R1/evaluate/utils/helper.py:16: SyntaxWarning: invalid escape sequence '\.'
+    data = re.sub('\.[ ]{2,}', '. ', data)
+
+test_objlist_v1_analysis.py::ObjectListAnalysisTests::test_fake_dev_workflow_writes_selection_and_keeps_failures_separate
+test_objlist_v1_analysis.py::ObjectListAnalysisTests::test_paired_bootstrap_count_and_corrected_em_are_additional
+  /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/literature_code/GPT4Scene-and-VLN-R1/evaluate/utils/helper.py:17: SyntaxWarning: invalid escape sequence '\s'
+    data = re.sub('[^a-zA-Z0-9,\'\s\-:]+', '', data)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+10 passed, 4 warnings in 0.48s
