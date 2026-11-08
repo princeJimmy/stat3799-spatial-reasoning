@@ -1,0 +1,25 @@
+{
+  "at": "2026-11-08T20:32:32.010846+08:00",
+  "reason": "用户需要断网，暂停阶段1",
+  "actions": [
+    {
+      "pid": 33628,
+      "signal": "SIGSTOP",
+      "purpose": "hold orchestrator while locating live request child"
+    },
+    {
+      "pid": 36492,
+      "signal": "SIGTERM",
+      "purpose": "existing graceful dispatch-stop handler"
+    },
+    {
+      "pid": 33628,
+      "signal": "SIGCONT",
+      "purpose": "allow drain/checkpoint and normal workflow exit"
+    }
+  ],
+  "live_request_pids": [
+    36492
+  ],
+  "scoring_allowed": false
+}
