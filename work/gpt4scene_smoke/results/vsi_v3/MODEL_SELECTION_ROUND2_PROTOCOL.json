@@ -1,0 +1,19 @@
+{
+  "date_hong_kong": "2026-11-08",
+  "user_authorized_priority": ["qwen3.6-plus-2026-04-02", "kimi-k2.5", "qwen3.5-plus-2026-04-20", "qwen3.5-397b-a17b"],
+  "max_calls_per_candidate": 1,
+  "ground_truth_and_scores_used": false,
+  "parameters": {"temperature": 0, "top_p": 1, "max_tokens": 256, "enable_thinking": false},
+  "thinking_parameter_source": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+  "kimi_source": "https://help.aliyun.com/zh/model-studio/kimi-api",
+  "kimi_note": "Use enable_thinking=false on the Alibaba endpoint per its documentation. Do not substitute native Moonshot transport or sampling defaults.",
+  "image_token_source": "https://help.aliyun.com/zh/model-studio/vision/",
+  "qwen_token_expectation": {"images": 32, "width": 512, "height": 384, "tokens_per_image": 194, "expected_image_tokens": 6208, "formula": "(512*384)/(32*32)+2"},
+  "a": "HTTP200, no API error, finish_reason=stop, all 32 original images serialized; Qwen image_tokens when present must equal 6208, prompt_tokens must lie from 6208 through 6208+UTF8(prompt length)+128. Without image_tokens use that total bound. Kimi requires 32 positive returned per-image token entries if no official verified formula is available.",
+  "b": "Original VSI parsed_answer returns a non-null value; correctness is never computed.",
+  "c": "enable_thinking=false sent; no nonempty reasoning/thinking field, no positive reasoning-token count or thinking tags in the return.",
+  "d": "temperature=0 and top_p=1 serialized unchanged and accepted by HTTP200 without API error; do not accept an explicitly forced alternative sampling value. API does not echo its actual sampling internals.",
+  "prices_source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+  "verified_beijing_price": {"model": "qwen3.6-plus-2026-04-02", "input_cny_per_million": 2, "output_cny_per_million": 12, "tier_max_input_tokens": 256000, "discount_assumed": false},
+  "budget": {"total_cap_cny": 30, "prior_unknown_reserve_cny": 6, "reserve_before_each_new_attempt_cny": 1, "successful_verified_price_settlement": "usage at list price", "missing_usage_or_unverified_price": "retain full reservation"}
+}

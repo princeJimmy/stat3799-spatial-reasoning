@@ -1,0 +1,71 @@
+{
+  "at": "2026-11-08T07:13:51.203551+00:00",
+  "selected": "qwen3.6-plus-2026-04-02",
+  "outcomes": [
+    {
+      "candidate": "qwen3.6-plus-2026-04-02",
+      "requested_model": "qwen3.6-plus-2026-04-02",
+      "priority": 1,
+      "cell_id": "select_round2_01_qwen3.6-plus-2026-04-02_4890",
+      "http_status": 200,
+      "status": "ok",
+      "error": null,
+      "error_type": null,
+      "error_message": null,
+      "usage": {
+        "prompt_tokens": 6265,
+        "total_tokens": 6269,
+        "completion_tokens": 4,
+        "prompt_tokens_details": {
+          "image_tokens": 6208,
+          "text_tokens": 57
+        },
+        "completion_tokens_details": {
+          "text_tokens": 4
+        }
+      },
+      "returned_model": "qwen3.6-plus-2026-04-02",
+      "answer": "3.6",
+      "parsed_answer": 3.6,
+      "finish_reason": "stop",
+      "images_sent": 32,
+      "passed": true,
+      "latency_seconds": 10.091416332998051,
+      "correctness_checked": false,
+      "checks": {
+        "a": {
+          "passed": true,
+          "http_ok": true,
+          "request_images": 32,
+          "finish_reason": "stop",
+          "expected_image_tokens": 6208,
+          "returned_image_tokens": 6208,
+          "prompt_tokens": 6265,
+          "tokens_consistent": true,
+          "evidence": "Frozen image bytes and count; official Qwen image-token formula plus usage; no extra request."
+        },
+        "b": {
+          "passed": true,
+          "parsed_answer": 3.6,
+          "scored": false
+        },
+        "c": {
+          "passed": true,
+          "enable_thinking_sent": false,
+          "nonempty_reasoning_fields": []
+        },
+        "d": {
+          "passed": true,
+          "temperature_sent": 0,
+          "top_p_sent": 1,
+          "evidence": "Unmodified requested parameters; API acceptance and documented supported ranges. No backend sampling echo exists."
+        }
+      }
+    }
+  ],
+  "criteria_only": true,
+  "scored_questions": 0,
+  "ground_truth_read": false,
+  "formal_requests": 0,
+  "stopped_after_first_eligible_model": true
+}

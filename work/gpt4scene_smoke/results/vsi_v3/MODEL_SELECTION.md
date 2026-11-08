@@ -1,3 +1,26 @@
+# 最新模型选择：qwen3.6-plus-2026-04-02
+
+2026-11-08（Asia/Hong_Kong）。本轮按用户的新候选顺序，只试探了第一候选；它通过全部 a–d 条件，因此立即停止，没有调用后面三个模型。选择只依据这些兼容条件和预定优先顺序，未查看任何题目得分，也未读取 ground_truth。
+
+| 顺序 | 候选 | a：200、完整32图及用量 | b：可解析 | c：关闭思考、无推理内容 | d：temperature=0、top_p=1 | 结论 |
+|---:|---|---|---|---|---|---|
+| 1 | qwen3.6-plus-2026-04-02 | 通过；HTTP200，图像6208 tokens | 通过；原数值解析函数可解析 | 通过；enable_thinking=false，无非空推理字段 | 通过；两个参数原值发送，API接受 | 选中 |
+| 2 | kimi-k2.5 | 未试探 | 未试探 | 未试探 | 未试探 | 首个候选已通过，停止 |
+| 3 | qwen3.5-plus-2026-04-20 | 未试探 | 未试探 | 未试探 | 未试探 | 首个候选已通过，停止 |
+| 4 | qwen3.5-397b-a17b | 未试探 | 未试探 | 未试探 | 未试探 | 首个候选已通过，停止 |
+
+使用同一试跑题 `pilot_M_N_32_scene0144_00_4890`，原提示、32张原文件及顺序与vsi_v2逐字节一致。每图512×384；按阿里云[视觉token公式](https://help.aliyun.com/zh/model-studio/vision/)为194 tokens，32图合计6208，实际usage.image_tokens正好6208。总输入6265（图像6208＋文本57），输出4，finish_reason=stop。返回model为 `qwen3.6-plus-2026-04-02`。这核对的是API接收和计量，没有据此声称模型在语义上充分利用了每一帧。
+
+请求显式发送 `temperature=0, top_p=1, max_tokens=256, enable_thinking=false`。[百炼兼容接口文档](https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions)支持该系列关闭思考及所用采样范围；本次响应没有推理内容或正的推理token计数，也没有参数错误。服务不回显内部实际采样参数，不能额外验证服务内部实现。Kimi在当前百炼接口的关闭方式按[百炼Kimi文档](https://help.aliyun.com/zh/model-studio/kimi-api)同样预设enable_thinking=false，但本次未调用Kimi。
+
+本轮新增试探1次、重试0次；此前6次错误记录完整保留。按[北京标准价](https://help.aliyun.com/zh/model-studio/model-pricing)（输入¥2、输出¥12／百万tokens），成功试探usage估价¥0.012578；此前未知预留¥6保留，当前合计预算占用¥6.012578／¥30，不等同控制台实际扣款。后续模型名固定为该日期版本，按原40格试跑、2280格正式计划继续；正式调用需先通过原试跑门槛。
+
+本轮详情：[model_selection_round2.json](model_selection_round2.json)、[冻结规则](MODEL_SELECTION_ROUND2_PROTOCOL.json)、[冻结计划](MODEL_SELECTION_ROUND2_PLAN.json)、[预算账本](model_selection_round2/budget_ledger.json)。原请求与所有返回保留在 `model_selection_round2/`；选型没有基于正确率调参。
+
+---
+
+以下为上一轮模型检查原文，完整保留：
+
 # vsi_v3 模型选择：四个候选均未通过可用性检查
 
 2026-11-08（Asia/Hong_Kong）。依据用户新增的固定优先顺序选择模型。**选择依据只有“能否调用”和“预定的优先顺序”，没有查看任何题目的得分，也没有读取 ground_truth。最终未选出模型，按用户第 5 条停止。**

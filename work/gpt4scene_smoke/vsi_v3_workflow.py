@@ -1,0 +1,136 @@
+"""Detached v3 workflow: frozen pilot -> fixed gate -> formal -> score/test/publish."""
+import argparse
+from datetime import datetime
+import fcntl
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+from zoneinfo import ZoneInfo
+
+import vsi_v3_inputs as i
+import vsi_v3_runtime as r
+
+ROOT,OUT=i.ROOT,i.OUT
+REPO=ROOT.parent.parent
+
+
+def stamp():return datetime.now(ZoneInfo('Asia/Hong_Kong')).strftime('%Y%m%d_%H%M%S_%f')
+
+
+def git(*args):return subprocess.check_output(['git','-C',str(REPO),*args],timeout=60)
+
+
+def paths():
+    for directory,dirs,names in os.walk(OUT):
+        dirs[:]=[d for d in dirs if d not in ('local_data','deps','__pycache__') and not d.startswith('.')]
+        for name in names:
+            if name=='.gitignore':yield Path(directory)/name
+            elif not name.startswith(('.','workflow_')) and not name.endswith(('.lock','.pid','.pyc','.tmp','.part')):yield Path(directory)/name
+    yield from ROOT.glob('vsi_v3*.py')
+    yield from ROOT.glob('test_vsi_v3*.py')
+
+
+def checkpoint(message):
+    if git('branch','--show-current').strip()!=b'main':raise ValueError('Requires main')
+    if git('remote','get-url','origin').decode().strip()!='https://github.com/princeJimmy/stat3799-spatial-reasoning.git':raise ValueError('Unexpected remote')
+    if git('diff','--cached','--name-only','-z'):raise ValueError('Unrelated staged work; do not commit')
+    secrets=[]
+    for line in (ROOT/'.env').read_text().splitlines():
+        key,sep,value=line.removeprefix('export ').partition('=')
+        if sep and ('KEY' in key.upper() or 'TOKEN' in key.upper()):
+            value=value.strip().strip('\"\'')
+            if value:secrets.append(value.encode())
+    pattern=re.compile(rb'sk-(?:proj-|svcacct-|ws-)?[A-Za-z0-9_.-]{24,}')
+    allowed=[]
+    for path in sorted(set(paths())):
+        if path.is_symlink() or not path.is_file() or path.stat().st_size>=95*2**20:raise ValueError('Unsafe publication file')
+        if path.name.startswith('.env') or path.suffix.lower() in ('.jpg','.png','.pt','.parquet','.mp4','.zip'):raise ValueError('Data publication forbidden')
+        body=path.read_bytes()
+        if any(secret in body for secret in secrets) or pattern.search(body):raise ValueError('Secret scan failed: '+path.name)
+        allowed.append(path.relative_to(REPO).as_posix())
+    for n in range(0,len(allowed),128):git('add','--',*allowed[n:n+128])
+    staged=set(git('diff','--cached','--name-only','-z').decode().split('\0'))-{''}
+    if not staged<=set(allowed) or git('diff','--cached','--name-only','--diff-filter=D'):raise ValueError('Unexpected staged result')
+    if staged:git('commit','-m',message)
+    print('Checkpoint',git('rev-parse','HEAD').decode().strip(),flush=True)
+
+
+def push():
+    git('push','origin','HEAD:main')
+    head=git('rev-parse','HEAD').strip()
+    if git('ls-remote','origin','refs/heads/main').split()[0]!=head:raise ValueError('Push verification failed')
+    return head.decode()
+
+
+def tests(complete=False):
+    files=sorted(ROOT.glob('test_*.py' if complete else 'test_vsi_v3*.py'))
+    logdir=OUT/'events'/('tests_'+stamp());logdir.mkdir(parents=True)
+    for path in files:
+        with (logdir/(path.stem+'.log')).open('xb') as log:
+            proc=subprocess.run([sys.executable,'-B','-m','pytest','-q','-p','no:cacheprovider',path.name],cwd=ROOT,stdout=log,stderr=subprocess.STDOUT)
+        if proc.returncode:raise ValueError('Offline tests failed: '+path.name)
+    i.save(logdir/'summary.json',dict(files=len(files),all_passed=True))
+
+
+def chunk(stage):
+    path=OUT/f'{stage}_{stamp()}.log'
+    with path.open('xb') as log:
+        proc=subprocess.run([sys.executable,'-u','-B','vsi_v3_runtime.py',stage,'--max-questions','50'],cwd=ROOT,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT)
+    r.public_export();checkpoint(f'Record VSI v3 {stage} checkpoint (exit {proc.returncode})');push()
+    print('Chunk',stage,'exit',proc.returncode,path.name,flush=True)
+    return proc.returncode
+
+
+def main():
+    with (OUT/'.workflow.lock').open('a+') as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        r.require_preregistered();tests()
+        for stage in ('pilot','test'):i.load_plan(stage)
+        if not (OUT/'pilot_gate.json').exists():
+            code=chunk('pilot')
+            if code:return code
+            gate=r.pilot_gate();checkpoint('Record VSI v3 pilot parsing and total-budget gate');push()
+        else:gate=i.read(OUT/'pilot_gate.json')
+        if not gate['passed']:
+            tests(complete=True)
+            i.save(OUT/'pilot_stop_validation.json',dict(at=r.engine.now(),formal_requests=0,all_tests_passed=True,gate=gate))
+            checkpoint('Validate VSI v3 pilot stop without formal requests');push()
+            print('STOP: pilot parsing or estimated-budget gate did not pass; formal requests remain zero.',flush=True)
+            return 3
+        while True:
+            plan=i.load_plan('test',verify_images=False);counts=r.stage_counts(plan)
+            if sum(counts.get(k,0) for k in ('ok','transport_failure'))==len(plan['cells']):break
+            code=chunk('test')
+            if code:return code
+        import vsi_v3_analysis as analysis
+        if not (OUT/'scores.json').exists():analysis.analyze()
+        tests(complete=True)
+        i.save(OUT/'completion.json',dict(at=r.engine.now(),all_tests_passed=True,test_counts=counts,status='scored_and_validated'))
+        checkpoint('Score VSI v3 model replication and cross-model paired effects');commit=push()
+        print('Completed',commit,flush=True);return 0
+
+
+def start():
+    r.require_preregistered()
+    with (OUT/'.start.lock').open('a+') as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        pidfile=OUT/'run.pid'
+        if pidfile.exists():
+            try:os.kill(int(pidfile.read_text()),0)
+            except ProcessLookupError:pass
+            else:raise ValueError('Recorded PID exists; do not launch twice')
+        log=OUT/f'workflow_{stamp()}.log'
+        with log.open('xb') as stream:
+            p=subprocess.Popen(['/usr/bin/nohup','/usr/bin/caffeinate','-dimsu',sys.executable,'-u','-B',str(Path(__file__).resolve()),'run'],
+                cwd=ROOT,stdin=subprocess.DEVNULL,stdout=stream,stderr=subprocess.STDOUT,start_new_session=True)
+        pidfile.write_text(str(p.pid)+'\n')
+        i.save(OUT/'events'/f'launch_{stamp()}.json',dict(at=r.engine.now(),pid=p.pid,log=str(log),workers=4,budget_cny=30))
+        print(dict(pid=p.pid,log=str(log)),flush=True)
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('action',choices=('start','run'));a=parser.parse_args()
+    if a.action=='start':start()
+    else:raise SystemExit(main())
