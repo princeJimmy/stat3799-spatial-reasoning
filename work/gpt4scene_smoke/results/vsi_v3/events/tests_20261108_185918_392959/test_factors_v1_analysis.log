@@ -1,0 +1,12 @@
+...                                                                      [100%]
+=============================== warnings summary ===============================
+test_factors_v1_analysis.py::FactorsAnalysisTests::test_official_scores_and_paired_denominator
+  /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/literature_code/GPT4Scene-and-VLN-R1/evaluate/utils/helper.py:16: SyntaxWarning: invalid escape sequence '\.'
+    data = re.sub('\.[ ]{2,}', '. ', data)
+
+test_factors_v1_analysis.py::FactorsAnalysisTests::test_official_scores_and_paired_denominator
+  /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/literature_code/GPT4Scene-and-VLN-R1/evaluate/utils/helper.py:17: SyntaxWarning: invalid escape sequence '\s'
+    data = re.sub('[^a-zA-Z0-9,\'\s\-:]+', '', data)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+3 passed, 2 warnings in 5.83s
