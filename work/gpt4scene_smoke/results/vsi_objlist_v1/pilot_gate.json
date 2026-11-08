@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "stage2_allowed": false,
+  "invalid": 3,
+  "total": 60,
+  "invalid_rate": 0.05,
+  "invalid_cells": [
+    {
+      "cell_id": "pilot_q36_TL_scene0356_00_4256",
+      "status": "ok",
+      "parse_valid": false,
+      "finish_reason": "length"
+    },
+    {
+      "cell_id": "pilot_q36_ML_scene0426_00_3885",
+      "status": "ok",
+      "parse_valid": false,
+      "finish_reason": "stop"
+    },
+    {
+      "cell_id": "pilot_q3_TL_scene0658_00_3785",
+      "status": "ok",
+      "parse_valid": false,
+      "finish_reason": "stop"
+    }
+  ],
+  "conditions": {
+    "q3_RL": {
+      "n_usage": 10,
+      "mean_prompt_tokens": 9439.3,
+      "mean_completion_tokens": 2.8,
+      "projected_570_cny": 5.396361
+    },
+    "q3_ML": {
+      "n_usage": 10,
+      "mean_prompt_tokens": 9436.3,
+      "mean_completion_tokens": 2.8,
+      "projected_570_cny": 5.394651
+    },
+    "q3_TL": {
+      "n_usage": 10,
+      "mean_prompt_tokens": 3219.3,
+      "mean_completion_tokens": 3.3,
+      "projected_570_cny": 1.853811
+    },
+    "q36_RL": {
+      "n_usage": 10,
+      "mean_prompt_tokens": 9526.5,
+      "mean_completion_tokens": 2.8,
+      "projected_570_cny": 10.879362
+    },
+    "q36_ML": {
+      "n_usage": 10,
+      "mean_prompt_tokens": 9523.5,
+      "mean_completion_tokens": 23.5,
+      "projected_570_cny": 11.01753
+    },
+    "q36_TL": {
+      "n_usage": 10,
+      "mean_prompt_tokens": 3306.5,
+      "mean_completion_tokens": 27.3,
+      "projected_570_cny": 3.956142
+    }
+  },
+  "projected_stage1_cny": 22.085676,
+  "projected_stage2_cny": 16.412181,
+  "pilot_exposure_cny": 0.872025,
+  "budget_cny": 38,
+  "projected_total_cny": 39.369882000000004,
+  "estimate_basis": "known usage only; current pilot unknown reserves separately included in exposure",
+  "returned_models": [
+    "qwen3-vl-plus",
+    "qwen3.6-plus-2026-04-02"
+  ]
+}
