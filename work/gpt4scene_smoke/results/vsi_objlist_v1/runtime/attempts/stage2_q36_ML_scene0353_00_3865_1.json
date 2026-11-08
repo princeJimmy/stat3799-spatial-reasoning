@@ -1,0 +1,70 @@
+{
+  "cell_id": "stage2_q36_ML_scene0353_00_3865",
+  "cell_sha256": "7f4d9e5f2ffe50016f5ddb648dc8d656824a10a129f73092997d545530162e42",
+  "config": "q36_ML",
+  "stage": "stage2",
+  "phase": "stage2",
+  "scene_id": "scene0353_00",
+  "qid": 3865,
+  "attempt": 1,
+  "started_at": "2026-11-08T15:02:48.283810+00:00",
+  "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_objlist_v1/local_data/runtime/requests/stage2_q36_ML_scene0353_00_3865.json",
+  "reserved_cost_microcny": 30722,
+  "reserved_cost_cny": 0.030722,
+  "original_reserve_microcny": 30722,
+  "settled_known_microcny": 22794,
+  "uncertain_reserve_microcny": 0,
+  "http_status": 200,
+  "raw_response": "{\"id\":\"chatcmpl-f5bd649a-4dbb-91d9-abfa-518c15bd116d\",\"object\":\"chat.completion\",\"created\":1794150256,\"model\":\"qwen3.6-plus-2026-04-02\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"\",\"content\":\"To determine the first-time appearance order of the categories **closet**, **refrigerator**, **chair**, and **table** in the video, we analyze the sequence of images and match them with the object list.\\n\\n---\\n\\n### Step 1: Identify each object’s first appearance\\n\\n#### **Chair**\\n- Appears early — e.g., Image 8 shows a chair labeled **2** (wooden chair) and **59** (office chair).\\n- Also appears in Image 7, 9, etc.\\n→ First appearance: **Image 7 or 8** → very early.\\n\\n#### **Table**\\n- The desk under the bunk bed is labeled as **desk** (OBJ016, OBJ023), which functions as a table.\\n- In Image 6, we see a wooden structure with items on it — likely part of the desk/table setup.\\n- But clearly visible as a “table” surface in Image 7 (labeled 16, 43, etc.) — this is the desk under the loft bed.\\n→ First clear appearance: **Image 6 or 7**\\n\\nWait — let’s be precise.\\n\\nLooking at the image sequence:\\n\\n-\"},\"finish_reason\":\"length\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9861,\"total_tokens\":10117,\"completion_tokens\":256,\"prompt_tokens_details\":{\"image_tokens\":6208,\"text_tokens\":3653},\"completion_tokens_details\":{\"text_tokens\":256}}}",
+  "exact_api_key_redacted": false,
+  "raw_response_redaction": "exact runtime API key only; all other fields retained",
+  "response_json": {
+    "id": "chatcmpl-f5bd649a-4dbb-91d9-abfa-518c15bd116d",
+    "object": "chat.completion",
+    "created": 1794150256,
+    "model": "qwen3.6-plus-2026-04-02",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "To determine the first-time appearance order of the categories **closet**, **refrigerator**, **chair**, and **table** in the video, we analyze the sequence of images and match them with the object list.\n\n---\n\n### Step 1: Identify each object’s first appearance\n\n#### **Chair**\n- Appears early — e.g., Image 8 shows a chair labeled **2** (wooden chair) and **59** (office chair).\n- Also appears in Image 7, 9, etc.\n→ First appearance: **Image 7 or 8** → very early.\n\n#### **Table**\n- The desk under the bunk bed is labeled as **desk** (OBJ016, OBJ023), which functions as a table.\n- In Image 6, we see a wooden structure with items on it — likely part of the desk/table setup.\n- But clearly visible as a “table” surface in Image 7 (labeled 16, 43, etc.) — this is the desk under the loft bed.\n→ First clear appearance: **Image 6 or 7**\n\nWait — let’s be precise.\n\nLooking at the image sequence:\n\n-"
+        },
+        "finish_reason": "length",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9861,
+      "total_tokens": 10117,
+      "completion_tokens": 256,
+      "prompt_tokens_details": {
+        "image_tokens": 6208,
+        "text_tokens": 3653
+      },
+      "completion_tokens_details": {
+        "text_tokens": 256
+      }
+    }
+  },
+  "usage": {
+    "prompt_tokens": 9861,
+    "total_tokens": 10117,
+    "completion_tokens": 256,
+    "prompt_tokens_details": {
+      "image_tokens": 6208,
+      "text_tokens": 3653
+    },
+    "completion_tokens_details": {
+      "text_tokens": 256
+    }
+  },
+  "latency_seconds": 93.05037266599538,
+  "status": "ok",
+  "answer": "To determine the first-time appearance order of the categories **closet**, **refrigerator**, **chair**, and **table** in the video, we analyze the sequence of images and match them with the object list.\n\n---\n\n### Step 1: Identify each object’s first appearance\n\n#### **Chair**\n- Appears early — e.g., Image 8 shows a chair labeled **2** (wooden chair) and **59** (office chair).\n- Also appears in Image 7, 9, etc.\n→ First appearance: **Image 7 or 8** → very early.\n\n#### **Table**\n- The desk under the bunk bed is labeled as **desk** (OBJ016, OBJ023), which functions as a table.\n- In Image 6, we see a wooden structure with items on it — likely part of the desk/table setup.\n- But clearly visible as a “table” surface in Image 7 (labeled 16, 43, etc.) — this is the desk under the loft bed.\n→ First clear appearance: **Image 6 or 7**\n\nWait — let’s be precise.\n\nLooking at the image sequence:\n\n-",
+  "reasoning_content": "",
+  "response_id": "chatcmpl-f5bd649a-4dbb-91d9-abfa-518c15bd116d",
+  "finish_reason": "length",
+  "retry_allowed": false
+}
