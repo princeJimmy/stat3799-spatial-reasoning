@@ -1,0 +1,70 @@
+{
+  "cell_id": "stage2_q36_ML_scene0426_00_3886",
+  "cell_sha256": "f2ee9e07ce87947ab614747e9eee44b33193218891096aa16df5096d85682f2d",
+  "config": "q36_ML",
+  "stage": "stage2",
+  "phase": "stage2",
+  "scene_id": "scene0426_00",
+  "qid": 3886,
+  "attempt": 1,
+  "started_at": "2026-11-08T15:07:43.999801+00:00",
+  "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_objlist_v1/local_data/runtime/requests/stage2_q36_ML_scene0426_00_3886.json",
+  "reserved_cost_microcny": 30230,
+  "reserved_cost_cny": 0.03023,
+  "original_reserve_microcny": 30230,
+  "settled_known_microcny": 22344,
+  "uncertain_reserve_microcny": 0,
+  "http_status": 200,
+  "raw_response": "{\"id\":\"chatcmpl-5a67ef11-f9dd-9ab9-987d-8b61a4ac4ccd\",\"object\":\"chat.completion\",\"created\":1794150475,\"model\":\"qwen3.6-plus-2026-04-02\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"\",\"content\":\"To determine the first-time appearance order of the categories **door**, **lamp**, **pillow**, and **window**, we examine the provided images in sequence.\\n\\n---\\n\\n### Step-by-step analysis:\\n\\n#### 1. **Pillow**\\n- Appears very early: In **Image 0**, object **43** is a red pillow on the bed.\\n- Also, object **96** (white pillow) appears in Image 0.\\n→ So **pillow** appears first.\\n\\n#### 2. **Window**\\n- In **Image 0**, behind the bed, there’s a window with blinds — labeled as **5**.\\n→ So **window** also appears in Image 0, same time or slightly after pillow? But since both are in Image 0, we need to see which is *first* mentioned or visually encountered if scanning left-to-right or by prominence.\\n\\nBut note: The question asks for **first-time appearance order in the video** — meaning across the image sequence from start to end.\\n\\nLooking at the image list:\\n\\n- **Image 0**: Has **pillow (43, 96)** and **window (5)** → so both appear here.\\n- However\"},\"finish_reason\":\"length\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9636,\"total_tokens\":9892,\"completion_tokens\":256,\"prompt_tokens_details\":{\"image_tokens\":6208,\"text_tokens\":3428},\"completion_tokens_details\":{\"text_tokens\":256}}}",
+  "exact_api_key_redacted": false,
+  "raw_response_redaction": "exact runtime API key only; all other fields retained",
+  "response_json": {
+    "id": "chatcmpl-5a67ef11-f9dd-9ab9-987d-8b61a4ac4ccd",
+    "object": "chat.completion",
+    "created": 1794150475,
+    "model": "qwen3.6-plus-2026-04-02",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "To determine the first-time appearance order of the categories **door**, **lamp**, **pillow**, and **window**, we examine the provided images in sequence.\n\n---\n\n### Step-by-step analysis:\n\n#### 1. **Pillow**\n- Appears very early: In **Image 0**, object **43** is a red pillow on the bed.\n- Also, object **96** (white pillow) appears in Image 0.\n→ So **pillow** appears first.\n\n#### 2. **Window**\n- In **Image 0**, behind the bed, there’s a window with blinds — labeled as **5**.\n→ So **window** also appears in Image 0, same time or slightly after pillow? But since both are in Image 0, we need to see which is *first* mentioned or visually encountered if scanning left-to-right or by prominence.\n\nBut note: The question asks for **first-time appearance order in the video** — meaning across the image sequence from start to end.\n\nLooking at the image list:\n\n- **Image 0**: Has **pillow (43, 96)** and **window (5)** → so both appear here.\n- However"
+        },
+        "finish_reason": "length",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9636,
+      "total_tokens": 9892,
+      "completion_tokens": 256,
+      "prompt_tokens_details": {
+        "image_tokens": 6208,
+        "text_tokens": 3428
+      },
+      "completion_tokens_details": {
+        "text_tokens": 256
+      }
+    }
+  },
+  "usage": {
+    "prompt_tokens": 9636,
+    "total_tokens": 9892,
+    "completion_tokens": 256,
+    "prompt_tokens_details": {
+      "image_tokens": 6208,
+      "text_tokens": 3428
+    },
+    "completion_tokens_details": {
+      "text_tokens": 256
+    }
+  },
+  "latency_seconds": 16.684481999996933,
+  "status": "ok",
+  "answer": "To determine the first-time appearance order of the categories **door**, **lamp**, **pillow**, and **window**, we examine the provided images in sequence.\n\n---\n\n### Step-by-step analysis:\n\n#### 1. **Pillow**\n- Appears very early: In **Image 0**, object **43** is a red pillow on the bed.\n- Also, object **96** (white pillow) appears in Image 0.\n→ So **pillow** appears first.\n\n#### 2. **Window**\n- In **Image 0**, behind the bed, there’s a window with blinds — labeled as **5**.\n→ So **window** also appears in Image 0, same time or slightly after pillow? But since both are in Image 0, we need to see which is *first* mentioned or visually encountered if scanning left-to-right or by prominence.\n\nBut note: The question asks for **first-time appearance order in the video** — meaning across the image sequence from start to end.\n\nLooking at the image list:\n\n- **Image 0**: Has **pillow (43, 96)** and **window (5)** → so both appear here.\n- However",
+  "reasoning_content": "",
+  "response_id": "chatcmpl-5a67ef11-f9dd-9ab9-987d-8b61a4ac4ccd",
+  "finish_reason": "length",
+  "retry_allowed": false
+}

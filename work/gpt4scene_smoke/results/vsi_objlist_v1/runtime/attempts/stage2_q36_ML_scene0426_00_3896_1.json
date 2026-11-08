@@ -1,0 +1,70 @@
+{
+  "cell_id": "stage2_q36_ML_scene0426_00_3896",
+  "cell_sha256": "e6d7addcba303cad38f0c738da291ecd95f0283db28f7308808faeb29284fdab",
+  "config": "q36_ML",
+  "stage": "stage2",
+  "phase": "stage2",
+  "scene_id": "scene0426_00",
+  "qid": 3896,
+  "attempt": 1,
+  "started_at": "2026-11-08T15:08:02.278870+00:00",
+  "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_objlist_v1/local_data/runtime/requests/stage2_q36_ML_scene0426_00_3896.json",
+  "reserved_cost_microcny": 30170,
+  "reserved_cost_cny": 0.03017,
+  "original_reserve_microcny": 30170,
+  "settled_known_microcny": 22344,
+  "uncertain_reserve_microcny": 0,
+  "http_status": 200,
+  "raw_response": "{\"id\":\"chatcmpl-8cec7c35-c282-9549-96ac-f29e92d3981a\",\"object\":\"chat.completion\",\"created\":1794150487,\"model\":\"qwen3.6-plus-2026-04-02\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"\",\"content\":\"To determine the first-time appearance order of the categories **bed**, **tv**, **lamp**, and **chair** in the video, we examine the sequence of images and identify when each object category appears for the first time.\\n\\n---\\n\\n### Step-by-step analysis:\\n\\n1. **Bed**:\\n   - First appears in **Image 0** (labeled as `19` — bed sheet/mattress), and clearly visible with pillows and headboard in later images like Image 15, 16, 17.\\n   - So, **bed** is present from the very beginning.\\n\\n2. **Chair**:\\n   - First clear appearance is in **Image 4** (object `13` and `16` — office chair with clothes on it).\\n   - Also seen in Image 5, 6, etc.\\n   - So, **chair** appears after bed.\\n\\n3. **TV**:\\n   - First appears in **Image 7** (object `1` — large black TV screen on dresser).\\n   - Confirmed in Image 8, 9, 10.\\n   - So, **tv** appears after chair.\\n\\n4. **Lamp\"},\"finish_reason\":\"length\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9636,\"total_tokens\":9892,\"completion_tokens\":256,\"prompt_tokens_details\":{\"image_tokens\":6208,\"text_tokens\":3428},\"completion_tokens_details\":{\"text_tokens\":256}}}",
+  "exact_api_key_redacted": false,
+  "raw_response_redaction": "exact runtime API key only; all other fields retained",
+  "response_json": {
+    "id": "chatcmpl-8cec7c35-c282-9549-96ac-f29e92d3981a",
+    "object": "chat.completion",
+    "created": 1794150487,
+    "model": "qwen3.6-plus-2026-04-02",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "To determine the first-time appearance order of the categories **bed**, **tv**, **lamp**, and **chair** in the video, we examine the sequence of images and identify when each object category appears for the first time.\n\n---\n\n### Step-by-step analysis:\n\n1. **Bed**:\n   - First appears in **Image 0** (labeled as `19` — bed sheet/mattress), and clearly visible with pillows and headboard in later images like Image 15, 16, 17.\n   - So, **bed** is present from the very beginning.\n\n2. **Chair**:\n   - First clear appearance is in **Image 4** (object `13` and `16` — office chair with clothes on it).\n   - Also seen in Image 5, 6, etc.\n   - So, **chair** appears after bed.\n\n3. **TV**:\n   - First appears in **Image 7** (object `1` — large black TV screen on dresser).\n   - Confirmed in Image 8, 9, 10.\n   - So, **tv** appears after chair.\n\n4. **Lamp"
+        },
+        "finish_reason": "length",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9636,
+      "total_tokens": 9892,
+      "completion_tokens": 256,
+      "prompt_tokens_details": {
+        "image_tokens": 6208,
+        "text_tokens": 3428
+      },
+      "completion_tokens_details": {
+        "text_tokens": 256
+      }
+    }
+  },
+  "usage": {
+    "prompt_tokens": 9636,
+    "total_tokens": 9892,
+    "completion_tokens": 256,
+    "prompt_tokens_details": {
+      "image_tokens": 6208,
+      "text_tokens": 3428
+    },
+    "completion_tokens_details": {
+      "text_tokens": 256
+    }
+  },
+  "latency_seconds": 9.861138749998645,
+  "status": "ok",
+  "answer": "To determine the first-time appearance order of the categories **bed**, **tv**, **lamp**, and **chair** in the video, we examine the sequence of images and identify when each object category appears for the first time.\n\n---\n\n### Step-by-step analysis:\n\n1. **Bed**:\n   - First appears in **Image 0** (labeled as `19` — bed sheet/mattress), and clearly visible with pillows and headboard in later images like Image 15, 16, 17.\n   - So, **bed** is present from the very beginning.\n\n2. **Chair**:\n   - First clear appearance is in **Image 4** (object `13` and `16` — office chair with clothes on it).\n   - Also seen in Image 5, 6, etc.\n   - So, **chair** appears after bed.\n\n3. **TV**:\n   - First appears in **Image 7** (object `1` — large black TV screen on dresser).\n   - Confirmed in Image 8, 9, 10.\n   - So, **tv** appears after chair.\n\n4. **Lamp",
+  "reasoning_content": "",
+  "response_id": "chatcmpl-8cec7c35-c282-9549-96ac-f29e92d3981a",
+  "finish_reason": "length",
+  "retry_allowed": false
+}

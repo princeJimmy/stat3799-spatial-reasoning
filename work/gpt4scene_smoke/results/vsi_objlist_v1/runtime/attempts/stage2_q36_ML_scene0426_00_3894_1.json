@@ -1,0 +1,70 @@
+{
+  "cell_id": "stage2_q36_ML_scene0426_00_3894",
+  "cell_sha256": "c0b6779b426168c9e199e1ccd583366ff88002a524386ba6d52c9ba82def780b",
+  "config": "q36_ML",
+  "stage": "stage2",
+  "phase": "stage2",
+  "scene_id": "scene0426_00",
+  "qid": 3894,
+  "attempt": 1,
+  "started_at": "2026-11-08T15:07:58.148044+00:00",
+  "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_objlist_v1/local_data/runtime/requests/stage2_q36_ML_scene0426_00_3894.json",
+  "reserved_cost_microcny": 30240,
+  "reserved_cost_cny": 0.03024,
+  "original_reserve_microcny": 30240,
+  "settled_known_microcny": 22344,
+  "uncertain_reserve_microcny": 0,
+  "http_status": 200,
+  "raw_response": "{\"id\":\"chatcmpl-a029dec7-a30c-9f69-8d28-bb8556918039\",\"object\":\"chat.completion\",\"created\":1794150483,\"model\":\"qwen3.6-plus-2026-04-02\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"\",\"content\":\"To determine the first-time appearance order of the categories **window**, **lamp**, **pillow**, and **chair** in the video, we examine the sequence of images and identify when each object category first appears.\\n\\n---\\n\\n### Step-by-step analysis:\\n\\n#### 1. **Pillow**\\n- First appears in **Image 0**: labeled as `43` (pink pillow on bed) and `96` (white pillow). Also `5` is blinds/window but not yet confirmed as window category — wait, let’s check carefully.\\n- Actually, in Image 0: \\n    - `43` = pink pillow → **pillow**\\n    - `96` = white pillow → also **pillow**\\n    - So **pillow** appears first in **Image 0**.\\n\\n#### 2. **Chair**\\n- First appears in **Image 4**: labeled `13` and `16` — this is an office chair with a jacket on it.\\n    - Confirmed in Image 5, 6, etc.\\n    - So **chair** first appears in **Image 4**.\\n\\nWait — is there any earlier chair? Let's scan:\\n\\n- Images\"},\"finish_reason\":\"length\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9636,\"total_tokens\":9892,\"completion_tokens\":256,\"prompt_tokens_details\":{\"image_tokens\":6208,\"text_tokens\":3428},\"completion_tokens_details\":{\"text_tokens\":256}}}",
+  "exact_api_key_redacted": false,
+  "raw_response_redaction": "exact runtime API key only; all other fields retained",
+  "response_json": {
+    "id": "chatcmpl-a029dec7-a30c-9f69-8d28-bb8556918039",
+    "object": "chat.completion",
+    "created": 1794150483,
+    "model": "qwen3.6-plus-2026-04-02",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "To determine the first-time appearance order of the categories **window**, **lamp**, **pillow**, and **chair** in the video, we examine the sequence of images and identify when each object category first appears.\n\n---\n\n### Step-by-step analysis:\n\n#### 1. **Pillow**\n- First appears in **Image 0**: labeled as `43` (pink pillow on bed) and `96` (white pillow). Also `5` is blinds/window but not yet confirmed as window category — wait, let’s check carefully.\n- Actually, in Image 0: \n    - `43` = pink pillow → **pillow**\n    - `96` = white pillow → also **pillow**\n    - So **pillow** appears first in **Image 0**.\n\n#### 2. **Chair**\n- First appears in **Image 4**: labeled `13` and `16` — this is an office chair with a jacket on it.\n    - Confirmed in Image 5, 6, etc.\n    - So **chair** first appears in **Image 4**.\n\nWait — is there any earlier chair? Let's scan:\n\n- Images"
+        },
+        "finish_reason": "length",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9636,
+      "total_tokens": 9892,
+      "completion_tokens": 256,
+      "prompt_tokens_details": {
+        "image_tokens": 6208,
+        "text_tokens": 3428
+      },
+      "completion_tokens_details": {
+        "text_tokens": 256
+      }
+    }
+  },
+  "usage": {
+    "prompt_tokens": 9636,
+    "total_tokens": 9892,
+    "completion_tokens": 256,
+    "prompt_tokens_details": {
+      "image_tokens": 6208,
+      "text_tokens": 3428
+    },
+    "completion_tokens_details": {
+      "text_tokens": 256
+    }
+  },
+  "latency_seconds": 9.99826983299863,
+  "status": "ok",
+  "answer": "To determine the first-time appearance order of the categories **window**, **lamp**, **pillow**, and **chair** in the video, we examine the sequence of images and identify when each object category first appears.\n\n---\n\n### Step-by-step analysis:\n\n#### 1. **Pillow**\n- First appears in **Image 0**: labeled as `43` (pink pillow on bed) and `96` (white pillow). Also `5` is blinds/window but not yet confirmed as window category — wait, let’s check carefully.\n- Actually, in Image 0: \n    - `43` = pink pillow → **pillow**\n    - `96` = white pillow → also **pillow**\n    - So **pillow** appears first in **Image 0**.\n\n#### 2. **Chair**\n- First appears in **Image 4**: labeled `13` and `16` — this is an office chair with a jacket on it.\n    - Confirmed in Image 5, 6, etc.\n    - So **chair** first appears in **Image 4**.\n\nWait — is there any earlier chair? Let's scan:\n\n- Images",
+  "reasoning_content": "",
+  "response_id": "chatcmpl-a029dec7-a30c-9f69-8d28-bb8556918039",
+  "finish_reason": "length",
+  "retry_allowed": false
+}
