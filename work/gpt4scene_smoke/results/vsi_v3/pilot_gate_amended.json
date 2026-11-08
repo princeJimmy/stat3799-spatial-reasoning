@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "amendment": "AMENDMENT.md",
+  "invalid": 2,
+  "total": 40,
+  "invalid_rate": 0.05,
+  "invalid_cells": [
+    {
+      "cell_id": "pilot_T_0_scene0231_00_3695",
+      "status": "ok",
+      "parse_valid": false,
+      "finish_reason": "length"
+    },
+    {
+      "cell_id": "pilot_T_0_scene0658_00_3785",
+      "status": "ok",
+      "parse_valid": false,
+      "finish_reason": "stop"
+    }
+  ],
+  "projected_test_cny": 21.874776,
+  "prior_and_pilot_known_cny": 0.396346,
+  "projected_total_known_usage_cny": 22.271122,
+  "threshold_cny": 30.0,
+  "retained_unknown_cny": 6.059638,
+  "hard_limit_cny": 36.0,
+  "cost_gate_basis": "reported usage only; unknown reserves still count toward hard limit",
+  "parsing_gate_unchanged": true,
+  "conditions": {
+    "M_N_32": {
+      "n": 10,
+      "mean_prompt_tokens": 6291.8,
+      "mean_completion_tokens": 2.8
+    },
+    "U_N_32": {
+      "n": 10,
+      "mean_prompt_tokens": 6291.8,
+      "mean_completion_tokens": 2.8
+    },
+    "R_G32": {
+      "n": 10,
+      "mean_prompt_tokens": 6291.8,
+      "mean_completion_tokens": 2.8
+    },
+    "T_0": {
+      "n": 10,
+      "mean_prompt_tokens": 83.8,
+      "mean_completion_tokens": 29.8
+    }
+  }
+}
