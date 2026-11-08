@@ -1,0 +1,55 @@
+{
+  "cell_id": "stage1_q36_TL_scene0608_00_4133",
+  "cell_sha256": "b0855dfc1873f344618e9b6c5d8abb22a85b32864cebe9a6105f15209825b51e",
+  "config": "q36_TL",
+  "stage": "stage1",
+  "phase": "stage1",
+  "scene_id": "scene0608_00",
+  "qid": 4133,
+  "attempt": 1,
+  "started_at": "2026-11-08T13:59:50.362299+00:00",
+  "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_objlist_v1/local_data/runtime/requests/stage1_q36_TL_scene0608_00_4133.json",
+  "reserved_cost_microcny": 13902,
+  "reserved_cost_cny": 0.013902,
+  "original_reserve_microcny": 13902,
+  "settled_known_microcny": 9904,
+  "uncertain_reserve_microcny": 0,
+  "http_status": 200,
+  "raw_response": "{\"id\":\"chatcmpl-670d3944-6652-9801-bd8b-61600f5999e7\",\"object\":\"chat.completion\",\"created\":1794146391,\"model\":\"qwen3.6-plus-2026-04-02\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"To determine the order of appearance, we look for the first instance of each category in the provided object list. The list is ordered by object ID, which typically corresponds to the detection order or a static snapshot index. We assume the IDs represent the order of appearance or presence in the scene description.\\n\\n1.  **tv**: The first `tv` appears at **OBJ004**.\\n2.  **sofa**: The category \\\"sofa\\\" is not explicitly listed, but `couch` and `sofa chair` are present. In object detection contexts, `couch` is often synonymous with or categorized under sofa. The first `couch` appears at **OBJ006**. There are also `sofa chair` entries later (e.g., OBJ043). Let's assume `couch` counts as sofa. So, sofa appears at **OBJ006**.\\n3.  **clock**: Scanning the list for `clock`, there are no objects labeled as `clock`. However, sometimes `picture` or other wall items might be misidentified, or it might simply be missing. Let's look further. If \\\"clock\\\" is not in the list, it might appear later in the video not captured in\"},\"finish_reason\":\"length\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":3416,\"total_tokens\":3672,\"completion_tokens\":256}}",
+  "exact_api_key_redacted": false,
+  "raw_response_redaction": "exact runtime API key only; all other fields retained",
+  "response_json": {
+    "id": "chatcmpl-670d3944-6652-9801-bd8b-61600f5999e7",
+    "object": "chat.completion",
+    "created": 1794146391,
+    "model": "qwen3.6-plus-2026-04-02",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "To determine the order of appearance, we look for the first instance of each category in the provided object list. The list is ordered by object ID, which typically corresponds to the detection order or a static snapshot index. We assume the IDs represent the order of appearance or presence in the scene description.\n\n1.  **tv**: The first `tv` appears at **OBJ004**.\n2.  **sofa**: The category \"sofa\" is not explicitly listed, but `couch` and `sofa chair` are present. In object detection contexts, `couch` is often synonymous with or categorized under sofa. The first `couch` appears at **OBJ006**. There are also `sofa chair` entries later (e.g., OBJ043). Let's assume `couch` counts as sofa. So, sofa appears at **OBJ006**.\n3.  **clock**: Scanning the list for `clock`, there are no objects labeled as `clock`. However, sometimes `picture` or other wall items might be misidentified, or it might simply be missing. Let's look further. If \"clock\" is not in the list, it might appear later in the video not captured in"
+        },
+        "finish_reason": "length",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3416,
+      "total_tokens": 3672,
+      "completion_tokens": 256
+    }
+  },
+  "usage": {
+    "prompt_tokens": 3416,
+    "total_tokens": 3672,
+    "completion_tokens": 256
+  },
+  "latency_seconds": 6.606395208997128,
+  "status": "ok",
+  "answer": "To determine the order of appearance, we look for the first instance of each category in the provided object list. The list is ordered by object ID, which typically corresponds to the detection order or a static snapshot index. We assume the IDs represent the order of appearance or presence in the scene description.\n\n1.  **tv**: The first `tv` appears at **OBJ004**.\n2.  **sofa**: The category \"sofa\" is not explicitly listed, but `couch` and `sofa chair` are present. In object detection contexts, `couch` is often synonymous with or categorized under sofa. The first `couch` appears at **OBJ006**. There are also `sofa chair` entries later (e.g., OBJ043). Let's assume `couch` counts as sofa. So, sofa appears at **OBJ006**.\n3.  **clock**: Scanning the list for `clock`, there are no objects labeled as `clock`. However, sometimes `picture` or other wall items might be misidentified, or it might simply be missing. Let's look further. If \"clock\" is not in the list, it might appear later in the video not captured in",
+  "reasoning_content": null,
+  "response_id": "chatcmpl-670d3944-6652-9801-bd8b-61600f5999e7",
+  "finish_reason": "length",
+  "retry_allowed": false
+}

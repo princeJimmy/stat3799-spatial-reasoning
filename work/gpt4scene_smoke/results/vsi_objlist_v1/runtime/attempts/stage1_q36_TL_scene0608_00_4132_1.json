@@ -1,0 +1,55 @@
+{
+  "cell_id": "stage1_q36_TL_scene0608_00_4132",
+  "cell_sha256": "e5f20a9f4807aa83a3f4e493118f89d3dc2d40d49193a049c98f44c0420da2fe",
+  "config": "q36_TL",
+  "stage": "stage1",
+  "phase": "stage1",
+  "scene_id": "scene0608_00",
+  "qid": 4132,
+  "attempt": 1,
+  "started_at": "2026-11-08T13:59:44.580735+00:00",
+  "request_file": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_objlist_v1/local_data/runtime/requests/stage1_q36_TL_scene0608_00_4132.json",
+  "reserved_cost_microcny": 13932,
+  "reserved_cost_cny": 0.013932,
+  "original_reserve_microcny": 13932,
+  "settled_known_microcny": 9904,
+  "uncertain_reserve_microcny": 0,
+  "http_status": 200,
+  "raw_response": "{\"id\":\"chatcmpl-36ef3584-03a0-98f8-b853-e23286eceb5e\",\"object\":\"chat.completion\",\"created\":1794146386,\"model\":\"qwen3.6-plus-2026-04-02\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"To determine the first-time appearance order of the categories **lamp**, **door**, **clock**, and **chair**, we examine the provided object list for the earliest occurrence (lowest index/ID implies earlier detection or simply the order in the list which typically corresponds to detection confidence or spatial scanning, but here we look for the *first* instance of each category present in the list).\\n\\n1.  **Lamp**: The first lamp appears at **OBJ002** (`lamp`).\\n2.  **Chair**: The first chair appears at **OBJ023** (`chair`). Note: `armchair` (OBJ019) and `sofa chair` (OBJ043) are distinct categories, but even if considered chairs, OBJ019 is before OBJ023. However, standard object detection usually distinguishes `chair` from `armchair`. Let's look for the specific label `chair`. The first object with the label `chair` is OBJ023. If we consider `armchair` as a type of chair, it appears at OBJ019. Let's look at the other items first.\\n3.  **Door**: The list contains `doorframe` at **OBJ045**.\"},\"finish_reason\":\"length\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":3416,\"total_tokens\":3672,\"completion_tokens\":256}}",
+  "exact_api_key_redacted": false,
+  "raw_response_redaction": "exact runtime API key only; all other fields retained",
+  "response_json": {
+    "id": "chatcmpl-36ef3584-03a0-98f8-b853-e23286eceb5e",
+    "object": "chat.completion",
+    "created": 1794146386,
+    "model": "qwen3.6-plus-2026-04-02",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "To determine the first-time appearance order of the categories **lamp**, **door**, **clock**, and **chair**, we examine the provided object list for the earliest occurrence (lowest index/ID implies earlier detection or simply the order in the list which typically corresponds to detection confidence or spatial scanning, but here we look for the *first* instance of each category present in the list).\n\n1.  **Lamp**: The first lamp appears at **OBJ002** (`lamp`).\n2.  **Chair**: The first chair appears at **OBJ023** (`chair`). Note: `armchair` (OBJ019) and `sofa chair` (OBJ043) are distinct categories, but even if considered chairs, OBJ019 is before OBJ023. However, standard object detection usually distinguishes `chair` from `armchair`. Let's look for the specific label `chair`. The first object with the label `chair` is OBJ023. If we consider `armchair` as a type of chair, it appears at OBJ019. Let's look at the other items first.\n3.  **Door**: The list contains `doorframe` at **OBJ045**."
+        },
+        "finish_reason": "length",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3416,
+      "total_tokens": 3672,
+      "completion_tokens": 256
+    }
+  },
+  "usage": {
+    "prompt_tokens": 3416,
+    "total_tokens": 3672,
+    "completion_tokens": 256
+  },
+  "latency_seconds": 6.493719958998554,
+  "status": "ok",
+  "answer": "To determine the first-time appearance order of the categories **lamp**, **door**, **clock**, and **chair**, we examine the provided object list for the earliest occurrence (lowest index/ID implies earlier detection or simply the order in the list which typically corresponds to detection confidence or spatial scanning, but here we look for the *first* instance of each category present in the list).\n\n1.  **Lamp**: The first lamp appears at **OBJ002** (`lamp`).\n2.  **Chair**: The first chair appears at **OBJ023** (`chair`). Note: `armchair` (OBJ019) and `sofa chair` (OBJ043) are distinct categories, but even if considered chairs, OBJ019 is before OBJ023. However, standard object detection usually distinguishes `chair` from `armchair`. Let's look for the specific label `chair`. The first object with the label `chair` is OBJ023. If we consider `armchair` as a type of chair, it appears at OBJ019. Let's look at the other items first.\n3.  **Door**: The list contains `doorframe` at **OBJ045**.",
+  "reasoning_content": null,
+  "response_id": "chatcmpl-36ef3584-03a0-98f8-b853-e23286eceb5e",
+  "finish_reason": "length",
+  "retry_allowed": false
+}
