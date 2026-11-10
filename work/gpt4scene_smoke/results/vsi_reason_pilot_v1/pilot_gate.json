@@ -1,0 +1,203 @@
+{
+  "passed": false,
+  "projected_total_cny": 60.36767999999999,
+  "threshold_cny": 27,
+  "budget_cny": 30,
+  "pilot_known_cny": 4.713176,
+  "pilot_unknown_cny": 3.781968,
+  "weighted_by_task": true,
+  "groups": {
+    "TH": {
+      "object_abs_distance": {
+        "n_cells": 5,
+        "n_attempts": 5,
+        "known_cost_cny": 0.633892,
+        "mean_known_cost_per_cell_cny": 0.12677839999999999,
+        "projected_remaining_cny": 9.8887152
+      },
+      "object_size_estimation": {
+        "n_cells": 5,
+        "n_attempts": 6,
+        "known_cost_cny": 0.166878,
+        "mean_known_cost_per_cell_cny": 0.0333756,
+        "projected_remaining_cny": 3.4376868
+      },
+      "room_size_estimation": {
+        "n_cells": 5,
+        "n_attempts": 5,
+        "known_cost_cny": 0.540152,
+        "mean_known_cost_per_cell_cny": 0.1080304,
+        "projected_remaining_cny": 0.9722736
+      },
+      "object_counting": {
+        "n_cells": 5,
+        "n_attempts": 5,
+        "known_cost_cny": 0.248144,
+        "mean_known_cost_per_cell_cny": 0.0496288,
+        "projected_remaining_cny": 2.729584
+      }
+    },
+    "THL": {
+      "object_abs_distance": {
+        "n_cells": 5,
+        "n_attempts": 7,
+        "known_cost_cny": 0.837032,
+        "mean_known_cost_per_cell_cny": 0.16740639999999998,
+        "projected_remaining_cny": 13.0576992
+      },
+      "object_size_estimation": {
+        "n_cells": 5,
+        "n_attempts": 5,
+        "known_cost_cny": 0.288476,
+        "mean_known_cost_per_cell_cny": 0.057695199999999995,
+        "projected_remaining_cny": 5.942605599999999
+      },
+      "room_size_estimation": {
+        "n_cells": 5,
+        "n_attempts": 5,
+        "known_cost_cny": 0.76929,
+        "mean_known_cost_per_cell_cny": 0.153858,
+        "projected_remaining_cny": 1.384722
+      },
+      "object_counting": {
+        "n_cells": 5,
+        "n_attempts": 5,
+        "known_cost_cny": 0.478292,
+        "mean_known_cost_per_cell_cny": 0.09565839999999999,
+        "projected_remaining_cny": 5.261212
+      }
+    },
+    "U32": {
+      "object_abs_distance": {
+        "n_cells": 5,
+        "n_attempts": 5,
+        "known_cost_cny": 0.062892,
+        "mean_known_cost_per_cell_cny": 0.0125784,
+        "projected_remaining_cny": 0.9811152
+      },
+      "object_size_estimation": {
+        "n_cells": 5,
+        "n_attempts": 5,
+        "known_cost_cny": 0.062846,
+        "mean_known_cost_per_cell_cny": 0.0125692,
+        "projected_remaining_cny": 1.2946276
+      },
+      "room_size_estimation": {
+        "n_cells": 5,
+        "n_attempts": 7,
+        "known_cost_cny": 0.06298,
+        "mean_known_cost_per_cell_cny": 0.012596,
+        "projected_remaining_cny": 0.113364
+      },
+      "object_counting": {
+        "n_cells": 5,
+        "n_attempts": 5,
+        "known_cost_cny": 0.062632,
+        "mean_known_cost_per_cell_cny": 0.0125264,
+        "projected_remaining_cny": 0.688952
+      }
+    },
+    "U64": {
+      "object_abs_distance": {
+        "n_cells": 5,
+        "n_attempts": 8,
+        "known_cost_cny": 0.124972,
+        "mean_known_cost_per_cell_cny": 0.0249944,
+        "projected_remaining_cny": 1.9495632
+      },
+      "object_size_estimation": {
+        "n_cells": 5,
+        "n_attempts": 5,
+        "known_cost_cny": 0.124926,
+        "mean_known_cost_per_cell_cny": 0.0249852,
+        "projected_remaining_cny": 2.5734756
+      },
+      "room_size_estimation": {
+        "n_cells": 5,
+        "n_attempts": 7,
+        "known_cost_cny": 0.12506,
+        "mean_known_cost_per_cell_cny": 0.025012,
+        "projected_remaining_cny": 0.225108
+      },
+      "object_counting": {
+        "n_cells": 5,
+        "n_attempts": 7,
+        "known_cost_cny": 0.124712,
+        "mean_known_cost_per_cell_cny": 0.0249424,
+        "projected_remaining_cny": 1.371832
+      }
+    }
+  },
+  "conditions": {
+    "TH": {
+      "n": 20,
+      "usage_n": 20,
+      "mean_prompt_tokens": 6260.75,
+      "mean_completion_tokens": 5577.65,
+      "mean_reasoning_tokens": null,
+      "mean_answer_tokens": null
+    },
+    "THL": {
+      "n": 20,
+      "usage_n": 20,
+      "mean_prompt_tokens": 9495.15,
+      "mean_completion_tokens": 8305.35,
+      "mean_reasoning_tokens": null,
+      "mean_answer_tokens": null
+    },
+    "U32": {
+      "n": 20,
+      "usage_n": 20,
+      "mean_prompt_tokens": 6262.75,
+      "mean_completion_tokens": 3.5,
+      "mean_reasoning_tokens": 0.0,
+      "mean_answer_tokens": 3.5
+    },
+    "U64": {
+      "n": 20,
+      "usage_n": 20,
+      "mean_prompt_tokens": 12470.75,
+      "mean_completion_tokens": 3.5,
+      "mean_reasoning_tokens": 0.0,
+      "mean_answer_tokens": 3.5
+    }
+  },
+  "invalid": {
+    "TH": {
+      "n": 20,
+      "invalid_or_truncated": 1,
+      "rate": 0.05,
+      "cells": [
+        {
+          "cell_id": "dev_TH_scene0328_00_4631",
+          "parse_valid": false,
+          "truncated": false,
+          "status": "ok"
+        }
+      ]
+    },
+    "THL": {
+      "n": 20,
+      "invalid_or_truncated": 0,
+      "rate": 0.0,
+      "cells": []
+    },
+    "U32": {
+      "n": 20,
+      "invalid_or_truncated": 0,
+      "rate": 0.0,
+      "cells": []
+    },
+    "U64": {
+      "n": 20,
+      "invalid_or_truncated": 0,
+      "rate": 0.0,
+      "cells": []
+    }
+  },
+  "returned_models": [
+    "qwen3.6-plus-2026-04-02"
+  ],
+  "reference_values_read": false,
+  "accuracy_not_evaluated": true
+}
