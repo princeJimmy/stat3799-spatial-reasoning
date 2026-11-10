@@ -1,0 +1,54 @@
+{
+  "at": "2026-11-10T12:27:13.668805+08:00",
+  "plan_sha256": "9a50cd36a03dcd9b1ad2ede5daf4a3cc246520e62c22a0af8c4998fba845dbbd",
+  "sources": {
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/metric_tool_check_v1.py": "d3ffa360c46f6dcfe72e24ca1b3498ff1f900e97e67837eafa6c6347f40691ed",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/test_metric_tool_check_v1.py": "e33ba600782140fdcdc4d81bc86c568e67e71d4d7066b77af03322a19526c6d2",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/vsi_v1_scoring.py": "1da52784d3408e241e1c19c8e9bb3e1f8cc899543bebb8c0c6407e73a8b825cd",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v2/selection.json": "9667bfb06c2b8840afbaba3650deab2cd3672213e7d09b736383fcee462a1287",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/selection.json": "963ca26f94192204aacc7a02b06aadb31296dfd64ebe883d411286fecc97c5fe",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v2/local_data/questions.json": "df3875cd4569a5b1b0dc2ec7aebb349965abb0f8748be4e3c02331d726b30503",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_objlist_v1/object_lists.json": "23f561106fa4aa0a2e48074ab7e1febec92c6b706aa2aaa59f6ca020f4418dd0",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/protocol_revision_v2/metadata_sources/GPT4Scene-Val-Annotation_scannet_mask3d_val_attributes.pt": "158c45db828ad3d047eedb07a7f25957a1bfd02c0d97e2e19391f0796ce92a71",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_objlist_v1/paired_scores.json": "21bb4656cb8eacf8189d029d4111e39c2149b84995051d4875bdfa5eb5a0574c",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v2/local_data/test_pruned.parquet": "b029b219535db754c49b967a1739eb878078796eae3bc8b1252ea9d55cd7f5cc",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/metric_tool_check_v1/PLAN.md": "9a50cd36a03dcd9b1ad2ede5daf4a3cc246520e62c22a0af8c4998fba845dbbd",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/metric_tool_check_v1/PLAN.sha256": "eeec8ee1eb6a3e44be4a50eec239c9641f75d4f9f173c8eecde0ab20ee00c87e",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/metric_tool_check_v1/DEV_SET_DECLARATION.md": "862234f04174f8083bf2eecec29a365953c5a4d2f587505445a82ff6077a8a46",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/metric_tool_check_v1/README.pre_analysis.md": "49ee23abbe86ead9c1ae0844e8c65ab0dd72831c8bf9e55d3a56b5b3674afea0"
+  },
+  "criteria": {
+    "object_abs_distance": {
+      "coverage": 0.5,
+      "gain": 0.1
+    },
+    "object_size_estimation": {
+      "coverage": 0.5,
+      "gain": 0.05
+    }
+  },
+  "seed": 0,
+  "bootstrap_reps": 1000,
+  "isolation": {
+    "partition_rows": 2768,
+    "allowed_ids": 570,
+    "protected_ids": 493,
+    "protected_overlap": 0
+  },
+  "questions": 570,
+  "scenes": 45,
+  "task_counts": {
+    "object_rel_distance": 61,
+    "object_size_estimation": 108,
+    "object_rel_direction_hard": 50,
+    "room_size_estimation": 14,
+    "obj_appearance_order": 119,
+    "object_rel_direction_medium": 64,
+    "object_counting": 60,
+    "object_abs_distance": 83,
+    "route_planning": 11
+  },
+  "model_api_calls": 0,
+  "reference_values_read": false,
+  "tool_answers_computed": false
+}
