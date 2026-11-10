@@ -1,0 +1,11 @@
+# AMENDMENT：仅修正用量报告的字段解释
+
+时间：2026-11-10T19:37:42.652124+08:00。当时已完成13/1060格；尚未读取参考答案或计算任何得分。
+
+真实接口的usage明细显示：completion_tokens=1081、reasoning_tokens=1076、text_tokens=5。因此本endpoint的text_tokens只计回答，而当前文档一般说明的text_tokens包含reasoning不适用于这次返回。原运行器完整保存了所有raw usage、思考文本和最终content；费用始终使用completion_tokens，既未漏算也未重复计费。
+
+修订只涉及派生的token拆分报告：思考token取usage.completion_tokens_details.reasoning_tokens；回答token取usage.completion_tokens减思考token。保留text_tokens的原值，并检查其等于总输出还是最终回答；未提供reasoning细分时仍标未知，不用字符数估算。关闭思考且无思考内容时思考为0、回答为completion_tokens。
+
+不修改PLAN.md、运行器、任何请求、参数、题目、图像、假设、评分、预算或试跑费用门槛。已落盘attempt/response及其token_breakdown一律保留；另用独立离线用量报告程序重建正确派生字段，不重发任何请求。既有运行器中unknown_not_estimated不代表原始usage缺失，最终报告以新增用量核对结果为准。
+
+若原自动报告已生成，将其完整存档后只更新本轮派生用量表及相应哈希；MRA、配对差值、CI和试跑是否通过必须逐项保持相同。此次修订不根据任何评分结果作出。
