@@ -1,0 +1,73 @@
+{
+  "at": "2026-11-10T13:14:04.871293+08:00",
+  "sources": {
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/metric_tool_check_v2.py": "c2e0bb405e34cee625f50ad927b3fc06726790050f4a7038c3205f86abfabfd3",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/test_metric_tool_check_v2.py": "f5f174ff1376aeafa722c756d34c001eb02ab117abf8c95ddba69622d6fe24f4",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/metric_tool_check_v1.py": "d3ffa360c46f6dcfe72e24ca1b3498ff1f900e97e67837eafa6c6347f40691ed",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/spatial_scoring.py": "5da1cbe36cd6ef20f4288952f2b88d11c7944f40f6dc624125203c47e57be0c3",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/run.py": "2fbce05d888882c7a9ccf9974a41f30c1b45257e9b9439e5c124b0bcce39b1e6",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/vsi_v1_scoring.py": "1da52784d3408e241e1c19c8e9bb3e1f8cc899543bebb8c0c6407e73a8b825cd",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v2/selection.json": "9667bfb06c2b8840afbaba3650deab2cd3672213e7d09b736383fcee462a1287",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v1/selection.json": "963ca26f94192204aacc7a02b06aadb31296dfd64ebe883d411286fecc97c5fe",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v2/local_data/questions.json": "df3875cd4569a5b1b0dc2ec7aebb349965abb0f8748be4e3c02331d726b30503",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_objlist_v1/object_lists.json": "23f561106fa4aa0a2e48074ab7e1febec92c6b706aa2aaa59f6ca020f4418dd0",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_objlist_v1/paired_scores.json": "21bb4656cb8eacf8189d029d4111e39c2149b84995051d4875bdfa5eb5a0574c",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/vsi_v2/local_data/test_pruned.parquet": "b029b219535db754c49b967a1739eb878078796eae3bc8b1252ea9d55cd7f5cc",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/metric_tool_check_v1/tool_answers.json": "6fd307dc752db7c66376db669ed066c5893ec35992b055ddf06278593c92d975",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/metric_tool_check_v2/PLAN.md": "6c18633cb82f818c6e63b842ddb01e5a83937ee533ca72f84a9161e5f1bfda5b",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/metric_tool_check_v2/PLAN.sha256": "e3096132c11a4bbff1b3bcba31d33cc099d8f7706bce82a391126856f2965ac2",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/metric_tool_check_v2/DEV_SET_DECLARATION.md": "2b051fe9ba1b7a738c82f655cb299a6018e4c73142fb065cfdd0b6c0c91cd3d4",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/metric_tool_check_v2/SOURCE_REVIEW_NOTE.md": "781a6e083dcaac2cc5d1d575d765fd40113c17168e1e72af2887136929a2e769",
+    "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/results/metric_tool_check_v2/v1_git_objects.txt": "e5cfbcf45fe0c144a78db68c9f2527153376efb37522e1ce7219bb44d5bbea93"
+  },
+  "settings": {
+    "synonyms": {
+      "sofa": [
+        "couch"
+      ],
+      "trash bin": [
+        "trash can",
+        "recycling bin",
+        "bin"
+      ],
+      "table": [
+        "desk",
+        "coffee table",
+        "end table"
+      ],
+      "bookshelf": [
+        "shelf"
+      ],
+      "refrigerator": [
+        "mini fridge"
+      ],
+      "closet": [
+        "wardrobe"
+      ],
+      "nightstand": [
+        "end table"
+      ],
+      "chair": [
+        "armchair",
+        "office chair",
+        "folded chair",
+        "sofa chair"
+      ],
+      "printer": [
+        "copier"
+      ]
+    },
+    "center_distance_threshold": 0.5,
+    "intersection_volume_threshold": 0,
+    "bootstrap_reps": 1000,
+    "seed": 0,
+    "gain_threshold": 0.03,
+    "ci_lower_strictly_positive": true
+  },
+  "precompute_commit": "d416a8bb4609f4e29693077e66d9419c2ca265b7",
+  "questions": 570,
+  "protected_ids": 493,
+  "reference_values_read": false,
+  "model_results_parsed": false,
+  "model_api_calls": 0
+}
