@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "invalid": 0,
+  "total": 10,
+  "invalid_rate": 0.0,
+  "invalid_cells": [],
+  "non_stop_outputs": [],
+  "models": {
+    "q3": {
+      "n_usage": 5,
+      "formal_requests": 177,
+      "mean_prompt_tokens": 6295.2,
+      "mean_completion_tokens": 4.8,
+      "projected_formal_cny": 1.1227463999999998
+    },
+    "q36": {
+      "n_usage": 5,
+      "formal_requests": 177,
+      "mean_prompt_tokens": 6302.2,
+      "mean_completion_tokens": 4.6,
+      "projected_formal_cny": 2.2407492
+    }
+  },
+  "projected_total_cny": 3.4585096,
+  "pilot_exposure_cny": 0.095014,
+  "threshold_cny": 10,
+  "budget_cny": 12,
+  "projection": "Model-specific mean pilot hint usage for every baseline/hint formal request, plus pilot known cost and unknown reserve; no future retry discount",
+  "returned_models": [
+    "qwen3-vl-plus",
+    "qwen3.6-plus-2026-04-02"
+  ]
+}
