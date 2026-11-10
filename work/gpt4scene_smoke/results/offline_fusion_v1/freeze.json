@@ -1,0 +1,67 @@
+{
+  "at": "2026-11-10T18:57:51.263194+08:00",
+  "sources": {
+    "metric_tool_check_v2.py": "c2e0bb405e34cee625f50ad927b3fc06726790050f4a7038c3205f86abfabfd3",
+    "metric_tool_check_v1.py": "d3ffa360c46f6dcfe72e24ca1b3498ff1f900e97e67837eafa6c6347f40691ed",
+    "spatial_scoring.py": "5da1cbe36cd6ef20f4288952f2b88d11c7944f40f6dc624125203c47e57be0c3",
+    "run.py": "2fbce05d888882c7a9ccf9974a41f30c1b45257e9b9439e5c124b0bcce39b1e6",
+    "vsi_v1_scoring.py": "1da52784d3408e241e1c19c8e9bb3e1f8cc899543bebb8c0c6407e73a8b825cd",
+    "offline_fusion_v1.py": "4af70983ad082168e59b60bec2e1850adf80b34d056e8ca986d442bcb9e3b5b5",
+    "test_offline_fusion_v1.py": "53bb375142492d2edc4d3bb26c5b27d01ba687d7b8a6d6e494e2b6fdc9e579ef",
+    "results/vsi_v2/selection.json": "9667bfb06c2b8840afbaba3650deab2cd3672213e7d09b736383fcee462a1287",
+    "results/vsi_v2/local_data/questions.json": "df3875cd4569a5b1b0dc2ec7aebb349965abb0f8748be4e3c02331d726b30503",
+    "results/vsi_v2/local_data/test_pruned.parquet": "b029b219535db754c49b967a1739eb878078796eae3bc8b1252ea9d55cd7f5cc",
+    "results/vsi_objlist_v1/paired_scores.json": "21bb4656cb8eacf8189d029d4111e39c2149b84995051d4875bdfa5eb5a0574c",
+    "results/metric_tool_check_v2/freeze.json": "83774d6f0b3adcb904c97e0994fc5453b15829b88d67f845e43bd1d6074af81a",
+    "results/metric_tool_check_v2/freeze.sha256": "cc4bc272e6b37b386c434d66aac613664f840b9138067db17c46e67676692e19",
+    "results/metric_tool_check_v2/PLAN.md": "6c18633cb82f818c6e63b842ddb01e5a83937ee533ca72f84a9161e5f1bfda5b",
+    "results/metric_tool_check_v2/PLAN.sha256": "e3096132c11a4bbff1b3bcba31d33cc099d8f7706bce82a391126856f2965ac2",
+    "results/metric_tool_check_v2/tool_answers.json": "e697adad832d558398681c05724c60f439a2d29996171dc746d5f77e5c5be857",
+    "results/metric_tool_check_v2/tool_answers.sha256": "a9f0eb761f3340e32602c6fa2bfcb3ed90bd849b5fca7cbf338aa7fb1eabbeec",
+    "results/offline_fusion_v1/PLAN.md": "108793b6bee96cfae8955cf8e50341aa6e278ffb69f8333881a56ddbf2f46423",
+    "results/offline_fusion_v1/PLAN.sha256": "d507cf796c554c9c6200e27bbbc19520e80dc095a59ab97b43c65823cd3b5cb4",
+    "results/offline_fusion_v1/PLAN_FREEZE.json": "f5bd13825164000bd1dae4bf3dec21c44913f77639782b7e613db6a8c61940e2",
+    "results/offline_fusion_v1/DEV_SET_DECLARATION.md": "55db55e0f0aef01f11f3f9bbc1b43da0035f0597c2cf10d769ea4f65c456f720"
+  },
+  "original_method_verified": [
+    "metric_tool_check_v2.py",
+    "metric_tool_check_v1.py",
+    "spatial_scoring.py",
+    "run.py",
+    "vsi_v1_scoring.py",
+    "results/vsi_v2/selection.json",
+    "results/vsi_v2/local_data/questions.json",
+    "results/vsi_v2/local_data/test_pruned.parquet",
+    "results/vsi_objlist_v1/paired_scores.json",
+    "results/metric_tool_check_v2/PLAN.md"
+  ],
+  "settings": {
+    "seed": 0,
+    "bootstrap_reps": 1000,
+    "gain_threshold": 0.03,
+    "ci_lower_strictly_positive": true,
+    "methods": [
+      "A",
+      "B1",
+      "B2",
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "models": [
+      "q36_R_G32",
+      "q3_R_G32"
+    ],
+    "numeric_task_counts": {
+      "object_abs_distance": 83,
+      "object_size_estimation": 108,
+      "room_size_estimation": 14
+    },
+    "official_commit": "51e089c3ae69b9435e9489058610f5b3964c56a8"
+  },
+  "model_answers_parsed": false,
+  "reference_values_read": false,
+  "scores_computed": false,
+  "model_api_calls": 0,
+  "cost_cny": 0
+}
