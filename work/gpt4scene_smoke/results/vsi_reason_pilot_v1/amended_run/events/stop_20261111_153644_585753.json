@@ -1,0 +1,57 @@
+{
+  "at": "2026-11-11T07:36:44.585699+00:00",
+  "status": "budget_stopped",
+  "counts": {
+    "TH": {
+      "ok": 82,
+      "pending": 18
+    },
+    "THL": {
+      "ok": 82,
+      "pending": 18
+    },
+    "U32": {
+      "ok": 213,
+      "pending": 52
+    },
+    "U64": {
+      "ok": 210,
+      "transport_failure": 2,
+      "pending": 53
+    }
+  },
+  "terminal": 589,
+  "amended_total": 730,
+  "budget": {
+    "updated_at": "2026-11-11T07:36:41.260906+00:00",
+    "budget_cny": 40,
+    "reserved_cny": 39.538412,
+    "budget_exposure_cny": 39.538412,
+    "original_cumulative_reservation_cny": 213.724662,
+    "known_settled_cny": 24.140528,
+    "uncertain_reserve_cny": 15.397884,
+    "uncertain_includes_inflight": true,
+    "completed_uncertain_reserve_cny": 15.397884,
+    "inflight_worst_case_cny": 0.0,
+    "inflight_attempts": 0,
+    "attempts_started": 656,
+    "stop_reason": "budget_stopped",
+    "prices": {
+      "input_cny_per_million": 2,
+      "output_cny_per_million": 12,
+      "input_tier_max": 256000
+    },
+    "model": "qwen3.6-plus-2026-04-02",
+    "cost_note": "completion_tokens already includes reasoning; no double billing"
+  },
+  "refused_request": {
+    "stopped_at": "2026-11-11T07:36:41.258163+00:00",
+    "cell_id": "dev_THL_scene0633_00_4682",
+    "budget_exposure_cny": 39.538412,
+    "next_reservation_cny": 1.076808,
+    "budget_cny": 40,
+    "dispatched": false
+  },
+  "reference_values_read": false,
+  "scored": false
+}

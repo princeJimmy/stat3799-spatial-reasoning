@@ -2,38 +2,38 @@
   "stage": "amended",
   "counts": {
     "TH": {
-      "ok": 79,
-      "pending": 21
+      "ok": 82,
+      "pending": 18
     },
     "THL": {
-      "ok": 79,
-      "pending": 21
+      "ok": 82,
+      "pending": 18
     },
     "U32": {
-      "ok": 195,
-      "pending": 70
+      "ok": 213,
+      "pending": 52
     },
     "U64": {
-      "ok": 193,
+      "ok": 210,
       "transport_failure": 2,
-      "pending": 70
+      "pending": 53
     }
   },
-  "stop_reason": null,
+  "stop_reason": "budget_stopped",
   "budget": {
-    "updated_at": "2026-11-11T07:10:19.090673+00:00",
+    "updated_at": "2026-11-11T07:36:41.893541+00:00",
     "budget_cny": 40,
-    "reserved_cny": 36.841638,
-    "budget_exposure_cny": 36.841638,
-    "original_cumulative_reservation_cny": 203.899982,
-    "known_settled_cny": 22.980462,
-    "uncertain_reserve_cny": 13.861176,
+    "reserved_cny": 39.538412,
+    "budget_exposure_cny": 39.538412,
+    "original_cumulative_reservation_cny": 213.724662,
+    "known_settled_cny": 24.140528,
+    "uncertain_reserve_cny": 15.397884,
     "uncertain_includes_inflight": true,
-    "completed_uncertain_reserve_cny": 13.861176,
+    "completed_uncertain_reserve_cny": 15.397884,
     "inflight_worst_case_cny": 0.0,
     "inflight_attempts": 0,
-    "attempts_started": 606,
-    "stop_reason": null,
+    "attempts_started": 656,
+    "stop_reason": "budget_stopped",
     "prices": {
       "input_cny_per_million": 2,
       "output_cny_per_million": 12,
@@ -42,5 +42,5 @@
     "model": "qwen3.6-plus-2026-04-02",
     "cost_note": "completion_tokens already includes reasoning; no double billing"
   },
-  "at": "2026-11-11T07:10:19.090721+00:00"
+  "at": "2026-11-11T07:36:41.893592+00:00"
 }
