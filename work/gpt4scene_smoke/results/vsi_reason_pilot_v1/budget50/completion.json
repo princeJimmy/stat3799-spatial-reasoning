@@ -1,0 +1,44 @@
+{
+  "at": "2026-11-14T22:39:33.150832+00:00",
+  "status": "complete",
+  "total": 730,
+  "counts": {
+    "TH": {
+      "ok": 100
+    },
+    "THL": {
+      "ok": 100
+    },
+    "U32": {
+      "ok": 265
+    },
+    "U64": {
+      "ok": 263,
+      "transport_failure": 2
+    }
+  },
+  "budget": {
+    "updated_at": "2026-11-14T22:39:13.238721+00:00",
+    "budget_cny": 50,
+    "reserved_cny": 45.303024,
+    "budget_exposure_cny": 45.303024,
+    "original_cumulative_reservation_cny": 257.938122,
+    "known_settled_cny": 29.90514,
+    "uncertain_reserve_cny": 15.397884,
+    "uncertain_includes_inflight": true,
+    "completed_uncertain_reserve_cny": 15.397884,
+    "inflight_worst_case_cny": 0.0,
+    "inflight_attempts": 0,
+    "attempts_started": 797,
+    "stop_reason": null,
+    "prices": {
+      "input_cny_per_million": 2,
+      "output_cny_per_million": 12,
+      "input_tier_max": 256000
+    },
+    "model": "qwen3.6-plus-2026-04-02",
+    "cost_note": "completion_tokens already includes reasoning; no double billing"
+  },
+  "pytest_log": "budget50/events/pytest_20261115_063932_299899.log",
+  "scores_computed": true
+}

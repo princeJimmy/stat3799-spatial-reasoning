@@ -1,0 +1,2422 @@
+{
+  "development_only": true,
+  "cohorts": {
+    "thinking100": {
+      "question_ids": [
+        4798,
+        3395,
+        3792,
+        4402,
+        4805,
+        3352,
+        3778,
+        4435,
+        4631,
+        3556,
+        3799,
+        4511,
+        4722,
+        3563,
+        3769,
+        4399,
+        4852,
+        3309,
+        3794,
+        4481,
+        3213,
+        4797,
+        3410,
+        4742,
+        3509,
+        3362,
+        4513,
+        4605,
+        3833,
+        3768,
+        3551,
+        3317,
+        4674,
+        4848,
+        3773,
+        4407,
+        4442,
+        4401,
+        4632,
+        4781,
+        4810,
+        4812,
+        4885,
+        3284,
+        4479,
+        3767,
+        4756,
+        3236,
+        4895,
+        3814,
+        4894,
+        3239,
+        3230,
+        4737,
+        3809,
+        3325,
+        4735,
+        3446,
+        3332,
+        4398,
+        4802,
+        3400,
+        4439,
+        4949,
+        3396,
+        3409,
+        3294,
+        4470,
+        4644,
+        4640,
+        4480,
+        4494,
+        4519,
+        4889,
+        4427,
+        4901,
+        3487,
+        3397,
+        3383,
+        3212,
+        4630,
+        3564,
+        4682,
+        4902,
+        4443,
+        4888,
+        3451,
+        3836,
+        4468,
+        4686,
+        3381,
+        4884,
+        4796,
+        4732,
+        3763,
+        4438,
+        3403,
+        3779,
+        4704,
+        4803
+      ],
+      "conditions": [
+        "R_G32",
+        "RL",
+        "TH",
+        "THL"
+      ],
+      "by_task": {
+        "object_abs_distance": {
+          "n": 35,
+          "scenes": 21,
+          "means": {
+            "R_G32": 0.3942857142857143,
+            "RL": 0.37142857142857144,
+            "TH": 0.44857142857142857,
+            "THL": 0.4885714285714286
+          },
+          "comparisons": {
+            "TH - R_G32": {
+              "n": 35,
+              "scenes": 21,
+              "difference": 0.054285714285714284,
+              "ci95": [
+                -0.03714285714285713,
+                0.1514999999999999
+              ],
+              "scene_ci95": [
+                -0.0405615097856477,
+                0.13847222222222222
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.07746731428571428,
+                "gain_points": 5.428571428571429,
+                "signed_ratio": 0.014270294736842104,
+                "cny_per_point_gained": 0.014270294736842104,
+                "interpretation": "每提高1分"
+              }
+            },
+            "THL - TH": {
+              "n": 35,
+              "scenes": 21,
+              "difference": 0.04,
+              "ci95": [
+                -0.09999999999999999,
+                0.16285714285714284
+              ],
+              "scene_ci95": [
+                -0.06472886029411766,
+                0.15757867132867132
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.08383171428571429,
+                "gain_points": 4.0,
+                "signed_ratio": 0.020957928571428572,
+                "cny_per_point_gained": 0.020957928571428572,
+                "interpretation": "每提高1分"
+              }
+            },
+            "THL - R_G32": {
+              "n": 35,
+              "scenes": 21,
+              "difference": 0.09428571428571429,
+              "ci95": [
+                -0.05142857142857142,
+                0.23714285714285716
+              ],
+              "scene_ci95": [
+                -0.027027027027027025,
+                0.22059077079107503
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.16129902857142855,
+                "gain_points": 9.428571428571429,
+                "signed_ratio": 0.017107472727272727,
+                "cny_per_point_gained": 0.017107472727272727,
+                "interpretation": "每提高1分"
+              }
+            },
+            "list_x_thinking": {
+              "n": 35,
+              "scenes": 21,
+              "difference": 0.06285714285714285,
+              "ci95": [
+                -0.07714285714285715,
+                0.19714285714285712
+              ],
+              "scene_ci95": [
+                -0.035304621848739504,
+                0.16945075757575762
+              ],
+              "passes": null
+            }
+          },
+          "resources": {
+            "R_G32": {
+              "n": 35,
+              "input_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 6265.257142857143
+              },
+              "output_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 4
+              },
+              "reasoning_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 4
+              },
+              "known_cost_per_question_cny": 0.012578514285714286,
+              "known_cost_microcny": 440248,
+              "unknown_reserve_microcny": null,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": null
+            },
+            "RL": {
+              "n": 35,
+              "input_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 9552.942857142858
+              },
+              "output_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 4
+              },
+              "reasoning_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 4
+              },
+              "known_cost_per_question_cny": 0.019153885714285713,
+              "known_cost_microcny": 670386,
+              "unknown_reserve_microcny": null,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.006575371428571427,
+                "gain_points": -2.2857142857142856,
+                "signed_ratio": -0.0028767249999999992,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "TH": {
+              "n": 35,
+              "input_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 6263.257142857143
+              },
+              "output_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 6459.942857142857
+              },
+              "reasoning_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 6446.914285714286
+              },
+              "answer_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 13.028571428571428
+              },
+              "known_cost_per_question_cny": 0.09004582857142857,
+              "known_cost_microcny": 3151604,
+              "unknown_reserve_microcny": 1066668,
+              "unparseable": 2,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.07746731428571428,
+                "gain_points": 5.428571428571427,
+                "signed_ratio": 0.01427029473684211,
+                "cny_per_point_gained": 0.01427029473684211,
+                "interpretation": "每提高1分"
+              }
+            },
+            "THL": {
+              "n": 35,
+              "input_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 9550.942857142858
+              },
+              "output_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 12897.971428571429
+              },
+              "reasoning_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 12867.114285714286
+              },
+              "answer_tokens": {
+                "n": 35,
+                "known_n": 35,
+                "mean": 30.857142857142858
+              },
+              "known_cost_per_question_cny": 0.17387754285714285,
+              "known_cost_microcny": 6085714,
+              "unknown_reserve_microcny": 3230616,
+              "unparseable": 3,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.16129902857142855,
+                "gain_points": 9.42857142857143,
+                "signed_ratio": 0.017107472727272723,
+                "cny_per_point_gained": 0.017107472727272723,
+                "interpretation": "每提高1分"
+              }
+            }
+          }
+        },
+        "object_size_estimation": {
+          "n": 30,
+          "scenes": 23,
+          "means": {
+            "R_G32": 0.7,
+            "RL": 0.8333333333333334,
+            "TH": 0.6766666666666666,
+            "THL": 0.7833333333333333
+          },
+          "comparisons": {
+            "TH - R_G32": {
+              "n": 30,
+              "scenes": 23,
+              "difference": -0.02333333333333335,
+              "ci95": [
+                -0.1166666666666667,
+                0.06333333333333332
+              ],
+              "scene_ci95": [
+                -0.12801428571428575,
+                0.0607286866359447
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.029359200000000002,
+                "gain_points": -2.333333333333335,
+                "signed_ratio": -0.012582514285714278,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "THL - TH": {
+              "n": 30,
+              "scenes": 23,
+              "difference": 0.10666666666666667,
+              "ci95": [
+                -0.00999999999999999,
+                0.22674999999999995
+              ],
+              "scene_ci95": [
+                -0.009090909090909082,
+                0.24448717948717946
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.035176799999999994,
+                "gain_points": 10.666666666666668,
+                "signed_ratio": 0.003297824999999999,
+                "cny_per_point_gained": 0.003297824999999999,
+                "interpretation": "每提高1分"
+              }
+            },
+            "THL - R_G32": {
+              "n": 30,
+              "scenes": 23,
+              "difference": 0.08333333333333333,
+              "ci95": [
+                -0.05333333333333334,
+                0.21000000000000002
+              ],
+              "scene_ci95": [
+                -0.04334375000000001,
+                0.22003571428571425
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.064536,
+                "gain_points": 8.333333333333332,
+                "signed_ratio": 0.007744320000000001,
+                "cny_per_point_gained": 0.007744320000000001,
+                "interpretation": "每提高1分"
+              }
+            },
+            "list_x_thinking": {
+              "n": 30,
+              "scenes": 23,
+              "difference": -0.026666666666666655,
+              "ci95": [
+                -0.15008333333333332,
+                0.1034166666666666
+              ],
+              "scene_ci95": [
+                -0.14198084677419348,
+                0.12261612903225808
+              ],
+              "passes": null
+            }
+          },
+          "resources": {
+            "R_G32": {
+              "n": 30,
+              "input_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 6266.166666666667
+              },
+              "output_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 3.6333333333333333
+              },
+              "reasoning_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 3.6333333333333333
+              },
+              "known_cost_per_question_cny": 0.012575933333333332,
+              "known_cost_microcny": 377278,
+              "unknown_reserve_microcny": null,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": null
+            },
+            "RL": {
+              "n": 30,
+              "input_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 9449.366666666667
+              },
+              "output_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 3.6666666666666665
+              },
+              "reasoning_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 3.6666666666666665
+              },
+              "known_cost_per_question_cny": 0.018942733333333333,
+              "known_cost_microcny": 568282,
+              "unknown_reserve_microcny": null,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.006366800000000001,
+                "gain_points": 13.333333333333341,
+                "signed_ratio": 0.0004775099999999998,
+                "cny_per_point_gained": 0.0004775099999999998,
+                "interpretation": "每提高1分"
+              }
+            },
+            "TH": {
+              "n": 30,
+              "input_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 6264.166666666667
+              },
+              "output_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 2450.5666666666666
+              },
+              "reasoning_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 2443.9666666666667
+              },
+              "answer_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 6.6
+              },
+              "known_cost_per_question_cny": 0.04193513333333333,
+              "known_cost_microcny": 1258054,
+              "unknown_reserve_microcny": 2133294,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.029359200000000002,
+                "gain_points": -2.3333333333333317,
+                "signed_ratio": -0.012582514285714295,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "THL": {
+              "n": 30,
+              "input_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 9447.366666666667
+              },
+              "output_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 4851.433333333333
+              },
+              "reasoning_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 4828.933333333333
+              },
+              "answer_tokens": {
+                "n": 30,
+                "known_n": 30,
+                "mean": 22.5
+              },
+              "known_cost_per_question_cny": 0.07711193333333333,
+              "known_cost_microcny": 2313358,
+              "unknown_reserve_microcny": 3229710,
+              "unparseable": 2,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.064536,
+                "gain_points": 8.333333333333337,
+                "signed_ratio": 0.0077443199999999955,
+                "cny_per_point_gained": 0.0077443199999999955,
+                "interpretation": "每提高1分"
+              }
+            }
+          }
+        },
+        "room_size_estimation": {
+          "n": 14,
+          "scenes": 14,
+          "means": {
+            "R_G32": 0.4785714285714286,
+            "RL": 0.4857142857142857,
+            "TH": 0.5642857142857143,
+            "THL": 0.5714285714285714
+          },
+          "comparisons": {
+            "TH - R_G32": {
+              "n": 14,
+              "scenes": 14,
+              "difference": 0.08571428571428573,
+              "ci95": [
+                -0.09999999999999999,
+                0.2714285714285714
+              ],
+              "scene_ci95": [
+                -0.07857142857142858,
+                0.27142857142857146
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.11376200000000002,
+                "gain_points": 8.571428571428573,
+                "signed_ratio": 0.013272233333333333,
+                "cny_per_point_gained": 0.013272233333333333,
+                "interpretation": "每提高1分"
+              }
+            },
+            "THL - TH": {
+              "n": 14,
+              "scenes": 14,
+              "difference": 0.007142857142857141,
+              "ci95": [
+                -0.12142857142857144,
+                0.15
+              ],
+              "scene_ci95": [
+                -0.1142857142857143,
+                0.14285714285714285
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.025748999999999994,
+                "gain_points": 0.7142857142857141,
+                "signed_ratio": 0.0360486,
+                "cny_per_point_gained": 0.0360486,
+                "interpretation": "每提高1分"
+              }
+            },
+            "THL - R_G32": {
+              "n": 14,
+              "scenes": 14,
+              "difference": 0.09285714285714285,
+              "ci95": [
+                -0.0642857142857143,
+                0.2642857142857143
+              ],
+              "scene_ci95": [
+                -0.057142857142857155,
+                0.2785714285714285
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.139511,
+                "gain_points": 9.285714285714285,
+                "signed_ratio": 0.01502426153846154,
+                "cny_per_point_gained": 0.01502426153846154,
+                "interpretation": "每提高1分"
+              }
+            },
+            "list_x_thinking": {
+              "n": 14,
+              "scenes": 14,
+              "difference": -7.93016446160826e-18,
+              "ci95": [
+                -0.13571428571428573,
+                0.15714285714285717
+              ],
+              "scene_ci95": [
+                -0.1357142857142857,
+                0.14999999999999997
+              ],
+              "passes": null
+            }
+          },
+          "resources": {
+            "R_G32": {
+              "n": 14,
+              "input_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 6268
+              },
+              "output_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 4.857142857142857
+              },
+              "reasoning_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 4.857142857142857
+              },
+              "known_cost_per_question_cny": 0.012594285714285714,
+              "known_cost_microcny": 176320,
+              "unknown_reserve_microcny": null,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": null
+            },
+            "RL": {
+              "n": 14,
+              "input_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 9480.357142857143
+              },
+              "output_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 4.857142857142857
+              },
+              "reasoning_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 4.857142857142857
+              },
+              "known_cost_per_question_cny": 0.019019,
+              "known_cost_microcny": 266266,
+              "unknown_reserve_microcny": null,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.006424714285714287,
+                "gain_points": 0.7142857142857117,
+                "signed_ratio": 0.008994600000000033,
+                "cny_per_point_gained": 0.008994600000000033,
+                "interpretation": "每提高1分"
+              }
+            },
+            "TH": {
+              "n": 14,
+              "input_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 6266
+              },
+              "output_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 9485.357142857143
+              },
+              "reasoning_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 9477.5
+              },
+              "answer_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 7.857142857142857
+              },
+              "known_cost_per_question_cny": 0.12635628571428573,
+              "known_cost_microcny": 1768988,
+              "unknown_reserve_microcny": 0,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.11376200000000002,
+                "gain_points": 8.57142857142857,
+                "signed_ratio": 0.013272233333333338,
+                "cny_per_point_gained": 0.013272233333333338,
+                "interpretation": "每提高1分"
+              }
+            },
+            "THL": {
+              "n": 14,
+              "input_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 9478.357142857143
+              },
+              "output_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 11095.714285714286
+              },
+              "reasoning_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 11088.42857142857
+              },
+              "answer_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 7.285714285714286
+              },
+              "known_cost_per_question_cny": 0.15210528571428572,
+              "known_cost_microcny": 2129474,
+              "unknown_reserve_microcny": 0,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.139511,
+                "gain_points": 9.285714285714281,
+                "signed_ratio": 0.015024261538461545,
+                "cny_per_point_gained": 0.015024261538461545,
+                "interpretation": "每提高1分"
+              }
+            }
+          }
+        },
+        "object_counting": {
+          "n": 21,
+          "scenes": 13,
+          "means": {
+            "R_G32": 0.9285714285714286,
+            "RL": 0.43333333333333335,
+            "TH": 0.5428571428571428,
+            "THL": 0.44285714285714284
+          },
+          "comparisons": {
+            "TH - R_G32": {
+              "n": 21,
+              "scenes": 13,
+              "difference": -0.3857142857142858,
+              "ci95": [
+                -0.6000000000000001,
+                -0.17142857142857143
+              ],
+              "scene_ci95": [
+                -0.6600000000000001,
+                -0.15000000000000002
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.05236514285714286,
+                "gain_points": -38.57142857142858,
+                "signed_ratio": -0.0013576148148148146,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "THL - TH": {
+              "n": 21,
+              "scenes": 13,
+              "difference": -0.1,
+              "ci95": [
+                -0.23333333333333334,
+                -0.004761904761904762
+              ],
+              "scene_ci95": [
+                -0.22779761904761908,
+                -0.005555555555555556
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.027242666666666665,
+                "gain_points": -10.0,
+                "signed_ratio": -0.0027242666666666667,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "THL - R_G32": {
+              "n": 21,
+              "scenes": 13,
+              "difference": -0.48571428571428577,
+              "ci95": [
+                -0.6763095238095238,
+                -0.29952380952381
+              ],
+              "scene_ci95": [
+                -0.7470588235294118,
+                -0.27497685185185183
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.07960780952380953,
+                "gain_points": -48.57142857142858,
+                "signed_ratio": -0.00163898431372549,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "list_x_thinking": {
+              "n": 21,
+              "scenes": 13,
+              "difference": 0.3952380952380953,
+              "ci95": [
+                0.1713095238095238,
+                0.6238095238095238
+              ],
+              "scene_ci95": [
+                0.2,
+                0.6000000000000001
+              ],
+              "passes": null
+            }
+          },
+          "resources": {
+            "R_G32": {
+              "n": 21,
+              "input_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 6251.047619047619
+              },
+              "output_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 2
+              },
+              "reasoning_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 2
+              },
+              "known_cost_per_question_cny": 0.012526095238095239,
+              "known_cost_microcny": 263048,
+              "unknown_reserve_microcny": null,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": null
+            },
+            "RL": {
+              "n": 21,
+              "input_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 9635.52380952381
+              },
+              "output_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 2
+              },
+              "reasoning_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 2
+              },
+              "known_cost_per_question_cny": 0.019295047619047618,
+              "known_cost_microcny": 405196,
+              "unknown_reserve_microcny": null,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.006768952380952379,
+                "gain_points": -49.523809523809526,
+                "signed_ratio": -0.0001366807692307692,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "TH": {
+              "n": 21,
+              "input_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 6249.047619047619
+              },
+              "output_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 4366.0952380952385
+              },
+              "reasoning_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 4361.333333333333
+              },
+              "answer_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 4.761904761904762
+              },
+              "known_cost_per_question_cny": 0.0648912380952381,
+              "known_cost_microcny": 1362716,
+              "unknown_reserve_microcny": 0,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.05236514285714286,
+                "gain_points": -38.57142857142858,
+                "signed_ratio": -0.0013576148148148146,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "THL": {
+              "n": 21,
+              "input_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 9633.52380952381
+              },
+              "output_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 6072.238095238095
+              },
+              "reasoning_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 6060.952380952381
+              },
+              "answer_tokens": {
+                "n": 21,
+                "known_n": 21,
+                "mean": 11.285714285714286
+              },
+              "known_cost_per_question_cny": 0.09213390476190476,
+              "known_cost_microcny": 1934812,
+              "unknown_reserve_microcny": 2154752,
+              "unparseable": 1,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.07960780952380953,
+                "gain_points": -48.57142857142858,
+                "signed_ratio": -0.00163898431372549,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            }
+          }
+        },
+        "all": {
+          "n": 100,
+          "scenes": 38,
+          "means": {
+            "R_G32": 0.61,
+            "RL": 0.539,
+            "TH": 0.553,
+            "THL": 0.579
+          },
+          "comparisons": {
+            "TH - R_G32": {
+              "n": 100,
+              "scenes": 38,
+              "difference": -0.05700000000000001,
+              "ci95": [
+                -0.13605,
+                0.025000000000000005
+              ],
+              "scene_ci95": [
+                -0.141725,
+                0.019863811445341127
+              ],
+              "passes": false,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.06284468,
+                "gain_points": -5.700000000000001,
+                "signed_ratio": -0.011025382456140348,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "THL - TH": {
+              "n": 100,
+              "scenes": 38,
+              "difference": 0.026000000000000002,
+              "ci95": [
+                -0.037000000000000005,
+                0.096
+              ],
+              "scene_ci95": [
+                -0.03370574162679425,
+                0.08257751937984498
+              ],
+              "passes": false,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.04921996000000001,
+                "gain_points": 2.6,
+                "signed_ratio": 0.01893075384615385,
+                "cny_per_point_gained": 0.01893075384615385,
+                "interpretation": "每提高1分"
+              }
+            },
+            "THL - R_G32": {
+              "n": 100,
+              "scenes": 38,
+              "difference": -0.031000000000000007,
+              "ci95": [
+                -0.12200000000000001,
+                0.06102499999999999
+              ],
+              "scene_ci95": [
+                -0.11682597630173563,
+                0.060252203153988854
+              ],
+              "passes": false,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.11206464000000001,
+                "gain_points": -3.1000000000000005,
+                "signed_ratio": -0.036149883870967736,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "list_x_thinking": {
+              "n": 100,
+              "scenes": 38,
+              "difference": 0.09700000000000002,
+              "ci95": [
+                0.008975000000000002,
+                0.188
+              ],
+              "scene_ci95": [
+                0.013481118962122108,
+                0.18222977346278316
+              ],
+              "passes": true
+            }
+          },
+          "resources": {
+            "R_G32": {
+              "n": 100,
+              "input_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 6262.93
+              },
+              "output_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 3.59
+              },
+              "reasoning_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 3.59
+              },
+              "known_cost_per_question_cny": 0.01256894,
+              "known_cost_microcny": 1256894,
+              "unknown_reserve_microcny": null,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": null
+            },
+            "RL": {
+              "n": 100,
+              "input_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 9529.05
+              },
+              "output_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 3.6
+              },
+              "reasoning_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 3.6
+              },
+              "known_cost_per_question_cny": 0.0191013,
+              "known_cost_microcny": 1910130,
+              "unknown_reserve_microcny": null,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.006532360000000001,
+                "gain_points": -7.099999999999995,
+                "signed_ratio": -0.0009200507042253529,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "TH": {
+              "n": 100,
+              "input_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 6260.93
+              },
+              "output_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 5240.98
+              },
+              "reasoning_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 5232.34
+              },
+              "answer_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 8.64
+              },
+              "known_cost_per_question_cny": 0.07541362,
+              "known_cost_microcny": 7541362,
+              "unknown_reserve_microcny": 3199962,
+              "unparseable": 2,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.06284468,
+                "gain_points": -5.699999999999994,
+                "signed_ratio": -0.011025382456140362,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "THL": {
+              "n": 100,
+              "input_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 9527.05
+              },
+              "output_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 8798.29
+              },
+              "reasoning_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 8777.35
+              },
+              "answer_tokens": {
+                "n": 100,
+                "known_n": 100,
+                "mean": 20.94
+              },
+              "known_cost_per_question_cny": 0.12463358000000001,
+              "known_cost_microcny": 12463358,
+              "unknown_reserve_microcny": 8615078,
+              "unparseable": 6,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.11206464000000001,
+                "gain_points": -3.1000000000000028,
+                "signed_ratio": -0.036149883870967715,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            }
+          }
+        }
+      }
+    },
+    "uniform265": {
+      "question_ids": [
+        4798,
+        3395,
+        3792,
+        4402,
+        4805,
+        3352,
+        3778,
+        4435,
+        4631,
+        3556,
+        3799,
+        4511,
+        4722,
+        3563,
+        3769,
+        4399,
+        4852,
+        3309,
+        3794,
+        4481,
+        3213,
+        3378,
+        4642,
+        3444,
+        3340,
+        4797,
+        4845,
+        4843,
+        3312,
+        4672,
+        3393,
+        3410,
+        3526,
+        4742,
+        3509,
+        3362,
+        3406,
+        3328,
+        4513,
+        4605,
+        4540,
+        3334,
+        3833,
+        4954,
+        3494,
+        3768,
+        3551,
+        3317,
+        3560,
+        4434,
+        4674,
+        4848,
+        3773,
+        3404,
+        4407,
+        4604,
+        4442,
+        4396,
+        3394,
+        3402,
+        3241,
+        4401,
+        4632,
+        3289,
+        4781,
+        4648,
+        4810,
+        4811,
+        3331,
+        3229,
+        4449,
+        4510,
+        3288,
+        3293,
+        4812,
+        4650,
+        4568,
+        4451,
+        3259,
+        4685,
+        4628,
+        4495,
+        4760,
+        4806,
+        3553,
+        4885,
+        4386,
+        3557,
+        3284,
+        4479,
+        4891,
+        4497,
+        4425,
+        4436,
+        3224,
+        3767,
+        4756,
+        3236,
+        3355,
+        4895,
+        4887,
+        3502,
+        3814,
+        4894,
+        4699,
+        4695,
+        4447,
+        3497,
+        4730,
+        3405,
+        4486,
+        4496,
+        3228,
+        4691,
+        4708,
+        4762,
+        3239,
+        3230,
+        3379,
+        4736,
+        3262,
+        4467,
+        3287,
+        4737,
+        4395,
+        3295,
+        3525,
+        3220,
+        4692,
+        4839,
+        3809,
+        3325,
+        4735,
+        3443,
+        4651,
+        3242,
+        3446,
+        3324,
+        4908,
+        3332,
+        3562,
+        4398,
+        3503,
+        3488,
+        4802,
+        3400,
+        3385,
+        4439,
+        4949,
+        4952,
+        3396,
+        3409,
+        3561,
+        4626,
+        3232,
+        3310,
+        3294,
+        3263,
+        3247,
+        4422,
+        4841,
+        3231,
+        4470,
+        4644,
+        3337,
+        4539,
+        4640,
+        4480,
+        4616,
+        4955,
+        4627,
+        4706,
+        3440,
+        4494,
+        4519,
+        4799,
+        4717,
+        4453,
+        4958,
+        4696,
+        3290,
+        3441,
+        4709,
+        4889,
+        3285,
+        4427,
+        4901,
+        3487,
+        3261,
+        4694,
+        4394,
+        4455,
+        3305,
+        3397,
+        3383,
+        4478,
+        3338,
+        3245,
+        3490,
+        3399,
+        3493,
+        4432,
+        4893,
+        3212,
+        4536,
+        4630,
+        4671,
+        3564,
+        4682,
+        3264,
+        3222,
+        4458,
+        3244,
+        4902,
+        4443,
+        4390,
+        4888,
+        4459,
+        3363,
+        4542,
+        4512,
+        3451,
+        3836,
+        3504,
+        4787,
+        4468,
+        4410,
+        3491,
+        4643,
+        3258,
+        4686,
+        3283,
+        3447,
+        3306,
+        4507,
+        4757,
+        4670,
+        4450,
+        3401,
+        4740,
+        4518,
+        3280,
+        4701,
+        4847,
+        3439,
+        3303,
+        4437,
+        3381,
+        4884,
+        4493,
+        3506,
+        4423,
+        3445,
+        4796,
+        4732,
+        3763,
+        4426,
+        4438,
+        3403,
+        3235,
+        3779,
+        4851,
+        4704,
+        3559,
+        4803
+      ],
+      "conditions": [
+        "R_G32",
+        "U32",
+        "U64"
+      ],
+      "by_task": {
+        "object_abs_distance": {
+          "n": 83,
+          "scenes": 34,
+          "means": {
+            "R_G32": 0.46265060240963857,
+            "U32": 0.4650602409638554,
+            "U64": 0.4650602409638554
+          },
+          "comparisons": {
+            "U32 - R_G32": {
+              "n": 83,
+              "scenes": 34,
+              "difference": 0.0024096385542168655,
+              "ci95": [
+                -0.03493975903614458,
+                0.038554216867469876
+              ],
+              "scene_ci95": [
+                -0.023378627545294215,
+                0.03125188253012048
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": -7.228915662651353e-07,
+                "gain_points": 0.24096385542168655,
+                "signed_ratio": -3.000000000000314e-06,
+                "cny_per_point_gained": -3.000000000000314e-06,
+                "interpretation": "省钱且提分"
+              }
+            },
+            "U64 - U32": {
+              "n": 83,
+              "scenes": 34,
+              "difference": 4.0128543058740596e-18,
+              "ci95": [
+                -0.04457831325301205,
+                0.04460843373493972
+              ],
+              "scene_ci95": [
+                -0.037353162650602414,
+                0.040976344401998224
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.012415999999999998,
+                "gain_points": 4.0128543058740594e-16,
+                "signed_ratio": null,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            }
+          },
+          "resources": {
+            "R_G32": {
+              "n": 83,
+              "input_tokens": {
+                "n": 83,
+                "known_n": 83,
+                "mean": 6265.240963855422
+              },
+              "output_tokens": {
+                "n": 83,
+                "known_n": 83,
+                "mean": 4.0602409638554215
+              },
+              "reasoning_tokens": {
+                "n": 83,
+                "known_n": 83,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 83,
+                "known_n": 83,
+                "mean": 4.0602409638554215
+              },
+              "known_cost_per_question_cny": 0.012579204819277108,
+              "known_cost_microcny": 1044074,
+              "unknown_reserve_microcny": null,
+              "unparseable": 1,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": null
+            },
+            "U32": {
+              "n": 83,
+              "input_tokens": {
+                "n": 83,
+                "known_n": 83,
+                "mean": 6265.240963855422
+              },
+              "output_tokens": {
+                "n": 83,
+                "known_n": 83,
+                "mean": 4
+              },
+              "reasoning_tokens": {
+                "n": 83,
+                "known_n": 83,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 83,
+                "known_n": 83,
+                "mean": 4
+              },
+              "known_cost_per_question_cny": 0.012578481927710843,
+              "known_cost_microcny": 1044014,
+              "unknown_reserve_microcny": 112598,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": -7.228915662651353e-07,
+                "gain_points": 0.24096385542168308,
+                "signed_ratio": -3.000000000000357e-06,
+                "cny_per_point_gained": -3.000000000000357e-06,
+                "interpretation": "省钱且提分"
+              }
+            },
+            "U64": {
+              "n": 83,
+              "input_tokens": {
+                "n": 83,
+                "known_n": 83,
+                "mean": 12473.240963855422
+              },
+              "output_tokens": {
+                "n": 83,
+                "known_n": 83,
+                "mean": 4
+              },
+              "reasoning_tokens": {
+                "n": 83,
+                "known_n": 83,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 83,
+                "known_n": 83,
+                "mean": 4
+              },
+              "known_cost_per_question_cny": 0.02499448192771084,
+              "known_cost_microcny": 2074542,
+              "unknown_reserve_microcny": 1182076,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.012415277108433733,
+                "gain_points": 0.24096385542168308,
+                "signed_ratio": 0.051523400000000774,
+                "cny_per_point_gained": 0.051523400000000774,
+                "interpretation": "每提高1分"
+              }
+            }
+          }
+        },
+        "object_size_estimation": {
+          "n": 108,
+          "scenes": 41,
+          "means": {
+            "R_G32": 0.7648148148148148,
+            "U32": 0.7435185185185186,
+            "U64": 0.7546296296296297
+          },
+          "comparisons": {
+            "U32 - R_G32": {
+              "n": 108,
+              "scenes": 41,
+              "difference": -0.021296296296296296,
+              "ci95": [
+                -0.06203703703703703,
+                0.012060185185185169
+              ],
+              "scene_ci95": [
+                -0.06731944444444445,
+                0.0169772415084915
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 1.1111111111045124e-07,
+                "gain_points": -2.1296296296296298,
+                "signed_ratio": -5.217391304316841e-08,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "U64 - U32": {
+              "n": 108,
+              "scenes": 41,
+              "difference": 0.011111111111111108,
+              "ci95": [
+                -0.022245370370370374,
+                0.041666666666666664
+              ],
+              "scene_ci95": [
+                -0.019298744019138756,
+                0.04630910165484632
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.011953222222222223,
+                "gain_points": 1.1111111111111107,
+                "signed_ratio": 0.010757900000000004,
+                "cny_per_point_gained": 0.010757900000000004,
+                "interpretation": "每提高1分"
+              }
+            }
+          },
+          "resources": {
+            "R_G32": {
+              "n": 108,
+              "input_tokens": {
+                "n": 108,
+                "known_n": 108,
+                "mean": 6266.083333333333
+              },
+              "output_tokens": {
+                "n": 108,
+                "known_n": 108,
+                "mean": 3.611111111111111
+              },
+              "reasoning_tokens": {
+                "n": 108,
+                "known_n": 108,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 108,
+                "known_n": 108,
+                "mean": 3.611111111111111
+              },
+              "known_cost_per_question_cny": 0.0125755,
+              "known_cost_microcny": 1358154,
+              "unknown_reserve_microcny": null,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": null
+            },
+            "U32": {
+              "n": 108,
+              "input_tokens": {
+                "n": 108,
+                "known_n": 108,
+                "mean": 6266.083333333333
+              },
+              "output_tokens": {
+                "n": 108,
+                "known_n": 108,
+                "mean": 3.6203703703703702
+              },
+              "reasoning_tokens": {
+                "n": 108,
+                "known_n": 108,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 108,
+                "known_n": 108,
+                "mean": 3.6203703703703702
+              },
+              "known_cost_per_question_cny": 0.01257561111111111,
+              "known_cost_microcny": 1358166,
+              "unknown_reserve_microcny": 225130,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 1.1111111111045124e-07,
+                "gain_points": -2.1296296296296258,
+                "signed_ratio": -5.217391304316851e-08,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "U64": {
+              "n": 108,
+              "input_tokens": {
+                "n": 108,
+                "known_n": 106,
+                "mean": 12474.084905660377
+              },
+              "output_tokens": {
+                "n": 108,
+                "known_n": 106,
+                "mean": 3.6226415094339623
+              },
+              "reasoning_tokens": {
+                "n": 108,
+                "known_n": 106,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 108,
+                "known_n": 106,
+                "mean": 3.6226415094339623
+              },
+              "known_cost_per_question_cny": 0.024528833333333333,
+              "known_cost_microcny": 2649114,
+              "unknown_reserve_microcny": 1112348,
+              "unparseable": 2,
+              "truncated": 0,
+              "unknown_finish_reason": 2,
+              "transport_failures": 2,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.011953333333333333,
+                "gain_points": -1.0185185185185186,
+                "signed_ratio": -0.011735999999999998,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            }
+          }
+        },
+        "room_size_estimation": {
+          "n": 14,
+          "scenes": 14,
+          "means": {
+            "R_G32": 0.4785714285714286,
+            "U32": 0.5071428571428571,
+            "U64": 0.5714285714285714
+          },
+          "comparisons": {
+            "U32 - R_G32": {
+              "n": 14,
+              "scenes": 14,
+              "difference": 0.028571428571428574,
+              "ci95": [
+                -0.028571428571428564,
+                0.09999999999999999
+              ],
+              "scene_ci95": [
+                -0.028571428571428564,
+                0.09999999999999999
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.0,
+                "gain_points": 2.857142857142857,
+                "signed_ratio": 0.0,
+                "cny_per_point_gained": 0.0,
+                "interpretation": "每提高1分"
+              }
+            },
+            "U64 - U32": {
+              "n": 14,
+              "scenes": 14,
+              "difference": 0.0642857142857143,
+              "ci95": [
+                0.0,
+                0.14285714285714285
+              ],
+              "scene_ci95": [
+                0.0,
+                0.135892857142857
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.012416,
+                "gain_points": 6.42857142857143,
+                "signed_ratio": 0.0019313777777777775,
+                "cny_per_point_gained": 0.0019313777777777775,
+                "interpretation": "每提高1分"
+              }
+            }
+          },
+          "resources": {
+            "R_G32": {
+              "n": 14,
+              "input_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 6268
+              },
+              "output_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 4.857142857142857
+              },
+              "reasoning_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 4.857142857142857
+              },
+              "known_cost_per_question_cny": 0.012594285714285714,
+              "known_cost_microcny": 176320,
+              "unknown_reserve_microcny": null,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": null
+            },
+            "U32": {
+              "n": 14,
+              "input_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 6268
+              },
+              "output_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 4.857142857142857
+              },
+              "reasoning_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 4.857142857142857
+              },
+              "known_cost_per_question_cny": 0.012594285714285714,
+              "known_cost_microcny": 176320,
+              "unknown_reserve_microcny": 75088,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.0,
+                "gain_points": 2.8571428571428523,
+                "signed_ratio": 0.0,
+                "cny_per_point_gained": 0.0,
+                "interpretation": "每提高1分"
+              }
+            },
+            "U64": {
+              "n": 14,
+              "input_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 12476
+              },
+              "output_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 4.857142857142857
+              },
+              "reasoning_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 14,
+                "known_n": 14,
+                "mean": 4.857142857142857
+              },
+              "known_cost_per_question_cny": 0.025010285714285714,
+              "known_cost_microcny": 350144,
+              "unknown_reserve_microcny": 139088,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.012416,
+                "gain_points": 9.285714285714281,
+                "signed_ratio": 0.0013371076923076929,
+                "cny_per_point_gained": 0.0013371076923076929,
+                "interpretation": "每提高1分"
+              }
+            }
+          }
+        },
+        "object_counting": {
+          "n": 60,
+          "scenes": 28,
+          "means": {
+            "R_G32": 0.835,
+            "U32": 0.7683333333333333,
+            "U64": 0.77
+          },
+          "comparisons": {
+            "U32 - R_G32": {
+              "n": 60,
+              "scenes": 28,
+              "difference": -0.06666666666666667,
+              "ci95": [
+                -0.13833333333333334,
+                -0.001666666666666668
+              ],
+              "scene_ci95": [
+                -0.13619452887537994,
+                -0.006751678925487714
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.0,
+                "gain_points": -6.666666666666667,
+                "signed_ratio": -0.0,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "U64 - U32": {
+              "n": 60,
+              "scenes": 28,
+              "difference": 0.0016666666666666663,
+              "ci95": [
+                -0.06166666666666666,
+                0.06337499999999996
+              ],
+              "scene_ci95": [
+                -0.05626041666666667,
+                0.0639462350652959
+              ],
+              "passes": null,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.012416,
+                "gain_points": 0.16666666666666663,
+                "signed_ratio": 0.07449600000000002,
+                "cny_per_point_gained": 0.07449600000000002,
+                "interpretation": "每提高1分"
+              }
+            }
+          },
+          "resources": {
+            "R_G32": {
+              "n": 60,
+              "input_tokens": {
+                "n": 60,
+                "known_n": 60,
+                "mean": 6251.166666666667
+              },
+              "output_tokens": {
+                "n": 60,
+                "known_n": 60,
+                "mean": 2
+              },
+              "reasoning_tokens": {
+                "n": 60,
+                "known_n": 60,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 60,
+                "known_n": 60,
+                "mean": 2
+              },
+              "known_cost_per_question_cny": 0.012526333333333334,
+              "known_cost_microcny": 751580,
+              "unknown_reserve_microcny": null,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": null
+            },
+            "U32": {
+              "n": 60,
+              "input_tokens": {
+                "n": 60,
+                "known_n": 60,
+                "mean": 6251.166666666667
+              },
+              "output_tokens": {
+                "n": 60,
+                "known_n": 60,
+                "mean": 2
+              },
+              "reasoning_tokens": {
+                "n": 60,
+                "known_n": 60,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 60,
+                "known_n": 60,
+                "mean": 2
+              },
+              "known_cost_per_question_cny": 0.012526333333333334,
+              "known_cost_microcny": 751580,
+              "unknown_reserve_microcny": 112130,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.0,
+                "gain_points": -6.666666666666665,
+                "signed_ratio": -0.0,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "U64": {
+              "n": 60,
+              "input_tokens": {
+                "n": 60,
+                "known_n": 60,
+                "mean": 12459.166666666666
+              },
+              "output_tokens": {
+                "n": 60,
+                "known_n": 60,
+                "mean": 2
+              },
+              "reasoning_tokens": {
+                "n": 60,
+                "known_n": 60,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 60,
+                "known_n": 60,
+                "mean": 2
+              },
+              "known_cost_per_question_cny": 0.024942333333333334,
+              "known_cost_microcny": 1496540,
+              "unknown_reserve_microcny": 624386,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.012416,
+                "gain_points": -6.499999999999995,
+                "signed_ratio": -0.0019101538461538477,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            }
+          }
+        },
+        "all": {
+          "n": 265,
+          "scenes": 45,
+          "means": {
+            "R_G32": 0.6709433962264151,
+            "U32": 0.649433962264151,
+            "U64": 0.6577358490566038
+          },
+          "comparisons": {
+            "U32 - R_G32": {
+              "n": 265,
+              "scenes": 45,
+              "difference": -0.021509433962264155,
+              "ci95": [
+                -0.045283018867924525,
+                0.0030283018867924426
+              ],
+              "scene_ci95": [
+                -0.0521367511992512,
+                0.002413091857877368
+              ],
+              "passes": false,
+              "cost_effectiveness": {
+                "cost_difference_cny": -1.811320754722262e-07,
+                "gain_points": -2.1509433962264155,
+                "signed_ratio": 8.421052631603498e-08,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "U64 - U32": {
+              "n": 265,
+              "scenes": 45,
+              "difference": 0.008301886792452827,
+              "ci95": [
+                -0.016235849056603774,
+                0.03358490566037736
+              ],
+              "scene_ci95": [
+                -0.016279500430663223,
+                0.0333366935483871
+              ],
+              "passes": false,
+              "cost_effectiveness": {
+                "cost_difference_cny": 0.012227396226415095,
+                "gain_points": 0.8301886792452827,
+                "signed_ratio": 0.014728454545454552,
+                "cny_per_point_gained": 0.014728454545454552,
+                "interpretation": "每提高1分"
+              }
+            }
+          },
+          "resources": {
+            "R_G32": {
+              "n": 265,
+              "input_tokens": {
+                "n": 265,
+                "known_n": 265,
+                "mean": 6262.543396226415
+              },
+              "output_tokens": {
+                "n": 265,
+                "known_n": 265,
+                "mean": 3.452830188679245
+              },
+              "reasoning_tokens": {
+                "n": 265,
+                "known_n": 265,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 265,
+                "known_n": 265,
+                "mean": 3.452830188679245
+              },
+              "known_cost_per_question_cny": 0.012566520754716981,
+              "known_cost_microcny": 3330128,
+              "unknown_reserve_microcny": null,
+              "unparseable": 1,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": true,
+              "cost_vs_R_G32": null
+            },
+            "U32": {
+              "n": 265,
+              "input_tokens": {
+                "n": 265,
+                "known_n": 265,
+                "mean": 6262.543396226415
+              },
+              "output_tokens": {
+                "n": 265,
+                "known_n": 265,
+                "mean": 3.4377358490566037
+              },
+              "reasoning_tokens": {
+                "n": 265,
+                "known_n": 265,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 265,
+                "known_n": 265,
+                "mean": 3.4377358490566037
+              },
+              "known_cost_per_question_cny": 0.012566339622641509,
+              "known_cost_microcny": 3330080,
+              "unknown_reserve_microcny": 524946,
+              "unparseable": 0,
+              "truncated": 0,
+              "unknown_finish_reason": 0,
+              "transport_failures": 0,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": -1.811320754722262e-07,
+                "gain_points": -2.1509433962264124,
+                "signed_ratio": 8.42105263160351e-08,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            },
+            "U64": {
+              "n": 265,
+              "input_tokens": {
+                "n": 265,
+                "known_n": 263,
+                "mean": 12470.517110266159
+              },
+              "output_tokens": {
+                "n": 265,
+                "known_n": 263,
+                "mean": 3.4372623574144487
+              },
+              "reasoning_tokens": {
+                "n": 265,
+                "known_n": 263,
+                "mean": 0
+              },
+              "answer_tokens": {
+                "n": 265,
+                "known_n": 263,
+                "mean": 3.4372623574144487
+              },
+              "known_cost_per_question_cny": 0.024793735849056604,
+              "known_cost_microcny": 6570340,
+              "unknown_reserve_microcny": 3057898,
+              "unparseable": 2,
+              "truncated": 0,
+              "unknown_finish_reason": 2,
+              "transport_failures": 2,
+              "historical": false,
+              "cost_vs_R_G32": {
+                "cost_difference_cny": 0.012227215094339623,
+                "gain_points": -1.3207547169811318,
+                "signed_ratio": -0.009257748571428573,
+                "cny_per_point_gained": null,
+                "interpretation": "无提升"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "budget": {
+    "updated_at": "2026-11-14T22:39:13.238721+00:00",
+    "budget_cny": 50,
+    "reserved_cny": 45.303024,
+    "budget_exposure_cny": 45.303024,
+    "original_cumulative_reservation_cny": 257.938122,
+    "known_settled_cny": 29.90514,
+    "uncertain_reserve_cny": 15.397884,
+    "uncertain_includes_inflight": true,
+    "completed_uncertain_reserve_cny": 15.397884,
+    "inflight_worst_case_cny": 0.0,
+    "inflight_attempts": 0,
+    "attempts_started": 797,
+    "stop_reason": null,
+    "prices": {
+      "input_cny_per_million": 2,
+      "output_cny_per_million": 12,
+      "input_tier_max": 256000
+    },
+    "model": "qwen3.6-plus-2026-04-02",
+    "cost_note": "completion_tokens already includes reasoning; no double billing"
+  },
+  "bootstrap_reps": 1000,
+  "seed": 0,
+  "mra_raw_scale": "0-1, report multiplied by 100",
+  "official_scoring_commit": "51e089c3ae69b9435e9489058610f5b3964c56a8",
+  "amended_freeze_sha256": "da2d992720f8f2b13ca4e3194d4da51e81f5bd111aa7d400272aa939292d1f4a",
+  "budget_freeze_sha256": "4394c87d467c6ec98e9d00aea65439c87c9a1cece018a1cf48909400cea7b344",
+  "closed_run_sha256": "270b98986a7a3fd92c4bff23e98e198c549926f302829b688da0b4403d7193ae"
+}
