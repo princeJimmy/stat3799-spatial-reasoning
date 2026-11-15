@@ -1,0 +1,58 @@
+{
+  "passed": false,
+  "stop_reasons": [
+    "parse_gate",
+    "price_gate"
+  ],
+  "received": 10,
+  "invalid_or_truncated": 7,
+  "parse_failure_rate": 0.7,
+  "invalid_cells": [
+    "development_kimi_R_scene0149_00_3836",
+    "development_kimi_R_scene0643_00_3779",
+    "development_kimi_R_scene0196_00_3526",
+    "development_kimi_R_scene0701_00_3362",
+    "development_kimi_R_scene0338_00_3228",
+    "development_kimi_R_scene0648_00_3294",
+    "development_kimi_RL_scene0500_00_3399"
+  ],
+  "terminal_transport_failures": 0,
+  "terminal_transport_cells": [],
+  "arms": {
+    "R": {
+      "pilot_cells": 6,
+      "with_usage": 6,
+      "mean_cost_cny": 0.036089166666666665,
+      "mean_input_tokens": 8725.666666666666,
+      "mean_output_tokens": 56.5
+    },
+    "RL": {
+      "pilot_cells": 4,
+      "with_usage": 4,
+      "mean_cost_cny": 0.048613500000000004,
+      "mean_input_tokens": 11583.75,
+      "mean_output_tokens": 108.5
+    }
+  },
+  "remaining_calibration_cells": {
+    "R": 116,
+    "RL": 104
+  },
+  "holdout_baselines": 386,
+  "holdout_lists_if_enabled": 145,
+  "total_cny_if_lists_disabled": 25.03854966666667,
+  "total_cny_if_lists_enabled": 32.08750716666667,
+  "price_threshold_cny": 26,
+  "parse_stop_above": 0.05,
+  "transport_stop_above": 2,
+  "expenses": {
+    "known_cny": 0.447228,
+    "unknown_reserve_cny": 1.418756,
+    "exposure_cny": 1.865984,
+    "budget_cny": 30,
+    "attempts": 21,
+    "automatic_retries": 10,
+    "known_input_tokens": 98689,
+    "known_output_tokens": 773
+  }
+}

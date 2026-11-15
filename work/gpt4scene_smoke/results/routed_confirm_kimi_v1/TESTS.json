@@ -1,0 +1,698 @@
+{
+  "all_passed": true,
+  "module_count": 80,
+  "counts": {
+    "passed": 679
+  },
+  "invocation": "One isolated pytest subprocess per work/gpt4scene_smoke/test_*.py, -B -q -p no:cacheprovider. Network, real project writes and Python reads of actual VSI annotations/holdout scores blocked.",
+  "regression_guard_sha256": "3b6284249c8b22edab750f926167e58916aaed6af07e0fafd82392fe55e6a8e9",
+  "modules": [
+    {
+      "file": "test_analysis_v2_analysis.py",
+      "exit": 0,
+      "counts": {
+        "passed": 8
+      },
+      "log_sha256": "e1ada3e5088983c4cf03dedf0bc061f939a92bee8c38a0dffad1b399a3b59c2c"
+    },
+    {
+      "file": "test_analysis_v2_experiment.py",
+      "exit": 0,
+      "counts": {
+        "passed": 15
+      },
+      "log_sha256": "6186135064cb4b8d0a7a51d2565e57144d7c2e86efdecd401c8de8184a2ece95"
+    },
+    {
+      "file": "test_analysis_v2_resume_budget40.py",
+      "exit": 0,
+      "counts": {
+        "passed": 7
+      },
+      "log_sha256": "5f118634152fe255a4c344dbc03b9192d6a8f47c0382d4cdf17f1c2ee13d731d"
+    },
+    {
+      "file": "test_analysis_v2_resume_budget60.py",
+      "exit": 0,
+      "counts": {
+        "passed": 9
+      },
+      "log_sha256": "3bb60af3f65c4fcf0712af1daa2e2b7b1d0729372060943fd5206e0be28b267f"
+    },
+    {
+      "file": "test_count_diagnostic.py",
+      "exit": 0,
+      "counts": {
+        "passed": 30
+      },
+      "log_sha256": "4022de0495caff80e694efc676bc81498a78b8e42ced98ebd32d1ba51b4c365f"
+    },
+    {
+      "file": "test_count_scoring_v2.py",
+      "exit": 0,
+      "counts": {
+        "passed": 10
+      },
+      "log_sha256": "d890718f33b1ac0581b03aa0f956647c37b9527a345154fc94c2254daac04355"
+    },
+    {
+      "file": "test_evidence_integration_assets.py",
+      "exit": 0,
+      "counts": {
+        "passed": 5
+      },
+      "log_sha256": "ce1f519fa6e1b452010290282332dcf806e510c2abc5a75bbaf2ada555b13993"
+    },
+    {
+      "file": "test_evidence_integration_experiment.py",
+      "exit": 0,
+      "counts": {
+        "passed": 12
+      },
+      "log_sha256": "1e7a2b94a32f949d284e67d2078d58730be5434f1e92caa42f6fbbb78b1816a2"
+    },
+    {
+      "file": "test_factors_v1.py",
+      "exit": 0,
+      "counts": {
+        "passed": 5
+      },
+      "log_sha256": "a86fbc1eaf8fe3346837ab279229e9eb1b6170e862c47dae08b324a37c72100c"
+    },
+    {
+      "file": "test_factors_v1_analysis.py",
+      "exit": 0,
+      "counts": {
+        "passed": 3
+      },
+      "log_sha256": "8abdd6510128a205e58def7257eacb687c698b1e142db9da26ce47b3f99834ff"
+    },
+    {
+      "file": "test_factors_v1_experiment.py",
+      "exit": 0,
+      "counts": {
+        "passed": 3
+      },
+      "log_sha256": "5d4fbaf25493201b022366f323b9baa4d0ffa7ed1283b0b7979a0b3871962cdf"
+    },
+    {
+      "file": "test_fresh_validation.py",
+      "exit": 0,
+      "counts": {
+        "passed": 6
+      },
+      "log_sha256": "907ad90cac81d2c4462fa23d25c2fab6c77d5c373fff9295dde45d0062a0f6b4"
+    },
+    {
+      "file": "test_gpt4o_v1_analysis.py",
+      "exit": 0,
+      "counts": {
+        "passed": 4
+      },
+      "log_sha256": "53d0a014b3c7532ddcd92dc222bc5d0c117220f673c91454e5c45906aba663d8"
+    },
+    {
+      "file": "test_gpt4o_v1_inputs.py",
+      "exit": 0,
+      "counts": {
+        "passed": 2
+      },
+      "log_sha256": "bd81151cf7034e846f0d0ad5ad1a5c56ac63142864c2567e8089c9ee46d33840"
+    },
+    {
+      "file": "test_gpt4o_v1_runner.py",
+      "exit": 0,
+      "counts": {
+        "passed": 7
+      },
+      "log_sha256": "fa4a9a82967353cefdeab95317b1b7614e623061babc255833d883911886d20a"
+    },
+    {
+      "file": "test_human_review_packet.py",
+      "exit": 0,
+      "counts": {
+        "passed": 19
+      },
+      "log_sha256": "75dd5011aaf0cfb47371b28ef247febe5563634e5776266aa1e79884fe1b0a0a"
+    },
+    {
+      "file": "test_improve_v1_rules.py",
+      "exit": 0,
+      "counts": {
+        "passed": 4
+      },
+      "log_sha256": "1b5358509bb808498eb0d662efab0b503c496a5c27603c4290d55c7f803eb35c"
+    },
+    {
+      "file": "test_integration_protocol.py",
+      "exit": 0,
+      "counts": {
+        "passed": 24
+      },
+      "log_sha256": "8f709d9fd6755dd67076968b34ec777664c75b5f06ba9a599eb957efa0267a3f"
+    },
+    {
+      "file": "test_keyframe_analysis.py",
+      "exit": 0,
+      "counts": {
+        "passed": 15
+      },
+      "log_sha256": "bf6bddec344a84528157aa0c8c7d26b7da6c41d1ca94603bb85c4723d6a9a1a1"
+    },
+    {
+      "file": "test_keyframe_assets.py",
+      "exit": 0,
+      "counts": {
+        "passed": 7
+      },
+      "log_sha256": "f99ebebc084c88b058ca5992a95d3d5379e1d1bc59bd065abbb435915b564266"
+    },
+    {
+      "file": "test_keyframe_experiment.py",
+      "exit": 0,
+      "counts": {
+        "passed": 15
+      },
+      "log_sha256": "8a063e76e0ca70d0d34ca8db8e84fae8a3d3e2393ebada452dcc1b71487e2095"
+    },
+    {
+      "file": "test_keyframe_reference_audit.py",
+      "exit": 0,
+      "counts": {
+        "passed": 3
+      },
+      "log_sha256": "28db063733782a824cec37961b6541b8b06e50e613fd0e72110c70d4a7c1d418"
+    },
+    {
+      "file": "test_ledger_protocol.py",
+      "exit": 0,
+      "counts": {
+        "passed": 9
+      },
+      "log_sha256": "d69b6f69e04bc0a56bc320b823fe9ffa437ecb7e0a2d05a2ace978766d34d550"
+    },
+    {
+      "file": "test_metric_tool_check_v1.py",
+      "exit": 0,
+      "counts": {
+        "passed": 18
+      },
+      "log_sha256": "0d3282ec369e6b6cb3c354128aa9793e61292c30481c3516cca74ad2e8f5e622"
+    },
+    {
+      "file": "test_metric_tool_check_v2.py",
+      "exit": 0,
+      "counts": {
+        "passed": 17
+      },
+      "log_sha256": "1ad32c6d5c5d6b1b7deb68466d6731fc72bdd3cfc5fdba1ee95d8131b48c8e1a"
+    },
+    {
+      "file": "test_modification_acceptance.py",
+      "exit": 0,
+      "counts": {
+        "passed": 17
+      },
+      "log_sha256": "e4c0c618ce1c326456771af833546fea51520615a3c2e055f04f16fcdefdc8a6"
+    },
+    {
+      "file": "test_object_analysis.py",
+      "exit": 0,
+      "counts": {
+        "passed": 5
+      },
+      "log_sha256": "aaf4e94f200f7b06508af030c9eaa0b3516bda0979c26d62fa7105674b713323"
+    },
+    {
+      "file": "test_object_protocol_v2.py",
+      "exit": 0,
+      "counts": {
+        "passed": 18
+      },
+      "log_sha256": "1bb86ab1391f96ceb9fc3679b92296649268b0856917a993ce40ade35ad0fdea"
+    },
+    {
+      "file": "test_object_verify.py",
+      "exit": 0,
+      "counts": {
+        "passed": 8
+      },
+      "log_sha256": "c1983db37aa8c0ed67d65a919a92e357b6f0cb0f2d78b15a6273165c74fbb2a3"
+    },
+    {
+      "file": "test_objlist_v1.py",
+      "exit": 0,
+      "counts": {
+        "passed": 7
+      },
+      "log_sha256": "48c5696fc05812f4fa3fb6a8c8b8374820243316710b456ba8d038effb5655cf"
+    },
+    {
+      "file": "test_objlist_v1_analysis.py",
+      "exit": 0,
+      "counts": {
+        "passed": 10
+      },
+      "log_sha256": "81342af4407665e83fac4a7076ed51cb855869c91a44ed80e04817de6b70e4a4"
+    },
+    {
+      "file": "test_objlist_v1_experiment.py",
+      "exit": 0,
+      "counts": {
+        "passed": 13
+      },
+      "log_sha256": "3207f7e639f18a20d0e554d7aeb23250defbb76134ea46a02211ba9220e274e1"
+    },
+    {
+      "file": "test_objlist_v1_finalize.py",
+      "exit": 0,
+      "counts": {
+        "passed": 12
+      },
+      "log_sha256": "1e7a2b94a32f949d284e67d2078d58730be5434f1e92caa42f6fbbb78b1816a2"
+    },
+    {
+      "file": "test_objlist_v1_fresh.py",
+      "exit": 0,
+      "counts": {
+        "passed": 2
+      },
+      "log_sha256": "19e95f03931508bcb63d5f1f276741db94fd3f8f0399d2690ed306a73c3ba6c7"
+    },
+    {
+      "file": "test_objlist_v1_recover_interruption.py",
+      "exit": 0,
+      "counts": {
+        "passed": 10
+      },
+      "log_sha256": "43be76faac9efd4be375832f561a486305184383c6b630dc6c8c894fcba83aa1"
+    },
+    {
+      "file": "test_offline_fusion_v1.py",
+      "exit": 0,
+      "counts": {
+        "passed": 26
+      },
+      "log_sha256": "7e984bac9ddbbf5d074d487d9e1fa2ab20a2c1a220755b482be7f52770639ba5"
+    },
+    {
+      "file": "test_paired_experiment.py",
+      "exit": 0,
+      "counts": {
+        "passed": 12
+      },
+      "log_sha256": "e35d504201582f1fcd34045f4957939abc544c12212a4a4e1e34f1492de2f80b"
+    },
+    {
+      "file": "test_routed_confirm_kimi_v1.py",
+      "exit": 0,
+      "counts": {
+        "passed": 4
+      },
+      "log_sha256": "f6e6b8418565fbd6476bef4cd4eea6509c221f48d795a78ffe3933df059705b7"
+    },
+    {
+      "file": "test_routed_confirm_kimi_v1_development.py",
+      "exit": 0,
+      "counts": {
+        "passed": 4
+      },
+      "log_sha256": "f6e6b8418565fbd6476bef4cd4eea6509c221f48d795a78ffe3933df059705b7"
+    },
+    {
+      "file": "test_routed_confirm_kimi_v1_pilot_report.py",
+      "exit": 0,
+      "counts": {
+        "passed": 1
+      },
+      "log_sha256": "791acbb2840ecff621592488f8e65512e312896e3865560d4000495c22ef5d13"
+    },
+    {
+      "file": "test_routed_confirm_q3_v1.py",
+      "exit": 0,
+      "counts": {
+        "passed": 7
+      },
+      "log_sha256": "74c59642f4da8a65cb8c00a18e7314216212062e43e1d3a90a5bc51b2df6ef20"
+    },
+    {
+      "file": "test_routed_confirm_v1.py",
+      "exit": 0,
+      "counts": {
+        "passed": 6
+      },
+      "log_sha256": "4c4e8be672001438c4a62574637fe80467a8d34c3889065d74e1ac24067b016a"
+    },
+    {
+      "file": "test_router_ext_screen_v1.py",
+      "exit": 0,
+      "counts": {
+        "passed": 32
+      },
+      "log_sha256": "749060ca26f4f593a3150a6a2f7743ce38f7d30f468abc8b9bef4853ad02eefa"
+    },
+    {
+      "file": "test_router_v2_confirm_v1.py",
+      "exit": 0,
+      "counts": {
+        "passed": 3
+      },
+      "log_sha256": "704d54d2279476b018517267a8ebc5993f930e5bbc21c5a90a2ece64846fe69f"
+    },
+    {
+      "file": "test_router_v2_confirm_v1_amended.py",
+      "exit": 0,
+      "counts": {
+        "passed": 3
+      },
+      "log_sha256": "09fe4441627f625ef92c265990f13e7b462b863c5c79a8b5dc18c887f0020ca0"
+    },
+    {
+      "file": "test_router_v2_confirm_v1_amended_analysis.py",
+      "exit": 0,
+      "counts": {
+        "passed": 5
+      },
+      "log_sha256": "3de0922879cc7b6509a3ad1ea40ed1f93b71bfe1a47df2a0588277d5be9a14dd"
+    },
+    {
+      "file": "test_router_v2_confirm_v1_analysis.py",
+      "exit": 0,
+      "counts": {
+        "passed": 5
+      },
+      "log_sha256": "a86fbc1eaf8fe3346837ab279229e9eb1b6170e862c47dae08b324a37c72100c"
+    },
+    {
+      "file": "test_smoke.py",
+      "exit": 0,
+      "counts": {
+        "passed": 7
+      },
+      "log_sha256": "36b41e631d09a61f216897c9e44c4de2d1105173e20ad8a9c16a1e2dbf6169e2"
+    },
+    {
+      "file": "test_sparse_v1_analysis.py",
+      "exit": 0,
+      "counts": {
+        "passed": 4
+      },
+      "log_sha256": "dae7a355839a6c3577ea0aee0cea987a0ce3721ca9929124bdc63a1a065abdba"
+    },
+    {
+      "file": "test_sparse_v1_inputs.py",
+      "exit": 0,
+      "counts": {
+        "passed": 3
+      },
+      "log_sha256": "0c15948e3e16483bedf87bc0f9680c9fc3067d50fcb935f6c932a701a875dec8"
+    },
+    {
+      "file": "test_sparse_v1_ocr.py",
+      "exit": 0,
+      "counts": {
+        "passed": 6
+      },
+      "log_sha256": "1cce3ba4edbd626a3afe9b79c68de56d985784bdc8b31bee3c1ee66bccaef9b9"
+    },
+    {
+      "file": "test_sparse_v1_predictions.py",
+      "exit": 0,
+      "counts": {
+        "passed": 4
+      },
+      "log_sha256": "a120868bd3fc09d509fffc59557d83c4a1b7c4ac7ff8bd6cf4e1a6bd1c89bd3b"
+    },
+    {
+      "file": "test_sparse_v1_render.py",
+      "exit": 0,
+      "counts": {
+        "passed": 3
+      },
+      "log_sha256": "e6cbc4c1da572f1c913992dec2cde873e23df72b0e423a19d110af3ee902563c"
+    },
+    {
+      "file": "test_sparse_v1_runtime.py",
+      "exit": 0,
+      "counts": {
+        "passed": 7
+      },
+      "log_sha256": "3a68f085a59862fc7a14d3611735dc0f6355f4c04d00a9b34ab7b563ac9532ff"
+    },
+    {
+      "file": "test_spatial.py",
+      "exit": 0,
+      "counts": {
+        "passed": 11
+      },
+      "log_sha256": "322ece54d0804e26a22accf36c135bc82ac057826633ad645150e2806c2d9410"
+    },
+    {
+      "file": "test_vsi_metric_confirm_v1.py",
+      "exit": 0,
+      "counts": {
+        "passed": 12
+      },
+      "log_sha256": "15cf8dc66094a6b6dd021e65c23c24364e564496aa11875d75158a547a4abe52"
+    },
+    {
+      "file": "test_vsi_metric_confirm_v2.py",
+      "exit": 0,
+      "counts": {
+        "passed": 15
+      },
+      "log_sha256": "fbac6de7bedce74e268945deffa9771e025bd902e8d3639706cc41285b9a5ce3"
+    },
+    {
+      "file": "test_vsi_objlist_v1.py",
+      "exit": 0,
+      "counts": {
+        "passed": 10
+      },
+      "log_sha256": "9cd385b957fb458833b891eccb9781b2da004f7295e93cda8bb94e197ae4ad2b"
+    },
+    {
+      "file": "test_vsi_objlist_v1_amended.py",
+      "exit": 0,
+      "counts": {
+        "passed": 7
+      },
+      "log_sha256": "f29ea46a1ac8669279c86582d984c412830d834f43290d1ca5e24c8f2cb0549f"
+    },
+    {
+      "file": "test_vsi_reason_pilot_v1.py",
+      "exit": 0,
+      "counts": {
+        "passed": 25
+      },
+      "log_sha256": "dca494ad5ea7a502fc4f1aaa6b1ec2ba688cab969d437edf46d0e3bc6e02cb18"
+    },
+    {
+      "file": "test_vsi_reason_pilot_v1_amended.py",
+      "exit": 0,
+      "counts": {
+        "passed": 8
+      },
+      "log_sha256": "2892f3c51b7158205f3080cea4d2ff8f225fd63aee99fd3b57f2d764b379e5bd"
+    },
+    {
+      "file": "test_vsi_reason_pilot_v1_budget50.py",
+      "exit": 0,
+      "counts": {
+        "passed": 3
+      },
+      "log_sha256": "36628d9288a7053a36fef344f7d77295a6fb21e8ab5726fbbb262ff5e21f2dc0"
+    },
+    {
+      "file": "test_vsi_reason_pilot_v1_usage.py",
+      "exit": 0,
+      "counts": {
+        "passed": 4
+      },
+      "log_sha256": "2132f781fd09c4d032290bbe2ac096ba7335a9eb5ac19ffde8bd10a3ae2045f5"
+    },
+    {
+      "file": "test_vsi_v1_analysis.py",
+      "exit": 0,
+      "counts": {
+        "passed": 4
+      },
+      "log_sha256": "2038a3dfdca696465e2ddac167fde1b9ffea555e42f99a02c9dc908d34afefb8"
+    },
+    {
+      "file": "test_vsi_v1_feasibility.py",
+      "exit": 0,
+      "counts": {
+        "passed": 3
+      },
+      "log_sha256": "6cea88752b3e58ae5cee56ff3b1b13eab34117918d6bad9661194c031e2dc157"
+    },
+    {
+      "file": "test_vsi_v1_inputs.py",
+      "exit": 0,
+      "counts": {
+        "passed": 3
+      },
+      "log_sha256": "c67e541fd068f1dc781192f208ee5378278d4121a29b58ff089a2b0504263f5c"
+    },
+    {
+      "file": "test_vsi_v1_recovery.py",
+      "exit": 0,
+      "counts": {
+        "passed": 2
+      },
+      "log_sha256": "7e15266061ed0d31aa89e2241ce9ed802cf0173def79bf29c0398d727932d5d2"
+    },
+    {
+      "file": "test_vsi_v1_runtime.py",
+      "exit": 0,
+      "counts": {
+        "passed": 5
+      },
+      "log_sha256": "6aaf5c7c57932a0d534b0098cf2bce350988ffa414620556025f7801d4d3ee30"
+    },
+    {
+      "file": "test_vsi_v1_scoring.py",
+      "exit": 0,
+      "counts": {
+        "passed": 4
+      },
+      "log_sha256": "651660ff45a517b93320a7926cbcdfb6876945d52ae47af2cf59fadd66ba8bc0"
+    },
+    {
+      "file": "test_vsi_v1_workflow.py",
+      "exit": 0,
+      "counts": {
+        "passed": 1
+      },
+      "log_sha256": "d907fec0e0445cfe67a7272e864304e81194b234052d6bdfcb6ec87c0b123e62"
+    },
+    {
+      "file": "test_vsi_v2_analysis.py",
+      "exit": 0,
+      "counts": {
+        "passed": 7
+      },
+      "log_sha256": "93e530399127b0b66491fab4e86bd5c496b39d407c8b25efde6ab90d8bb6804e"
+    },
+    {
+      "file": "test_vsi_v2_offline.py",
+      "exit": 0,
+      "counts": {
+        "passed": 13
+      },
+      "log_sha256": "065ef92f3d27df501020cfbfba49840535d1ef8e3f573dc4d460fd46a06b75fa"
+    },
+    {
+      "file": "test_vsi_v2_resume.py",
+      "exit": 0,
+      "counts": {
+        "passed": 9
+      },
+      "log_sha256": "ce1cd66cb576df8bbe980ab708e3014d5d3913274a3a593e12761d078b8c08e9"
+    },
+    {
+      "file": "test_vsi_v2_runtime.py",
+      "exit": 0,
+      "counts": {
+        "passed": 9
+      },
+      "log_sha256": "049d740807699b4e290189270656a88dd063fd71c15ac1b92d8b4f3bbfa8de46"
+    },
+    {
+      "file": "test_vsi_v2_workflow.py",
+      "exit": 0,
+      "counts": {
+        "passed": 2
+      },
+      "log_sha256": "3c82e1d3305214e6527e81a3191d87bd710aba47bc834df9a486aeefacb40faf"
+    },
+    {
+      "file": "test_vsi_v3_experiment.py",
+      "exit": 0,
+      "counts": {
+        "passed": 6
+      },
+      "log_sha256": "5a4cda68fdc346425ece475f250c743c929eb242e1b32df54415325be91f9b20"
+    },
+    {
+      "file": "test_vsi_v3_model_check.py",
+      "exit": 0,
+      "counts": {
+        "passed": 2
+      },
+      "log_sha256": "fa665775964cf05a4b8c9ca6f3bb541d55819b03a8e9277e22b2aa4799804700"
+    },
+    {
+      "file": "test_vsi_v3_resume36.py",
+      "exit": 0,
+      "counts": {
+        "passed": 6
+      },
+      "log_sha256": "b5625a826bf568cf34d0e962cf580b09f353909aecedfb52a7fdf6de1690f381"
+    },
+    {
+      "file": "test_vsi_v3_select_available.py",
+      "exit": 0,
+      "counts": {
+        "passed": 3
+      },
+      "log_sha256": "704d54d2279476b018517267a8ebc5993f930e5bbc21c5a90a2ece64846fe69f"
+    },
+    {
+      "file": "test_vsi_v3_select_model.py",
+      "exit": 0,
+      "counts": {
+        "passed": 4
+      },
+      "log_sha256": "5ceb82b9bcaadba5b0fdf58483dd046f8a7c30c0b9885ff1aff7646639ae4d69"
+    }
+  ],
+  "previous_and_final_runs": [
+    {
+      "time_utc": "20261115T165703755005Z",
+      "module_count": 79,
+      "counts": {
+        "passed": 677,
+        "failed": 1
+      },
+      "summary_sha256": "44d6e878aa01bb78ab34e98999393e8bd5c9e4f0fe85affc4081f7edeb3d9a30",
+      "guard_sha256": "a2278760758ccddbae99ce4456d76e3e47ed6a6474e3e0b8e245ebf7563f1ec9",
+      "failed_modules": [
+        {
+          "file": "test_vsi_v2_offline.py",
+          "log_sha256": "5cd0e9f309ccda88a00d9c11d2b287b4684131fcb971c1e6a819664e98a58fbf"
+        }
+      ]
+    },
+    {
+      "time_utc": "20261115T165953383665Z",
+      "module_count": 80,
+      "counts": {
+        "passed": 679
+      },
+      "summary_sha256": "d530319e6687a505e91e452b9ab9abb135c9317a0f8f0f4a4661c95e58606dcc",
+      "guard_sha256": "3b6284249c8b22edab750f926167e58916aaed6af07e0fafd82392fe55e6a8e9",
+      "failed_modules": []
+    },
+    {
+      "time_utc": "20261115T171407272865Z",
+      "module_count": 80,
+      "counts": {
+        "passed": 679
+      },
+      "summary_sha256": "98f82cb67cf54ec192f1c75eef642c5fe4e05d82cfd60f0c0326d520b7308ac5",
+      "guard_sha256": "3b6284249c8b22edab750f926167e58916aaed6af07e0fafd82392fe55e6a8e9",
+      "failed_modules": []
+    }
+  ],
+  "first_run_note": "Initial regression guard blocked test_vsi_v2_offline.py from opening the public VSI v1 split-ID manifest used only to prove split disjointness. Its generating code includes IDs, scene names, task labels and prompt hashes, without questions, predictions or reference answers. Only that public metadata path was permitted. The previous experiments and existing tests were unchanged. Original test logs were retained.",
+  "study_scripts_sha256": {
+    "routed_confirm_kimi_v1.py": "23891c9e2afed34804d43be6677884cac37bd8b65f42ed106bd0b02e2ac13489",
+    "routed_confirm_kimi_v1_development.py": "84c326b5fb8ea06f693241b661c36a5b0e0544298a9bd0a7b7248fcfa0c46026",
+    "routed_confirm_kimi_v1_pilot_report.py": "d4a6bcbee58a8390874cb9af7c22762083d79e25e5289e40480f5981001335d3",
+    "test_routed_confirm_kimi_v1.py": "5b68a55fa47b6444c244d0f26b481adeeb62a74b0c789125d658737f3c1ee989",
+    "test_routed_confirm_kimi_v1_development.py": "ed954c67550dd7660665f8235cd96413618299ba64bed0be9daafb26935c0050",
+    "test_routed_confirm_kimi_v1_pilot_report.py": "9523c85a3d12bf5cea45e768822bea1965d79ce1e3a454d50e4df94975a86952"
+  }
+}
