@@ -1,11 +1,11 @@
 {
   "all_passed": true,
-  "module_count": 75,
+  "module_count": 77,
   "counts": {
-    "passed": 662
+    "passed": 670
   },
-  "invocation": "One isolated pytest subprocess per work/gpt4scene_smoke/test_*.py, -B -q -p no:cacheprovider. Network, real VSI annotations/scores and writes to historic experiment trees blocked.",
-  "regression_guard_sha256": "d2112a3d9853533f94f9c7131f82f58c93c3f16b8a105a838a2751bc8247da35",
+  "invocation": "One isolated pytest subprocess per work/gpt4scene_smoke/test_*.py, -B -q -p no:cacheprovider. Network, real project writes and Python reads of actual VSI annotations/holdout scores blocked.",
+  "regression_guard_sha256": "b5762c4bd0af58f4b471e5a9e83134dee0a952a3e848a8b937db4dbb7b13f7eb",
   "modules": [
     {
       "file": "test_analysis_v2_analysis.py",
@@ -13,7 +13,7 @@
       "counts": {
         "passed": 8
       },
-      "log_sha256": "13c020ee02f0a9f14875985e26503df610cabd9a2b3b982327b4712f05128d35"
+      "log_sha256": "2de3d8479ea45cebf08f1fd189b8a525d800057a10eca7772bb2106c9eb21899"
     },
     {
       "file": "test_analysis_v2_experiment.py",
@@ -21,7 +21,7 @@
       "counts": {
         "passed": 15
       },
-      "log_sha256": "fe92b51e4a5d0e478f4652e8d12847011bd0b373a74631da7ebf97dc64df143d"
+      "log_sha256": "84f4a6322a4083caeccb9da04ed7f024b36898335d32cfc9079487fb94466e6d"
     },
     {
       "file": "test_analysis_v2_resume_budget40.py",
@@ -29,7 +29,7 @@
       "counts": {
         "passed": 7
       },
-      "log_sha256": "a8bcc262c6c340406c152c978f0253a0b65b7bacbddde2c128299b958ac32dcb"
+      "log_sha256": "0040336f1db1d8685e11dc995210dad07d295c2dbfb138d13e2afce9099b0be9"
     },
     {
       "file": "test_analysis_v2_resume_budget60.py",
@@ -37,7 +37,7 @@
       "counts": {
         "passed": 9
       },
-      "log_sha256": "8c801b10d805e0ce248ff21b352e678ebfdd7fb40bd37810680eba2e321bc1d7"
+      "log_sha256": "3385b6078dbdb7443e374c90ca7b6d6431addc8ae56bd9a627338a9c6a188739"
     },
     {
       "file": "test_count_diagnostic.py",
@@ -45,7 +45,7 @@
       "counts": {
         "passed": 30
       },
-      "log_sha256": "c92f2326df7c166db70319b934703f90ad776a144f6b609ad47678d26c781e90"
+      "log_sha256": "1da43842d8545babd40896b3f88ce01a2e9a7479dff1de0c852d406c7557faa3"
     },
     {
       "file": "test_count_scoring_v2.py",
@@ -61,7 +61,7 @@
       "counts": {
         "passed": 5
       },
-      "log_sha256": "d1978c1eb0cd573d5cf5e8ee23d605b25cb10239a5f893264096c00592fc2bbf"
+      "log_sha256": "ce1f519fa6e1b452010290282332dcf806e510c2abc5a75bbaf2ada555b13993"
     },
     {
       "file": "test_evidence_integration_experiment.py",
@@ -69,7 +69,7 @@
       "counts": {
         "passed": 12
       },
-      "log_sha256": "e9b29f42e72804aedf5a269d4507aafa7270b39400c6923bbb014d8a335fe788"
+      "log_sha256": "1e7a2b94a32f949d284e67d2078d58730be5434f1e92caa42f6fbbb78b1816a2"
     },
     {
       "file": "test_factors_v1.py",
@@ -77,7 +77,7 @@
       "counts": {
         "passed": 5
       },
-      "log_sha256": "aafdd4fbf582f887af753f3ae396405228740099c93acc8d543ced6660ae5671"
+      "log_sha256": "d750c6b5c659a924d0d725e172c3aa31d18a3378e9696a5ccd110b8e346a1587"
     },
     {
       "file": "test_factors_v1_analysis.py",
@@ -85,7 +85,7 @@
       "counts": {
         "passed": 3
       },
-      "log_sha256": "60835a24f034cd4e724fd51769739156fe37683c32c79f56eb8eea02a0b22bc3"
+      "log_sha256": "8c7949c6ca8a0c3092b008056f02cbc8e47b3ed0dca4458bb29932d79a5fbfa8"
     },
     {
       "file": "test_factors_v1_experiment.py",
@@ -93,7 +93,7 @@
       "counts": {
         "passed": 3
       },
-      "log_sha256": "5d4fbaf25493201b022366f323b9baa4d0ffa7ed1283b0b7979a0b3871962cdf"
+      "log_sha256": "07b67083cdc3a71ea80ec649b6da2636b9f3d14b544a1b2c57324a87ad59a9c1"
     },
     {
       "file": "test_fresh_validation.py",
@@ -101,7 +101,7 @@
       "counts": {
         "passed": 6
       },
-      "log_sha256": "5965764c0f9fe1c1dc334bdce2f36e34c071a63be9135b0b56ba00fe41942a0a"
+      "log_sha256": "d60afc9b9508772542ec9b87015fa992c581d45d880821bdc863beb64eff9456"
     },
     {
       "file": "test_gpt4o_v1_analysis.py",
@@ -109,7 +109,7 @@
       "counts": {
         "passed": 4
       },
-      "log_sha256": "ed076baeea88472b1a03e67409b5756ddb5a201730c32e0c2435c2127e72e245"
+      "log_sha256": "fcb02d8c9bdbb3883d98482cf92ab7f072fb04a2c0ea68f24920d1e61dfbcb21"
     },
     {
       "file": "test_gpt4o_v1_inputs.py",
@@ -117,7 +117,7 @@
       "counts": {
         "passed": 2
       },
-      "log_sha256": "de105800da6fa0654eafdd0d5eb3161b979c888a27778888070a33b8a62ffefd"
+      "log_sha256": "bd81151cf7034e846f0d0ad5ad1a5c56ac63142864c2567e8089c9ee46d33840"
     },
     {
       "file": "test_gpt4o_v1_runner.py",
@@ -125,7 +125,7 @@
       "counts": {
         "passed": 7
       },
-      "log_sha256": "04da4a1ef16d2966b66b717dcd535d2104616be8ba69a5d926074d78f2d8946f"
+      "log_sha256": "2b097a827890edea87e568af0ca855016c4fd0a75fa0335018aaef97a93007d7"
     },
     {
       "file": "test_human_review_packet.py",
@@ -133,7 +133,7 @@
       "counts": {
         "passed": 19
       },
-      "log_sha256": "0b49b0a9ea5d59d580a098ef32ec69781d1e5a98e3eea5457540f02aa5c80fe3"
+      "log_sha256": "75dd5011aaf0cfb47371b28ef247febe5563634e5776266aa1e79884fe1b0a0a"
     },
     {
       "file": "test_improve_v1_rules.py",
@@ -149,7 +149,7 @@
       "counts": {
         "passed": 24
       },
-      "log_sha256": "8f709d9fd6755dd67076968b34ec777664c75b5f06ba9a599eb957efa0267a3f"
+      "log_sha256": "c0bc26de4143a35bc390e8fb046beb814cfc8b348154e5e2673c9c8d26f360ea"
     },
     {
       "file": "test_keyframe_analysis.py",
@@ -157,7 +157,7 @@
       "counts": {
         "passed": 15
       },
-      "log_sha256": "dc64083eafb4b22db0849c50e76848632e76e230b063e7eb2b2f5f7594a4e123"
+      "log_sha256": "b74fcd8696311833c9b20c119b2b5451acc1bc0ec8d31b4a518977c6fa3b56b5"
     },
     {
       "file": "test_keyframe_assets.py",
@@ -165,7 +165,7 @@
       "counts": {
         "passed": 7
       },
-      "log_sha256": "22dda2ca00ae6324a6f97b96c400ce0c3cb8bf22b31857fc022eeba879e7e569"
+      "log_sha256": "3a68f085a59862fc7a14d3611735dc0f6355f4c04d00a9b34ab7b563ac9532ff"
     },
     {
       "file": "test_keyframe_experiment.py",
@@ -173,7 +173,7 @@
       "counts": {
         "passed": 15
       },
-      "log_sha256": "4a97a67ccbf6e7abe4654906ff036a8e3afbac6df1e0e4cfbf4e7ce9c00e4c14"
+      "log_sha256": "8a063e76e0ca70d0d34ca8db8e84fae8a3d3e2393ebada452dcc1b71487e2095"
     },
     {
       "file": "test_keyframe_reference_audit.py",
@@ -181,7 +181,7 @@
       "counts": {
         "passed": 3
       },
-      "log_sha256": "6889550cdb2828c65ce00511fcdf9874f3d32a5ff7d9efc57ebe28d4177f1e45"
+      "log_sha256": "28db063733782a824cec37961b6541b8b06e50e613fd0e72110c70d4a7c1d418"
     },
     {
       "file": "test_ledger_protocol.py",
@@ -197,7 +197,7 @@
       "counts": {
         "passed": 18
       },
-      "log_sha256": "a7d81315fb3813ad359f2bad8393140a22ae90c8a8f4394b9785d05cdefda096"
+      "log_sha256": "b46025b1d427f8774da4563f99377ca562b9c386c558370f939b88b28322e649"
     },
     {
       "file": "test_metric_tool_check_v2.py",
@@ -205,7 +205,7 @@
       "counts": {
         "passed": 17
       },
-      "log_sha256": "f479f3e2ad3297ddfb2ee50892445b1e61a0ad45e1de28783b792c066a2c97be"
+      "log_sha256": "ab89e958e1ecc7ad927bb44f4b5037afac209ee0ff3774a615cc870abe43cef8"
     },
     {
       "file": "test_modification_acceptance.py",
@@ -213,7 +213,7 @@
       "counts": {
         "passed": 17
       },
-      "log_sha256": "89e1b0af37b0d94ce229fc7d791696421fed9f216ea64fa59a7364500c439d87"
+      "log_sha256": "e4c0c618ce1c326456771af833546fea51520615a3c2e055f04f16fcdefdc8a6"
     },
     {
       "file": "test_object_analysis.py",
@@ -221,7 +221,7 @@
       "counts": {
         "passed": 5
       },
-      "log_sha256": "dc5db606a6ba0791c54c483a439558992b67cc064521f4459dd511579cd22c2b"
+      "log_sha256": "aaf4e94f200f7b06508af030c9eaa0b3516bda0979c26d62fa7105674b713323"
     },
     {
       "file": "test_object_protocol_v2.py",
@@ -237,7 +237,7 @@
       "counts": {
         "passed": 8
       },
-      "log_sha256": "b3ec65ac8e31d4b61bf6697292be230076f39bebf4bf7509f55b2bbfad728569"
+      "log_sha256": "c1983db37aa8c0ed67d65a919a92e357b6f0cb0f2d78b15a6273165c74fbb2a3"
     },
     {
       "file": "test_objlist_v1.py",
@@ -253,7 +253,7 @@
       "counts": {
         "passed": 10
       },
-      "log_sha256": "99a765e3ff341b258b444366e835da89d182d9c88fc0bb81efd3d3012eed5c08"
+      "log_sha256": "81342af4407665e83fac4a7076ed51cb855869c91a44ed80e04817de6b70e4a4"
     },
     {
       "file": "test_objlist_v1_experiment.py",
@@ -261,7 +261,7 @@
       "counts": {
         "passed": 13
       },
-      "log_sha256": "fbf13763b957f2b35a1b03ac0633b46ad2e382c6e437dbd7a2f8c46b8128114e"
+      "log_sha256": "ebef0b42446981d32668b54c34e9878db9c2622390b4257a10ea1beefa588984"
     },
     {
       "file": "test_objlist_v1_finalize.py",
@@ -269,7 +269,7 @@
       "counts": {
         "passed": 12
       },
-      "log_sha256": "c16c68f86ee0c4e8cfd0af3f76078be45441ee151395fbde5800145c08e189b5"
+      "log_sha256": "1e7a2b94a32f949d284e67d2078d58730be5434f1e92caa42f6fbbb78b1816a2"
     },
     {
       "file": "test_objlist_v1_fresh.py",
@@ -277,7 +277,7 @@
       "counts": {
         "passed": 2
       },
-      "log_sha256": "f4c61c0ac8f55c6c9a2d6c593731bf5f8c4a6c5bebbe514284fd4f899818f9e0"
+      "log_sha256": "bfb94aa3bce5e5c9a8e413d4c0b8cbbecf5444cc553dd49310e15bc548c86a10"
     },
     {
       "file": "test_objlist_v1_recover_interruption.py",
@@ -285,7 +285,7 @@
       "counts": {
         "passed": 10
       },
-      "log_sha256": "d74767fb7957c031b7ca6168720084c0cf7d3e95c67561734fda7491aef7be1f"
+      "log_sha256": "43be76faac9efd4be375832f561a486305184383c6b630dc6c8c894fcba83aa1"
     },
     {
       "file": "test_offline_fusion_v1.py",
@@ -293,7 +293,7 @@
       "counts": {
         "passed": 26
       },
-      "log_sha256": "ba808612e25719dc033e6f2698f800906b24464c7161689938ac040ad14ab5d4"
+      "log_sha256": "c3558efc2407d5d50bd7744c7f56affd0cc9290d442670ef0c8afb45d9068ad2"
     },
     {
       "file": "test_paired_experiment.py",
@@ -301,7 +301,7 @@
       "counts": {
         "passed": 12
       },
-      "log_sha256": "76d6ba191e2860f28dbec73dddabc544256fa816de21184241c590be4b40fdca"
+      "log_sha256": "e35d504201582f1fcd34045f4957939abc544c12212a4a4e1e34f1492de2f80b"
     },
     {
       "file": "test_routed_confirm_q3_v1.py",
@@ -309,7 +309,7 @@
       "counts": {
         "passed": 7
       },
-      "log_sha256": "3a68f085a59862fc7a14d3611735dc0f6355f4c04d00a9b34ab7b563ac9532ff"
+      "log_sha256": "579c037820aa4f3159d336e17083f3ae176e266c30e88937d229a048589fcbb3"
     },
     {
       "file": "test_routed_confirm_v1.py",
@@ -317,7 +317,7 @@
       "counts": {
         "passed": 6
       },
-      "log_sha256": "580ff8d6754afc97775463e57c50000e811f60878d7b48367eb18a935bfb4550"
+      "log_sha256": "fd14cdc4324f99c94e1c223a45b4157339986c37c6aa682625e9d58908d92420"
     },
     {
       "file": "test_router_ext_screen_v1.py",
@@ -325,7 +325,7 @@
       "counts": {
         "passed": 32
       },
-      "log_sha256": "3d415a29b1a43ec244fd5e71060810809524c59f9c5e00fd18f6c6433a8b0314"
+      "log_sha256": "749060ca26f4f593a3150a6a2f7743ce38f7d30f468abc8b9bef4853ad02eefa"
     },
     {
       "file": "test_router_v2_confirm_v1.py",
@@ -333,7 +333,23 @@
       "counts": {
         "passed": 3
       },
-      "log_sha256": "61ca266d920fafef052343603b50fecd4732b9b475dffd38709cbf8c33c80949"
+      "log_sha256": "704d54d2279476b018517267a8ebc5993f930e5bbc21c5a90a2ece64846fe69f"
+    },
+    {
+      "file": "test_router_v2_confirm_v1_amended.py",
+      "exit": 0,
+      "counts": {
+        "passed": 3
+      },
+      "log_sha256": "09fe4441627f625ef92c265990f13e7b462b863c5c79a8b5dc18c887f0020ca0"
+    },
+    {
+      "file": "test_router_v2_confirm_v1_amended_analysis.py",
+      "exit": 0,
+      "counts": {
+        "passed": 5
+      },
+      "log_sha256": "dc73d5669fe02105037ac272969a74c0e92d8e4eda11ab9f36efd14f0fd1c648"
     },
     {
       "file": "test_router_v2_confirm_v1_analysis.py",
@@ -341,7 +357,7 @@
       "counts": {
         "passed": 5
       },
-      "log_sha256": "31aea369e724e06e40899f30e41b4d08322eb801791b7267f074241d775f0735"
+      "log_sha256": "a86fbc1eaf8fe3346837ab279229e9eb1b6170e862c47dae08b324a37c72100c"
     },
     {
       "file": "test_smoke.py",
@@ -349,7 +365,7 @@
       "counts": {
         "passed": 7
       },
-      "log_sha256": "ed598344736e2a89694b336495cf8408c274ec940237978b6801b4a0bd7c295e"
+      "log_sha256": "18cf32137a0f67564b0a4facd6f33af332422971df71d2ec129d940ad7dc8131"
     },
     {
       "file": "test_sparse_v1_analysis.py",
@@ -357,7 +373,7 @@
       "counts": {
         "passed": 4
       },
-      "log_sha256": "bc353aa955639d69d4dfd798756087c5691c367c5159070bd9ec9e335ce105d2"
+      "log_sha256": "92a20407fb577560b083785ee2e47f5a70dbb9ce092b95bda4e205c24b4de53a"
     },
     {
       "file": "test_sparse_v1_inputs.py",
@@ -365,7 +381,7 @@
       "counts": {
         "passed": 3
       },
-      "log_sha256": "db7f09414dbfd608dbdbc9dc30246e56e6598dc0e7fbf509c46c3bdd43c83e32"
+      "log_sha256": "f21802e5e24571b06b077e416af1539fdce6ad55b407e03af6af45b03968cb3b"
     },
     {
       "file": "test_sparse_v1_ocr.py",
@@ -381,7 +397,7 @@
       "counts": {
         "passed": 4
       },
-      "log_sha256": "cf0c2cc2867610db68ff0a051d55d0e206ddaa505c66c6ee68075be937872047"
+      "log_sha256": "651660ff45a517b93320a7926cbcdfb6876945d52ae47af2cf59fadd66ba8bc0"
     },
     {
       "file": "test_sparse_v1_render.py",
@@ -389,7 +405,7 @@
       "counts": {
         "passed": 3
       },
-      "log_sha256": "e6cbc4c1da572f1c913992dec2cde873e23df72b0e423a19d110af3ee902563c"
+      "log_sha256": "61ca266d920fafef052343603b50fecd4732b9b475dffd38709cbf8c33c80949"
     },
     {
       "file": "test_sparse_v1_runtime.py",
@@ -397,7 +413,7 @@
       "counts": {
         "passed": 7
       },
-      "log_sha256": "bf57a87e7fe91a0d8a8815a680d416938ba682dee7e8a176a4973cb35e527edc"
+      "log_sha256": "3a68f085a59862fc7a14d3611735dc0f6355f4c04d00a9b34ab7b563ac9532ff"
     },
     {
       "file": "test_spatial.py",
@@ -405,7 +421,7 @@
       "counts": {
         "passed": 11
       },
-      "log_sha256": "253ae43f7b31a909d8310e334d6c9c8140252ada7db1bf02067a6f7030a16ecd"
+      "log_sha256": "65da32f4c4e300db0116fc6b641e59bd66f054bc5a525852c51920c7bdbe08a4"
     },
     {
       "file": "test_vsi_metric_confirm_v1.py",
@@ -413,7 +429,7 @@
       "counts": {
         "passed": 12
       },
-      "log_sha256": "1bfbac567f3425d78f51e3c7be538ff78a2b2d0d8662c6bb11c15e5d520b94d3"
+      "log_sha256": "15cf8dc66094a6b6dd021e65c23c24364e564496aa11875d75158a547a4abe52"
     },
     {
       "file": "test_vsi_metric_confirm_v2.py",
@@ -421,7 +437,7 @@
       "counts": {
         "passed": 15
       },
-      "log_sha256": "cea842628b61bdacdee6d97d1d94d86280b2949a61de3960c0b256d522cd79e1"
+      "log_sha256": "8a2a1da34fd240a2e0198a96637ecd1297d0a9e5f272f0ef221977101ad3ee31"
     },
     {
       "file": "test_vsi_objlist_v1.py",
@@ -429,7 +445,7 @@
       "counts": {
         "passed": 10
       },
-      "log_sha256": "a8bb7fa9d648dad3e61a16c128b2612d006a6c19b2819be352761097b03e5a51"
+      "log_sha256": "f2009fe8256fd87b93ae5ed16467404cb0313103fd10f970cdd3c46d0ac2fe20"
     },
     {
       "file": "test_vsi_objlist_v1_amended.py",
@@ -437,7 +453,7 @@
       "counts": {
         "passed": 7
       },
-      "log_sha256": "04da4a1ef16d2966b66b717dcd535d2104616be8ba69a5d926074d78f2d8946f"
+      "log_sha256": "f29ea46a1ac8669279c86582d984c412830d834f43290d1ca5e24c8f2cb0549f"
     },
     {
       "file": "test_vsi_reason_pilot_v1.py",
@@ -445,7 +461,7 @@
       "counts": {
         "passed": 25
       },
-      "log_sha256": "d70d7f2205bdd942313e1b696c9f3f33681a85979da6239756ca2f10e3596bf9"
+      "log_sha256": "ece6bd7028376aba334ef4dd60dceb04ae962e8cf68876b7c265d77d53ed2f8c"
     },
     {
       "file": "test_vsi_reason_pilot_v1_amended.py",
@@ -453,7 +469,7 @@
       "counts": {
         "passed": 8
       },
-      "log_sha256": "657efc051bed88e47ad53601a015657c60f950aedd2d4a89cb6b0505d09d2738"
+      "log_sha256": "3bca8e32d7d7b2730b47b0f16d327a62be421c31406aa1f5b4a3a93381660d17"
     },
     {
       "file": "test_vsi_reason_pilot_v1_budget50.py",
@@ -461,7 +477,7 @@
       "counts": {
         "passed": 3
       },
-      "log_sha256": "4a6070b078e8713685bb7d423b62e85d6415f822c5c557fbcd20f48e88981629"
+      "log_sha256": "36628d9288a7053a36fef344f7d77295a6fb21e8ab5726fbbb262ff5e21f2dc0"
     },
     {
       "file": "test_vsi_reason_pilot_v1_usage.py",
@@ -469,7 +485,7 @@
       "counts": {
         "passed": 4
       },
-      "log_sha256": "ffe2a4a341462d569b35e1e292ac1aa0fb4d5f4f8c0cc6d1855131d67100244c"
+      "log_sha256": "2132f781fd09c4d032290bbe2ac096ba7335a9eb5ac19ffde8bd10a3ae2045f5"
     },
     {
       "file": "test_vsi_v1_analysis.py",
@@ -477,7 +493,7 @@
       "counts": {
         "passed": 4
       },
-      "log_sha256": "d07a1be384f84d9d95b6d48bfc797264bdf209a84dca560c1775e944c8887ef5"
+      "log_sha256": "f6e6b8418565fbd6476bef4cd4eea6509c221f48d795a78ffe3933df059705b7"
     },
     {
       "file": "test_vsi_v1_feasibility.py",
@@ -485,7 +501,7 @@
       "counts": {
         "passed": 3
       },
-      "log_sha256": "f21802e5e24571b06b077e416af1539fdce6ad55b407e03af6af45b03968cb3b"
+      "log_sha256": "6cea88752b3e58ae5cee56ff3b1b13eab34117918d6bad9661194c031e2dc157"
     },
     {
       "file": "test_vsi_v1_inputs.py",
@@ -493,7 +509,7 @@
       "counts": {
         "passed": 3
       },
-      "log_sha256": "1d3314562a9345a9f75b1adf32d61168822c00d316f7db85833230bba023e448"
+      "log_sha256": "c67e541fd068f1dc781192f208ee5378278d4121a29b58ff089a2b0504263f5c"
     },
     {
       "file": "test_vsi_v1_recovery.py",
@@ -501,7 +517,7 @@
       "counts": {
         "passed": 2
       },
-      "log_sha256": "78419627264031e09b8d27d312febff809c752c4503708de329ca11ad2b11318"
+      "log_sha256": "7e15266061ed0d31aa89e2241ce9ed802cf0173def79bf29c0398d727932d5d2"
     },
     {
       "file": "test_vsi_v1_runtime.py",
@@ -509,7 +525,7 @@
       "counts": {
         "passed": 5
       },
-      "log_sha256": "dc73d5669fe02105037ac272969a74c0e92d8e4eda11ab9f36efd14f0fd1c648"
+      "log_sha256": "6aaf5c7c57932a0d534b0098cf2bce350988ffa414620556025f7801d4d3ee30"
     },
     {
       "file": "test_vsi_v1_scoring.py",
@@ -517,7 +533,7 @@
       "counts": {
         "passed": 4
       },
-      "log_sha256": "99cef98de12a8b8a90abbcb2033d076bfc563ea7951d4da90263da27288d16f6"
+      "log_sha256": "651660ff45a517b93320a7926cbcdfb6876945d52ae47af2cf59fadd66ba8bc0"
     },
     {
       "file": "test_vsi_v1_workflow.py",
@@ -525,7 +541,7 @@
       "counts": {
         "passed": 1
       },
-      "log_sha256": "7fefcaf66f6e7137767bc25d16d128cbf7b8617ad0b6f14fbf9a0b8e7fdd81cd"
+      "log_sha256": "36ee6125777253800df314c891baf72e42248a17540db95c6bdb02de742e24de"
     },
     {
       "file": "test_vsi_v2_analysis.py",
@@ -533,7 +549,7 @@
       "counts": {
         "passed": 7
       },
-      "log_sha256": "e05675e677b0dfc0614671fc154ba2e7b5877c32f357b1a4814d2d5a1da415fe"
+      "log_sha256": "f7f62e0fc1d67a4e17c9422a7136fdda37dc36e3c4277fe2df87f98ad2ba9f89"
     },
     {
       "file": "test_vsi_v2_offline.py",
@@ -541,7 +557,7 @@
       "counts": {
         "passed": 13
       },
-      "log_sha256": "6250948fae3e03b33e2785f444df1b642efe53d7faf1ba7c237d1d5d9a97fef5"
+      "log_sha256": "adf2789872a7ef2d5e9ac8b00d4f76f13ddb39f2b8f701e935de040f4eec8cce"
     },
     {
       "file": "test_vsi_v2_resume.py",
@@ -549,7 +565,7 @@
       "counts": {
         "passed": 9
       },
-      "log_sha256": "39afe83ab2490c3550749c662dc54bc67a2c4ef7a1b819abda039bd344f39849"
+      "log_sha256": "dfa60bd85afdc3d7e5c52d064f1c3029d4f412f72b83f2ea150b2ee7c11082e3"
     },
     {
       "file": "test_vsi_v2_runtime.py",
@@ -557,7 +573,7 @@
       "counts": {
         "passed": 9
       },
-      "log_sha256": "ff867a09415b8481b820c5702a45a5c620175bfb5f074c03080591bcb858319b"
+      "log_sha256": "3a62e05c7c3caf9770ade396f5ab56743ae5baebd8caf17f0d1f62bb7eaab348"
     },
     {
       "file": "test_vsi_v2_workflow.py",
@@ -565,7 +581,7 @@
       "counts": {
         "passed": 2
       },
-      "log_sha256": "89d3ec78cb0fbd89b7737bfe3078876ad657c2c3b955758b5a26267a44a5d86b"
+      "log_sha256": "3c82e1d3305214e6527e81a3191d87bd710aba47bc834df9a486aeefacb40faf"
     },
     {
       "file": "test_vsi_v3_experiment.py",
@@ -573,7 +589,7 @@
       "counts": {
         "passed": 6
       },
-      "log_sha256": "3203da9a6568ec5379469a9996e349706c94be424dac52aab20f1a055bba846a"
+      "log_sha256": "9263a4797bedb7951d944bd1fd9e113c7c3fca6f4e29226580debde6cbbe54bc"
     },
     {
       "file": "test_vsi_v3_model_check.py",
@@ -581,7 +597,7 @@
       "counts": {
         "passed": 2
       },
-      "log_sha256": "1b69ecbb245749d5bb66cf7dace2b87f71d7a2b122b0823e25f5dcc67983132f"
+      "log_sha256": "fa665775964cf05a4b8c9ca6f3bb541d55819b03a8e9277e22b2aa4799804700"
     },
     {
       "file": "test_vsi_v3_resume36.py",
@@ -589,7 +605,7 @@
       "counts": {
         "passed": 6
       },
-      "log_sha256": "e7d59c560e7be7d42e3c736b8fd5b5dc3cd302174e587c35c7a417ea4e7da64f"
+      "log_sha256": "6e848801753b197ff8ff7d3757f5c43b9aa044073afb56c6b6867002daa9c6cc"
     },
     {
       "file": "test_vsi_v3_select_available.py",
@@ -597,7 +613,7 @@
       "counts": {
         "passed": 3
       },
-      "log_sha256": "61ca266d920fafef052343603b50fecd4732b9b475dffd38709cbf8c33c80949"
+      "log_sha256": "704d54d2279476b018517267a8ebc5993f930e5bbc21c5a90a2ece64846fe69f"
     },
     {
       "file": "test_vsi_v3_select_model.py",
@@ -605,7 +621,7 @@
       "counts": {
         "passed": 4
       },
-      "log_sha256": "af3c98010ba7b3b2d538f5cd2f7c5c4aa3ab7d7df69b4a7173b49b26161432ce"
+      "log_sha256": "5ceb82b9bcaadba5b0fdf58483dd046f8a7c30c0b9885ff1aff7646639ae4d69"
     }
   ]
 }
