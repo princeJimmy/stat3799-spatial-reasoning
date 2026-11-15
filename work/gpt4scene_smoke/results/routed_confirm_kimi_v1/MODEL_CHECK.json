@@ -1,0 +1,67 @@
+{
+  "requested_model": "kimi-k2.5",
+  "returned_model": "kimi-k2.5",
+  "qid": 2958,
+  "checks": {
+    "a": {
+      "status": "pass",
+      "request_images": 32,
+      "provider_image_count": null,
+      "http_status": 200,
+      "image_limit_error": false,
+      "provider_image_tokens": 8576,
+      "finish_reason": "stop"
+    },
+    "b": {
+      "status": "pass",
+      "parsed_final_answer": "B",
+      "scored": false
+    },
+    "c": {
+      "status": "pass",
+      "enable_thinking_sent": false,
+      "reasoning_evidence": []
+    },
+    "d": {
+      "status": "pass",
+      "temperature_sent": 0,
+      "top_p_sent": 1,
+      "parameters_named_in_error": [],
+      "provider_parameter_echo": {}
+    }
+  },
+  "passed": true,
+  "error": null,
+  "transport_error": null,
+  "usage": {
+    "prompt_tokens": 8750,
+    "total_tokens": 8809,
+    "completion_tokens": 59,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 8576,
+      "text_tokens": 174
+    },
+    "completion_tokens_details": {
+      "text_tokens": 59
+    }
+  },
+  "budget": {
+    "http_attempts": 1,
+    "budget_cny": 30,
+    "known_usage_cny": 0.036239,
+    "unknown_or_inflight_reserve_cny": 0,
+    "exposure_cny": 0.036239,
+    "inflight": false,
+    "cny_per_million_tokens": {
+      "uncached_input": 4,
+      "cached_input": 0.8,
+      "output": 21
+    },
+    "reserve_per_probe_cny": 1.0
+  },
+  "development_requests": 1,
+  "holdout_requests": 0,
+  "answers_scored": 0,
+  "probe_attempt_sha256": "45d101a49f4b6a9c00aea2e55f5836947bbd98f59ad8576ea9c664f056b00846"
+}

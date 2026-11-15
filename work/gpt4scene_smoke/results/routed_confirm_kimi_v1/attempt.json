@@ -1,0 +1,40 @@
+{
+  "attempt": 1,
+  "http_status": 200,
+  "response_json": {
+    "id": "chatcmpl-c5485609-3cc3-946e-a40f-635d912aa9f1",
+    "object": "chat.completion",
+    "created": 1794761269,
+    "model": "kimi-k2.5",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning_content": "",
+          "content": "B. pillow\n\nLooking at the images, the pillow on the black couch is positioned right next to the bookshelf, making it the closest object among the options given. The couch with the pillow is directly adjacent to the bookshelf, while the chair, closet, and backpack are all farther away."
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 8750,
+      "total_tokens": 8809,
+      "completion_tokens": 59,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 8576,
+        "text_tokens": 174
+      },
+      "completion_tokens_details": {
+        "text_tokens": 59
+      }
+    }
+  },
+  "raw_response": "{\"id\":\"chatcmpl-c5485609-3cc3-946e-a40f-635d912aa9f1\",\"object\":\"chat.completion\",\"created\":1794761269,\"model\":\"kimi-k2.5\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"\",\"content\":\"B. pillow\\n\\nLooking at the images, the pillow on the black couch is positioned right next to the bookshelf, making it the closest object among the options given. The couch with the pillow is directly adjacent to the bookshelf, while the chair, closet, and backpack are all farther away.\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":8750,\"total_tokens\":8809,\"completion_tokens\":59,\"prompt_tokens_details\":{\"cached_tokens\":0,\"image_tokens\":8576,\"text_tokens\":174},\"completion_tokens_details\":{\"text_tokens\":59}}}",
+  "transport_error": null,
+  "completed_at": "2026-11-15T16:47:52.273718+00:00",
+  "latency_seconds": 76.55,
+  "request_body_sha256": "f96c340bc7bfcc713584da055bcc724903b50ca9cd4e3e23572f3f9e729e9e3a"
+}
