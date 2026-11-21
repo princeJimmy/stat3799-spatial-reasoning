@@ -1,0 +1,76 @@
+{
+  "stage": "probe",
+  "outcome": {
+    "checks": {
+      "http_200": true,
+      "images_32": true,
+      "parsed": false,
+      "snapshot": true
+    },
+    "passed": false,
+    "image_token_evidence": "total_prompt_proxy",
+    "expected_total_interval": [
+      8128,
+      8435
+    ],
+    "http_status": 200,
+    "usage": {
+      "prompt_tokens": 8214,
+      "completion_tokens": 1,
+      "total_tokens": 8215,
+      "prompt_tokens_details": {
+        "cached_tokens": 8064,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "returned_model": "gpt-4o-2024-08-06",
+    "cell_id": "dev_R_4386",
+    "system_fingerprint": "fp_cc22cd67d5",
+    "protocol": "numeric",
+    "answer": "Two",
+    "parsed_number": null,
+    "finish_reason": "stop",
+    "http_error": null,
+    "request_body_sha256": "a988e21d3e32870329e8ec897b45d227f53fe698b10a1aa3392a18db7518c24b"
+  },
+  "budget": {
+    "input_usd_per_million": 2.5,
+    "output_usd_per_million": 10.0,
+    "cached_input_usd_per_million": 2.5,
+    "parts": {
+      "A": {
+        "cap_usd": 32.0,
+        "known_usd": 0.041065,
+        "unknown_usd": 0.0,
+        "inflight_usd": 0.0,
+        "exposure_usd": 0.041065,
+        "exposure_nanos": 41065000,
+        "attempt_count": 2
+      },
+      "B": {
+        "cap_usd": 26.0,
+        "known_usd": 0.0,
+        "unknown_usd": 0.0,
+        "inflight_usd": 0.0,
+        "exposure_usd": 0.0,
+        "exposure_nanos": 0,
+        "attempt_count": 0
+      }
+    },
+    "total": {
+      "cap_usd": 58.0,
+      "known_usd": 0.041065,
+      "unknown_usd": 0.0,
+      "inflight_usd": 0.0,
+      "exposure_usd": 0.041065,
+      "exposure_nanos": 41065000,
+      "attempt_count": 2
+    }
+  }
+}
