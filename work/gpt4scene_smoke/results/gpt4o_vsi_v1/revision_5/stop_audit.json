@@ -1,0 +1,108 @@
+{
+  "trigger_at": "2026-11-21T17:58:28.659+00:00",
+  "known_at_trigger": 1.32556,
+  "unknown_at_trigger": 0.2634625,
+  "estimate_at_trigger": 1.32301,
+  "relative_excess": 0.2010661295077134,
+  "unreported_usage": [
+    {
+      "cell_id": "dev_R_3487",
+      "attempt": 1,
+      "error": "ConnectTimeout",
+      "reserve_nanos": 65865000,
+      "latest_status": "ok"
+    },
+    {
+      "cell_id": "dev_R_3557",
+      "attempt": 1,
+      "error": "ConnectTimeout",
+      "reserve_nanos": 65872500,
+      "latest_status": "ok"
+    },
+    {
+      "cell_id": "dev_R_3231",
+      "attempt": 1,
+      "error": "ConnectTimeout",
+      "reserve_nanos": 65865000,
+      "latest_status": "ok"
+    },
+    {
+      "cell_id": "dev_R_3235",
+      "attempt": 1,
+      "error": "ConnectTimeout",
+      "reserve_nanos": 65860000,
+      "latest_status": "ok"
+    }
+  ],
+  "budget_after_drain": {
+    "cap_usd": 58.0,
+    "known_usd": 1.3873,
+    "unknown_usd": 0.2634625,
+    "inflight_usd": 0.0,
+    "exposure_usd": 1.6507625,
+    "exposure_nanos": 1650762500,
+    "attempt_count": 70
+  },
+  "dispatches_after_trigger": 0,
+  "groups": [
+    {
+      "task": "object_size_estimation",
+      "arm": "R",
+      "planned": 108,
+      "received": 52,
+      "refused": 4,
+      "other_unparseable": 0,
+      "positive_area": 0,
+      "transport_failure": 0,
+      "refusal_rate": 0.07692307692307693
+    },
+    {
+      "task": "object_size_estimation",
+      "arm": "RL",
+      "planned": 108,
+      "received": 4,
+      "refused": 0,
+      "other_unparseable": 0,
+      "positive_area": 0,
+      "transport_failure": 0,
+      "refusal_rate": 0.0
+    },
+    {
+      "task": "room_size_estimation",
+      "arm": "R",
+      "planned": 14,
+      "received": 8,
+      "refused": 0,
+      "other_unparseable": 0,
+      "positive_area": 8,
+      "transport_failure": 0,
+      "refusal_rate": 0.0
+    }
+  ],
+  "exceptional_answers": [
+    {
+      "cell_id": "dev_R_3491",
+      "task": "object_size_estimation",
+      "arm": "R",
+      "category": "refusal"
+    },
+    {
+      "cell_id": "dev_R_3503",
+      "task": "object_size_estimation",
+      "arm": "R",
+      "category": "refusal"
+    },
+    {
+      "cell_id": "dev_R_3551",
+      "task": "object_size_estimation",
+      "arm": "R",
+      "category": "refusal"
+    },
+    {
+      "cell_id": "dev_R_3556",
+      "task": "object_size_estimation",
+      "arm": "R",
+      "category": "refusal"
+    }
+  ]
+}
