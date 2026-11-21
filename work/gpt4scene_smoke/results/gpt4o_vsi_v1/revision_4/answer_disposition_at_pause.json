@@ -1,0 +1,54 @@
+{
+  "groups": [
+    {
+      "task": "object_size_estimation",
+      "arm": "R",
+      "planned": 108,
+      "received": 14,
+      "refused": 2,
+      "other_unparseable": 0,
+      "positive_area": 0,
+      "transport_failure": 0
+    },
+    {
+      "task": "object_size_estimation",
+      "arm": "RL",
+      "planned": 108,
+      "received": 4,
+      "refused": 0,
+      "other_unparseable": 0,
+      "positive_area": 0,
+      "transport_failure": 0
+    },
+    {
+      "task": "room_size_estimation",
+      "arm": "R",
+      "planned": 14,
+      "received": 3,
+      "refused": 0,
+      "other_unparseable": 0,
+      "positive_area": 3,
+      "transport_failure": 0
+    }
+  ],
+  "exceptional_answers": [
+    {
+      "cell_id": "dev_R_3491",
+      "task": "object_size_estimation",
+      "arm": "R",
+      "category": "refusal",
+      "original_answer": "I can't determine the exact length of the window from the images provided.",
+      "attempt": 1,
+      "request_body_sha256": "4da8ec07c282c33b94211244349791caacaf00b6041cd385b2bf19a766d58dfc"
+    },
+    {
+      "cell_id": "dev_R_3503",
+      "task": "object_size_estimation",
+      "arm": "R",
+      "category": "refusal",
+      "original_answer": "I can't determine the length of the window from the images provided.",
+      "attempt": 1,
+      "request_body_sha256": "447317aa6d70d10c31ed8ff17dddeb2eed662eb3056a9e5d92363cc5c67a2485"
+    }
+  ]
+}
