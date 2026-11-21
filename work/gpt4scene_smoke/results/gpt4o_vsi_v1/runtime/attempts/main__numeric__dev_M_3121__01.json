@@ -1,0 +1,53 @@
+{
+  "cell_id": "dev_M_3121",
+  "qid": 3121,
+  "part": "B",
+  "protocol": "numeric",
+  "namespace": "main",
+  "identity": "main__numeric__dev_M_3121",
+  "attempt": 1,
+  "request_body_sha256": "db4e95f8c8f7d3ae166632cdc125a6e59f6792d9325eb79ece9271a0d5ac2ee4",
+  "started_at": "2026-11-21T19:32:12.230+00:00",
+  "reserve_nanos": 93267500,
+  "rate_estimate_tokens": 9339,
+  "status": "ok",
+  "error": null,
+  "error_code": null,
+  "http_status": 200,
+  "response_id": "chatcmpl-Eml6lhmDtDhm2tdQZdRbZTlErKTgd",
+  "model": "gpt-4o-2024-08-06",
+  "system_fingerprint": "fp_887285eea8",
+  "usage": {
+    "prompt_tokens": 8237,
+    "completion_tokens": 3,
+    "total_tokens": 8240,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "answer": "C. printer",
+  "refusal": null,
+  "ratelimit_headers": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "5000",
+    "x-ratelimit-limit-tokens": "450000",
+    "x-ratelimit-remaining-input-images": "49968",
+    "x-ratelimit-remaining-requests": "4999",
+    "x-ratelimit-remaining-tokens": "409743",
+    "x-ratelimit-reset-input-images": "38ms",
+    "x-ratelimit-reset-requests": "12ms",
+    "x-ratelimit-reset-tokens": "5.367s"
+  },
+  "retry_after": null,
+  "retry_class": null,
+  "response_text": "{\n  \"id\": \"chatcmpl-Eml6lhmDtDhm2tdQZdRbZTlErKTgd\",\n  \"object\": \"chat.completion\",\n  \"created\": 1795289535,\n  \"model\": \"gpt-4o-2024-08-06\",\n  \"choices\": [\n    {\n      \"index\": 0,\n      \"message\": {\n        \"role\": \"assistant\",\n        \"content\": \"C. printer\",\n        \"refusal\": null,\n        \"annotations\": []\n      },\n      \"logprobs\": null,\n      \"finish_reason\": \"stop\"\n    }\n  ],\n  \"usage\": {\n    \"prompt_tokens\": 8237,\n    \"completion_tokens\": 3,\n    \"total_tokens\": 8240,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0,\n      \"audio_tokens\": 0\n    },\n    \"completion_tokens_details\": {\n      \"reasoning_tokens\": 0,\n      \"audio_tokens\": 0,\n      \"accepted_prediction_tokens\": 0,\n      \"rejected_prediction_tokens\": 0\n    }\n  },\n  \"service_tier\": \"default\",\n  \"system_fingerprint\": \"fp_887285eea8\"\n}\n",
+  "completed_at": "2026-11-21T19:32:18.628+00:00"
+}
