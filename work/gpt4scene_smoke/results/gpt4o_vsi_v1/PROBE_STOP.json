@@ -1,0 +1,59 @@
+{
+  "reason": {
+    "http_status": 200,
+    "error_code": null,
+    "error": null,
+    "ratelimit_headers": {
+      "x-ratelimit-limit-input-images": "50000",
+      "x-ratelimit-limit-requests": "5000",
+      "x-ratelimit-limit-tokens": "450000",
+      "x-ratelimit-remaining-input-images": "49968",
+      "x-ratelimit-remaining-requests": "4999",
+      "x-ratelimit-remaining-tokens": "425485",
+      "x-ratelimit-reset-input-images": "38ms",
+      "x-ratelimit-reset-requests": "12ms",
+      "x-ratelimit-reset-tokens": "3.268s"
+    },
+    "finish_reason": "stop"
+  },
+  "checks": {
+    "http_200": true,
+    "images_32": true,
+    "parsed": false,
+    "snapshot": true
+  },
+  "budget": {
+    "input_usd_per_million": 2.5,
+    "output_usd_per_million": 10.0,
+    "cached_input_usd_per_million": 2.5,
+    "parts": {
+      "A": {
+        "cap_usd": 32.0,
+        "known_usd": 0.02052,
+        "unknown_usd": 0.0,
+        "inflight_usd": 0.0,
+        "exposure_usd": 0.02052,
+        "exposure_nanos": 20520000,
+        "attempt_count": 1
+      },
+      "B": {
+        "cap_usd": 26.0,
+        "known_usd": 0.0,
+        "unknown_usd": 0.0,
+        "inflight_usd": 0.0,
+        "exposure_usd": 0.0,
+        "exposure_nanos": 0,
+        "attempt_count": 0
+      }
+    },
+    "total": {
+      "cap_usd": 58.0,
+      "known_usd": 0.02052,
+      "unknown_usd": 0.0,
+      "inflight_usd": 0.0,
+      "exposure_usd": 0.02052,
+      "exposure_nanos": 20520000,
+      "attempt_count": 1
+    }
+  }
+}

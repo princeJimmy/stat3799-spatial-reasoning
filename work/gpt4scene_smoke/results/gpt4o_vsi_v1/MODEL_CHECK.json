@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "http_200": true,
+    "images_32": true,
+    "parsed": false,
+    "snapshot": true
+  },
+  "passed": false,
+  "image_token_evidence": "total_prompt_proxy",
+  "expected_total_interval": [
+    8128,
+    8351
+  ],
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 8196,
+    "completion_tokens": 3,
+    "total_tokens": 8199,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "returned_model": "gpt-4o-2024-08-06",
+  "cell_id": "dev_R_4386",
+  "system_fingerprint": "fp_cc22cd67d5"
+}
