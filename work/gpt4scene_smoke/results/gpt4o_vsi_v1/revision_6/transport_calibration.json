@@ -1,0 +1,142 @@
+{
+  "parts": {
+    "A": {
+      "cap_usd": 32.0,
+      "known_usd": 5.5899075,
+      "unknown_usd": 0.46106,
+      "inflight_usd": 0.0,
+      "exposure_usd": 6.0509675,
+      "exposure_nanos": 6050967500,
+      "attempt_count": 239,
+      "retry_count": 7,
+      "timeouts": {
+        "ConnectTimeout": 7,
+        "ReadTimeout": 0,
+        "Timeout": 0
+      },
+      "timeout_count": 7,
+      "timeout_outcomes": {
+        "received_after_retry": 7
+      }
+    },
+    "B": {
+      "cap_usd": 26.0,
+      "known_usd": 0.0,
+      "unknown_usd": 0.0,
+      "inflight_usd": 0.0,
+      "exposure_usd": 0.0,
+      "exposure_nanos": 0,
+      "attempt_count": 0,
+      "retry_count": 0,
+      "timeouts": {
+        "ConnectTimeout": 0,
+        "ReadTimeout": 0,
+        "Timeout": 0
+      },
+      "timeout_count": 0,
+      "timeout_outcomes": {}
+    }
+  },
+  "total_budget": {
+    "cap_usd": 58.0,
+    "known_usd": 5.5899075,
+    "unknown_usd": 0.46106,
+    "inflight_usd": 0.0,
+    "exposure_usd": 6.0509675,
+    "exposure_nanos": 6050967500,
+    "attempt_count": 239
+  },
+  "timeout_attempts": [
+    {
+      "part": "A",
+      "identity": "main__numeric__dev_R_3231",
+      "cell_id": "dev_R_3231",
+      "attempt": 1,
+      "timeout": "ConnectTimeout",
+      "retry_attempts": [
+        2
+      ],
+      "final_attempt": 2,
+      "final_http_status": 200,
+      "outcome": "received_after_retry"
+    },
+    {
+      "part": "A",
+      "identity": "main__numeric__dev_R_3235",
+      "cell_id": "dev_R_3235",
+      "attempt": 1,
+      "timeout": "ConnectTimeout",
+      "retry_attempts": [
+        2
+      ],
+      "final_attempt": 2,
+      "final_http_status": 200,
+      "outcome": "received_after_retry"
+    },
+    {
+      "part": "A",
+      "identity": "main__numeric__dev_R_3289",
+      "cell_id": "dev_R_3289",
+      "attempt": 1,
+      "timeout": "ConnectTimeout",
+      "retry_attempts": [
+        2
+      ],
+      "final_attempt": 2,
+      "final_http_status": 200,
+      "outcome": "received_after_retry"
+    },
+    {
+      "part": "A",
+      "identity": "main__numeric__dev_R_3328",
+      "cell_id": "dev_R_3328",
+      "attempt": 1,
+      "timeout": "ConnectTimeout",
+      "retry_attempts": [
+        2
+      ],
+      "final_attempt": 2,
+      "final_http_status": 200,
+      "outcome": "received_after_retry"
+    },
+    {
+      "part": "A",
+      "identity": "main__numeric__dev_R_3355",
+      "cell_id": "dev_R_3355",
+      "attempt": 1,
+      "timeout": "ConnectTimeout",
+      "retry_attempts": [
+        2
+      ],
+      "final_attempt": 2,
+      "final_http_status": 200,
+      "outcome": "received_after_retry"
+    },
+    {
+      "part": "A",
+      "identity": "main__numeric__dev_R_3487",
+      "cell_id": "dev_R_3487",
+      "attempt": 1,
+      "timeout": "ConnectTimeout",
+      "retry_attempts": [
+        2
+      ],
+      "final_attempt": 2,
+      "final_http_status": 200,
+      "outcome": "received_after_retry"
+    },
+    {
+      "part": "A",
+      "identity": "main__numeric__dev_R_3557",
+      "cell_id": "dev_R_3557",
+      "attempt": 1,
+      "timeout": "ConnectTimeout",
+      "retry_attempts": [
+        2
+      ],
+      "final_attempt": 2,
+      "final_http_status": 200,
+      "outcome": "received_after_retry"
+    }
+  ]
+}
