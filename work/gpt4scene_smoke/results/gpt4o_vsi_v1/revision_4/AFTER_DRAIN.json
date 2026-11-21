@@ -1,0 +1,74 @@
+{
+  "at": "2026-11-21T17:51:19.313+00:00",
+  "answers": {
+    "stage": "calibration",
+    "terminal": 21,
+    "planned": 230,
+    "groups": {
+      "object_size_estimation/R": {
+        "received": 14,
+        "refused": 2,
+        "unparseable_excluding_refusal": 0,
+        "transport_failure": 0,
+        "truncated": 0,
+        "refused_or_unparseable": 2
+      },
+      "object_size_estimation/RL": {
+        "received": 4,
+        "refused": 0,
+        "unparseable_excluding_refusal": 0,
+        "transport_failure": 0,
+        "truncated": 0,
+        "refused_or_unparseable": 0
+      },
+      "room_size_estimation/R": {
+        "received": 3,
+        "refused": 0,
+        "unparseable_excluding_refusal": 0,
+        "transport_failure": 0,
+        "truncated": 0,
+        "refused_or_unparseable": 0
+      }
+    },
+    "area_fit": {
+      "planned": 14,
+      "positive": 3,
+      "remaining": 11,
+      "minimum": 10
+    }
+  },
+  "budget": {
+    "input_usd_per_million": 2.5,
+    "output_usd_per_million": 10.0,
+    "cached_input_usd_per_million": 2.5,
+    "parts": {
+      "A": {
+        "cap_usd": 32.0,
+        "known_usd": 0.502095,
+        "unknown_usd": 0.065865,
+        "inflight_usd": 0.0,
+        "exposure_usd": 0.56796,
+        "exposure_nanos": 567960000,
+        "attempt_count": 24
+      },
+      "B": {
+        "cap_usd": 26.0,
+        "known_usd": 0.0,
+        "unknown_usd": 0.0,
+        "inflight_usd": 0.0,
+        "exposure_usd": 0.0,
+        "exposure_nanos": 0,
+        "attempt_count": 0
+      }
+    },
+    "total": {
+      "cap_usd": 58.0,
+      "known_usd": 0.502095,
+      "unknown_usd": 0.065865,
+      "inflight_usd": 0.0,
+      "exposure_usd": 0.56796,
+      "exposure_nanos": 567960000,
+      "attempt_count": 24
+    }
+  }
+}
