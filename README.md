@@ -27,6 +27,7 @@ Zero-shot 3D spatial question answering with vision-language models accessed thr
 八项主检验的 Holm p 均 ≤ 0.0008。
 
 其他主要结论：
+
 1. ScanQA 测不出 3D 先验的作用：模型的 EM 已与人类标注者之间的一致率持平；编号、BEV、物体清单、稀疏编号、同模型复核都没有显著作用，只有帧数有影响。另外，上游评分代码对数字答案的 EM@1 恒为 0。
 2. 帧数是影响最大的输入因素：4 帧比 32 帧，ScanQA 低 3.7，VSI 低 11.3。BEV 没有帮助；思考模式、均匀抽帧和 64 帧在开发集上都没有带来提升。
 3. 跨帧编号是否有用取决于模型：qwen3-vl-plus +5.5（p = 0.001，已排除去编号修图的影响）；qwen3.6-plus −2.1、GPT-4o −2.0，均不显著。GPT-4o 比 qwen3-vl-plus 弱，却没有受益，"弱模型才受益"的解释不成立。
@@ -34,6 +35,7 @@ Zero-shot 3D spatial question answering with vision-language models accessed thr
 5. 在路由器之后尝试的两个扩展（相对距离工具、尺寸题选实例）在留出数据上未获确证，没有采用；方法冻结在 v1。
 
 限制：
+
 - 只在 ScanNet 场景上验证，并依赖 Mask3D 的预测框。
 - 距离和面积的答案有一部分由程序算出，属于工具增强的流程。
 - 两批留出题已用于四个模型的评估。规则从未在留出题上调整，各结果目录的 DISCLOSURE.md 逐项说明了此前的使用情况。
@@ -43,48 +45,48 @@ Zero-shot 3D spatial question answering with vision-language models accessed thr
 ## 仓库地图
 
 ```text
-.gitignore                    本地文件、环境与缓存的忽略规则
+.gitignore                    哪些本地文件不进仓库
 README.md                     研究问题、结论和阅读入口
-REFERENCES.md                 起始九篇论文和对应的代码来源
-THIRD_PARTY_SOURCES.json      第三方来源、快照与归属记录
-requirements-experiments.txt  实验代码的 Python 环境依赖
-docs/                         实验代号、研究过程和仓库维护记录
-work/                         本项目实现和第三方参考代码
-├── gpt4scene_smoke/           按实验分组的代码地图、脚本和测试
-│   ├── data/                  已归档标注、帧清单和部分输入图像
-│   └── results/               实验总索引、原始记录和结果报告
-└── literature_code/          起始文献对应的第三方源码快照
-course_materials/             首次会议、两次进度汇报、讲稿和成品
-├── first_meeting/            首次会议与研究提案的工作材料
-├── progress_slides_20261017/ 10 月 17 日汇报的构建文件与预览
-├── progress_slides_20261022/ 10 月 22 日汇报的编辑记录与预览
-├── speech/                   双语讲稿的检查文件与预览
-└── deliverables/             已交付的幻灯片、讲稿和源文件
-admin/                        历史备份清单、仓库快照导出工具
+REFERENCES.md                 起始九篇论文及其对应的源码
+THIRD_PARTY_SOURCES.json      第三方资料的来源、快照和归属
+requirements-experiments.txt  实验代码用到的 Python 包
+docs/                         代号约定、研究过程和仓库维护记录
+work/                         实验代码和第三方参考代码
+├── gpt4scene_smoke/           全部实验脚本和测试，附代码地图
+│   ├── data/                  标注、选帧清单和部分输入图像
+│   └── results/               每个实验一个目录，附实验总索引
+└── literature_code/          起始文献的第三方源码快照
+course_materials/             会议、汇报和讲稿材料
+├── first_meeting/            首次会议和研究提案
+├── progress_slides_20261017/ 10 月 17 日汇报的构建文件和预览
+├── progress_slides_20261022/ 10 月 22 日汇报的修改记录和预览
+├── speech/                   双语讲稿的检查文件和预览
+└── deliverables/             交付过的幻灯片、讲稿和源文件
+admin/                        历史备份清单和快照导出工具
 ```
 
-## 阅读路径
+## 从哪里开始读
 
-先读上面的结论，再从[实验总索引](work/gpt4scene_smoke/results/README.md)进入单项实验的报告、预注册和逐题记录。六个研究阶段依次为同模型复核、ScanQA 基线与评分上限、ScanQA 改进与组件分析、VSI-Bench 组件分析、度量工具与路由器、跨模型重复与 GPT-4o。索引还收录了最早的单题冒烟测试。
+先看上面的结论。要核对某个数字，就打开[实验总索引](work/gpt4scene_smoke/results/README.md)：每个实验占一行，写着它回答什么问题、得出什么结论、应该先看哪个文件。研究分六个阶段：同模型复核、ScanQA 基线与评分上限、ScanQA 改进与组件分析、VSI-Bench 组件分析、度量工具与路由器、跨模型重复与 GPT-4o。最早的单题冒烟测试也收在索引里。
 
-- 查实现和测试，见[代码地图](work/gpt4scene_smoke/README.md)。读表前可查[模型、条件代号与评分口径](docs/experiment_conventions.md)。
-- 查选题如何演变，见[研究过程](docs/project_history.md)与[文献和源码索引](REFERENCES.md)。
-- 查课程交付或旧路径，见[课程材料](course_materials/README.md)、[备份与工具](admin/README.md)和[整理记录](docs/repo_maintenance.md)。
+- 看代码和测试：[代码地图](work/gpt4scene_smoke/README.md)。表格里的模型简称、条件代号和评分口径，见[实验代号与读表约定](docs/experiment_conventions.md)。
+- 了解课题是怎么一步步定下来的：[研究过程](docs/project_history.md)和[文献与源码索引](REFERENCES.md)。
+- 找课程材料，或者查某个文件以前放在哪里：[课程材料](course_materials/README.md)、[备份与工具](admin/README.md)和[整理记录](docs/repo_maintenance.md)。
 
 ## 离线查看、测试与回放
 
-静态检查了本项目顶层可直接运行的 Python 脚本。有 **137 个入口**在至少一种子命令或运行方式下会默认向现有的 33 个档案目录之一写文件，其中 1 个写测试日志。例如，`run.py prepare` 省略 `--output` 会写入 `results/scanqa_scene0011_00_q0/`；`modification_acceptance.py` 省略 `--out` 会写入 `results/modification_acceptance/`。查阅用已有记录即可。回放时必须显式指定新的输出目录；输出路径写死的脚本请勿在保存档案的工作树重跑。若误写已跟踪的档案文件，先在仓库根目录用 `git status --short` 确认具体路径，确认只需丢弃该文件的误改后，执行 `git restore -- <该文件路径>`。
+查看现有记录（`FINDINGS.txt`、`paired_results.txt`、`comparison.json`、`ledger.json` 和各类审计文件）不需要任何 API 凭据。记录里的绝对路径是当时那台电脑上的路径，只用于溯源，换电脑后会失效。
 
-阅读现有 `FINDINGS.txt`、`paired_results.txt`、`comparison.json`、`ledger.json` 和审计记录不需要 API 凭据。历史记录中的绝对路径用于溯源，换电脑后可能失效；代码运行时应使用当前仓库路径并把新输出写到新目录。
+**重跑脚本要小心。** 很多脚本的默认输出目录就是它们自己的档案目录。2026-11-25 核查时，有 **137 个入口**在某种运行方式下会默认写进当时 33 个实验档案目录中的一个，其中 1 个写的是测试日志。例如，`run.py prepare` 不带 `--output` 会写进 `results/scanqa_scene0011_00_q0/`，`modification_acceptance.py` 不带 `--out` 会写进 `results/modification_acceptance/`。能指定输出目录的脚本，回放时一定要指定一个新目录；输出目录写死的脚本，不要在这个工作树里重跑。万一误写了档案文件，先在仓库根目录运行 `git status --short` 找到被改动的文件，确认要丢弃的只是这次误写，再用 `git restore -- <文件路径>` 恢复。
 
-接受规则回放与相应数量评分测试仅依赖 Python 标准库，不需要安装或运行第三方模型代码。从仓库根目录进入：
+接受规则回放和对应的计数评分测试只依赖 Python 标准库，不需要安装任何第三方模型代码。在仓库根目录运行：
 
 ```bash
 cd work/gpt4scene_smoke
 python3 -m unittest -v test_count_scoring_v2 test_modification_acceptance
 ```
 
-在新目录回放已保存的 A/C/D 输出，避免覆盖历史结果。`development_history.json` 是该回放必需的已保存历史输入，因此先复制它：
+回放已保存的 A/C/D 输出时，结果要写进新目录，免得覆盖历史记录。回放要用到已保存的 `development_history.json`，所以先把它复制过去：
 
 ```bash
 # 从仓库根目录执行
@@ -100,11 +102,11 @@ python3 -m unittest -v test_count_scoring_v2 test_modification_acceptance
 )
 ```
 
-该流程读取已有 manifest、ledger 和评分记录，先保存选择决定，再联接标签；不发模型请求。新目录包含 `decisions.json`、`evaluation_labels.json`、`replay_results.json` 与 `paired_acceptance.txt` 等。候选规则与代码哈希被冻结，修改候选或源码后应使用新的开发版本/输出目录。历史记录保存的接受规则单元测试摘要是 27 项通过；这只是已有记录，本次备份不会把它重标为新运行结果。
+这个流程只读取已有的 manifest、ledger 和评分记录：先保存选择结果，再联接标签，不发任何模型请求。新目录里会生成 `decisions.json`、`evaluation_labels.json`、`replay_results.json` 和 `paired_acceptance.txt` 等文件。候选规则和代码都按哈希冻结；改动候选规则或源码后，请换一个新的开发版本和输出目录。历史记录里的接受规则单元测试结果是 27 项通过，这只是当时留下的记录，不代表这次重新跑过。
 
-人工复核入口为 `results/protocol_revision_v2/human_review/human_review.html`，原图已内嵌，可直接离线打开，具体填写与校验见同目录的 `instructions.txt`。标注者已知旧结果的状态应如实保留；字段校验不等于视觉真值。
+人工复核页面在 `results/protocol_revision_v2/human_review/human_review.html`，图片已经嵌在页面里，可以直接离线打开；怎么填写、怎么校验，见同目录的 `instructions.txt`。如果标注者事先看过旧结果，要如实记下；字段校验通过，不等于视觉判断正确。
 
-如需图像准备和其他本项目测试，Python 环境还需 Pillow 与 requests。依赖安装需要网络时，可先在联网环境准备安装包；离线回放本身不要求安装全部第三方仓库依赖。以下只从已有样例生成新输入，不调用 API：
+做图像准备或运行其他测试，还需要 Pillow 和 requests。安装依赖需要联网的话，可以先在有网的环境里准备好安装包；离线回放本身不需要装齐所有第三方仓库的依赖。下面的命令只用已有样例生成新的输入，不调用 API：
 
 ```bash
 # 从仓库根目录执行
@@ -119,11 +121,11 @@ python3 -m unittest -v test_count_scoring_v2 test_modification_acceptance
 )
 ```
 
-构建幻灯片的脚本包含原电脑的 runtime 路径，重新构建前需按本机环境调整。已有 PPTX 与预览可以直接查看；仓库不会因保存这些脚本而自动具备原机器的完整构建环境。
+幻灯片的构建脚本里写着原电脑上的运行时路径，换电脑重建前要先改路径。现成的 PPTX 和预览可以直接打开；仓库里存了这些脚本，并不等于也带上了原电脑的构建环境。
 
 ## API 配置与凭据
 
-真实 `.env`、`.env.local`、`.env.mainland`、API 密钥及其他凭据不随备份上传。需要真实推理时，在本机新建 `work/gpt4scene_smoke/.env.local`，只把实际值保存在本机，例如：
+真实的 `.env`、`.env.local`、`.env.mainland`、API 密钥和其他凭据都不进仓库。需要真正调用模型时，在本机新建 `work/gpt4scene_smoke/.env.local`，实际的值只留在本机，例如：
 
 ```dotenv
 VLM_MODEL=YOUR_MODEL_ID
@@ -131,10 +133,10 @@ VLM_API_URL=https://YOUR_PROVIDER_HOST/YOUR_API_PATH
 DASHSCOPE_API_KEY=YOUR_LOCAL_KEY
 ```
 
-代码也支持 `OPENAI_API_KEY`、`GEMINI_API_KEY` 与统一覆盖项 `VLM_API_KEY`；应只配置所选服务需要的键，地址和模型按实际服务账户填写。这里全部是占位符。`run.py` 的环境变量优先于配置文件，可用 `--env-file` 显式选择本机文件。真实 `infer` 会发送请求；`--dry-run` 只准备请求信息。备份与上述离线回放不需要真实凭据。
+代码也认 `OPENAI_API_KEY`、`GEMINI_API_KEY`，以及可以统一覆盖它们的 `VLM_API_KEY`。只配置所用服务需要的键，地址和模型按自己的账户填写；上面全是占位符。`run.py` 优先读取环境变量，其次读取配置文件，也可以用 `--env-file` 指定本机的某个文件。真正运行 `infer` 会发出请求；`--dry-run` 只准备请求，不发送。查看记录和上面的离线回放都不需要真实凭据。
 
 ## 第三方资料与归属
 
-第三方代码、图像、模型、数据及论文保留各自原始归属和许可。没有统一替第三方内容重新授权。许可文件和 README 的许可段落、原仓 URL、读取到的快照提交见 [REFERENCES.md](REFERENCES.md) 与 `THIRD_PARTY_SOURCES.json`。文献链接不等于 PDF 已收录；未找到的独立源码和未重新核验的文献版本均在索引中明确标注。
+第三方的代码、图像、模型、数据和论文都保留原有的归属和许可，这里没有替它们重新授权。许可文件、README 里的许可段落、原仓库地址和读取时的快照提交，见 [REFERENCES.md](REFERENCES.md) 和 `THIRD_PARTY_SOURCES.json`。列出文献链接不代表收录了 PDF；没有找到独立源码、或者版本没有重新核对过的文献，索引里都单独注明了。
 
-全部实验结果对应标签 `experiments-complete-2026-11-22`。
+所有预注册实验的结果都在标签 `experiments-complete-2026-11-22` 里；之后补充的只有事后描述性分析和补传的运行记录。
