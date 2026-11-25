@@ -59,3 +59,27 @@
 | 样本和请求 | `selection.json` 记录题号、任务与场景。`*request_plan.json`、`request_manifest.json` 记录输入或输入的路径与摘要。`requests/`、`responses/`、`attempts/` 和 `runtime/` 保存各实验的请求、回答与尝试记录。具体可取回哪些图像或原始请求体，以该实验的公开清单为准。[请求清单](../work/gpt4scene_smoke/results/gpt4o_vsi_v1/request_manifest.json) · [基线运行记录](../work/gpt4scene_smoke/results/baseline_v1/attempts/) |
 | 校验、封存、得分 | `*.sha256`、`*.sha256.json` 或 `freeze.json` 保存文件摘要。`predictions_*.json` 封存待评分的预测，`scores_*.json` 保存评分；逐题得分还常见于 `paired_scores.json`、`per_question.json`。[预测摘要](../work/gpt4scene_smoke/results/gpt4o_vsi_v1/predictions_B.sha256) · [B 的评分](../work/gpt4scene_smoke/results/gpt4o_vsi_v1/scores_B.json) · [逐题配对分](../work/gpt4scene_smoke/results/vsi_v2/paired_scores.json) |
 | 结论 | `README*`、`REPORT*`、`FINDINGS*` 汇报效果。`POSTHOC*` 是结果发布后的补充描述。历史中断快照、最终报告的区分见[实验总索引](../work/gpt4scene_smoke/results/README.md)。[GPT-4o 正式 A 报告](../work/gpt4scene_smoke/results/gpt4o_vsi_v1/REPORT_A.md) · [事后格式分析](../work/gpt4scene_smoke/results/gpt4o_vsi_v1/POSTHOC_FORMAT.md) |
+
+## 本地复现输入
+
+2026-11-26 盘点的主工作副本中有 5,450 个未跟踪文件，可以逐项对应已跟踪的实验输入，共 611,668,769 字节。下表以仓库根目录为起点。这些文件是图片与标注的本地复现输入；原始数据和预处理副本合计约 612 MB。ScanNet 衍生图像及其数据分发受原许可约束，复现时须通过获准的数据源取得。仓库保留脚本、选帧清单及校验记录。
+
+| 实验 | 输入 | 文件数 | 逻辑字节 |
+|---|---|---:|---:|
+| `baseline_v1` | 原图与 BEV | 1,551 | 285,689,116 |
+| `baseline_v1` | 预处理图像 | 1,598 | 99,288,759 |
+| `improve_v1` | 原图与 BEV | 759 | 140,302,830 |
+| `improve_v1` | 训练标注 | 1 | 5,388,753 |
+| `improve_v1` | 预处理图像 | 1,541 | 80,999,311 |
+
+### 获取与重建
+
+1. 两个实验的原图与 BEV 来自 Hugging Face 数据集 `alexzyqi/GPT4Scene-All` 的 `images_2D.zip`、`images_3D.zip`。仓库下 `work/gpt4scene_smoke/data/annotation/selected_images_mark_3D_val_32.json` 给出场景选帧顺序，两个实验的 [baseline_v1 输入清单](../work/gpt4scene_smoke/results/baseline_v1/input_manifest.json) 和 [improve_v1 输入清单](../work/gpt4scene_smoke/results/improve_v1/input_manifest.json) 记录使用过的原始路径。2,310 份现有原图均已按 `results/protocol_revision_v2/metadata_sources/images_2D_zip_members.json` 或 `images_3D_zip_members.json` 核对未压缩长度和 CRC32。现存本地下载审计记录另有 2,123 份，归在 b 类。
+
+2. 从仓库的 `work/gpt4scene_smoke/` 运行素材准备入口。在独立复现副本中，`python3 baseline_v1.py assets` 构造第一轮输入，`python3 improve_v1_prepare.py assets` 构造开发集输入并生成 R384。两者都会写各实验目录中的素材和清单，缺图时会尝试联网取图。原代码按冻结顺序将全分辨率帧拼成 A 图或缩到 512 长边，R384 支路缩到 384，具体取整和 JPEG 编码沿用原脚本。历史清单的绝对路径随机器变化，跨机器核对时以实验目录以下的相对路径和图像哈希为准。
+
+3. `results/baseline_v1/frozen_hashes.json` 和 `results/improve_v1/frozen_hashes.json` 的历史 SHA256 与各自的 `frozen_hashes.sha256` 均匹配。两份清单直接核实 2,380 张 A/P 输入图的 SHA256。另有 759 张 R384 图，其路径载于 `improve_v1/dev_request_plan.json` 与 `improve_v1/ablation_inputs/`；R384 晚于共用图像冻结步骤生成，原两份 `frozen_hashes.json` 没有这些图的 SHA256。本轮逐图计算的 SHA256 随本地审计表保存。
+
+4. `results/improve_v1/fewshot_source.md` 和 `fewshot_manifest.json` 指向 ScanQA 官方数据准备说明与训练标注下载地址；将 `ScanQA_v1.0_train.json` 放在 `results/improve_v1/metadata/`。现有文件 5,388,753 字节，SHA256 为 `fbf4f3753323cf66484911ad5b9b52c8b30bbd150b3d6dedb1126b677f609898`，与历史 `training_sha256` 相同。
+
+本地单独交付的 5,450 项 SHA256 表的 SHA256 为 `5538476c479d435213ecb3e8cfe926e7a52f26ce89098a19a45fcadd87f9cf8e`。该摘要为本次盘点生成；历史依据见[基线冻结记录](../work/gpt4scene_smoke/results/baseline_v1/frozen_hashes.json)、[开发集冻结记录](../work/gpt4scene_smoke/results/improve_v1/frozen_hashes.json)及[训练标注来源](../work/gpt4scene_smoke/results/improve_v1/fewshot_source.md)。
