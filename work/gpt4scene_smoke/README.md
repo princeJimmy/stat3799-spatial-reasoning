@@ -153,7 +153,7 @@
 
 ## 离线运行测试
 
-在临时工作树、已具备[实验依赖](../../requirements-experiments.txt)的 Python 环境中，从仓库根目录执行以下命令。每个顶层测试模块单独运行，沿用 [GPT-4o 回归测试驱动](gpt4o_vsi_v1_tests.py) 的禁网钩子，避免将驱动自身产生的测试日志写回现有归档。断网环境中，缺少本机依赖或历史文件的测试会原样报错。
+在临时工作树、已具备[实验依赖](../../requirements-experiments.txt)的 Python 环境中，从仓库根目录执行以下命令。每个测试文件单独运行，沿用 [GPT-4o 回归测试驱动](gpt4o_vsi_v1_tests.py) 的禁网钩子，避免将驱动自身产生的测试日志写回现有归档。断网环境中，缺少本机依赖或历史文件的测试会原样报错。
 
 ```bash
 cd work/gpt4scene_smoke
@@ -161,10 +161,10 @@ export PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1
 export PYTHONPATH="$PWD/gpt4o_vsi_v1_test_support:$PWD"
 python3 -B -c 'import sys; assert sys.gpt4o_vsi_test_guards' || exit 1
 suite_status=0
-for suite in test_*.py; do
+while IFS= read -r -d '' suite; do
     python3 -B -m pytest -q -p no:cacheprovider "$suite" || suite_status=1
-done
+done < <(git ls-files -z -- 'test_*.py' '*/test_*.py')
 exit "$suite_status"
 ```
 
-归档内的两份 GPT-4o 事后检验可以在相同环境中另行指定 `results/gpt4o_vsi_v1/test_posthoc_format.py` 和 `results/gpt4o_vsi_v1/test_posthoc_decomposition.py`。
+该命令从 Git 清单中选取全部 109 个测试文件，包括结果目录中归档的两份 GPT-4o 测试与一份 sparse OCR 修订前的测试。

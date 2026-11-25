@@ -68,3 +68,29 @@
 
 ## 验证
 
+### 文件、链接与运行范围
+
+| 核查项 | 结果 |
+| --- | --- |
+| 两个受保护目录 | 实验区原有 123,383 项、第三方区原有 6,765 项的路径、模式与 blob ID 完全相同。实验区新增两份导航 README。 |
+| Git 文件树 | 按路径核对 77 个迁移文件，与原件的模式和 blob ID 逐一相同。两个根清单副本移除，新增 7 份 Markdown，修改根 README。原始重命名检测的同内容配对见上文。 |
+| 相对链接 | 根 README 和 7 份新文档合计 599 个相对链接，在分支的 Git 树中均能找到目标。 |
+| 实验范围 | 模型 API 调用 0 次。禁网测试只回放归档或使用测试替身。 |
+| 工作副本 | 整理分支的独立工作树有 0 个未跟踪或忽略文件。原主工作副本有 46,159 个未跟踪文件和 101,522 个忽略文件，均保留。 |
+
+### 禁网对照测试
+
+标签与整理分支各使用一个独立的临时工作树，枚举 109 个跟踪测试文件（106 个顶层、3 个嵌套）。逐文件分别启动 pytest，设定 `PYTHONDONTWRITEBYTECODE=1` 和 `-p no:cacheprovider`。两个工作树使用同一现有解释器、同一批本地评分依赖和官方评分代码。共比较 858 个测试标识，两边的状态逐项一致：854 项通过、4 项失败、0 项跳过、0 项收集错误。
+
+首次在纯跟踪文件上试跑标签时，832 项通过、9 项失败、5 项收集出错，涉及缺少本地评分依赖和配置测试的文件访问。正式对照补入双方相同的本地评分依赖，并继续禁止读取配置凭据文件。下列 4 项在两份工作树中都触发文件访问保护，涉及测试自己创建的临时配置或样例文件。
+
+| 测试文件 | 用例 |
+| --- | --- |
+| `test_objlist_v1_finalize.py` | `test_candidates_allow_only_new_code_and_results_excluding_sensitive_caches` |
+| `test_smoke.py` | `test_config_values_are_literal_and_environment_overrides_file` |
+| `test_smoke.py` | `test_default_config_prefers_local_and_falls_back_to_env` |
+| `test_smoke.py` | `test_dry_run_uses_default_config_without_network_or_key` |
+
+### 附录草稿与归档的核对
+
+[代号和指标说明](experiment_conventions.md)列出定义文件。ScanQA 中多项实验以严格 EM 为主，同时报告官方 EM@1。q36 的 TH、THL 输出上限为 4,096，GPT-4o 的请求省略思考开关。V_unique 的类别对齐与合并规则源于 metric_tool_check_v2。第一批留出三类度量题实际涉及 42 个扫描，第二批加入尺寸题后覆盖完整 40 个扫描。部分预注册在开发校准后、留出集请求前冻结。起始单题收到真实 Qwen 回答的日期只能从档案定位为不晚于 10 月 17 日。
