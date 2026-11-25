@@ -7,3 +7,5 @@
 | [快照导出脚本](tools/export_project_snapshot.py) | 首次备份时使用的本地导出工具 |
 
 清单中的路径记录的是备份当日的仓库布局。之后的路径变化，以及根目录两份清单的副本核对记录，见[仓库维护记录](../docs/repo_maintenance.md)。
+
+从仓库根目录运行 `python3 -B admin/tools/check_repo_map.py` 可核对首页地图与当前提交的跟踪目录。命令也可指定标签或分支。[地图检查脚本](tools/check_repo_map.py)
