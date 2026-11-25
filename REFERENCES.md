@@ -66,7 +66,7 @@ SpatialCLI 当前本地还保留以下嵌套许可证位置：
 
 这些条目是已有材料中的额外背景，不替代上面的起始 9 篇：
 
-- CLIP：Radford 等，*Learning Transferable Visual Models From Natural Language Supervision*。[论文页](https://proceedings.mlr.press/v139/radford21a.html) 来自 `work/stat3799_first_meeting/update_reading.mjs`；当前没有独立 CLIP 源码目录。
+- CLIP：Radford 等，*Learning Transferable Visual Models From Natural Language Supervision*。[论文页](https://proceedings.mlr.press/v139/radford21a.html) 来自 `course_materials/first_meeting/update_reading.mjs`；当前没有独立 CLIP 源码目录。
 - SAM：Kirillov 等，*Segment Anything*。[论文](https://arxiv.org/html/2304.02643v1)、[原始官方代码](https://github.com/facebookresearch/segment-anything) 来自同一会议脚本；当前没有独立原始 SAM 源码目录。SpatialCLI 下的 `sam3` 不能据此等同于原始 SAM 实现。
 - 3DGS：Kerbl 等，*3D Gaussian Splatting for Real-Time Radiance Field Rendering*。[论文](https://arxiv.org/html/2308.04079v1)、[项目页](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/) 来自同一会议脚本；当前没有独立 3DGS 源码目录。
 - VLN-R1：*Vision-Language Navigation via Reinforcement Fine-Tuning*，[arXiv:2506.17221](https://arxiv.org/abs/2506.17221)，来自 `work/literature_code/GPT4Scene-and-VLN-R1/README.md`，与 GPT4Scene 同仓。

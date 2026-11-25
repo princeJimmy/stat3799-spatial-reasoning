@@ -43,6 +43,7 @@ Zero-shot 3D spatial question answering with vision-language models accessed thr
 ## 仓库地图
 
 ```text
+.gitignore                    本地文件、环境与缓存的忽略规则
 README.md                     研究问题、结论和阅读入口
 REFERENCES.md                 起始九篇论文和对应的代码来源
 THIRD_PARTY_SOURCES.json      第三方来源、快照与归属记录
@@ -53,7 +54,12 @@ work/                         本项目实现和第三方参考代码
 │   ├── data/                  已归档标注、帧清单和部分输入图像
 │   └── results/               实验总索引、原始记录和结果报告
 └── literature_code/          起始文献对应的第三方源码快照
-course_materials/             会议、汇报、讲稿和可交付文件的统一入口
+course_materials/             首次会议、两次进度汇报、讲稿和成品
+├── first_meeting/            首次会议与研究提案的工作材料
+├── progress_slides_20261017/ 10 月 17 日汇报的构建文件与预览
+├── progress_slides_20261022/ 10 月 22 日汇报的编辑记录与预览
+├── speech/                   双语讲稿的检查文件与预览
+└── deliverables/             已交付的幻灯片、讲稿和源文件
 admin/                        历史备份清单、仓库快照导出工具
 ```
 

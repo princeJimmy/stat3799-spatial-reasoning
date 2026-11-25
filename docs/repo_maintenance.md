@@ -6,18 +6,18 @@
 
 | 旧路径 | 整理后的位置 | Git 跟踪文件数与依据 |
 | --- | --- | --- |
-| `outputs/` | [原位](../outputs/) | 10/22 的编辑清单记录了 10/17 源稿及 10/22 交付稿的绝对路径 |
-| `work/stat3799_first_meeting/` | [原位](../work/stat3799_first_meeting/) | [文献索引](../REFERENCES.md)第 69 行仍引用 `update_reading.mjs` |
+| `outputs/` | [course_materials/deliverables/](../course_materials/deliverables/) | 10 份成品 |
+| `work/stat3799_first_meeting/` | [course_materials/first_meeting/](../course_materials/first_meeting/) | 134 份首次会议材料，[文献索引](../REFERENCES.md)第 69 行已更新脚本位置 |
 | `work/progress_slides_20261017/` | [course_materials/progress_slides_20261017/](../course_materials/progress_slides_20261017/) | 38，整目录迁移 |
-| `work/progress_slides_20261022/` | [原位](../work/progress_slides_20261022/) | [编辑清单](../work/progress_slides_20261022/edit_manifest.json)记录原稿备份位置，由构建与核验脚本维护 |
+| `work/progress_slides_20261022/` | [course_materials/progress_slides_20261022/](../course_materials/progress_slides_20261022/) | 68 份材料，[编辑清单](../course_materials/progress_slides_20261022/edit_manifest.json)保留制作当日的绝对路径 |
 | `work/stat3799_speech/` | [course_materials/speech/](../course_materials/speech/) | 31，整目录迁移 |
 | `output/github_backup_2026-10-31/` | [admin/backups/github_backup_2026-10-31/](../admin/backups/github_backup_2026-10-31/) | 6，首次备份清单、远端树及截图 |
 | `output/github_sync_2026-11-02/` | [admin/backups/github_sync_2026-11-02/](../admin/backups/github_sync_2026-11-02/) | 1，补传清单 |
 | `tools/export_project_snapshot.py` | [admin/tools/export_project_snapshot.py](../admin/tools/export_project_snapshot.py) | 1，导出脚本 |
 
-逐路径用 `git grep` 检查了跟踪内容。10/22 的编辑清单还记录逐页编辑与核验状态，属于课程编辑档案，超出允许保留旧引用的范围。因此保留表中三项，并在[课程材料页](../course_materials/README.md)提供原位入口。迁移的五项均沿用原文件内容。
+2026-11-26 补移交付成品、首次会议和 10 月 22 日材料。课程编辑清单和构建脚本里的绝对路径记录制作当日的机器环境。核查实验脚本、结果和冻结记录后，这些目录可以整体移动。现有阅读入口已更新到[课程材料页](../course_materials/README.md)。主工作副本原 `outputs/` 的 3 个未跟踪文件仍在原处。
 
-根目录的 `BACKUP_MANIFEST.json` 和 `BACKUP_EXCLUSIONS.json` 经 `cmp` 核对与首次备份的同名文件逐字节相同，随后用 `git rm` 移除根副本。原始 `git diff --name-status -M100%` 将每个同名同内容的根文件推断为迁入 admin 的来源，并将旧归档路径列为删除。对照整理前后的树，对应的 77 组旧路径和新路径 blob ID 全部相同，两个根路径均已移除。这两种展示得到相同的最终文件树。
+根目录的 `BACKUP_MANIFEST.json` 和 `BACKUP_EXCLUSIONS.json` 经 `cmp` 核对与首次备份的同名文件逐字节相同，随后用 `git rm` 移除根副本。原始 `git diff --name-status -M100%` 将每个同名同内容的根文件推断为迁入 admin 的来源，并将旧归档路径列为删除。对照整理前后的树，对应的 289 组旧路径和新路径 blob ID 全部相同，两个根路径均已移除。这两种展示得到相同的最终文件树。
 
 ## 实验与历史保护
 
@@ -61,14 +61,14 @@
 
 ## 公开前需复核的材料
 
-- 个人信息。首次会议和 [CV 课件](../outputs/STAT3799_First_Meeting_WANG_ZIJIE_CV_Updated.pptx)含个人经历。
+- 个人信息。首次会议和 [CV 课件](../course_materials/deliverables/STAT3799_First_Meeting_WANG_ZIJIE_CV_Updated.pptx)含个人经历。
 - 数据分发范围。[ScanNet 衍生标记帧](../work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/0.jpg)、[验证集标注](../work/gpt4scene_smoke/data/annotation/scanqa_val.json)及图像归档需要按原许可核对公开条件。
 - 第三方许可。各快照与其子组件分别遵循上游条款，见[文献索引](../REFERENCES.md)、[GPT4Scene 许可](../work/literature_code/GPT4Scene-and-VLN-R1/LICENSE)及 [GroundingDINO 许可](../work/literature_code/SpatialCLI/tool_servers/third_party/GroundingDINO/LICENSE)。
-- 绝对路径。[10 月 22 日构建脚本](../work/progress_slides_20261022/build.mjs)和编辑清单等记录了个人电脑的本机用户名与目录结构。
+- 绝对路径。[10 月 22 日构建脚本](../course_materials/progress_slides_20261022/build.mjs)和编辑清单等记录了个人电脑的本机用户名与目录结构。
 
 ## 验证
 
-### 文件、链接与运行范围
+### 11 月 25 日首轮验证
 
 | 核查项 | 结果 |
 | --- | --- |
