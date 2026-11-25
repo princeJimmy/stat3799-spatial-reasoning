@@ -1,0 +1,98 @@
+{
+  "active_task": "analysis_v2 steps 0,2,3; step1 never recompute",
+  "working_directory": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke",
+  "branch": "analysis-v2",
+  "step0_pushed_commit": "557ef996e4e28ac32a0fdf9c07e7fd5234ea8b19",
+  "prereg_pushed_commit": "6dc7b19ca99c93d75b4ff110833894e445d5a9d7",
+  "active_unified_exec_session": null,
+  "active_command": "python3 -B ../analysis_v2_operations/execute_logged.py thinking_full_200 python3 -B analysis_v2_experiment.py run --phase thinking --max-jobs200 --workers12",
+  "phase": "budget_stopped_waiting_for_user_raise40_or_keep30",
+  "pilot": "test_pilot_4 completed4ok with9attempts; fullrun skips completedcells",
+  "next_steps": [
+    "await test run finish; do not rerun terminalcells",
+    "run development thinking pilot4 via same execute_logged with a fresh label; thinking generation onlyenable_thinkingTrue,max_tokens256, no extra thinking_budget",
+    "if pilot usable, resume remaining thinking with --phase thinking --max-jobs200 --workers12",
+    "once test terminal, run analysis_v2_analysis.py run --comparison no_bev --comparison frames16 (can overlap thinkingrun)",
+    "once thinking terminal run analysis_v2_analysis.py run --comparison thinking",
+    "verify all oldartifact/provenance/step1 hashes unchanged; write README<=onepage,factualactualknownusage/cost/failureunknowns; commit onlynewanalysis results/code onanalysis-v2,push"
+  ],
+  "budget": "rolling known+completed_unknown_upper+inflight_upper<=30 CNY; preserve default thinking max81920 in accounting only; do not sendthinking_budget",
+  "preexisting_change_do_not_commit_or_reset": "work/gpt4scene_smoke/.env.example",
+  "no_more_code_edits": "all newcode frozen; provenance284files; runnerSHA243a4169..., analysisSHA7261a5fe...",
+  "agents": "analysis_v2_repro_audit can run scoring when full phase terminal; config_audit and independent_review read-only audits ready",
+  "logger_path": "../analysis_v2_operations/execute_logged.py",
+  "new_results": "results/analysis_v2/",
+  "test_finished": {
+    "no_bev": {
+      "ok": 490,
+      "transport_failure": 10
+    },
+    "frames16": {
+      "ok": 497,
+      "transport_failure": 3
+    },
+    "http_attempts": 1137,
+    "failed_attempts_without_usage": 150,
+    "known_cny": 4.74335,
+    "unknown_reserve_cny": 1.584
+  },
+  "thinking_pilot": {
+    "ok": 4,
+    "attempts": 4,
+    "reasoning_returned": true,
+    "reasoning_tokens": [
+      71,
+      449,
+      99,
+      172
+    ],
+    "known_cny": 0.033762
+  },
+  "statistics_agent_exec_session": null,
+  "statistics_agent": "analysis_v2_repro_audit",
+  "test_statistics_note": "no_bev done (paired490);frames16 running; do not rerun both unless actualfailure; agent owns session44955",
+  "budget_stop_commit": "77a8e6494dea9256052dbe11f70481b2fe4d1b33",
+  "budget_status": {
+    "known_cny": 5.806017,
+    "completed_unknown_reserve_cny": 23.98752,
+    "inflight": 0,
+    "exposure_cny": 29.793537,
+    "next_thinking_attempt_cny": 0.82976
+  },
+  "all_requests_completed": 1287,
+  "thinking_status": {
+    "ok": 123,
+    "pending": 77,
+    "pending_with_prior_failed_attempts": 12,
+    "never_started": 65
+  },
+  "completed_test_statistics": true,
+  "pending_user_question": "raise conservative cap to40 to finish77, or keep30and delivercheckpoint; no answer yet",
+  "remaining_tasks_if_authorized": [
+    "Do not edit frozen sources/plans/provenance or stage.env.example",
+    "Add a NEW approved budget amendment + new resume wrapper (runtime budget only), hash/commit before extra calls; original moduleBUDGET_MICROCNY is30million, there is no budgetCLI. Do not silently patch source.",
+    "Resume only77unfinishedthinkingcells (same original plan/defaultuncappedthought/max_tokens256); terminal test failures never retry. Consider workers4 within frozen allowed1..12.",
+    "After200terminal call fixed analysis_v2_analysis.py run --comparison thinking; updatefactualREADME<=1page and finalcost/audit, preservebudgetstopversion viaGit and immutableBUDGET_STOP.md.",
+    "Finaloldartifact23520+provenance284+step1hashcheck/secretsscan,commit onlynewanalysisresults+approvednewwrapper, pushtoanalysis-v2."
+  ],
+  "status": "complete_pushed",
+  "budget_cny": 60,
+  "authorization": "提高到 ¥60，仅续跑剩余63题",
+  "resume_commit": "1650cd2bbc82ba7a52c6bf84d82a822d5d0e1bef",
+  "active_session_id": null,
+  "thinking_ok": 199,
+  "thinking_terminal_failure": 1,
+  "thinking_pending": 0,
+  "budget_exposure_cny": 50.391585,
+  "known_settled_cny": 6.489825,
+  "uncertain_reserve_cny": 43.90176,
+  "next_exposure_cny": 40.699583,
+  "execution_workers": 1,
+  "attempts": 1387,
+  "final_commit": "767f5ff9ecee354e5a3ed633d7b595a2258c834e",
+  "thinking_paired_n": 199,
+  "thinking_strict_em_baseline": 0.3015075376884422,
+  "thinking_strict_em_new": 0.2814070351758794,
+  "actual_usage_final": "results/analysis_v2/actual_usage_final.json",
+  "pending_cells": 0
+}

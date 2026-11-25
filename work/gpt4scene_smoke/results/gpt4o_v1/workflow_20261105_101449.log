@@ -1,0 +1,119 @@
+.............                                                         [100%]
+=============================== warnings summary ===============================
+test_gpt4o_v1_analysis.py::test_official_scoring_paired_difference_and_resampling
+  /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/literature_code/GPT4Scene-and-VLN-R1/evaluate/utils/helper.py:16: SyntaxWarning: invalid escape sequence '\.'
+    data = re.sub('\.[ ]{2,}', '. ', data)
+
+test_gpt4o_v1_analysis.py::test_official_scoring_paired_difference_and_resampling
+  /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/literature_code/GPT4Scene-and-VLN-R1/evaluate/utils/helper.py:17: SyntaxWarning: invalid escape sequence '\s'
+    data = re.sub('[^a-zA-Z0-9,\'\s\-:]+', '', data)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+13 passed, 2 warnings, 3 subtests passed in 7.61s
+To https://github.com/princeJimmy/stat3799-spatial-reasoning.git
+   c51815299..710f73ff3  HEAD -> main
+Published 710f73ff3306531df5d64dc22e08ce043305f33d — Add GPT-4o replication runner and offline scorer
+Stage pilot exited 0. See pilot_20261105_101507_248464.log
+To https://github.com/princeJimmy/stat3799-spatial-reasoning.git
+   710f73ff3..8e64a6a49  HEAD -> main
+Published 8e64a6a495d3241835b1c01d0d3625fe74576cd5 — Record GPT-4o pilot stage (exit 0)
+Stage 4 exited 0. See 4_20261105_101538_407578.log
+To https://github.com/princeJimmy/stat3799-spatial-reasoning.git
+   8e64a6a49..37a8f6170  HEAD -> main
+Published 37a8f6170773a4815de79a2d64136a14c5e5dacf — Record GPT-4o 4 stage (exit 0)
+Stage 8 exited 0. See 8_20261105_103007_286131.log
+To https://github.com/princeJimmy/stat3799-spatial-reasoning.git
+   37a8f6170..718567595  HEAD -> main
+Published 718567595b3cf1dd649a0951f509940074397bbe — Record GPT-4o 8 stage (exit 0)
+Stage bev exited 0. See bev_20261105_104753_763624.log
+To https://github.com/princeJimmy/stat3799-spatial-reasoning.git
+   718567595..16c0fa4dd  HEAD -> main
+Published 16c0fa4dd7cff4730d89c3a279a8d970511fcee9 — Record GPT-4o bev stage (exit 0)
+/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/literature_code/GPT4Scene-and-VLN-R1/evaluate/utils/helper.py:16: SyntaxWarning: invalid escape sequence '\.'
+  data = re.sub('\.[ ]{2,}', '. ', data)
+/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/literature_code/GPT4Scene-and-VLN-R1/evaluate/utils/helper.py:17: SyntaxWarning: invalid escape sequence '\s'
+  data = re.sub('[^a-zA-Z0-9,\'\s\-:]+', '', data)
+PTBTokenizer tokenized 1333 tokens at 32798.48 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 78937.97 tokens per second.
+PTBTokenizer tokenized 1262 tokens at 39138.46 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 81140.70 tokens per second.
+PTBTokenizer tokenized 1259 tokens at 39546.79 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 81477.97 tokens per second.
+PTBTokenizer tokenized 1265 tokens at 37942.41 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 80826.00 tokens per second.
+PTBTokenizer tokenized 1262 tokens at 39027.91 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 81081.08 tokens per second.
+PTBTokenizer tokenized 1333 tokens at 41396.02 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 79667.45 tokens per second.
+PTBTokenizer tokenized 1265 tokens at 38922.28 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 81110.45 tokens per second.
+PTBTokenizer tokenized 1259 tokens at 39685.68 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 79070.52 tokens per second.
+PTBTokenizer tokenized 1248 tokens at 39110.71 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 78468.29 tokens per second.
+PTBTokenizer tokenized 1174 tokens at 37267.77 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 81128.04 tokens per second.
+PTBTokenizer tokenized 1262 tokens at 40405.71 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 85522.82 tokens per second.
+PTBTokenizer tokenized 1178 tokens at 36545.07 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 80591.42 tokens per second.
+PTBTokenizer tokenized 1333 tokens at 41919.17 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 82955.14 tokens per second.
+PTBTokenizer tokenized 1162 tokens at 36647.67 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 81025.91 tokens per second.
+PTBTokenizer tokenized 1265 tokens at 22231.42 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 81312.87 tokens per second.
+PTBTokenizer tokenized 1148 tokens at 36557.21 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 82452.10 tokens per second.
+PTBTokenizer tokenized 1259 tokens at 39548.03 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 77110.48 tokens per second.
+PTBTokenizer tokenized 1185 tokens at 37381.65 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 80925.29 tokens per second.
+PTBTokenizer tokenized 1248 tokens at 39407.05 tokens per second.
+PTBTokenizer tokenized 3508 tokens at 81915.25 tokens per second.
+# gpt4o_v1
+
+固定快照 `gpt-4o-2024-08-06`，与 factors_v1 使用同一批 ScanQA 测试题。
+
+| 条件 | 成功题数 | 严格 EM | ROUGE-L | CIDEr | 平均输入 token | 用量估价 USD |
+|---|---:|---:|---:|---:|---:|---:|
+| `M_N_4` | 500 | 20.00% | 0.3287 | 0.6883 | 1064.0 | 1.3406 |
+| `U_N_4` | 500 | 19.20% | 0.3195 | 0.6663 | 1064.0 | 1.3416 |
+| `M_N_8` | 500 | 22.60% | 0.3661 | 0.7534 | 2084.0 | 2.6157 |
+| `U_N_8` | 500 | 21.60% | 0.3428 | 0.7005 | 2084.0 | 2.6154 |
+| `M_B_4` | 500 | 23.00% | 0.3558 | 0.7552 | 1319.0 | 1.6592 |
+
+| 假设 | 配对题数 | 严格 EM 差（百分点）与 95% CI | Holm p | ROUGE-L 差 | CIDEr 差 |
+|---|---:|---:|---:|---:|---:|
+| H1（4 帧，有编号 − 去编号） | 500 | +0.80 [-1.00, +2.80] | 0.9165 | +0.0093 | +0.0220 |
+| H2（8 帧，有编号 − 去编号） | 500 | +1.00 [-0.80, +3.20] | 0.9165 | +0.0233 | +0.0528 |
+
+H3 模型 × 编号（4 帧参照）基于 500 道完整配对题，OR 1.0521，95% CI [0.8820, 1.2550]，p = 0.5726。
+
+| 同题同条件 | 配对题数 | 严格 EM GPT-4o / Qwen | ROUGE-L GPT-4o / Qwen | CIDEr GPT-4o / Qwen |
+|---|---:|---:|---:|---:|
+| `M_N_4` | 500 | 20.00% / 22.60% | 0.3287 / 0.3291 | 0.6883 / 0.6537 |
+| `U_N_4` | 500 | 19.20% / 22.60% | 0.3195 / 0.3294 | 0.6663 / 0.6473 |
+| `M_N_8` | 500 | 22.60% / 23.60% | 0.3661 / 0.3463 | 0.7534 / 0.7047 |
+| `U_N_8` | 500 | 21.60% / 23.80% | 0.3428 / 0.3414 | 0.7005 / 0.6779 |
+| `M_B_4` | 500 | 23.00% / 23.00% | 0.3558 / 0.3363 | 0.7552 / 0.6780 |
+
+累计已知用量估价 **$9.6516**（含开发集试跑），不确定费用预留 $0.0000。返回 model 为 `gpt-4o-2024-08-06`。system_fingerprint 观察到变化（`fp_4c910a9acf`, `fp_d44a43dee5`, `fp_e85bcce457`，缺失 0 条）。
+
+链路失败记录共 0 条，按涉及条件排除。逐题配对 bootstrap 使用 1,000 次重采样（种子 0），H1、H2 的双侧精确 McNemar p 值一起做 Holm 校正。BLEU、METEOR、官方及修正版 EM@1 见 [完整评分](scores.json)。失败记录见 [排除清单](exclusions.json)。
+
+.............                                                         [100%]
+=============================== warnings summary ===============================
+test_gpt4o_v1_analysis.py::test_official_scoring_paired_difference_and_resampling
+  /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/literature_code/GPT4Scene-and-VLN-R1/evaluate/utils/helper.py:16: SyntaxWarning: invalid escape sequence '\.'
+    data = re.sub('\.[ ]{2,}', '. ', data)
+
+test_gpt4o_v1_analysis.py::test_official_scoring_paired_difference_and_resampling
+  /Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/literature_code/GPT4Scene-and-VLN-R1/evaluate/utils/helper.py:17: SyntaxWarning: invalid escape sequence '\s'
+    data = re.sub('[^a-zA-Z0-9,\'\s\-:]+', '', data)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+13 passed, 2 warnings, 3 subtests passed in 6.38s
+To https://github.com/princeJimmy/stat3799-spatial-reasoning.git
+   16c0fa4dd..036cc5a7d  HEAD -> main
+Published 036cc5a7d30304e162a3465f2a3cb1756b7457d5 — Score preregistered GPT-4o marker replication
