@@ -4,6 +4,8 @@
 
 文中'上面的当前状态''实验索引'指原 README，现分别见[根 README](../README.md)与[实验总索引](../work/gpt4scene_smoke/results/README.md)。
 
+[2026-11-02 的早期审计快照](../work/gpt4scene_smoke/analysis/)只覆盖当时的 ScanQA 实验。后续实验已更新“尚无完整验证集结果”等结论。快照保留当时的内容，由同目录的 [audit.py](../work/gpt4scene_smoke/analysis/audit.py) 生成。
+
 ## 早期背景（10 月）
 
 本节写于项目早期，其中“当前重点问题”指的是当时的复核实验；项目现在的问题和结论见最上面的“当前状态”。
