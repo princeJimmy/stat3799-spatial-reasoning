@@ -153,20 +153,115 @@
 
 [fetch_report.json](fetch_report.json) 是 [fetch_sample.py](fetch_sample.py) 的样例下载回执，记录公开 GPT4Scene ZIP 的目录范围读取、所选路径、文件校验和传输量。该次为场景 `scene0011_00` 从准备好的 32 个候选位置抽取 8 张带编号帧，并取得 1 张 BEV。下载未获取完整 ZIP。
 
-## 离线运行测试
+## 运行全部测试
 
-在临时工作树、已具备[实验依赖](../../requirements-experiments.txt)的 Python 环境中，从仓库根目录执行以下命令。每个测试文件单独运行，沿用 [GPT-4o 回归测试驱动](gpt4o_vsi_v1_tests.py) 的禁网钩子，避免将驱动自身产生的测试日志写回现有归档。断网环境中，缺少本机依赖或历史文件的测试会原样报错。
+上次在整理前后的独立工作树各跑了 109 个跟踪的测试文件，含 3 个嵌套文件。两边均为 **854 项通过、4 项失败、0 项收集错误**。保留逐模块启动方式，以隔离不同实验中同名模块的导入状态。直接运行归档的 [GPT-4o 测试驱动](gpt4o_vsi_v1_tests.py) 只枚举顶层文件，并会在结果目录写日志。
+
+**环境准备。** 本机验证使用 Python 3.12.4、pytest 9.2.0、[实验依赖](../../requirements-experiments.txt)及 opencv-python-headless 5.0.0.93。Java 已安装，`java -version` 显示 arm64 Temurin 21.0.3。三项评分资源需要放在代码指定的路径：
+
+| 目标位置（相对本目录） | 内容与版本 |
+|---|---|
+| `results/baseline_v1/deps/` | pycocoevalcap 1.2 完整评分包，含 `bleu/bleu.py`、tokenizer 和 METEOR 的 JAR。 |
+| `results/vsi_v2/deps/` | scikit-image 0.26.0（导入名 `skimage`）和 lazy-loader 0.6。 |
+| `results/vsi_v1/local_data/official_vsibench_utils.py` | 上游 commit `51e089c3ae69b9435e9489058610f5b3964c56a8` 的评分文件，SHA256 为 `aac580331be9e4c5e40db38341d67e5f478ec5fa05a3dfe2517e117240d0019e`。[上游原件](https://github.com/vision-x-nyu/thinking-in-space/blob/51e089c3ae69b9435e9489058610f5b3964c56a8/lmms_eval/tasks/vsibench/utils.py) |
+
+**初次安装。** 在独立测试检出内使用虚拟环境。如果手边没有下述现成缓存，先准备本地 wheel 仓库 `WHEELHOUSE`（包含与目标平台匹配的依赖）和上游源码检出 `VSI_SOURCE`。下列命令从本地资源安装，并把三项评分资源放到代码要求的位置。Java 运行时需要单独安装，在本机使用的是 Temurin 21。
 
 ```bash
-cd work/gpt4scene_smoke
-export PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1
-export PYTHONPATH="$PWD/gpt4o_vsi_v1_test_support:$PWD"
-python3 -B -c 'import sys; assert sys.gpt4o_vsi_test_guards' || exit 1
-suite_status=0
-while IFS= read -r -d '' suite; do
-    python3 -B -m pytest -q -p no:cacheprovider "$suite" || suite_status=1
-done < <(git ls-files -z -- 'test_*.py' '*/test_*.py')
-exit "$suite_status"
+# 在独立测试检出的 work/gpt4scene_smoke 中；WHEELHOUSE 指向本地 wheel 目录。
+python -m pip install --no-index --find-links "$WHEELHOUSE" -r ../../requirements-experiments.txt \
+    pytest==9.2.0 opencv-python-headless==5.0.0.93 scikit-image==0.26.0 lazy-loader==0.6
+python -m pip install --no-index --find-links "$WHEELHOUSE" --no-deps \
+    --target results/baseline_v1/deps pycocoevalcap==1.2
+python -m pip install --no-index --find-links "$WHEELHOUSE" --no-deps \
+    --target results/vsi_v2/deps scikit-image==0.26.0 lazy-loader==0.6
+# VSI_SOURCE 指向已备好的 vision-x-nyu/thinking-in-space 本地 Git 仓库。
+mkdir -p results/vsi_v1/local_data
+git -C "$VSI_SOURCE" show \
+    51e089c3ae69b9435e9489058610f5b3964c56a8:lmms_eval/tasks/vsibench/utils.py \
+    > results/vsi_v1/local_data/official_vsibench_utils.py
+printf '%s  %s\n' aac580331be9e4c5e40db38341d67e5f478ec5fa05a3dfe2517e117240d0019e \
+    results/vsi_v1/local_data/official_vsibench_utils.py | shasum -a 256 -c -
+java -version
 ```
 
-该命令从 Git 清单中选取全部 109 个测试文件，包括结果目录中归档的两份 GPT-4o 测试与一份 sparse OCR 修订前的测试。
+**已有缓存或准备就绪后运行。** 以下用 Bash，在已经断网的机器或无网络的容器中执行，当前目录为独立测试检出的 `work/gpt4scene_smoke/`。先设置 `ARCHIVE_SMOKE` 指向存有三项资源的本地原项目同名目录，`TEST_PYTHON` 指向准备好的解释器，例如原项目下的 `results/gpt4o_v1/deps/venv/bin/python`。若已在测试检出中预置资源，可设置好 `TEST_PYTHON` 后从校验哈希处开始。
+
+```bash
+set -e
+: "${ARCHIVE_SMOKE:?请指定原项目 work/gpt4scene_smoke 的绝对路径}"
+: "${TEST_PYTHON:?请指定测试解释器的绝对路径}"
+for rel in results/baseline_v1/deps results/vsi_v2/deps results/vsi_v1/local_data/official_vsibench_utils.py; do
+    test -e "$ARCHIVE_SMOKE/$rel"
+    if [[ ! -e "$rel" && ! -L "$rel" ]]; then
+        mkdir -p "$(dirname "$rel")"
+        ln -s "$ARCHIVE_SMOKE/$rel" "$rel"
+    fi
+done
+printf '%s  %s\n' aac580331be9e4c5e40db38341d67e5f478ec5fa05a3dfe2517e117240d0019e \
+    results/vsi_v1/local_data/official_vsibench_utils.py | shasum -a 256 -c -
+export PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1
+export PYTHONPATH="$PWD/gpt4o_vsi_v1_test_support:$PWD"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 GIT_NO_LAZY_FETCH=1
+unset OPENAI_API_KEY DASHSCOPE_API_KEY
+"$TEST_PYTHON" -B - <<'PY'
+import collections
+import os
+import pathlib
+import subprocess
+import sys
+import tempfile
+import xml.etree.ElementTree as ET
+
+assert getattr(sys, 'gpt4o_vsi_test_guards', False), '实验离线保护未加载'
+files = subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0')
+files = sorted(f for f in files if f and pathlib.Path(f).match('test_*.py'))
+assert files, '未发现跟踪的测试'
+child = """
+import os, sys
+assert getattr(sys, 'gpt4o_vsi_test_guards', False)
+def guard(event, args):
+    if event in ('socket.connect', 'socket.getaddrinfo', 'socket.sendto', 'socket.sendmsg'):
+        raise PermissionError('offline')
+    if event == 'open' and isinstance(args[0], (str, bytes, os.PathLike)):
+        name = os.path.basename(os.path.normpath(os.fsdecode(args[0])))
+        if name.startswith('.env') and (args[2] & os.O_ACCMODE) != os.O_WRONLY:
+            raise PermissionError('configuration files are read-protected')
+sys.addaudithook(guard)
+import pytest
+raise SystemExit(pytest.main(sys.argv[1:]))
+"""
+counts = collections.Counter()
+bad = False
+with tempfile.TemporaryDirectory() as tmp:
+    for i, path in enumerate(files):
+        xml = pathlib.Path(tmp) / f'{i}.xml'
+        proc = subprocess.run([sys.executable, '-B', '-c', child, '-q', '-p',
+            'no:cacheprovider', '--rootdir=.', '--tb=no', f'--junitxml={xml}', path],
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        bad |= proc.returncode != 0
+        if not xml.is_file():
+            print(path, '没有产生测试回执', proc.returncode)
+            bad = True
+            continue
+        for node in ET.parse(xml).iter('testcase'):
+            status = next((tag for tag in ('failure','error','skipped')
+                           if node.find(tag) is not None), 'passed')
+            counts[status] += 1
+            if status != 'passed':
+                print(status, path, node.get('name'))
+print(len(files), '个文件', dict(counts))
+raise SystemExit(int(bad))
+PY
+```
+
+保持配置文件禁读时，预期有以下 4 项失败，命令会保留非零退出状态。
+
+| 测试文件 | 用例 |
+| --- | --- |
+| `test_smoke.py` | `test_default_config_prefers_local_and_falls_back_to_env` |
+| `test_smoke.py` | `test_config_values_are_literal_and_environment_overrides_file` |
+| `test_smoke.py` | `test_dry_run_uses_default_config_without_network_or_key` |
+| `test_objlist_v1_finalize.py` | `test_candidates_allow_only_new_code_and_results_excluding_sensitive_caches` |
+
+前三项需要读回自行创建的临时配置，第四项在清理名为 `.env` 的临时目录时命中读取保护。上次最初缺评分资源时出现的 3 个 pycocoevalcap 失败、4 个官方评分文件初始化错误、1 个 skimage 模块收集错误，在补齐资源后均消失。
