@@ -9,15 +9,15 @@
 | 阶段 | 日期 | 实验目录 | 问题 | 类型 | 模型 | 结论 | 入口文件 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0 | 10-17 及以前 | [scanqa_scene0011_00_q0](scanqa_scene0011_00_q0/) | 单场景、单题的真实 API 冒烟测试 | 探索 | q3 | 流程跑通，不是 benchmark 结果 | [最终调用状态](scanqa_scene0011_00_q0/run_status.json)（无说明文件） |
-| 1 | 10-17 | [paired10](paired10/) | 计数题的初步诊断 | 试跑 | q3 | 探索性 | [配对得分与用量](paired10/comparison.json)（无说明文件） |
-| 1 | 10-19 | [count_diagnostic12](count_diagnostic12/) | 计数题的初步诊断 | 试跑 | q3 | 探索性 | [逐题诊断对照](count_diagnostic12/comparison.json)（无说明文件） |
+| 1 | 10-17 | [paired10](paired10/) | 拼图 A 对拼图加 BEV 的 B（3 个场景、10 题） | 试跑 | q3 | A 4/10，B 3/10，探索性 | [配对得分与用量](paired10/comparison.json)（无说明文件） |
+| 1 | 10-19 | [count_diagnostic12](count_diagnostic12/) | 计数条件、对象观察与事后诊断 | 试跑 | q3 | 3 道既有错题各跑 4 个条件。512 像素直接计数答对 1/3，其余三组均为 0/3；事后帧号规范化只用于诊断 | [逐题诊断对照](count_diagnostic12/comparison.json)（无说明文件） |
 | 1 | 10-20 | [object_verify15](object_verify15/) | 逐个核验编号绑定的物体 | 试跑 | q3 | 未达标 | [FINDINGS.txt](object_verify15/FINDINGS.txt) |
-| 1 | 10-20 | [protocol_revision_v2](protocol_revision_v2/) | 逐个核验编号绑定的物体 | 离线开发 | — | 未达标 | [修订与交付记录](protocol_revision_v2/REVISION_STATUS.txt) |
-| 1 | 10-23 | [keyframe20](keyframe20/) | 选关键帧、看清晰原图后复核 | 试跑 | q3 | 无效（[FINDINGS](keyframe20/FINDINGS.txt)） | [FINDINGS.txt](keyframe20/FINDINGS.txt) |
-| 1 | 10-24 | [evidence_integration20](evidence_integration20/) | 全局证据整合复核 | 试跑 | q3 | 无效，纠正 4 题也改错 4 题（[FINDINGS](evidence_integration20/FINDINGS.txt)） | [FINDINGS.txt](evidence_integration20/FINDINGS.txt) |
+| 1 | 10-20 | [protocol_revision_v2](protocol_revision_v2/) | 离线修订对象核验协议并制作人工复核材料 | 离线开发 | — | 协议与复核材料已完成；未进行人工标注，不能报告其效果 | [修订与交付记录](protocol_revision_v2/REVISION_STATUS.txt) |
+| 1 | 10-23 | [keyframe20](keyframe20/) | 选关键帧、看清晰原图后复核 | 试跑 | q3 | 无效 | [FINDINGS.txt](keyframe20/FINDINGS.txt) |
+| 1 | 10-24 | [evidence_integration20](evidence_integration20/) | 全局证据整合复核 | 试跑 | q3 | 无效，纠正 4 题也改错 4 题 | [FINDINGS.txt](evidence_integration20/FINDINGS.txt) |
 | 1 | 10-24 | [modification_acceptance](modification_acceptance/) | 离线设计“何时接受修改”的规则 | 离线开发 | q3（历史回答） | 事后 9/20 对 7/20，待验证 | [FINDINGS.txt](modification_acceptance/FINDINGS.txt) |
-| 1 | 10-31 | [fresh_validation40](fresh_validation40/) | 在新场景预注册验证上述规则 | 预注册确证 | q3 | 不支持，18/40 对 19/40（[FINDINGS](fresh_validation40/FINDINGS.txt)） | [FINDINGS.txt](fresh_validation40/FINDINGS.txt) |
-| 1 | 11-01 至 11-02 | [spatial40](spatial40/) | 复核在非计数空间题上是否有效 | 预注册确证 | q3 | 无效（[FINDINGS](spatial40/FINDINGS.txt)） | [FINDINGS.txt](spatial40/FINDINGS.txt) |
+| 1 | 10-31 | [fresh_validation40](fresh_validation40/) | 在新场景预注册验证上述规则 | 预注册确证 | q3 | 不支持，18/40 对 19/40 | [FINDINGS.txt](fresh_validation40/FINDINGS.txt) |
+| 1 | 11-01 至 11-02 | [spatial40](spatial40/) | 复核在非计数空间题上是否有效 | 预注册确证 | q3 | 无效 | [FINDINGS.txt](spatial40/FINDINGS.txt) |
 | 2 | 11-02 | [baseline_v1](baseline_v1/) | A（8 帧拼图）对 P（BEV + 32 帧分开输入） | 探索 | q3 | P 25.8% 对 A 22.2%，p = 0.036 | [最终 README](baseline_v1/resume_20261102_01/final/README.md)（顶层 README 是中断时的旧快照） |
 | 2 | 11-02 | [improve_v1](improve_v1/) | few-shot 提示词加后处理 | 探索 | q3 | 27.0% 对 25.8%，不显著 | [README.md](improve_v1/README.md) |
 | 2 | 11-02 | [analysis_v2](analysis_v2/) | 评分上限、去 BEV、16 帧、思考模式 | 预注册确证 | q3 | EM 已接近标注者一致率；去 BEV 和 16 帧不变差 | [README.md](analysis_v2/README.md) |
