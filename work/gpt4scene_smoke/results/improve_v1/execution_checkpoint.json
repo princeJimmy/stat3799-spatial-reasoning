@@ -1,0 +1,22 @@
+{
+  "active_dev_exec_session": 14448,
+  "active_driver_exec_session": 93299,
+  "driver_log": "results/improve_v1/driver.log",
+  "workdir": "/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke",
+  "initial_dev_calls": 1400,
+  "dev_plan": "results/improve_v1/dev_request_plan.json",
+  "driver_behavior": "Waits for dev_run_status.json; selects only from dev; conditional optional200-question rounds R1(1 example/type),R2(3/type); writes dev_log.md and freezes test_request_plan.json; runs exactly500 test cells once; computes metrics/CI/paired/flips/reports. Do not separately launch flow while driver is active.",
+  "cost_conservative_max_output_cny": 25.238,
+  "hard_budget_cny": 30,
+  "new_sources": [
+    "improve_v1_rules.py",
+    "test_improve_v1_rules.py",
+    "improve_v1_prepare.py",
+    "improve_v1_experiment.py",
+    "improve_v1_analysis.py",
+    "improve_v1_reporting.py",
+    "improve_v1_driver.py"
+  ],
+  "data": "dev200 from23 scenes, old used IDs/text excluded; train official25563 downloaded5MB,100 candidate examples20/type; no val examples; test is immutable baseline500",
+  "final_checks": "Read driver_status.json, validation.json, README.md; verify source hashes, all old protected files, test once, correct baseline_P values; no final success before completion."
+}

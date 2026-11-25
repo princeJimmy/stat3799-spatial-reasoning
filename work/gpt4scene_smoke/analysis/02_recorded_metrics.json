@@ -1,0 +1,982 @@
+{
+  "paired10": {
+    "summary": {
+      "A": {
+        "valid": 10,
+        "correct": 4,
+        "nominal_cny": 0.006411
+      },
+      "B": {
+        "valid": 10,
+        "correct": 3,
+        "nominal_cny": 0.009831
+      },
+      "improved": 0,
+      "worsened": 1,
+      "both_correct": 3,
+      "both_incorrect": 6,
+      "incomplete": 0,
+      "new_api_attempts": 19,
+      "reused": 1,
+      "new_nominal_cny": 0.015176,
+      "missing_usage_calls": 0
+    }
+  },
+  "count_diagnostic12": {
+    "summary": {
+      "C1": {
+        "label": "256格·直接计数",
+        "n": 3,
+        "api_ok": 3,
+        "resolved": 0,
+        "correct": 0,
+        "correct_over_all": 0.0,
+        "unresolved_or_invalid": 3,
+        "mae_resolved_only": null,
+        "estimated_cny": 0.002242,
+        "input_tokens": 2182,
+        "output_tokens": 6,
+        "image_tokens": 1638
+      },
+      "C2": {
+        "label": "256格·枚举后合并",
+        "n": 3,
+        "api_ok": 3,
+        "resolved": 0,
+        "correct": 0,
+        "correct_over_all": 0.0,
+        "unresolved_or_invalid": 3,
+        "mae_resolved_only": null,
+        "estimated_cny": 0.037689,
+        "input_tokens": 3139,
+        "output_tokens": 3455,
+        "image_tokens": 1638
+      },
+      "C3": {
+        "label": "512格·直接计数",
+        "n": 3,
+        "api_ok": 3,
+        "resolved": 1,
+        "correct": 1,
+        "correct_over_all": 0.3333333333333333,
+        "unresolved_or_invalid": 2,
+        "mae_resolved_only": 0.0,
+        "estimated_cny": 0.00733,
+        "input_tokens": 7270,
+        "output_tokens": 6,
+        "image_tokens": 6726
+      },
+      "C4": {
+        "label": "512格·枚举后合并",
+        "n": 3,
+        "api_ok": 3,
+        "resolved": 0,
+        "correct": 0,
+        "correct_over_all": 0.0,
+        "unresolved_or_invalid": 3,
+        "mae_resolved_only": null,
+        "estimated_cny": 0.041027,
+        "input_tokens": 8227,
+        "output_tokens": 3280,
+        "image_tokens": 6726
+      }
+    },
+    "supplemental_summary": {
+      "C2": {
+        "n": 3,
+        "parsed": 3,
+        "format_normalized": 3,
+        "resolved": 0,
+        "correct": 0,
+        "unresolved_or_invalid": 3,
+        "mae_resolved_only": null
+      },
+      "C4": {
+        "n": 3,
+        "parsed": 3,
+        "format_normalized": 3,
+        "resolved": 0,
+        "correct": 0,
+        "unresolved_or_invalid": 3,
+        "mae_resolved_only": null
+      }
+    }
+  },
+  "object_verify15": {
+    "summary": {
+      "verification_n": 12,
+      "inventory_n": 3,
+      "api_attempts": 15,
+      "api_ok": 15,
+      "schema_valid": 11,
+      "verification_schema_valid": 11,
+      "inventory_schema_valid": 0,
+      "omission_acceptance_status": "incomplete_due_to_invalid_or_failed_inventory_not_zero_omissions",
+      "verification_decisions": {
+        "retained": 4,
+        "unresolved": 6,
+        "invalid_or_failed": 1,
+        "rejected": 1
+      },
+      "reference_decisions": {
+        "retained": 4,
+        "unresolved": 5,
+        "rejected": 3
+      },
+      "decision_cross_tab": [
+        {
+          "reference": "rejected",
+          "api": "invalid_or_failed",
+          "n": 1
+        },
+        {
+          "reference": "rejected",
+          "api": "rejected",
+          "n": 1
+        },
+        {
+          "reference": "rejected",
+          "api": "unresolved",
+          "n": 1
+        },
+        {
+          "reference": "retained",
+          "api": "retained",
+          "n": 3
+        },
+        {
+          "reference": "retained",
+          "api": "unresolved",
+          "n": 1
+        },
+        {
+          "reference": "unresolved",
+          "api": "retained",
+          "n": 1
+        },
+        {
+          "reference": "unresolved",
+          "api": "unresolved",
+          "n": 4
+        }
+      ],
+      "clear_cohort_retained": 3,
+      "clear_cohort_n": 4,
+      "consensus_chairs_retained": 3,
+      "consensus_chair_n": 4,
+      "historic_consensus_errors_rejected": 1,
+      "historic_consensus_error_n": 2,
+      "historic_consensus_error_ids": [
+        "V09",
+        "V10"
+      ],
+      "unresolved_reference_preserved": 4,
+      "unresolved_reference_n": 5,
+      "unresolved_reference_promoted_to_chair": [
+        "V06"
+      ],
+      "unresolved_reference_rejected": [],
+      "added_provisional_chair_rows_unique": [],
+      "added_provisional_in_scope_rows_unique": [],
+      "input_tokens": 25706,
+      "output_tokens": 4056,
+      "image_tokens": 18030,
+      "cached_tokens": 0,
+      "total_estimated_cny_uncached": 0.066266,
+      "verification_cost": 0.041101,
+      "inventory_cost": 0.025165,
+      "missing_usage_n": 0,
+      "summed_latency_seconds": 254.195
+    }
+  },
+  "keyframe20": {
+    "arms": {
+      "A": {
+        "correct": 7,
+        "denominator": 20,
+        "accuracy": 0.35,
+        "unknown": 1,
+        "invalid_output": 0,
+        "request_failed": 0,
+        "blocked_or_unattempted": 0,
+        "status_counts": {
+          "ok": 20
+        },
+        "resources": {
+          "records": 20,
+          "api_calls": 20,
+          "prompt_tokens": 15485,
+          "completion_tokens": 741,
+          "total_tokens": 16226,
+          "elapsed_seconds": 101.906,
+          "estimated_cost": 0.022895,
+          "known_prompt_tokens": 15485,
+          "known_completion_tokens": 741,
+          "known_total_tokens": 16226,
+          "known_elapsed_seconds": 101.906,
+          "known_estimated_cost": 0.022895,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      },
+      "B": {
+        "correct": 7,
+        "denominator": 20,
+        "accuracy": 0.35,
+        "unknown": 0,
+        "invalid_output": 0,
+        "request_failed": 0,
+        "blocked_or_unattempted": 0,
+        "status_counts": {
+          "ok": 20
+        },
+        "resources": {
+          "records": 20,
+          "api_calls": 20,
+          "prompt_tokens": 16697,
+          "completion_tokens": 1076,
+          "total_tokens": 17773,
+          "elapsed_seconds": 105.605,
+          "estimated_cost": 0.027457,
+          "known_prompt_tokens": 16697,
+          "known_completion_tokens": 1076,
+          "known_total_tokens": 17773,
+          "known_elapsed_seconds": 105.605,
+          "known_estimated_cost": 0.027457,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      },
+      "C": {
+        "correct": 6,
+        "denominator": 20,
+        "accuracy": 0.3,
+        "unknown": 0,
+        "invalid_output": 0,
+        "request_failed": 0,
+        "blocked_or_unattempted": 0,
+        "status_counts": {
+          "ok": 20
+        },
+        "resources": {
+          "records": 20,
+          "api_calls": 20,
+          "prompt_tokens": 54133,
+          "completion_tokens": 1016,
+          "total_tokens": 55149,
+          "elapsed_seconds": 147.883,
+          "estimated_cost": 0.064293,
+          "known_prompt_tokens": 54133,
+          "known_completion_tokens": 1016,
+          "known_total_tokens": 55149,
+          "known_elapsed_seconds": 147.883,
+          "known_estimated_cost": 0.064293,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    "paired_changes": {
+      "B_vs_A": {
+        "baseline": "A",
+        "revised": "B",
+        "denominator": 20,
+        "corrected": 0,
+        "regressed": 0,
+        "both_correct": 7,
+        "both_wrong": 13,
+        "net_correct_change": 0,
+        "corrected_case_ids": [],
+        "regressed_case_ids": []
+      },
+      "C_vs_A": {
+        "baseline": "A",
+        "revised": "C",
+        "denominator": 20,
+        "corrected": 1,
+        "regressed": 2,
+        "both_correct": 5,
+        "both_wrong": 12,
+        "net_correct_change": -1,
+        "corrected_case_ids": [
+          "Q15"
+        ],
+        "regressed_case_ids": [
+          "Q18",
+          "Q19"
+        ]
+      },
+      "C_vs_B": {
+        "baseline": "B",
+        "revised": "C",
+        "denominator": 20,
+        "corrected": 1,
+        "regressed": 2,
+        "both_correct": 5,
+        "both_wrong": 12,
+        "net_correct_change": -1,
+        "corrected_case_ids": [
+          "Q15"
+        ],
+        "regressed_case_ids": [
+          "Q18",
+          "Q19"
+        ]
+      }
+    },
+    "full_pipelines": {
+      "A+B": {
+        "records": 40,
+        "api_calls": 40,
+        "prompt_tokens": 32182,
+        "completion_tokens": 1817,
+        "total_tokens": 33999,
+        "elapsed_seconds": 207.511,
+        "estimated_cost": 0.050352,
+        "known_prompt_tokens": 32182,
+        "known_completion_tokens": 1817,
+        "known_total_tokens": 33999,
+        "known_elapsed_seconds": 207.511,
+        "known_estimated_cost": 0.050352,
+        "called_records_with_missing_usage": 0,
+        "called_records_with_unknown_cost": 0,
+        "called_records_with_missing_elapsed": 0
+      },
+      "A+C": {
+        "records": 40,
+        "api_calls": 40,
+        "prompt_tokens": 69618,
+        "completion_tokens": 1757,
+        "total_tokens": 71375,
+        "elapsed_seconds": 249.789,
+        "estimated_cost": 0.087188,
+        "known_prompt_tokens": 69618,
+        "known_completion_tokens": 1757,
+        "known_total_tokens": 71375,
+        "known_elapsed_seconds": 249.789,
+        "known_estimated_cost": 0.087188,
+        "called_records_with_missing_usage": 0,
+        "called_records_with_unknown_cost": 0,
+        "called_records_with_missing_elapsed": 0
+      }
+    },
+    "actual_experiment_resources": {
+      "records": 60,
+      "api_calls": 60,
+      "prompt_tokens": 86315,
+      "completion_tokens": 2833,
+      "total_tokens": 89148,
+      "elapsed_seconds": 355.394,
+      "estimated_cost": 0.114645,
+      "known_prompt_tokens": 86315,
+      "known_completion_tokens": 2833,
+      "known_total_tokens": 89148,
+      "known_elapsed_seconds": 355.394,
+      "known_estimated_cost": 0.114645,
+      "called_records_with_missing_usage": 0,
+      "called_records_with_unknown_cost": 0,
+      "called_records_with_missing_elapsed": 0
+    }
+  },
+  "evidence_integration20": {
+    "arms": {
+      "A": {
+        "correct": 7,
+        "accuracy": 0.35,
+        "denominator": 20,
+        "unknown": 4,
+        "invalid_output": 0,
+        "request_failed": 0,
+        "blocked": 0,
+        "status_counts": {
+          "ok": 20
+        },
+        "resources": {
+          "records": 20,
+          "api_calls": 20,
+          "prompt_tokens": 15523,
+          "completion_tokens": 741,
+          "total_tokens": 16264,
+          "elapsed_seconds": 148.998,
+          "estimated_cost": 0.022933,
+          "known_prompt_tokens": 15523,
+          "known_completion_tokens": 741,
+          "known_total_tokens": 16264,
+          "known_elapsed_seconds": 148.998,
+          "known_estimated_cost": 0.022933,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      },
+      "C": {
+        "correct": 4,
+        "accuracy": 0.2,
+        "denominator": 20,
+        "unknown": 4,
+        "invalid_output": 0,
+        "request_failed": 0,
+        "blocked": 0,
+        "status_counts": {
+          "ok": 20
+        },
+        "resources": {
+          "records": 20,
+          "api_calls": 20,
+          "prompt_tokens": 44248,
+          "completion_tokens": 1011,
+          "total_tokens": 45259,
+          "elapsed_seconds": 219.065,
+          "estimated_cost": 0.054358000000000004,
+          "known_prompt_tokens": 44248,
+          "known_completion_tokens": 1011,
+          "known_total_tokens": 45259,
+          "known_elapsed_seconds": 219.065,
+          "known_estimated_cost": 0.054358000000000004,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      },
+      "D": {
+        "correct": 7,
+        "accuracy": 0.35,
+        "denominator": 20,
+        "unknown": 1,
+        "invalid_output": 0,
+        "request_failed": 0,
+        "blocked": 0,
+        "status_counts": {
+          "ok": 20
+        },
+        "resources": {
+          "records": 20,
+          "api_calls": 20,
+          "prompt_tokens": 48148,
+          "completion_tokens": 2066,
+          "total_tokens": 50214,
+          "elapsed_seconds": 235.329,
+          "estimated_cost": 0.068808,
+          "known_prompt_tokens": 48148,
+          "known_completion_tokens": 2066,
+          "known_total_tokens": 50214,
+          "known_elapsed_seconds": 235.329,
+          "known_estimated_cost": 0.068808,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    "reference_strata": {
+      "all20": {
+        "denominator": 20,
+        "case_ids": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05",
+          "Q06",
+          "Q07",
+          "Q08",
+          "Q09",
+          "Q10",
+          "Q11",
+          "Q12",
+          "Q13",
+          "Q14",
+          "Q15",
+          "Q16",
+          "Q17",
+          "Q18",
+          "Q19",
+          "Q20"
+        ],
+        "arms": {
+          "A": {
+            "correct": 7,
+            "accuracy": 0.35
+          },
+          "C": {
+            "correct": 4,
+            "accuracy": 0.2
+          },
+          "D": {
+            "correct": 7,
+            "accuracy": 0.35
+          }
+        },
+        "paired": {
+          "C_vs_A": {
+            "baseline": "A",
+            "revised": "C",
+            "denominator": 20,
+            "corrected": 1,
+            "regressed": 4,
+            "both_correct": 3,
+            "both_wrong": 12,
+            "net_correct_change": -3,
+            "corrected_case_ids": [
+              "Q07"
+            ],
+            "regressed_case_ids": [
+              "Q06",
+              "Q12",
+              "Q14",
+              "Q16"
+            ],
+            "initial_correct_denominator": 7,
+            "harmful_revision_rate": 0.5714285714285714,
+            "answers_changed": 7
+          },
+          "D_vs_A": {
+            "baseline": "A",
+            "revised": "D",
+            "denominator": 20,
+            "corrected": 4,
+            "regressed": 4,
+            "both_correct": 3,
+            "both_wrong": 9,
+            "net_correct_change": 0,
+            "corrected_case_ids": [
+              "Q07",
+              "Q15",
+              "Q19",
+              "Q20"
+            ],
+            "regressed_case_ids": [
+              "Q11",
+              "Q12",
+              "Q14",
+              "Q16"
+            ],
+            "initial_correct_denominator": 7,
+            "harmful_revision_rate": 0.5714285714285714,
+            "answers_changed": 11
+          },
+          "D_vs_C": {
+            "baseline": "C",
+            "revised": "D",
+            "denominator": 20,
+            "corrected": 4,
+            "regressed": 1,
+            "both_correct": 3,
+            "both_wrong": 12,
+            "net_correct_change": 3,
+            "corrected_case_ids": [
+              "Q06",
+              "Q15",
+              "Q19",
+              "Q20"
+            ],
+            "regressed_case_ids": [
+              "Q11"
+            ],
+            "initial_correct_denominator": 4,
+            "harmful_revision_rate": 0.25,
+            "answers_changed": 6
+          }
+        }
+      },
+      "consistent": {
+        "denominator": 14,
+        "case_ids": [
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05",
+          "Q06",
+          "Q07",
+          "Q08",
+          "Q09",
+          "Q11",
+          "Q12",
+          "Q13",
+          "Q15",
+          "Q16",
+          "Q17"
+        ],
+        "arms": {
+          "A": {
+            "correct": 6,
+            "accuracy": 0.42857142857142855
+          },
+          "C": {
+            "correct": 4,
+            "accuracy": 0.2857142857142857
+          },
+          "D": {
+            "correct": 5,
+            "accuracy": 0.35714285714285715
+          }
+        },
+        "paired": {
+          "C_vs_A": {
+            "baseline": "A",
+            "revised": "C",
+            "denominator": 14,
+            "corrected": 1,
+            "regressed": 3,
+            "both_correct": 3,
+            "both_wrong": 7,
+            "net_correct_change": -2,
+            "corrected_case_ids": [
+              "Q07"
+            ],
+            "regressed_case_ids": [
+              "Q06",
+              "Q12",
+              "Q16"
+            ],
+            "initial_correct_denominator": 6,
+            "harmful_revision_rate": 0.5,
+            "answers_changed": 6
+          },
+          "D_vs_A": {
+            "baseline": "A",
+            "revised": "D",
+            "denominator": 14,
+            "corrected": 2,
+            "regressed": 3,
+            "both_correct": 3,
+            "both_wrong": 6,
+            "net_correct_change": -1,
+            "corrected_case_ids": [
+              "Q07",
+              "Q15"
+            ],
+            "regressed_case_ids": [
+              "Q11",
+              "Q12",
+              "Q16"
+            ],
+            "initial_correct_denominator": 6,
+            "harmful_revision_rate": 0.5,
+            "answers_changed": 8
+          },
+          "D_vs_C": {
+            "baseline": "C",
+            "revised": "D",
+            "denominator": 14,
+            "corrected": 2,
+            "regressed": 1,
+            "both_correct": 3,
+            "both_wrong": 8,
+            "net_correct_change": 1,
+            "corrected_case_ids": [
+              "Q06",
+              "Q15"
+            ],
+            "regressed_case_ids": [
+              "Q11"
+            ],
+            "initial_correct_denominator": 4,
+            "harmful_revision_rate": 0.25,
+            "answers_changed": 4
+          }
+        }
+      },
+      "conflicting": {
+        "denominator": 6,
+        "case_ids": [
+          "Q01",
+          "Q10",
+          "Q14",
+          "Q18",
+          "Q19",
+          "Q20"
+        ],
+        "arms": {
+          "A": {
+            "correct": 1,
+            "accuracy": 0.16666666666666666
+          },
+          "C": {
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "D": {
+            "correct": 2,
+            "accuracy": 0.3333333333333333
+          }
+        },
+        "paired": {
+          "C_vs_A": {
+            "baseline": "A",
+            "revised": "C",
+            "denominator": 6,
+            "corrected": 0,
+            "regressed": 1,
+            "both_correct": 0,
+            "both_wrong": 5,
+            "net_correct_change": -1,
+            "corrected_case_ids": [],
+            "regressed_case_ids": [
+              "Q14"
+            ],
+            "initial_correct_denominator": 1,
+            "harmful_revision_rate": 1.0,
+            "answers_changed": 1
+          },
+          "D_vs_A": {
+            "baseline": "A",
+            "revised": "D",
+            "denominator": 6,
+            "corrected": 2,
+            "regressed": 1,
+            "both_correct": 0,
+            "both_wrong": 3,
+            "net_correct_change": 1,
+            "corrected_case_ids": [
+              "Q19",
+              "Q20"
+            ],
+            "regressed_case_ids": [
+              "Q14"
+            ],
+            "initial_correct_denominator": 1,
+            "harmful_revision_rate": 1.0,
+            "answers_changed": 3
+          },
+          "D_vs_C": {
+            "baseline": "C",
+            "revised": "D",
+            "denominator": 6,
+            "corrected": 2,
+            "regressed": 0,
+            "both_correct": 0,
+            "both_wrong": 4,
+            "net_correct_change": 2,
+            "corrected_case_ids": [
+              "Q19",
+              "Q20"
+            ],
+            "regressed_case_ids": [],
+            "initial_correct_denominator": 0,
+            "harmful_revision_rate": null,
+            "answers_changed": 2
+          }
+        }
+      },
+      "unscorable": {
+        "denominator": 0,
+        "case_ids": [],
+        "arms": {
+          "A": {
+            "correct": 0,
+            "accuracy": null
+          },
+          "C": {
+            "correct": 0,
+            "accuracy": null
+          },
+          "D": {
+            "correct": 0,
+            "accuracy": null
+          }
+        },
+        "paired": {
+          "C_vs_A": {
+            "baseline": "A",
+            "revised": "C",
+            "denominator": 0,
+            "corrected": 0,
+            "regressed": 0,
+            "both_correct": 0,
+            "both_wrong": 0,
+            "net_correct_change": 0,
+            "corrected_case_ids": [],
+            "regressed_case_ids": [],
+            "initial_correct_denominator": 0,
+            "harmful_revision_rate": null,
+            "answers_changed": 0
+          },
+          "D_vs_A": {
+            "baseline": "A",
+            "revised": "D",
+            "denominator": 0,
+            "corrected": 0,
+            "regressed": 0,
+            "both_correct": 0,
+            "both_wrong": 0,
+            "net_correct_change": 0,
+            "corrected_case_ids": [],
+            "regressed_case_ids": [],
+            "initial_correct_denominator": 0,
+            "harmful_revision_rate": null,
+            "answers_changed": 0
+          },
+          "D_vs_C": {
+            "baseline": "C",
+            "revised": "D",
+            "denominator": 0,
+            "corrected": 0,
+            "regressed": 0,
+            "both_correct": 0,
+            "both_wrong": 0,
+            "net_correct_change": 0,
+            "corrected_case_ids": [],
+            "regressed_case_ids": [],
+            "initial_correct_denominator": 0,
+            "harmful_revision_rate": null,
+            "answers_changed": 0
+          }
+        }
+      }
+    },
+    "paired_changes": {
+      "C_vs_A": {
+        "baseline": "A",
+        "revised": "C",
+        "denominator": 20,
+        "corrected": 1,
+        "regressed": 4,
+        "both_correct": 3,
+        "both_wrong": 12,
+        "net_correct_change": -3,
+        "corrected_case_ids": [
+          "Q07"
+        ],
+        "regressed_case_ids": [
+          "Q06",
+          "Q12",
+          "Q14",
+          "Q16"
+        ],
+        "initial_correct_denominator": 7,
+        "harmful_revision_rate": 0.5714285714285714,
+        "answers_changed": 7
+      },
+      "D_vs_A": {
+        "baseline": "A",
+        "revised": "D",
+        "denominator": 20,
+        "corrected": 4,
+        "regressed": 4,
+        "both_correct": 3,
+        "both_wrong": 9,
+        "net_correct_change": 0,
+        "corrected_case_ids": [
+          "Q07",
+          "Q15",
+          "Q19",
+          "Q20"
+        ],
+        "regressed_case_ids": [
+          "Q11",
+          "Q12",
+          "Q14",
+          "Q16"
+        ],
+        "initial_correct_denominator": 7,
+        "harmful_revision_rate": 0.5714285714285714,
+        "answers_changed": 11
+      },
+      "D_vs_C": {
+        "baseline": "C",
+        "revised": "D",
+        "denominator": 20,
+        "corrected": 4,
+        "regressed": 1,
+        "both_correct": 3,
+        "both_wrong": 12,
+        "net_correct_change": 3,
+        "corrected_case_ids": [
+          "Q06",
+          "Q15",
+          "Q19",
+          "Q20"
+        ],
+        "regressed_case_ids": [
+          "Q11"
+        ],
+        "initial_correct_denominator": 4,
+        "harmful_revision_rate": 0.25,
+        "answers_changed": 6
+      }
+    },
+    "D_declaration_audit": {
+      "usable_D_outputs": 20,
+      "metadata_valid": 18,
+      "metadata_invalid": 2,
+      "declared_policy_violations": 4,
+      "decreases": 5,
+      "decrease_case_ids": [
+        "Q02",
+        "Q11",
+        "Q12",
+        "Q14",
+        "Q16"
+      ],
+      "metadata_issue_counts": {
+        "changes[1].reason:invalid_reason": 1,
+        "changes[0].reason:invalid_reason": 1
+      },
+      "policy_violation_counts": {
+        "changes[0]:absence_or_crop_is_not_global_removal_evidence": 3,
+        "decrease:requires_two_global_frames": 1,
+        "decrease:requires_cross_view_supported_removal": 3
+      },
+      "visual_truth_verified": false,
+      "fallback_applied": false,
+      "note": "Audits test declarations and consistency only; valid answers remain scored when audit fails."
+    },
+    "full_pipelines": {
+      "A+C": {
+        "records": 40,
+        "api_calls": 40,
+        "prompt_tokens": 59771,
+        "completion_tokens": 1752,
+        "total_tokens": 61523,
+        "elapsed_seconds": 368.063,
+        "estimated_cost": 0.077291,
+        "known_prompt_tokens": 59771,
+        "known_completion_tokens": 1752,
+        "known_total_tokens": 61523,
+        "known_elapsed_seconds": 368.063,
+        "known_estimated_cost": 0.077291,
+        "called_records_with_missing_usage": 0,
+        "called_records_with_unknown_cost": 0,
+        "called_records_with_missing_elapsed": 0
+      },
+      "A+D": {
+        "records": 40,
+        "api_calls": 40,
+        "prompt_tokens": 63671,
+        "completion_tokens": 2807,
+        "total_tokens": 66478,
+        "elapsed_seconds": 384.327,
+        "estimated_cost": 0.091741,
+        "known_prompt_tokens": 63671,
+        "known_completion_tokens": 2807,
+        "known_total_tokens": 66478,
+        "known_elapsed_seconds": 384.327,
+        "known_estimated_cost": 0.091741,
+        "called_records_with_missing_usage": 0,
+        "called_records_with_unknown_cost": 0,
+        "called_records_with_missing_elapsed": 0
+      }
+    },
+    "actual_experiment_resources": {
+      "records": 60,
+      "api_calls": 60,
+      "prompt_tokens": 107919,
+      "completion_tokens": 3818,
+      "total_tokens": 111737,
+      "elapsed_seconds": 603.392,
+      "estimated_cost": 0.146099,
+      "known_prompt_tokens": 107919,
+      "known_completion_tokens": 3818,
+      "known_total_tokens": 111737,
+      "known_elapsed_seconds": 603.392,
+      "known_estimated_cost": 0.146099,
+      "called_records_with_missing_usage": 0,
+      "called_records_with_unknown_cost": 0,
+      "called_records_with_missing_elapsed": 0
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "seed": 0,
+  "population_size": 110,
+  "sample_size": 100,
+  "unit": "真实调用的实验×条件×问题/观察，不合并同题不同条件，不含离线回放和7次HTTP403链路失败",
+  "strata": "task × question_type",
+  "allocation": {
+    "('object_inventory', '对象观察')": 3,
+    "('object_verify', '对象观察')": 1,
+    "('qa', '其他what/which')": 4,
+    "('qa', '其他问句')": 2,
+    "('qa', '计数')": 90
+  },
+  "algorithm": "按层比例取floor并保证非空层至少1条，最大余数补足，层内对audit_id排序后用random.Random(0).sample；种子独立于模型生成"
+}

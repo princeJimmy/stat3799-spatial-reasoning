@@ -1,0 +1,1183 @@
+{
+  "paired10": {
+    "plan_keys": [
+      "experiment",
+      "frozen_at",
+      "provider",
+      "model",
+      "endpoint",
+      "max_new_attempts",
+      "max_condition_cells",
+      "generation",
+      "selection",
+      "protocol",
+      "scoring_version",
+      "pricing",
+      "sources",
+      "scenes",
+      "cases",
+      "cells"
+    ],
+    "case_keys": [
+      "scene_id",
+      "obj_id",
+      "prompt",
+      "ref_captions",
+      "qid",
+      "sample_id",
+      "dataset",
+      "split",
+      "number",
+      "category",
+      "pilot_anchor"
+    ],
+    "ledger_count": 20,
+    "ledger_status": {
+      "ok": 20
+    },
+    "date": "2026-10-16T17:42:36.755278+00:00",
+    "end": null,
+    "generation": {
+      "max_tokens": 256,
+      "enable_thinking": false,
+      "temperature_top_p_seed": "omitted, matching the successful pilot request"
+    },
+    "comparison_keys": [
+      "generated_at",
+      "plan_sha256",
+      "pricing",
+      "protocol",
+      "selection",
+      "generation",
+      "model",
+      "scoring_version",
+      "rows",
+      "calls",
+      "summary"
+    ],
+    "summary": {
+      "A": {
+        "valid": 10,
+        "correct": 4,
+        "nominal_cny": 0.006411
+      },
+      "B": {
+        "valid": 10,
+        "correct": 3,
+        "nominal_cny": 0.009831
+      },
+      "improved": 0,
+      "worsened": 1,
+      "both_correct": 3,
+      "both_incorrect": 6,
+      "incomplete": 0,
+      "new_api_attempts": 19,
+      "reused": 1,
+      "new_nominal_cny": 0.015176,
+      "missing_usage_calls": 0
+    },
+    "first_rows": [
+      {
+        "number": 1,
+        "sample_id": "scanqa:val:scene0011_00:0",
+        "qid": 0,
+        "scene_id": "scene0011_00",
+        "category": "color",
+        "question": "What color is the chair in the kitchen? Answer the question using a single word or phrase.",
+        "references": [
+          "dark brown",
+          "brown"
+        ],
+        "pilot_anchor": true,
+        "outcome": "both_correct",
+        "delta_prompt_tokens": 426,
+        "delta_completion_tokens": 0,
+        "delta_total_tokens": 426,
+        "delta_image_tokens": 410,
+        "delta_text_tokens": 16,
+        "delta_elapsed_seconds": -0.14800000000000013,
+        "delta_estimated_cny": 0.00042600000000000005
+      }
+    ],
+    "plan_conditions": null,
+    "protocol_deviation": null,
+    "first_asset": "{}"
+  },
+  "count_diagnostic12": {
+    "plan_keys": [
+      "experiment",
+      "frozen_at",
+      "client_date",
+      "endpoint",
+      "model",
+      "generation",
+      "conditions",
+      "max_api_attempts",
+      "historical_reuse",
+      "selection",
+      "protocol",
+      "scoring",
+      "pricing",
+      "offline_audits",
+      "assets",
+      "cases",
+      "cells"
+    ],
+    "case_keys": [
+      "scene_id",
+      "qid",
+      "question",
+      "references",
+      "reference_count"
+    ],
+    "ledger_count": 12,
+    "ledger_status": {
+      "ok": 12
+    },
+    "date": "2026-10-19T15:46:09.757653+00:00",
+    "end": null,
+    "generation": {
+      "max_tokens": 4096,
+      "temperature": 0,
+      "enable_thinking": false
+    },
+    "comparison_keys": [
+      "generated_at",
+      "plan_sha256",
+      "model",
+      "generation",
+      "pricing",
+      "protocol",
+      "scoring",
+      "selection",
+      "conditions",
+      "rows",
+      "summary",
+      "offline_audits",
+      "supplemental_summary",
+      "protocol_deviation",
+      "api_attempts",
+      "total_estimated_cny",
+      "missing_usage"
+    ],
+    "summary": {
+      "C1": {
+        "label": "256格·直接计数",
+        "n": 3,
+        "api_ok": 3,
+        "resolved": 0,
+        "correct": 0,
+        "correct_over_all": 0.0,
+        "unresolved_or_invalid": 3,
+        "mae_resolved_only": null,
+        "estimated_cny": 0.002242,
+        "input_tokens": 2182,
+        "output_tokens": 6,
+        "image_tokens": 1638
+      },
+      "C2": {
+        "label": "256格·枚举后合并",
+        "n": 3,
+        "api_ok": 3,
+        "resolved": 0,
+        "correct": 0,
+        "correct_over_all": 0.0,
+        "unresolved_or_invalid": 3,
+        "mae_resolved_only": null,
+        "estimated_cny": 0.037689,
+        "input_tokens": 3139,
+        "output_tokens": 3455,
+        "image_tokens": 1638
+      },
+      "C3": {
+        "label": "512格·直接计数",
+        "n": 3,
+        "api_ok": 3,
+        "resolved": 1,
+        "correct": 1,
+        "correct_over_all": 0.3333333333333333,
+        "unresolved_or_invalid": 2,
+        "mae_resolved_only": 0.0,
+        "estimated_cny": 0.00733,
+        "input_tokens": 7270,
+        "output_tokens": 6,
+        "image_tokens": 6726
+      },
+      "C4": {
+        "label": "512格·枚举后合并",
+        "n": 3,
+        "api_ok": 3,
+        "resolved": 0,
+        "correct": 0,
+        "correct_over_all": 0.0,
+        "unresolved_or_invalid": 3,
+        "mae_resolved_only": null,
+        "estimated_cny": 0.041027,
+        "input_tokens": 8227,
+        "output_tokens": 3280,
+        "image_tokens": 6726
+      }
+    },
+    "first_rows": [
+      {
+        "cell_id": "Q70_C1",
+        "qid": 70,
+        "scene_id": "scene0011_00",
+        "condition": "C1",
+        "size": 256,
+        "mode": "direct",
+        "label": "256格·直接计数",
+        "payload_sha256": "e703187413dbc4a15abf75585b7790b707585d34c9fcf8e1d0f5c4f27e806542",
+        "request_bytes": 226697,
+        "status": "ok",
+        "api_attempted": true,
+        "started_at": "2026-10-19T15:47:05.945505+00:00",
+        "http_status": 200,
+        "request_id": "3268b4d1-9ebc-9741-bd2b-0349e3e6a569",
+        "raw_answer": "UNKNOWN",
+        "response_id": "chatcmpl-3268b4d1-9ebc-9741-bd2b-0349e3e6a569",
+        "returned_model": "qwen3-vl-plus",
+        "finish_reason": "stop",
+        "finished_at": "2026-10-19T15:47:28.182058+00:00",
+        "elapsed_seconds": 22.236,
+        "question": "How many brown chairs are on the left of the brown table?",
+        "reference_count": 4,
+        "prediction": null,
+        "confirmed_count": null,
+        "exact_match": null,
+        "absolute_error": null,
+        "analysis_status": "abstained_or_invalid_count",
+        "unresolved": true,
+        "input_tokens": 731,
+        "output_tokens": 2,
+        "total_tokens": 733,
+        "image_tokens": 546,
+        "text_tokens": 185,
+        "cached_tokens": 0,
+        "estimated_cny": 0.000751
+      }
+    ],
+    "plan_conditions": {
+      "C1": {
+        "size": 256,
+        "mode": "direct",
+        "label": "256格·直接计数"
+      },
+      "C2": {
+        "size": 256,
+        "mode": "evidence",
+        "label": "256格·枚举后合并"
+      },
+      "C3": {
+        "size": 512,
+        "mode": "direct",
+        "label": "512格·直接计数"
+      },
+      "C4": {
+        "size": 512,
+        "mode": "evidence",
+        "label": "512格·枚举后合并"
+      }
+    },
+    "protocol_deviation": {
+      "recorded_at": "2026-10-19T15:48:51.709767+00:00",
+      "rule": "frame_label_prefix_v1",
+      "trigger": "First evidence output Q3424_C4 used literal visible labels such as Frame 2081 rather than bare numeric frame IDs.",
+      "scope": "Supplemental diagnostic only, applied uniformly to all six evidence outputs. Strict predictions and scores remain unchanged.",
+      "normalization": "Only observations[*].frame_id and scope.reference_frame_id values fully matching Frame ([0-9]+), and only when the captured digit string is one of the frozen eight frames, lose the literal Frame prefix.",
+      "preserved": "Raw API response, object_id, anchor_id, category, membership, evidence, unresolved fields, all images/prompts/model/settings and reference scores unchanged. No additional API calls.",
+      "limitations": "Post-hoc syntax accommodation; must not be claimed as a prespecified method improvement."
+    },
+    "first_asset": "{'scene0011_00': {'frame_ids': ['0', '301', '678', '979', '1356', '1657', '2033', '2335'], 'originals': [{'path': '/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/0.jpg', 'dimensions': [1296, 968], 'bytes': 207414, 'sha256': 'c1cc78277525cc3ec5b80d0ab6e064294a42b703a10598cf628809fba99c5547'}, {'path': '/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/301.jpg', 'dimensions': [1296, 968], 'bytes': 166340, 'sha256': '056724110916dbc55c639a472a6040252d8d75e38ebb7b0b754fcb28d7107773'}, {'path': '/Users/wtf/Documents/ChatGPT/STAT3799 毕业设计/work/gpt4scene_smoke/data/images_2D/val/2D_image_mark_val_64imgs/scene0011_00/678.jpg', 'dimensions': [1296, 968], 'bytes': 183383, 'sha256': '9b387815ddf6dd657a20d434232de9c325ffd706760ffc9fce03ad205f4c8152'}, {'pat"
+  },
+  "object_verify15": {
+    "plan_keys": [
+      "experiment",
+      "frozen_at",
+      "max_attempts",
+      "endpoint",
+      "model",
+      "generation",
+      "rules",
+      "questions",
+      "cells",
+      "baseline_sha256",
+      "reference_sha256",
+      "code_sha256",
+      "transport_sha256",
+      "pricing"
+    ],
+    "case_keys": "dict",
+    "ledger_count": 15,
+    "ledger_status": {
+      "ok": 15
+    },
+    "date": "2026-10-19T16:09:12.941345+00:00",
+    "end": null,
+    "generation": {
+      "max_tokens": 4096,
+      "temperature": 0,
+      "enable_thinking": false
+    },
+    "comparison_keys": [
+      "generated_at",
+      "plan_sha256",
+      "human_confirmed",
+      "reference_note",
+      "rules",
+      "pricing",
+      "summary",
+      "observations",
+      "inventories",
+      "omission_comparison",
+      "scan_reference_coverage",
+      "calls",
+      "inventory_raw_diagnostics"
+    ],
+    "summary": {
+      "verification_n": 12,
+      "inventory_n": 3,
+      "api_attempts": 15,
+      "api_ok": 15,
+      "schema_valid": 11,
+      "verification_schema_valid": 11,
+      "inventory_schema_valid": 0,
+      "omission_acceptance_status": "incomplete_due_to_invalid_or_failed_inventory_not_zero_omissions",
+      "verification_decisions": {
+        "retained": 4,
+        "unresolved": 6,
+        "invalid_or_failed": 1,
+        "rejected": 1
+      },
+      "reference_decisions": {
+        "retained": 4,
+        "unresolved": 5,
+        "rejected": 3
+      },
+      "decision_cross_tab": [
+        {
+          "reference": "rejected",
+          "api": "invalid_or_failed",
+          "n": 1
+        },
+        {
+          "reference": "rejected",
+          "api": "rejected",
+          "n": 1
+        },
+        {
+          "reference": "rejected",
+          "api": "unresolved",
+          "n": 1
+        },
+        {
+          "reference": "retained",
+          "api": "retained",
+          "n": 3
+        },
+        {
+          "reference": "retained",
+          "api": "unresolved",
+          "n": 1
+        },
+        {
+          "reference": "unresolved",
+          "api": "retained",
+          "n": 1
+        },
+        {
+          "reference": "unresolved",
+          "api": "unresolved",
+          "n": 4
+        }
+      ],
+      "clear_cohort_retained": 3,
+      "clear_cohort_n": 4,
+      "consensus_chairs_retained": 3,
+      "consensus_chair_n": 4,
+      "historic_consensus_errors_rejected": 1,
+      "historic_consensus_error_n": 2,
+      "historic_consensus_error_ids": [
+        "V09",
+        "V10"
+      ],
+      "unresolved_reference_preserved": 4,
+      "unresolved_reference_n": 5,
+      "unresolved_reference_promoted_to_chair": [
+        "V06"
+      ],
+      "unresolved_reference_rejected": [],
+      "added_provisional_chair_rows_unique": [],
+      "added_provisional_in_scope_rows_unique": [],
+      "input_tokens": 25706,
+      "output_tokens": 4056,
+      "image_tokens": 18030,
+      "cached_tokens": 0,
+      "total_estimated_cny_uncached": 0.066266,
+      "verification_cost": 0.041101,
+      "inventory_cost": 0.025165,
+      "missing_usage_n": 0,
+      "summed_latency_seconds": 254.195
+    },
+    "first_rows": [],
+    "plan_conditions": null,
+    "protocol_deviation": null,
+    "first_asset": "{}"
+  },
+  "keyframe20": {
+    "plan_keys": [
+      "experiment",
+      "protocol_version",
+      "frozen_at",
+      "manifest_path",
+      "manifest_sha256",
+      "model",
+      "endpoint",
+      "generation",
+      "initial_instruction",
+      "review_instruction",
+      "reference_source_path",
+      "reference_source_sha256",
+      "reference_answers_available_to_inference",
+      "max_new_attempts",
+      "question_count",
+      "arms",
+      "pricing",
+      "review_order",
+      "protocol",
+      "limitations"
+    ],
+    "case_keys": "dict",
+    "ledger_count": 60,
+    "ledger_status": {
+      "ok": 60
+    },
+    "date": "2026-10-23T14:20:56.055405+00:00",
+    "end": "2026-10-23T14:27:31.984785+00:00",
+    "generation": {
+      "max_tokens": 256,
+      "temperature": 0,
+      "top_p": 1,
+      "enable_thinking": false
+    },
+    "comparison_keys": [
+      "experiment",
+      "generated_at",
+      "question_count",
+      "scene_count",
+      "model",
+      "endpoint",
+      "generation",
+      "scoring_version",
+      "denominator_policy",
+      "reference_access_policy",
+      "input_hashes",
+      "pricing",
+      "arms",
+      "paired_changes",
+      "full_pipelines",
+      "actual_experiment_resources",
+      "pipeline_accounting",
+      "rows",
+      "limits"
+    ],
+    "summary": {
+      "A": {
+        "correct": 7,
+        "denominator": 20,
+        "accuracy": 0.35,
+        "unknown": 1,
+        "invalid_output": 0,
+        "request_failed": 0,
+        "blocked_or_unattempted": 0,
+        "status_counts": {
+          "ok": 20
+        },
+        "resources": {
+          "records": 20,
+          "api_calls": 20,
+          "prompt_tokens": 15485,
+          "completion_tokens": 741,
+          "total_tokens": 16226,
+          "elapsed_seconds": 101.906,
+          "estimated_cost": 0.022895,
+          "known_prompt_tokens": 15485,
+          "known_completion_tokens": 741,
+          "known_total_tokens": 16226,
+          "known_elapsed_seconds": 101.906,
+          "known_estimated_cost": 0.022895,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      },
+      "B": {
+        "correct": 7,
+        "denominator": 20,
+        "accuracy": 0.35,
+        "unknown": 0,
+        "invalid_output": 0,
+        "request_failed": 0,
+        "blocked_or_unattempted": 0,
+        "status_counts": {
+          "ok": 20
+        },
+        "resources": {
+          "records": 20,
+          "api_calls": 20,
+          "prompt_tokens": 16697,
+          "completion_tokens": 1076,
+          "total_tokens": 17773,
+          "elapsed_seconds": 105.605,
+          "estimated_cost": 0.027457,
+          "known_prompt_tokens": 16697,
+          "known_completion_tokens": 1076,
+          "known_total_tokens": 17773,
+          "known_elapsed_seconds": 105.605,
+          "known_estimated_cost": 0.027457,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      },
+      "C": {
+        "correct": 6,
+        "denominator": 20,
+        "accuracy": 0.3,
+        "unknown": 0,
+        "invalid_output": 0,
+        "request_failed": 0,
+        "blocked_or_unattempted": 0,
+        "status_counts": {
+          "ok": 20
+        },
+        "resources": {
+          "records": 20,
+          "api_calls": 20,
+          "prompt_tokens": 54133,
+          "completion_tokens": 1016,
+          "total_tokens": 55149,
+          "elapsed_seconds": 147.883,
+          "estimated_cost": 0.064293,
+          "known_prompt_tokens": 54133,
+          "known_completion_tokens": 1016,
+          "known_total_tokens": 55149,
+          "known_elapsed_seconds": 147.883,
+          "known_estimated_cost": 0.064293,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    "first_rows": [
+      {
+        "case_id": "Q01",
+        "sample_id": "scanqa:val:scene0377_00:3732",
+        "dataset": "scanqa",
+        "qid": 3732,
+        "scene_id": "scene0377_00",
+        "prompt": "How many shelves is the window to the left of? Answer the question using a single word or phrase.",
+        "annotation_index": 3732,
+        "reference_answers": [
+          "2",
+          "2"
+        ]
+      }
+    ],
+    "plan_conditions": null,
+    "protocol_deviation": null,
+    "first_asset": "{}"
+  },
+  "evidence_integration20": {
+    "plan_keys": [
+      "experiment",
+      "protocol_version",
+      "frozen_at",
+      "manifest_path",
+      "manifest_sha256",
+      "model",
+      "endpoint",
+      "generation",
+      "max_new_attempts",
+      "question_count",
+      "arms",
+      "pricing",
+      "initial_instruction",
+      "original_review_instruction",
+      "integration_instruction",
+      "scoring_version",
+      "reference_source_path",
+      "reference_source_sha256",
+      "reference_policy",
+      "development",
+      "review_order",
+      "metadata_policy",
+      "protocol",
+      "limitations"
+    ],
+    "case_keys": "dict",
+    "ledger_count": 60,
+    "ledger_status": {
+      "ok": 60
+    },
+    "date": "2026-10-23T16:13:12.197731+00:00",
+    "end": "2026-10-23T16:23:40.507518+00:00",
+    "generation": {
+      "max_tokens": 256,
+      "temperature": 0,
+      "top_p": 1,
+      "enable_thinking": false
+    },
+    "comparison_keys": [
+      "experiment",
+      "generated_at",
+      "model",
+      "generation",
+      "question_count",
+      "scene_count",
+      "scoring_version",
+      "reference_policy",
+      "metadata_policy",
+      "arms",
+      "reference_strata",
+      "paired_changes",
+      "D_declaration_audit",
+      "pricing",
+      "full_pipelines",
+      "actual_experiment_resources",
+      "partial_parse_reference_case_ids",
+      "rows",
+      "limits",
+      "input_hashes"
+    ],
+    "summary": {
+      "A": {
+        "correct": 7,
+        "accuracy": 0.35,
+        "denominator": 20,
+        "unknown": 4,
+        "invalid_output": 0,
+        "request_failed": 0,
+        "blocked": 0,
+        "status_counts": {
+          "ok": 20
+        },
+        "resources": {
+          "records": 20,
+          "api_calls": 20,
+          "prompt_tokens": 15523,
+          "completion_tokens": 741,
+          "total_tokens": 16264,
+          "elapsed_seconds": 148.998,
+          "estimated_cost": 0.022933,
+          "known_prompt_tokens": 15523,
+          "known_completion_tokens": 741,
+          "known_total_tokens": 16264,
+          "known_elapsed_seconds": 148.998,
+          "known_estimated_cost": 0.022933,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      },
+      "C": {
+        "correct": 4,
+        "accuracy": 0.2,
+        "denominator": 20,
+        "unknown": 4,
+        "invalid_output": 0,
+        "request_failed": 0,
+        "blocked": 0,
+        "status_counts": {
+          "ok": 20
+        },
+        "resources": {
+          "records": 20,
+          "api_calls": 20,
+          "prompt_tokens": 44248,
+          "completion_tokens": 1011,
+          "total_tokens": 45259,
+          "elapsed_seconds": 219.065,
+          "estimated_cost": 0.054358000000000004,
+          "known_prompt_tokens": 44248,
+          "known_completion_tokens": 1011,
+          "known_total_tokens": 45259,
+          "known_elapsed_seconds": 219.065,
+          "known_estimated_cost": 0.054358000000000004,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      },
+      "D": {
+        "correct": 7,
+        "accuracy": 0.35,
+        "denominator": 20,
+        "unknown": 1,
+        "invalid_output": 0,
+        "request_failed": 0,
+        "blocked": 0,
+        "status_counts": {
+          "ok": 20
+        },
+        "resources": {
+          "records": 20,
+          "api_calls": 20,
+          "prompt_tokens": 48148,
+          "completion_tokens": 2066,
+          "total_tokens": 50214,
+          "elapsed_seconds": 235.329,
+          "estimated_cost": 0.068808,
+          "known_prompt_tokens": 48148,
+          "known_completion_tokens": 2066,
+          "known_total_tokens": 50214,
+          "known_elapsed_seconds": 235.329,
+          "known_estimated_cost": 0.068808,
+          "called_records_with_missing_usage": 0,
+          "called_records_with_unknown_cost": 0,
+          "called_records_with_missing_elapsed": 0
+        }
+      }
+    },
+    "first_rows": [
+      {
+        "case_id": "Q01",
+        "sample_id": "scanqa:val:scene0095_00:1386",
+        "dataset": "scanqa",
+        "split": "val",
+        "scene_id": "scene0095_00",
+        "qid": 1386,
+        "prompt": "How many a mac desktop monitors are there? Answer the question using a single word or phrase.",
+        "annotation_index": 1386,
+        "dataset_question_index": 1386,
+        "reference_answers": [
+          "6",
+          "10"
+        ],
+        "reference_info": {
+          "scoring_version": "explicit_nonnegative_cardinal_any_reference_v2",
+          "counts": [
+            6,
+            10
+          ],
+          "conflict": true,
+          "reference_stratum": "conflicting",
+          "partial_parse": false,
+          "no_explicit_count": false,
+          "reference_count": 2,
+          "parsed_reference_count": 2,
+          "per_reference": [
+            {
+              "index": 0,
+              "text": "6",
+              "count": 6,
+              "status": "parsed",
+              "reason": "one_explicit_cardinal"
+            },
+            {
+              "index": 1,
+              "text": "10",
+              "count": 10,
+              "status": "parsed",
+              "reason": "one_explicit_cardinal"
+            }
+          ]
+        }
+      }
+    ],
+    "plan_conditions": null,
+    "protocol_deviation": null,
+    "first_asset": "{}"
+  },
+  "annotations": {
+    "sqa3d_val.json": {
+      "len": 3261,
+      "type": "list",
+      "first": {
+        "scene_id": "scene0249_00",
+        "obj_id": 0,
+        "prompt": "I am drawing a floor plan of room on a brown square table while thinking I am going to be a good architect. Which direction should I toss a used napkin? Answer the question using a single word or phrase.",
+        "ref_captions": [
+          "right"
+        ],
+        "sqa_type": 4,
+        "qid": 0
+      },
+      "scene_count": 65
+    },
+    "scanqa_val.json": {
+      "len": 4675,
+      "type": "list",
+      "first": {
+        "scene_id": "scene0011_00",
+        "obj_id": 4,
+        "prompt": "What color is the chair in the kitchen? Answer the question using a single word or phrase.",
+        "ref_captions": [
+          "dark brown",
+          "brown"
+        ],
+        "qid": 0
+      },
+      "scene_count": 71
+    },
+    "selected_images_mark_3D_val_32.json": {
+      "len": 143,
+      "type": "dict",
+      "first": [
+        "scene0527_00",
+        [
+          "data/images_3D/val/3D_BEV_mark_val/scene0527_00/scene0527_00_3D_with_text.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/0.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/21.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/42.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/64.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/85.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/106.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/128.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/149.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/170.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/192.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/213.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/234.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/256.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/277.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/298.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/320.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/341.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/362.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/384.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/405.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/426.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/448.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/469.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/490.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/512.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/533.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/554.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/576.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/597.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/618.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/640.jpg",
+          "data/images_2D/val/2D_image_mark_val_64imgs/scene0527_00/661.jpg"
+        ]
+      ],
+      "scene_count": 143
+    }
+  },
+  "smoke_records": [
+    {
+      "sample_id": "scanqa:val:scene0011_00:0",
+      "provider": "qwen",
+      "model": "qwen3-vl-plus",
+      "condition": "frames_bev",
+      "image_count": 2,
+      "request_bytes": 394404,
+      "cache_key": "945f151e0f359c90c572318bbe6f358e09676a2b616a124f5be65ed2357627bc",
+      "prompt_version": "prepared_global_local_short_answer_v1",
+      "reference_answers_in_request": false,
+      "api_called": true,
+      "elapsed_seconds": 2.583,
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0011_00",
+      "qid": 0,
+      "ref_captions": [
+        "dark brown",
+        "brown"
+      ],
+      "status": "http_error",
+      "http_status": 403,
+      "pred": "",
+      "normalized_em": 0
+    },
+    {
+      "sample_id": "scanqa:val:scene0011_00:0",
+      "provider": "qwen",
+      "model": "qwen3-vl-plus",
+      "condition": "frames_bev",
+      "image_count": 2,
+      "request_bytes": 394404,
+      "cache_key": "2897f093087c017d8c15dcbc049efbf9b3fbaf833077531639ff6d44939782e1",
+      "prompt_version": "prepared_global_local_short_answer_v1",
+      "reference_answers_in_request": false,
+      "api_called": true,
+      "elapsed_seconds": 2.741,
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0011_00",
+      "qid": 0,
+      "ref_captions": [
+        "dark brown",
+        "brown"
+      ],
+      "status": "http_error",
+      "http_status": 403,
+      "pred": "",
+      "normalized_em": 0,
+      "api_error": {
+        "code": "AccessDenied.Unpurchased",
+        "type": "AccessDenied.Unpurchased",
+        "message": "Access to model denied. Please make sure you are eligible for using the model."
+      },
+      "request_id": "9dd19a2f-c889-40fb-b19b-655f4e7afd5c"
+    },
+    {
+      "sample_id": "scanqa:val:scene0011_00:0",
+      "provider": "qwen",
+      "model": "qwen3-vl-plus",
+      "condition": "frames_bev",
+      "image_count": 2,
+      "request_bytes": 394404,
+      "cache_key": "2897f093087c017d8c15dcbc049efbf9b3fbaf833077531639ff6d44939782e1",
+      "prompt_version": "prepared_global_local_short_answer_v1",
+      "reference_answers_in_request": false,
+      "api_called": true,
+      "elapsed_seconds": 2.371,
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0011_00",
+      "qid": 0,
+      "ref_captions": [
+        "dark brown",
+        "brown"
+      ],
+      "status": "http_error",
+      "http_status": 403,
+      "pred": "",
+      "normalized_em": 0,
+      "api_error": {
+        "code": "AccessDenied.Unpurchased",
+        "type": "AccessDenied.Unpurchased",
+        "message": "Access to model denied. Please make sure you are eligible for using the model."
+      },
+      "request_id": "05ad35a4-d7d6-48c6-9ccd-93d82713f3c3"
+    },
+    {
+      "sample_id": "scanqa:val:scene0011_00:0",
+      "provider": "qwen",
+      "model": "qwen3-vl-plus",
+      "condition": "frames_bev",
+      "image_count": 2,
+      "request_bytes": 394404,
+      "cache_key": "2897f093087c017d8c15dcbc049efbf9b3fbaf833077531639ff6d44939782e1",
+      "prompt_version": "prepared_global_local_short_answer_v1",
+      "reference_answers_in_request": false,
+      "api_called": true,
+      "elapsed_seconds": 2.895,
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0011_00",
+      "qid": 0,
+      "ref_captions": [
+        "dark brown",
+        "brown"
+      ],
+      "status": "http_error",
+      "http_status": 403,
+      "pred": "",
+      "normalized_em": 0,
+      "api_error": {
+        "code": "AccessDenied.Unpurchased",
+        "type": "AccessDenied.Unpurchased",
+        "message": "Access to model denied. Please make sure you are eligible for using the model."
+      },
+      "request_id": "bb430cee-3aa8-4101-9cca-7474c18fb694"
+    },
+    {
+      "sample_id": "scanqa:val:scene0011_00:0",
+      "provider": "qwen",
+      "model": "qwen3-vl-plus",
+      "condition": "frames_bev",
+      "image_count": 2,
+      "request_bytes": 394404,
+      "cache_key": "2897f093087c017d8c15dcbc049efbf9b3fbaf833077531639ff6d44939782e1",
+      "prompt_version": "prepared_global_local_short_answer_v1",
+      "reference_answers_in_request": false,
+      "api_called": true,
+      "elapsed_seconds": 0.373,
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0011_00",
+      "qid": 0,
+      "ref_captions": [
+        "dark brown",
+        "brown"
+      ],
+      "status": "http_error",
+      "http_status": 403,
+      "pred": "",
+      "normalized_em": 0,
+      "api_error": {
+        "code": "AccessDenied.Unpurchased",
+        "type": "AccessDenied.Unpurchased",
+        "message": "Access to model denied. Please make sure you are eligible for using the model."
+      },
+      "request_id": "ab529d64-bced-45e1-a55c-ca131c78d76a"
+    },
+    {
+      "sample_id": "scanqa:val:scene0011_00:0",
+      "provider": "qwen",
+      "model": "qwen3-vl-plus",
+      "condition": "frames_bev",
+      "image_count": 2,
+      "request_bytes": 394404,
+      "cache_key": "2897f093087c017d8c15dcbc049efbf9b3fbaf833077531639ff6d44939782e1",
+      "prompt_version": "prepared_global_local_short_answer_v1",
+      "reference_answers_in_request": false,
+      "api_called": true,
+      "elapsed_seconds": 0.819,
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0011_00",
+      "qid": 0,
+      "ref_captions": [
+        "dark brown",
+        "brown"
+      ],
+      "status": "http_error",
+      "http_status": 403,
+      "pred": "",
+      "normalized_em": 0,
+      "api_error": {
+        "code": "AccessDenied.Unpurchased",
+        "type": "AccessDenied.Unpurchased",
+        "message": "Access to model denied. Please make sure you are eligible for using the model."
+      },
+      "request_id": "fd717153-0d30-4da3-a554-6fe0694adf42"
+    },
+    {
+      "sample_id": "scanqa:val:scene0011_00:0",
+      "provider": "qwen",
+      "model": "qwen3-vl-plus",
+      "condition": "frames_bev",
+      "image_count": 2,
+      "request_bytes": 394404,
+      "cache_key": "2897f093087c017d8c15dcbc049efbf9b3fbaf833077531639ff6d44939782e1",
+      "prompt_version": "prepared_global_local_short_answer_v1",
+      "reference_answers_in_request": false,
+      "api_called": true,
+      "elapsed_seconds": 4.263,
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0011_00",
+      "qid": 0,
+      "ref_captions": [
+        "dark brown",
+        "brown"
+      ],
+      "status": "http_error",
+      "http_status": 403,
+      "pred": "",
+      "normalized_em": 0,
+      "api_error": {
+        "code": "AccessDenied.Unpurchased",
+        "type": "AccessDenied.Unpurchased",
+        "message": "Access to model denied. Please make sure you are eligible for using the model."
+      },
+      "request_id": "ecd66cf0-dd0a-40d5-91a6-899fbc39c090"
+    },
+    {
+      "sample_id": "scanqa:val:scene0011_00:0",
+      "provider": "qwen",
+      "model": "qwen3-vl-plus",
+      "condition": "frames_bev",
+      "image_count": 2,
+      "request_bytes": 394404,
+      "cache_key": "1b3137651d3fb01dfe6ca332d36648a9cff91459baba172fa30d08ba93b8abbe",
+      "prompt_version": "prepared_global_local_short_answer_v1",
+      "reference_answers_in_request": false,
+      "api_called": true,
+      "elapsed_seconds": 1.101,
+      "dataset": "scanqa",
+      "split": "val",
+      "scene_id": "scene0011_00",
+      "qid": 0,
+      "ref_captions": [
+        "dark brown",
+        "brown"
+      ],
+      "status": "ok",
+      "pred": "brown",
+      "response_id": "chatcmpl-96c60efe-7380-99c4-b64b-8e591a27fccd",
+      "finish_reason": "stop",
+      "returned_model": "qwen3-vl-plus",
+      "pred_normalized": "brown",
+      "ref_normalized": [
+        "brown",
+        "dark brown"
+      ],
+      "normalized_em": 1,
+      "scoring_version": "strict_nfkc_casefold_number_article_v1"
+    }
+  ],
+  "revision": {
+    "updated_at": "2026-10-20T00:53:00.778071+08:00",
+    "status": "human_draft_received_needs_completion_and_evidence_review",
+    "protocol": {
+      "version": "object_evidence_v2.0",
+      "fixed_synthetic_cases_passed": 19,
+      "fixed_synthetic_cases_total": 19,
+      "unit_tests_total": 96,
+      "unit_tests_passed": 96,
+      "tests_command": "python3 -m unittest discover -p 'test_*.py' -q",
+      "tests_verify_visual_accuracy": false,
+      "scene_count": null,
+      "id_merge_allowed": false
+    },
+    "human_review": {
+      "status": "partial_draft_received",
+      "reviewer": "user_self",
+      "prior_exposure": "seen_prior_results",
+      "review_mode": "independent_human_review_with_prior_exposure",
+      "full_frames": 4,
+      "target_observations": 5,
+      "received_completed_reviews": 0,
+      "ui_checked": true,
+      "ui_checks": [
+        "original image shown",
+        "empty required fields rejected",
+        "frame navigation works",
+        "no browser console errors"
+      ],
+      "ui_url": "http://127.0.0.1:8765/human_review.html",
+      "visual_decisions_prefilled": false,
+      "source_images_byte_identical": true,
+      "received_drafts": 1,
+      "latest_submission": "human_review/submissions/20261020_004732",
+      "latest_submission_sha256": "61cc74df5b3f70d72de496e48d0942985e84144278f0ba38707983ddea215d2a",
+      "frames_with_any_user_observation": 1,
+      "frames_marked_reviewed": 0,
+      "completion_validation_issues": 24
+    },
+    "metadata": {
+      "status": "partial_metadata_available_region_chain_incomplete",
+      "prediction_attributes_bytes": 1248362,
+      "projection_region_experiment_ready": false,
+      "measured_successful_download_bytes": 9197848,
+      "full_large_archives_downloaded": false,
+      "predicted_categories_exposed_in_human_packet": false
+    },
+    "api_calls": 0,
+    "new_model_api_cost": 0,
+    "old_results_rescored": false,
+    "previous_files_sha256_unchanged": {
+      "object_verify.py": true,
+      "analyze_object_verify.py": true,
+      "results/object_verify15/plan.json": true,
+      "results/object_verify15/ledger.json": true,
+      "results/object_verify15/reference_frozen.json": true,
+      "results/object_verify15/analysis.json": true,
+      "results/object_verify15/blind_a.json": true,
+      "results/object_verify15/blind_b.json": true
+    },
+    "next_required_input": "User revises physical versus digit regions, checks binding support, completes remaining frames, and exports a complete review. Preserve uncertainty and original draft.",
+    "decision": "Limit current acceptance to inspectable single-frame object evidence; defer cross-frame counting and reliable-region comparison until supporting evidence is available.",
+    "latest_offline_tests": {
+      "total": 99,
+      "passed": 99,
+      "new_regression_tests": 3,
+      "visual_accuracy_claimed": false
+    }
+  }
+}
