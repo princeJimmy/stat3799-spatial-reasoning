@@ -73,6 +73,8 @@ admin/                        历史备份清单、仓库快照导出工具
 
 ## 离线查看、测试与回放
 
+静态检查了本项目顶层可直接运行的 Python 脚本。有 **137 个入口**在至少一种子命令或运行方式下会默认向现有的 33 个档案目录之一写文件，其中 1 个写测试日志。例如，`run.py prepare` 省略 `--output` 会写入 `results/scanqa_scene0011_00_q0/`；`modification_acceptance.py` 省略 `--out` 会写入 `results/modification_acceptance/`。查阅用已有记录即可。回放时必须显式指定新的输出目录；输出路径写死的脚本请勿在保存档案的工作树重跑。若误写已跟踪的档案文件，先在仓库根目录用 `git status --short` 确认具体路径，确认只需丢弃该文件的误改后，执行 `git restore -- <该文件路径>`。
+
 阅读现有 `FINDINGS.txt`、`paired_results.txt`、`comparison.json`、`ledger.json` 和审计记录不需要 API 凭据。历史记录中的绝对路径用于溯源，换电脑后可能失效；代码运行时应使用当前仓库路径并把新输出写到新目录。
 
 接受规则回放与相应数量评分测试仅依赖 Python 标准库，不需要安装或运行第三方模型代码。从仓库根目录进入：
@@ -85,11 +87,17 @@ python3 -m unittest -v test_count_scoring_v2 test_modification_acceptance
 在新目录回放已保存的 A/C/D 输出，避免覆盖历史结果。`development_history.json` 是该回放必需的已保存历史输入，因此先复制它：
 
 ```bash
-mkdir -p results/local_acceptance_replay
-cp results/modification_acceptance/development_history.json results/local_acceptance_replay/
-python3 modification_acceptance.py \
-  --source results/evidence_integration20 \
-  --out results/local_acceptance_replay
+# 从仓库根目录执行
+(
+  set -e
+  root_dir="$(git rev-parse --show-toplevel)"
+  cd "$root_dir/work/gpt4scene_smoke"
+  out="$root_dir/local_runs/acceptance_replay"
+  mkdir -p "$root_dir/local_runs"
+  mkdir "$out"
+  cp results/modification_acceptance/development_history.json "$out/"
+  python3 modification_acceptance.py --source results/evidence_integration20 --out "$out"
+)
 ```
 
 该流程读取已有 manifest、ledger 和评分记录，先保存选择决定，再联接标签；不发模型请求。新目录包含 `decisions.json`、`evaluation_labels.json`、`replay_results.json` 与 `paired_acceptance.txt` 等。候选规则与代码哈希被冻结，修改候选或源码后应使用新的开发版本/输出目录。历史记录保存的接受规则单元测试摘要是 27 项通过；这只是已有记录，本次备份不会把它重标为新运行结果。
@@ -99,7 +107,16 @@ python3 modification_acceptance.py \
 如需图像准备和其他本项目测试，Python 环境还需 Pillow 与 requests。依赖安装需要网络时，可先在联网环境准备安装包；离线回放本身不要求安装全部第三方仓库依赖。以下只从已有样例生成新输入，不调用 API：
 
 ```bash
-python3 run.py prepare --output results/local_smoke
+# 从仓库根目录执行
+(
+  set -e
+  root_dir="$(git rev-parse --show-toplevel)"
+  cd "$root_dir/work/gpt4scene_smoke"
+  out="$root_dir/local_runs/smoke"
+  mkdir -p "$root_dir/local_runs"
+  mkdir "$out"
+  python3 run.py prepare --output "$out"
+)
 ```
 
 构建幻灯片的脚本包含原电脑的 runtime 路径，重新构建前需按本机环境调整。已有 PPTX 与预览可以直接查看；仓库不会因保存这些脚本而自动具备原机器的完整构建环境。

@@ -2,6 +2,8 @@
 
 本目录顶层平铺 273 个 Python 文件，其中 106 个是测试。多数文件以实验名作前缀，对应[结果总索引](results/README.md)中的归档目录。脚本按模块名互相导入，按 `Path(__file__)` 寻找数据和结果，冻结清单还记录了原始路径和文件哈希。
 
+**归档保护。** 静态检查了本项目顶层可直接运行的 Python 脚本。有 **137 个入口**在至少一种子命令或运行方式下会默认向现有的 33 个档案目录之一写文件，其中 1 个写测试日志。例如，`run.py prepare` 省略 `--output` 会写入 `results/scanqa_scene0011_00_q0/`；`modification_acceptance.py` 省略 `--out` 会写入 `results/modification_acceptance/`。查阅用已有记录即可。回放时必须显式指定新的输出目录；输出路径写死的脚本请勿在保存档案的工作树重跑。若误写已跟踪的档案文件，先在仓库根目录用 `git status --short` 确认具体路径，确认只需丢弃该文件的误改后，执行 `git restore -- <该文件路径>`。
+
 查最终方法可先看[题型路由和回退规则](routed_confirm_v1.py)、[工具距离与实例合并](metric_tool_check_v2.py)、[融合与候选选择](offline_fusion_v1.py)，再对照[两批留出题的评估代码](routed_confirm_v1_analysis.py)。方法和指标的定义见[实验惯例](../../docs/experiment_conventions.md)。
 
 ## 按实验分组
