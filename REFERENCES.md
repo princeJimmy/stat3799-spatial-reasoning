@@ -83,3 +83,5 @@ SpatialCLI 里面还有这些嵌套的许可证文件：
 ## 数据来源
 
 项目样例数据的来源，在进度汇报和获取记录里记为 [GPT4Scene-Val-Annotation](https://huggingface.co/datasets/alexzyqi/GPT4Scene-Val-Annotation)。仓库里存的是已经拿到的验证集标注和样例图像，不能说成收录了完整的原始 ScanNet、完整训练数据、全部模型权重或全部论文 PDF。离线协议修订时的 `metadata_findings.txt` 也写明：部分 mask、图像/深度/位姿和几何大包当时没有下载。这些缺口按当时的情况如实保留。
+
+面积题的事后复核用到了 ReVSI（Zhang 等，ICML 2026，[arXiv:2604.24300](https://arxiv.org/abs/2604.24300)）发布在 HuggingFace `3dlg-hcvc/ReVSI` 的房间边界标注（Apache-2.0）。仓库只收了本项目用到的场景面积，见 [area_posthoc_revsi](work/gpt4scene_smoke/results/area_posthoc_revsi/POSTHOC_REVSI.md)，许可证副本放在同一目录。
