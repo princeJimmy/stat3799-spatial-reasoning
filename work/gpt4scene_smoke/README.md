@@ -56,6 +56,7 @@
 - [2026-11-02 的早期审计快照](analysis/)由同目录的 [audit.py](analysis/audit.py) 生成，只覆盖当时的 ScanQA 实验，内容保持原样。
 - GPT-4o 的[作答格式统计](results/gpt4o_vsi_v1/posthoc_format.py)、[逐题分解](results/gpt4o_vsi_v1/posthoc_decomposition.py)和对应的[格式测试](results/gpt4o_vsi_v1/test_posthoc_format.py)、[分解测试](results/gpt4o_vsi_v1/test_posthoc_decomposition.py)，与报告放在同一个结果目录里。
 - 千问与 GPT-4o 的英文数词对照：[rescore.py](results/qwen_posthoc_format/rescore.py) 按两套解析规则重算编号效应，[report.py](results/qwen_posthoc_format/report.py) 生成报告，[test_rescore.py](results/qwen_posthoc_format/test_rescore.py) 检查解析和计分。
+- 面积题的事后对照：[area_posthoc.py](results/area_posthoc_hull/area_posthoc.py) 为凸包拟合系数，重算四个模型的面积题并生成报告；[test_area_posthoc.py](results/area_posthoc_hull/test_area_posthoc.py) 检查计分、系数和按场景留一。
 - 随各自实验归档的还有：[人工复核文件校验](results/protocol_revision_v2/human_review/validate_review.py)、[元数据审计和上游投影源码](results/protocol_revision_v2/metadata_sources/)、[早期 OCR 版本](results/sparse_v1/ocr_revision0/)、[离线字幕指标依赖](results/analysis_v2/deps/pycocoevalcap/)，以及 analysis_v2 的[命令执行与日志包装脚本](results/analysis_v2/supplemental_runtime/operations/execute_logged.py)。
 
 ## 共享模块

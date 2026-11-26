@@ -1,0 +1,3968 @@
+{
+ "analysis": "area_posthoc_hull",
+ "date": "2026-11-26",
+ "status": "post-hoc descriptive analysis; not preregistered; no model calls; archived files unchanged",
+ "units": "MRA and differences on the 0-1 scale; reports multiply by 100",
+ "sources": {
+  "offline_fusion_v1/per_question_results.json": "8a91e5d445f712da87ddcb82ced15ad7402870aa0893ed88ca56a6eee3a06b44",
+  "routed_confirm_v1/selection.json": "b0e3208d67a207a4380bef163ccfd77fe53aa1fb69d5418c8eb001100737a420",
+  "routed_confirm_v1/predictions.json": "45cf25d9fd0b066f7bbc86d9766700898cf1b0e31a48248ebf8b87e71ce5fe9a",
+  "routed_confirm_v1/per_question.json": "6b7c58a06e6afefb394d9d41a49892d9a382c7693c629f6560dc93cd19f4e768",
+  "routed_confirm_q3_v1/predictions.json": "f9ebda948a255a70d6239fd23cd5380590dd6e05c50d0e2396e5af91ab0a8b1c",
+  "routed_confirm_q3_v1/per_question.json": "4a9ee5ad7eb44c6d4cbb73f6f53a20948a1cfcf2e10703de2542e7f6cc42be57",
+  "routed_confirm_kimi_v1/amended/predictions.json": "fd47450fe78e74720c5f5a9abd6c8882d20ca9c618ff3ae2aeebe4e0597b8d22",
+  "routed_confirm_kimi_v1/amended/per_question.json": "f9257cfab9ed4584addb9e16d36ec78853be119a9a68fc72e762930262f2c678",
+  "gpt4o_vsi_v1/predictions_A.json": "127cf6c32197d5850539d54453941c2d8007cedf2085e7002f0fb73806100fb7",
+  "gpt4o_vsi_v1/scores_A.json": "842a0cc644ef962f2835b7b099132ecb62a4765a0152ac72edfd2e05346eff54"
+ },
+ "reference": {
+  "file": "test_debiased.parquet",
+  "sha256": "dd4fcb087f724652f9f178af4ff6ebf2be1eb11bf7ffba51ce2b8396329ee9e1"
+ },
+ "scoring": {
+  "function": "vsi_v1_scoring.mean_relative_accuracy(start=.5, end=.95, interval=.05)",
+  "official_commit": "51e089c3ae69b9435e9489058610f5b3964c56a8",
+  "unparseable_answer": 0.0
+ },
+ "coefficient": {
+  "value": 0.88696374065699,
+  "formula": "exp(-median(log t - log y))",
+  "function": "offline_fusion_v1.fit_coefficient",
+  "fitted_on": "the 14 development room-size questions of offline_fusion_v1"
+ },
+ "statistics": "vsi_v1_analysis.inference: 1,000 paired bootstrap draws, 10,000 sign flips and a scene bootstrap, seed 0; Holm across the four models within each held-out set; vsi_metric_confirm_v2_analysis.fixed_effect across the two sets",
+ "validation": {
+  "archived_scores_rechecked": 480,
+  "mismatches": 0
+ },
+ "development": {
+  "n": 14,
+  "coefficient": 0.88696374065699,
+  "hull_above_reference": 13,
+  "hull_median_ratio": 1.1274564076955427,
+  "hull_log_sd": 0.11013078080428042,
+  "mra": {
+   "hull": 0.7357142857142859,
+   "calibrated_hull_loso": 0.8571428571428571,
+   "calibrated_hull_in_sample": 0.8714285714285713
+  },
+  "models": {
+   "q3": {
+    "mra": {
+     "model": 0.40714285714285714,
+     "A": 0.75,
+     "B1": 0.6142857142857142,
+     "B2": 0.8214285714285714
+    },
+    "model_above_reference": 12,
+    "answered": 14,
+    "model_median_ratio": 1.3333333333333335,
+    "calibrated_model_log_sd": 0.21804033839680362
+   },
+   "q36": {
+    "mra": {
+     "model": 0.4785714285714286,
+     "A": 0.7071428571428572,
+     "B1": 0.6142857142857142,
+     "B2": 0.7714285714285714
+    },
+    "model_above_reference": 11,
+    "answered": 14,
+    "model_median_ratio": 1.2543386243386245,
+    "calibrated_model_log_sd": 0.22389066946676195
+   }
+  }
+ },
+ "heldout": {
+  "1": {
+   "n": 30,
+   "hull_above_reference": 26,
+   "hull_median_ratio": 1.1348428700169635,
+   "hull_log_sd": 0.11352576981833545,
+   "mra": {
+    "hull": 0.7566666666666665,
+    "calibrated_hull": 0.8666666666666667
+   },
+   "models": {
+    "q3": {
+     "mra": {
+      "image_only": 0.6166666666666667,
+      "router": 0.8099999999999999,
+      "calibrated_fusion": 0.7899999999999999
+     },
+     "unanswered": 0,
+     "model_above_reference": 20,
+     "answered": 30,
+     "model_median_ratio": 1.1143420205920207,
+     "calibrated_model_log_sd": 0.2619238278054729,
+     "calibrated_hull_minus_router": {
+      "n": 30,
+      "difference": 0.05666666666666668,
+      "ci95": [
+       1.1009711660866142e-17,
+       0.11674999999999994
+      ],
+      "scene_ci95": [
+       -8.3333333333321e-05,
+       0.11666666666666665
+      ],
+      "p": 0.09349065093490651,
+      "better": 13,
+      "worse": 9,
+      "tie": 8,
+      "p_holm": 0.26247375262473754
+     },
+     "answered_only": null
+    },
+    "q36": {
+     "mra": {
+      "image_only": 0.6133333333333333,
+      "router": 0.8266666666666667,
+      "calibrated_fusion": 0.8166666666666667
+     },
+     "unanswered": 0,
+     "model_above_reference": 21,
+     "answered": 30,
+     "model_median_ratio": 1.1429154548701463,
+     "calibrated_model_log_sd": 0.24221620274510028,
+     "calibrated_hull_minus_router": {
+      "n": 30,
+      "difference": 0.04000000000000001,
+      "ci95": [
+       -0.030000000000000002,
+       0.11
+      ],
+      "scene_ci95": [
+       -0.03333333333333332,
+       0.11333333333333334
+      ],
+      "p": 0.33366663333666635,
+      "better": 12,
+      "worse": 9,
+      "tie": 9,
+      "p_holm": 0.33366663333666635
+     },
+     "answered_only": null
+    },
+    "Kimi": {
+     "mra": {
+      "image_only": 0.4566666666666667,
+      "router": 0.6366666666666667,
+      "calibrated_fusion": 0.6799999999999999
+     },
+     "unanswered": 2,
+     "model_above_reference": 22,
+     "answered": 28,
+     "model_median_ratio": 1.1866791744840526,
+     "calibrated_model_log_sd": 0.3524304922738769,
+     "calibrated_hull_minus_router": {
+      "n": 30,
+      "difference": 0.23000000000000004,
+      "ci95": [
+       0.10325,
+       0.36000000000000004
+      ],
+      "scene_ci95": [
+       0.10000000000000002,
+       0.3733333333333333
+      ],
+      "p": 0.0018998100189981002,
+      "better": 16,
+      "worse": 9,
+      "tie": 5,
+      "p_holm": 0.007599240075992401
+     },
+     "answered_only": {
+      "n": 28,
+      "difference": 0.1821428571428572,
+      "ci95": [
+       0.060714285714285714,
+       0.31437499999999996
+      ],
+      "scene_ci95": [
+       0.06062500000000001,
+       0.30357142857142866
+      ],
+      "p": 0.012398760123987601,
+      "better": 14,
+      "worse": 9,
+      "tie": 5
+     }
+    },
+    "GPT-4o": {
+     "mra": {
+      "image_only": 0.48000000000000004,
+      "router": 0.7933333333333333,
+      "calibrated_fusion": 0.77
+     },
+     "unanswered": 0,
+     "model_above_reference": 21,
+     "answered": 30,
+     "model_median_ratio": 1.2603707673375413,
+     "calibrated_model_log_sd": 0.3013176090809056,
+     "calibrated_hull_minus_router": {
+      "n": 30,
+      "difference": 0.07333333333333335,
+      "ci95": [
+       3.7007434154171884e-18,
+       0.14341666666666664
+      ],
+      "scene_ci95": [
+       0.0,
+       0.1500833333333333
+      ],
+      "p": 0.08749125087491251,
+      "better": 15,
+      "worse": 9,
+      "tie": 6,
+      "p_holm": 0.26247375262473754
+     },
+     "answered_only": null
+    }
+   }
+  },
+  "2": {
+   "n": 30,
+   "hull_above_reference": 29,
+   "hull_median_ratio": 1.1157371891801076,
+   "hull_log_sd": 0.1370746516392903,
+   "mra": {
+    "hull": 0.7566666666666666,
+    "calibrated_hull": 0.8833333333333332
+   },
+   "models": {
+    "q3": {
+     "mra": {
+      "image_only": 0.5833333333333334,
+      "router": 0.8033333333333333,
+      "calibrated_fusion": 0.7799999999999999
+     },
+     "unanswered": 0,
+     "model_above_reference": 22,
+     "answered": 30,
+     "model_median_ratio": 1.1208224353385643,
+     "calibrated_model_log_sd": 0.2551605576032216,
+     "calibrated_hull_minus_router": {
+      "n": 30,
+      "difference": 0.08000000000000002,
+      "ci95": [
+       0.019916666666666673,
+       0.14333333333333334
+      ],
+      "scene_ci95": [
+       0.023250000000000003,
+       0.14008333333333328
+      ],
+      "p": 0.023797620237976203,
+      "better": 18,
+      "worse": 6,
+      "tie": 6,
+      "p_holm": 0.047595240475952406
+     },
+     "answered_only": null
+    },
+    "q36": {
+     "mra": {
+      "image_only": 0.5566666666666666,
+      "router": 0.8099999999999999,
+      "calibrated_fusion": 0.8066666666666666
+     },
+     "unanswered": 0,
+     "model_above_reference": 21,
+     "answered": 30,
+     "model_median_ratio": 1.1823848238482384,
+     "calibrated_model_log_sd": 0.24482136084901435,
+     "calibrated_hull_minus_router": {
+      "n": 30,
+      "difference": 0.07333333333333338,
+      "ci95": [
+       -0.00999999999999999,
+       0.15666666666666668
+      ],
+      "scene_ci95": [
+       -0.010083333333333321,
+       0.16666666666666666
+      ],
+      "p": 0.13458654134586542,
+      "better": 16,
+      "worse": 10,
+      "tie": 4,
+      "p_holm": 0.13458654134586542
+     },
+     "answered_only": null
+    },
+    "Kimi": {
+     "mra": {
+      "image_only": 0.47666666666666674,
+      "router": 0.6599999999999999,
+      "calibrated_fusion": 0.6866666666666664
+     },
+     "unanswered": 4,
+     "model_above_reference": 21,
+     "answered": 26,
+     "model_median_ratio": 1.1771222822323777,
+     "calibrated_model_log_sd": 0.3984038049336996,
+     "calibrated_hull_minus_router": {
+      "n": 30,
+      "difference": 0.22333333333333333,
+      "ci95": [
+       0.09333333333333332,
+       0.36333333333333334
+      ],
+      "scene_ci95": [
+       0.09991666666666668,
+       0.3666666666666666
+      ],
+      "p": 0.004199580041995801,
+      "better": 16,
+      "worse": 7,
+      "tie": 7,
+      "p_holm": 0.0131986801319868
+     },
+     "answered_only": {
+      "n": 26,
+      "difference": 0.11923076923076925,
+      "ci95": [
+       0.011442307692307708,
+       0.25
+      ],
+      "scene_ci95": [
+       0.01923076923076924,
+       0.2384615384615385
+      ],
+      "p": 0.0655934406559344,
+      "better": 12,
+      "worse": 7,
+      "tie": 7
+     }
+    },
+    "GPT-4o": {
+     "mra": {
+      "image_only": 0.44,
+      "router": 0.7266666666666668,
+      "calibrated_fusion": 0.72
+     },
+     "unanswered": 0,
+     "model_above_reference": 20,
+     "answered": 30,
+     "model_median_ratio": 1.2539308176100628,
+     "calibrated_model_log_sd": 0.36185929657368393,
+     "calibrated_hull_minus_router": {
+      "n": 30,
+      "difference": 0.1566666666666667,
+      "ci95": [
+       0.06000000000000002,
+       0.24666666666666667
+      ],
+      "scene_ci95": [
+       0.06666666666666668,
+       0.25333333333333335
+      ],
+      "p": 0.0032996700329967,
+      "better": 18,
+      "worse": 6,
+      "tie": 6,
+      "p_holm": 0.0131986801319868
+     },
+     "answered_only": null
+    }
+   }
+  }
+ },
+ "pooled": {
+  "q3": {
+   "estimable": true,
+   "estimate": 0.06742303969022267,
+   "se": 0.02217475838985114,
+   "ci95": [
+    0.023961311880237042,
+    0.11088476750020831
+   ],
+   "studies": [
+    {
+     "study": "1",
+     "n": 30,
+     "effect": 0.05666666666666668,
+     "variance": 0.0009122605363984673,
+     "weight": 1096.1780764384714,
+     "normalized_weight": 0.5390125847047434
+    },
+    {
+     "study": "2",
+     "n": 30,
+     "effect": 0.08000000000000002,
+     "variance": 0.0010666666666666663,
+     "weight": 937.5000000000003,
+     "normalized_weight": 0.4609874152952566
+    }
+   ],
+   "confirmatory": false
+  },
+  "q36": {
+   "estimable": true,
+   "estimate": 0.0534189548272808,
+   "se": 0.028849327219392408,
+   "ci95": [
+    -0.003124687500939388,
+    0.10996259715550098
+   ],
+   "studies": [
+    {
+     "study": "1",
+     "n": 30,
+     "effect": 0.04000000000000001,
+     "variance": 0.001393103448275862,
+     "weight": 717.8217821782179,
+     "normalized_weight": 0.5974313551815766
+    },
+    {
+     "study": "2",
+     "n": 30,
+     "effect": 0.07333333333333338,
+     "variance": 0.002067432950191571,
+     "weight": 483.6916234247591,
+     "normalized_weight": 0.40256864481842336
+    }
+   ],
+   "confirmatory": false
+  },
+  "Kimi": {
+   "estimable": true,
+   "estimate": 0.2267395793499044,
+   "se": 0.050035895337045104,
+   "ci95": [
+    0.1286710265550804,
+    0.3248081321447284
+   ],
+   "studies": [
+    {
+     "study": "1",
+     "n": 30,
+     "effect": 0.23000000000000004,
+     "variance": 0.004900000000000001,
+     "weight": 204.0816326530612,
+     "normalized_weight": 0.5109369024856596
+    },
+    {
+     "study": "2",
+     "n": 30,
+     "effect": 0.22333333333333333,
+     "variance": 0.005119157088122606,
+     "weight": 195.344659830851,
+     "normalized_weight": 0.48906309751434035
+    }
+   ],
+   "confirmatory": false
+  },
+  "GPT-4o": {
+   "estimable": true,
+   "estimate": 0.10670924633978583,
+   "se": 0.03059760679187493,
+   "ci95": [
+    0.04673903901459282,
+    0.16667945366497883
+   ],
+   "studies": [
+    {
+     "study": "1",
+     "n": 30,
+     "effect": 0.07333333333333335,
+     "variance": 0.0015616858237547894,
+     "weight": 640.3336604514229,
+     "normalized_weight": 0.5994890439225706
+    },
+    {
+     "study": "2",
+     "n": 30,
+     "effect": 0.1566666666666667,
+     "variance": 0.002337547892720307,
+     "weight": 427.798721521062,
+     "normalized_weight": 0.4005109560774295
+    }
+   ],
+   "confirmatory": false
+  }
+ },
+ "per_question": [
+  {
+   "qid": 3761,
+   "group": 1,
+   "scene": "scene0251_00",
+   "reference": 35.9,
+   "hull": 45.21915,
+   "calibrated_hull": 40.10774643332953,
+   "scores": {
+    "hull": 0.5,
+    "calibrated_hull": 0.8
+   },
+   "models": {
+    "q3": {
+     "image_only": "42.3",
+     "router": "37.875817268410195",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 31.724999999999998,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "q36": {
+     "image_only": "43.0",
+     "router": "39.37225057252486",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 34.28136343,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "Kimi": {
+     "image_only": "50.0",
+     "router": "43.92437136715789",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 42.666666666666664,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.6,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "GPT-4o": {
+     "image_only": "60.0",
+     "router": "43.69980264855941",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 42.23150482755736,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.6,
+      "calibrated_fusion": 0.8
+     }
+    }
+   }
+  },
+  {
+   "qid": 3762,
+   "group": 2,
+   "scene": "scene0277_02",
+   "reference": 11.0,
+   "hull": 12.1727,
+   "calibrated_hull": 10.796743525895343,
+   "scores": {
+    "hull": 0.8,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "16.0",
+     "router": "12.086041535589723",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.0,
+     "scores": {
+      "image_only": 0.1,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "q36": {
+     "image_only": "12.6",
+     "router": "11.057922639202186",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.045236726,
+     "scores": {
+      "image_only": 0.8,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "12.0",
+     "router": "11.16460693441556",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.239999999999998,
+     "scores": {
+      "image_only": 0.9,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "15.0",
+     "router": "11.336571779140373",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.55787620688934,
+     "scores": {
+      "image_only": 0.3,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    }
+   }
+  },
+  {
+   "qid": 3764,
+   "group": 2,
+   "scene": "scene0307_02",
+   "reference": 29.4,
+   "hull": 34.49805,
+   "calibrated_hull": 30.598519473371873,
+   "scores": {
+    "hull": 0.7,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "24.5",
+     "router": "25.17740393189894",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.375,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "q36": {
+     "image_only": "43.0",
+     "router": "34.38953604915763",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 34.28136343,
+     "scores": {
+      "image_only": 0.1,
+      "router": 0.7,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "30.0",
+     "router": "29.71784110597538",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.599999999999998,
+     "scores": {
+      "image_only": 1.0,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "30.0",
+     "router": "26.989855178532498",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 21.11575241377868,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    }
+   }
+  },
+  {
+   "qid": 3765,
+   "group": 1,
+   "scene": "scene0316_00",
+   "reference": 14.6,
+   "hull": 11.9418375,
+   "calibrated_hull": 10.591976859317919,
+   "scores": {
+    "hull": 0.7,
+    "calibrated_hull": 0.5
+   },
+   "models": {
+    "q3": {
+     "image_only": "16.4",
+     "router": "12.119595754397091",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.299999999999999,
+     "scores": {
+      "image_only": 0.8,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    },
+    "q36": {
+     "image_only": "14.6",
+     "router": "11.78981042300663",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 11.639718746,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    },
+    "Kimi": {
+     "image_only": "15.0",
+     "router": "12.36347523959182",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.799999999999999,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "12.965618227079847",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    }
+   }
+  },
+  {
+   "qid": 3766,
+   "group": 1,
+   "scene": "scene0328_00",
+   "reference": 10.4,
+   "hull": 11.2147625,
+   "calibrated_hull": 9.947087697579738,
+   "scores": {
+    "hull": 0.9,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "14.5",
+     "router": "11.043574701494984",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.875,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "q36": {
+     "image_only": "10.6",
+     "router": "9.735153156142298",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 8.450754706,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "15.0",
+     "router": "11.981191927350133",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.799999999999999,
+     "scores": {
+      "image_only": 0.2,
+      "router": 0.7,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "GPT-4o": {
+     "image_only": "10.0",
+     "router": "8.884596189085348",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 7.038584137926226,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    }
+   }
+  },
+  {
+   "qid": 3770,
+   "group": 1,
+   "scene": "scene0356_00",
+   "reference": 12.3,
+   "hull": 16.37665,
+   "calibrated_hull": 14.525494743430297,
+   "scores": {
+    "hull": 0.4,
+    "calibrated_hull": 0.7
+   },
+   "models": {
+    "q3": {
+     "image_only": "17.0",
+     "router": "14.449992647056954",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.75,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.7,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "12.6",
+     "router": "12.826040933540167",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.045236726,
+     "scores": {
+      "image_only": 1.0,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "Kimi": {
+     "image_only": "12.0",
+     "router": "12.94978362753602",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.239999999999998,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "10.0",
+     "router": "10.736313562967949",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 7.038584137926226,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    }
+   }
+  },
+  {
+   "qid": 3771,
+   "group": 2,
+   "scene": "scene0357_01",
+   "reference": 10.9,
+   "hull": 13.786175,
+   "calibrated_hull": 12.22783734735188,
+   "scores": {
+    "hull": 0.5,
+    "calibrated_hull": 0.8
+   },
+   "models": {
+    "q3": {
+     "image_only": "17.8",
+     "router": "13.566334665266076",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 13.350000000000001,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.6,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "q36": {
+     "image_only": "16.0",
+     "router": "13.261012981540588",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.75585616,
+     "scores": {
+      "image_only": 0.1,
+      "router": 0.6,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "",
+     "router": "",
+     "router_reason": "invalid_or_negative_model_raw_fallback",
+     "calibrated_model": null,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.0,
+      "calibrated_fusion": 0.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "13.930911863742093",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.5,
+      "calibrated_fusion": 0.6
+     }
+    }
+   }
+  },
+  {
+   "qid": 3772,
+   "group": 2,
+   "scene": "scene0378_01",
+   "reference": 12.3,
+   "hull": 12.848675,
+   "calibrated_hull": 11.39630884048595,
+   "scores": {
+    "hull": 1.0,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "17.3",
+     "router": "12.9116830090039",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.975000000000001,
+     "scores": {
+      "image_only": 0.2,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "q36": {
+     "image_only": "14.6",
+     "router": "12.22926666888745",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 11.639718746,
+     "scores": {
+      "image_only": 0.7,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "15.0",
+     "router": "12.824314406626188",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.799999999999999,
+     "scores": {
+      "image_only": 0.6,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "13.448901817499394",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    }
+   }
+  },
+  {
+   "qid": 3774,
+   "group": 1,
+   "scene": "scene0426_00",
+   "reference": 12.8,
+   "hull": 13.246849999999998,
+   "calibrated_hull": 11.749475627922047,
+   "scores": {
+    "hull": 1.0,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "12.5",
+     "router": "11.144021659616424",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 9.375,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "q36": {
+     "image_only": "12.6",
+     "router": "11.535499301019142",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.045236726,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "Kimi": {
+     "image_only": "12.0",
+     "router": "11.646791146062505",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.239999999999998,
+     "scores": {
+      "image_only": 0.9,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "GPT-4o": {
+     "image_only": "12.0",
+     "router": "10.577659568401018",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 8.44630096551147,
+     "scores": {
+      "image_only": 0.9,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    }
+   }
+  },
+  {
+   "qid": 3775,
+   "group": 2,
+   "scene": "scene0616_01",
+   "reference": 20.9,
+   "hull": 22.1276125,
+   "calibrated_hull": 19.62638995480837,
+   "scores": {
+    "hull": 0.9,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "24.5",
+     "router": "20.164197967871175",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.375,
+     "scores": {
+      "image_only": 0.7,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "q36": {
+     "image_only": "23.6",
+     "router": "20.404130642249168",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.814887836,
+     "scores": {
+      "image_only": 0.8,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "30.0",
+     "router": "23.800564699183084",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.599999999999998,
+     "scores": {
+      "image_only": 0.2,
+      "router": 0.8,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "17.649196148985258",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    }
+   }
+  },
+  {
+   "qid": 3776,
+   "group": 1,
+   "scene": "scene0621_00",
+   "reference": 31.1,
+   "hull": 32.547275,
+   "calibrated_hull": 28.868252782191735,
+   "scores": {
+    "hull": 1.0,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "28.9",
+     "router": "26.560538127549293",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 21.674999999999997,
+     "scores": {
+      "image_only": 0.9,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "q36": {
+     "image_only": "43.0",
+     "router": "33.40306816642976",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 34.28136343,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "Kimi": {
+     "image_only": "30.0",
+     "router": "28.86538134166947",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.599999999999998,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "GPT-4o": {
+     "image_only": "40.0",
+     "router": "30.27122287240625",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 28.154336551704905,
+     "scores": {
+      "image_only": 0.5,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    }
+   }
+  },
+  {
+   "qid": 3777,
+   "group": 2,
+   "scene": "scene0629_01",
+   "reference": 24.0,
+   "hull": 26.8894375,
+   "calibrated_hull": 23.849956069162342,
+   "scores": {
+    "hull": 0.8,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "24.5",
+     "router": "22.228212120242603",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.375,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "23.6",
+     "router": "22.492704384658424",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.814887836,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "25.0",
+     "router": "23.950810703049978",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 21.333333333333332,
+     "scores": {
+      "image_only": 1.0,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "19.455773861003763",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    }
+   }
+  },
+  {
+   "qid": 3780,
+   "group": 1,
+   "scene": "scene0645_00",
+   "reference": 43.5,
+   "hull": 52.72255,
+   "calibrated_hull": 46.762990164975186,
+   "scores": {
+    "hull": 0.6,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "26.7",
+     "router": "32.49260013833919",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 20.025,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.5,
+      "calibrated_fusion": 0.5
+     }
+    },
+    "q36": {
+     "image_only": "32.6",
+     "router": "37.01705114921881",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.990056926,
+     "scores": {
+      "image_only": 0.5,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "Kimi": {
+     "image_only": "35.0",
+     "router": "39.68181985074105",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 29.866666666666664,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "GPT-4o": {
+     "image_only": "30.0",
+     "router": "33.365795546083824",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 21.11575241377868,
+     "scores": {
+      "image_only": 0.4,
+      "router": 0.6,
+      "calibrated_fusion": 0.5
+     }
+    }
+   }
+  },
+  {
+   "qid": 3781,
+   "group": 1,
+   "scene": "scene0647_00",
+   "reference": 31.1,
+   "hull": 33.072,
+   "calibrated_hull": 29.333664831007976,
+   "scores": {
+    "hull": 0.9,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "34.1",
+     "router": "29.08292282422797",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.575000000000003,
+     "scores": {
+      "image_only": 0.9,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "43.0",
+     "router": "33.67125259560387",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 34.28136343,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "Kimi": {
+     "image_only": "60.0",
+     "router": "41.149561358536985",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 51.199999999999996,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.4,
+      "calibrated_fusion": 0.6
+     }
+    },
+    "GPT-4o": {
+     "image_only": "40.0",
+     "router": "30.514262541277066",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 28.154336551704905,
+     "scores": {
+      "image_only": 0.5,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    }
+   }
+  },
+  {
+   "qid": 3782,
+   "group": 1,
+   "scene": "scene0648_00",
+   "reference": 11.2,
+   "hull": 13.684137499999999,
+   "calibrated_hull": 12.137333784664591,
+   "scores": {
+    "hull": 0.6,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "12.5",
+     "router": "11.326464102379877",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 9.375,
+     "scores": {
+      "image_only": 0.8,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "q36": {
+     "image_only": "15.6",
+     "router": "13.045653198788875",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.436959756,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.7,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "15.0",
+     "router": "13.234687756044718",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.799999999999999,
+     "scores": {
+      "image_only": 0.4,
+      "router": 0.7,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "13.879261734595355",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.6,
+      "calibrated_fusion": 0.7
+     }
+    }
+   }
+  },
+  {
+   "qid": 3783,
+   "group": 2,
+   "scene": "scene0651_02",
+   "reference": 15.9,
+   "hull": 18.89655,
+   "calibrated_hull": 16.760554673511844,
+   "scores": {
+    "hull": 0.7,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "23.4",
+     "router": "18.210833382906998",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 17.549999999999997,
+     "scores": {
+      "image_only": 0.1,
+      "router": 0.8,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "q36": {
+     "image_only": "23.6",
+     "router": "18.8556747091523",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.814887836,
+     "scores": {
+      "image_only": 0.1,
+      "router": 0.7,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "25.0",
+     "router": "20.07800786930815",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 21.333333333333332,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.5,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "16.309810366250726",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.5,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    }
+   }
+  },
+  {
+   "qid": 3784,
+   "group": 1,
+   "scene": "scene0653_00",
+   "reference": 27.0,
+   "hull": 30.3948375,
+   "calibrated_hull": 26.959118765661355,
+   "scores": {
+    "hull": 0.8,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "18.0",
+     "router": "20.25661142071892",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 13.5,
+     "scores": {
+      "image_only": 0.4,
+      "router": 0.6,
+      "calibrated_fusion": 0.5
+     }
+    },
+    "q36": {
+     "image_only": "26.0",
+     "router": "25.1004439129955",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 20.72826626,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "30.0",
+     "router": "27.894584420636207",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.599999999999998,
+     "scores": {
+      "image_only": 0.8,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "20.68509710406723",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.5,
+      "router": 0.6,
+      "calibrated_fusion": 0.5
+     }
+    }
+   }
+  },
+  {
+   "qid": 3786,
+   "group": 1,
+   "scene": "scene0663_00",
+   "reference": 14.1,
+   "hull": 14.775612500000001,
+   "calibrated_hull": 13.105432533498181,
+   "scores": {
+    "hull": 1.0,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "17.0",
+     "router": "13.725489403842765",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.75,
+     "scores": {
+      "image_only": 0.6,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "q36": {
+     "image_only": "16.0",
+     "router": "13.728641146373446",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.75585616,
+     "scores": {
+      "image_only": 0.8,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "15.0",
+     "router": "13.752375794749065",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.799999999999999,
+     "scores": {
+      "image_only": 0.9,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "14.422162928676437",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.2,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    }
+   }
+  },
+  {
+   "qid": 3787,
+   "group": 2,
+   "scene": "scene0664_02",
+   "reference": 3.7,
+   "hull": 4.34565,
+   "calibrated_hull": 3.8544339795860485,
+   "scores": {
+    "hull": 0.7,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "6.2",
+     "router": "4.495249993048218",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 4.65,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.6,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "7.0",
+     "router": "4.9246028028406",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 5.58068707,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.4,
+      "calibrated_fusion": 0.5
+     }
+    },
+    "Kimi": {
+     "image_only": "5.0",
+     "router": "4.305977240998842",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 4.266666666666667,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.7,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "GPT-4o": {
+     "image_only": "5.0",
+     "router": "3.9107047420496412",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 3.519292068963113,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    }
+   }
+  },
+  {
+   "qid": 3788,
+   "group": 1,
+   "scene": "scene0665_00",
+   "reference": 46.7,
+   "hull": 51.5977625,
+   "calibrated_hull": 45.76534443653097,
+   "scores": {
+    "hull": 0.8,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "34.2",
+     "router": "36.37970049526246",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.650000000000002,
+     "scores": {
+      "image_only": 0.5,
+      "router": 0.6,
+      "calibrated_fusion": 0.5
+     }
+    },
+    "q36": {
+     "image_only": "54.6",
+     "router": "47.39216744349757",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 43.529359146000004,
+     "scores": {
+      "image_only": 0.7,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "Kimi": {
+     "image_only": "150.0",
+     "router": "81.26815858625073",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 127.99999999999999,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.0,
+      "calibrated_fusion": 0.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "100.0",
+     "router": "60.26401850897305",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 70.38584137926226,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.5,
+      "calibrated_fusion": 0.6
+     }
+    }
+   }
+  },
+  {
+   "qid": 3790,
+   "group": 2,
+   "scene": "scene0684_01",
+   "reference": 6.2,
+   "hull": 4.8634875,
+   "calibrated_hull": 4.313737065638512,
+   "scores": {
+    "hull": 0.6,
+    "calibrated_hull": 0.4
+   },
+   "models": {
+    "q3": {
+     "image_only": "7.0",
+     "router": "5.053049512423167",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 5.25,
+     "scores": {
+      "image_only": 0.8,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    },
+    "q36": {
+     "image_only": "8.0",
+     "router": "5.569467972165654",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 6.37792808,
+     "scores": {
+      "image_only": 0.5,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "Kimi": {
+     "image_only": "8.0",
+     "router": "5.76206629604346",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 6.826666666666666,
+     "scores": {
+      "image_only": 0.5,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "GPT-4o": {
+     "image_only": "10.0",
+     "router": "5.85081754736058",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 7.038584137926226,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    }
+   }
+  },
+  {
+   "qid": 3793,
+   "group": 1,
+   "scene": "scene0693_00",
+   "reference": 3.9,
+   "hull": 4.633,
+   "calibrated_hull": 4.109303010463835,
+   "scores": {
+    "hull": 0.7,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "5.2",
+     "router": "4.250729349182326",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 3.9000000000000004,
+     "scores": {
+      "image_only": 0.4,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "q36": {
+     "image_only": "7.0",
+     "router": "5.08481299511693",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 5.58068707,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.4,
+      "calibrated_fusion": 0.6
+     }
+    },
+    "Kimi": {
+     "image_only": "5.0",
+     "router": "4.446061927893791",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 4.266666666666667,
+     "scores": {
+      "image_only": 0.5,
+      "router": 0.8,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "GPT-4o": {
+     "image_only": "4.0",
+     "router": "3.6116345502285916",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 2.8154336551704904,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    }
+   }
+  },
+  {
+   "qid": 3795,
+   "group": 2,
+   "scene": "scene0696_01",
+   "reference": 26.9,
+   "hull": 27.911862499999998,
+   "calibrated_hull": 24.756809971703564,
+   "scores": {
+    "hull": 1.0,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "27.4",
+     "router": "23.94971345079101",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 20.549999999999997,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "q36": {
+     "image_only": "32.6",
+     "router": "26.933824371701924",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.990056926,
+     "scores": {
+      "image_only": 0.6,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "30.0",
+     "router": "26.73094985218445",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.599999999999998,
+     "scores": {
+      "image_only": 0.8,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "19.82220939514452",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.5,
+      "router": 0.5,
+      "calibrated_fusion": 0.4
+     }
+    }
+   }
+  },
+  {
+   "qid": 3797,
+   "group": 1,
+   "scene": "scene0699_00",
+   "reference": 20.4,
+   "hull": 24.84615,
+   "calibrated_hull": 22.037634144924674,
+   "scores": {
+    "hull": 0.6,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "24.7",
+     "router": "21.454018941680836",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.525,
+     "scores": {
+      "image_only": 0.6,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "q36": {
+     "image_only": "18.6",
+     "router": "19.19467834592114",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.828682786000002,
+     "scores": {
+      "image_only": 0.9,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "12.0",
+     "router": "15.950692022605164",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.239999999999998,
+     "scores": {
+      "image_only": 0.2,
+      "router": 0.6,
+      "calibrated_fusion": 0.5
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "18.701963387758823",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    }
+   }
+  },
+  {
+   "qid": 3798,
+   "group": 2,
+   "scene": "scene0700_02",
+   "reference": 12.4,
+   "hull": 13.318300000000002,
+   "calibrated_hull": 11.812849187191992,
+   "scores": {
+    "hull": 0.9,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "17.3",
+     "router": "13.14552937313671",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.975000000000001,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "q36": {
+     "image_only": "12.6",
+     "router": "11.566567178203128",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.045236726,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "",
+     "router": "",
+     "router_reason": "invalid_or_negative_model_raw_fallback",
+     "calibrated_model": null,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.0,
+      "calibrated_fusion": 0.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "13.692477871016836",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.8,
+      "calibrated_fusion": 1.0
+     }
+    }
+   }
+  },
+  {
+   "qid": 3800,
+   "group": 2,
+   "scene": "scene0702_02",
+   "reference": 2.4,
+   "hull": 2.665175,
+   "calibrated_hull": 2.3639135875054933,
+   "scores": {
+    "hull": 0.8,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "3.7",
+     "router": "2.719533163063102",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 2.7750000000000004,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.8,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "q36": {
+     "image_only": "3.8",
+     "router": "2.8415118992433674",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 3.029515838,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.7,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "4.0",
+     "router": "3.016145000935244",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 3.413333333333333,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.5,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "GPT-4o": {
+     "image_only": "3.0",
+     "router": "2.372281084513228",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 2.1115752413778677,
+     "scores": {
+      "image_only": 0.5,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    }
+   }
+  },
+  {
+   "qid": 3802,
+   "group": 2,
+   "scene": "scene0435_02",
+   "reference": 22.2,
+   "hull": 25.413587500000002,
+   "calibrated_hull": 22.540930632513724,
+   "scores": {
+    "hull": 0.8,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "24.7",
+     "router": "21.697619879551304",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.525,
+     "scores": {
+      "image_only": 0.8,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "q36": {
+     "image_only": "24.6",
+     "router": "22.32519994286938",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 19.612128846,
+     "scores": {
+      "image_only": 0.8,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "30.0",
+     "router": "25.506623453526732",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.599999999999998,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.8,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "GPT-4o": {
+     "image_only": "30.0",
+     "router": "23.165211451568936",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 21.11575241377868,
+     "scores": {
+      "image_only": 0.3,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    }
+   }
+  },
+  {
+   "qid": 3803,
+   "group": 1,
+   "scene": "scene0441_00",
+   "reference": 6.9,
+   "hull": 9.1304125,
+   "calibrated_hull": 8.098344824741341,
+   "scores": {
+    "hull": 0.4,
+    "calibrated_hull": 0.7
+   },
+   "models": {
+    "q3": {
+     "image_only": "12.5",
+     "router": "9.251898031620323",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 9.375,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.4,
+      "calibrated_fusion": 0.5
+     }
+    },
+    "q36": {
+     "image_only": "12.0",
+     "router": "9.34610461093816",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 9.56689212,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.3,
+      "calibrated_fusion": 0.5
+     }
+    },
+    "Kimi": {
+     "image_only": "15.0",
+     "router": "10.810609603533003",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.799999999999999,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.0,
+      "calibrated_fusion": 0.1
+     }
+    },
+    "GPT-4o": {
+     "image_only": "12.0",
+     "router": "8.781697553108282",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 8.44630096551147,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.5,
+      "calibrated_fusion": 0.7
+     }
+    }
+   }
+  },
+  {
+   "qid": 3804,
+   "group": 1,
+   "scene": "scene0458_00",
+   "reference": 3.9,
+   "hull": 4.0892625,
+   "calibrated_hull": 3.6270275635283546,
+   "scores": {
+    "hull": 1.0,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "4.2",
+     "router": "3.5890356469391604",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 3.1500000000000004,
+     "scores": {
+      "image_only": 0.9,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "7.0",
+     "router": "4.777121974535072",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 5.58068707,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.6,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "Kimi": {
+     "image_only": "4.5",
+     "router": "3.9626718259275515",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 3.84,
+     "scores": {
+      "image_only": 0.7,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "6.0",
+     "router": "4.155667323185281",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 4.223150482755735,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    }
+   }
+  },
+  {
+   "qid": 3805,
+   "group": 1,
+   "scene": "scene0461_00",
+   "reference": 8.1,
+   "hull": 7.22485,
+   "calibrated_hull": 6.408179981685654,
+   "scores": {
+    "hull": 0.8,
+    "calibrated_hull": 0.6
+   },
+   "models": {
+    "q3": {
+     "image_only": "16.3",
+     "router": "9.398073805307128",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.225000000000001,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.7,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "q36": {
+     "image_only": "10.6",
+     "router": "7.813797741024789",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 8.450754706,
+     "scores": {
+      "image_only": 0.4,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "8.0",
+     "router": "7.022936897528459",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 6.826666666666666,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "GPT-4o": {
+     "image_only": "12.0",
+     "router": "7.811738444845394",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 8.44630096551147,
+     "scores": {
+      "image_only": 0.1,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    }
+   }
+  },
+  {
+   "qid": 3806,
+   "group": 1,
+   "scene": "scene0462_00",
+   "reference": 13.9,
+   "hull": 14.2188125,
+   "calibrated_hull": 12.611571122700369,
+   "scores": {
+    "hull": 1.0,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "13.4",
+     "router": "11.954039719902223",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.05,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "q36": {
+     "image_only": "16.0",
+     "router": "13.467484064071135",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.75585616,
+     "scores": {
+      "image_only": 0.7,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "15.0",
+     "router": "13.490767213172125",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.799999999999999,
+     "scores": {
+      "image_only": 0.9,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "14.147813125896676",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.2,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    }
+   }
+  },
+  {
+   "qid": 3807,
+   "group": 2,
+   "scene": "scene0474_04",
+   "reference": 17.5,
+   "hull": 21.346049999999998,
+   "calibrated_hull": 18.93317235625114,
+   "scores": {
+    "hull": 0.6,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "17.0",
+     "router": "16.49733728514999",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.75,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "16.0",
+     "router": "16.501125518708353",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.75585616,
+     "scores": {
+      "image_only": 0.9,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "20.0",
+     "router": "19.086799626967323",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 17.066666666666666,
+     "scores": {
+      "image_only": 0.8,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "17.334703281993615",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.8,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    }
+   }
+  },
+  {
+   "qid": 3810,
+   "group": 1,
+   "scene": "scene0496_00",
+   "reference": 32.4,
+   "hull": 39.095462500000004,
+   "calibrated_hull": 34.676257661715084,
+   "scores": {
+    "hull": 0.6,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "32.4",
+     "router": "30.82239021798926",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 24.299999999999997,
+     "scores": {
+      "image_only": 1.0,
+      "router": 1.0,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "42.6",
+     "router": "36.438693116280525",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 33.962467026,
+     "scores": {
+      "image_only": 0.4,
+      "router": 0.8,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "50.0",
+     "router": "40.84205022604358",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 42.666666666666664,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.5,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "GPT-4o": {
+     "image_only": "40.0",
+     "router": "33.176901737045284",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 28.154336551704905,
+     "scores": {
+      "image_only": 0.6,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    }
+   }
+  },
+  {
+   "qid": 3811,
+   "group": 1,
+   "scene": "scene0500_00",
+   "reference": 52.0,
+   "hull": 61.5529125,
+   "calibrated_hull": 54.5952015193324,
+   "scores": {
+    "hull": 0.7,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "42.3",
+     "router": "44.19011370275596",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 31.724999999999998,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.7,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "q36": {
+     "image_only": "74.0",
+     "router": "60.26081192297097",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 58.99583474,
+     "scores": {
+      "image_only": 0.2,
+      "router": 0.7,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "60.0",
+     "router": "56.138303501263735",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 51.199999999999996,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "60.0",
+     "router": "50.985018597564185",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 42.23150482755736,
+     "scores": {
+      "image_only": 0.7,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    }
+   }
+  },
+  {
+   "qid": 3812,
+   "group": 1,
+   "scene": "scene0518_00",
+   "reference": 12.3,
+   "hull": 12.203075,
+   "calibrated_hull": 10.823685049517799,
+   "scores": {
+    "hull": 1.0,
+    "calibrated_hull": 0.8
+   },
+   "models": {
+    "q3": {
+     "image_only": "14.6",
+     "router": "11.559570547818808",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.95,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "12.6",
+     "router": "11.07171066999732",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.045236726,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "Kimi": {
+     "image_only": "15.0",
+     "router": "12.497974235851185",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.799999999999999,
+     "scores": {
+      "image_only": 0.6,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "13.106667778571644",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    }
+   }
+  },
+  {
+   "qid": 3813,
+   "group": 1,
+   "scene": "scene0550_00",
+   "reference": 6.7,
+   "hull": 8.1008875,
+   "calibrated_hull": 7.185193479641453,
+   "scores": {
+    "hull": 0.6,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "7.2",
+     "router": "6.613984615948242",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 5.4,
+     "scores": {
+      "image_only": 0.9,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "q36": {
+     "image_only": "6.0",
+     "router": "6.224962521523985",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 4.78344606,
+     "scores": {
+      "image_only": 0.8,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "15.0",
+     "router": "10.182895462490029",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.799999999999999,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.0,
+      "calibrated_fusion": 0.2
+     }
+    },
+    "GPT-4o": {
+     "image_only": "10.0",
+     "router": "7.551077953552383",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 7.038584137926226,
+     "scores": {
+      "image_only": 0.1,
+      "router": 0.8,
+      "calibrated_fusion": 0.9
+     }
+    }
+   }
+  },
+  {
+   "qid": 3815,
+   "group": 1,
+   "scene": "scene0565_00",
+   "reference": 22.2,
+   "hull": 26.9184875,
+   "calibrated_hull": 23.87572236582843,
+   "scores": {
+    "hull": 0.6,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "27.4",
+     "router": "23.519670876204877",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 20.549999999999997,
+     "scores": {
+      "image_only": 0.6,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "q36": {
+     "image_only": "23.6",
+     "router": "22.504851099868848",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.814887836,
+     "scores": {
+      "image_only": 0.9,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "Kimi": {
+     "image_only": "40.0",
+     "router": "30.31200598222867",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 34.13333333333333,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.3,
+      "calibrated_fusion": 0.5
+     }
+    },
+    "GPT-4o": {
+     "image_only": "30.0",
+     "router": "23.84122726294509",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 21.11575241377868,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    }
+   }
+  },
+  {
+   "qid": 3816,
+   "group": 2,
+   "scene": "scene0568_02",
+   "reference": 34.2,
+   "hull": 38.9085375,
+   "calibrated_hull": 34.51046196449277,
+   "scores": {
+    "hull": 0.8,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "34.7",
+     "router": "31.821293003859854",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 26.025000000000002,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "32.6",
+     "router": "31.799923027145926",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.990056926,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "30.0",
+     "router": "31.560395434785036",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.599999999999998,
+     "scores": {
+      "image_only": 0.8,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "GPT-4o": {
+     "image_only": "30.0",
+     "router": "28.663269957076132",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 21.11575241377868,
+     "scores": {
+      "image_only": 0.8,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    }
+   }
+  },
+  {
+   "qid": 3817,
+   "group": 2,
+   "scene": "scene0574_01",
+   "reference": 4.0,
+   "hull": 4.0435375,
+   "calibrated_hull": 3.586471146486814,
+   "scores": {
+    "hull": 1.0,
+    "calibrated_hull": 0.8
+   },
+   "models": {
+    "q3": {
+     "image_only": "8.0",
+     "router": "4.92556849510795",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 6.0,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.6,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "q36": {
+     "image_only": "6.0",
+     "router": "4.3979590178669525",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 4.78344606,
+     "scores": {
+      "image_only": 0.1,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "Kimi": {
+     "image_only": "10.0",
+     "router": "5.8740831908761155",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 8.533333333333333,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.1,
+      "calibrated_fusion": 0.3
+     }
+    },
+    "GPT-4o": {
+     "image_only": "10.0",
+     "router": "5.33486446956339",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 7.038584137926226,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.4,
+      "calibrated_fusion": 0.5
+     }
+    }
+   }
+  },
+  {
+   "qid": 3818,
+   "group": 2,
+   "scene": "scene0575_01",
+   "reference": 21.2,
+   "hull": 22.16515,
+   "calibrated_hull": 19.659684356223284,
+   "scores": {
+    "hull": 1.0,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "24.7",
+     "router": "20.263499296765108",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.525,
+     "scores": {
+      "image_only": 0.7,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "q36": {
+     "image_only": "18.0",
+     "router": "17.834724508957997",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.350338180000001,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    },
+    "Kimi": {
+     "image_only": "15.0",
+     "router": "16.843809545349295",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.799999999999999,
+     "scores": {
+      "image_only": 0.5,
+      "router": 0.6,
+      "calibrated_fusion": 0.5
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "17.664159940668306",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.9,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    }
+   }
+  },
+  {
+   "qid": 3821,
+   "group": 1,
+   "scene": "scene0593_00",
+   "reference": 20.7,
+   "hull": 24.043975,
+   "calibrated_hull": 21.32613400626315,
+   "scores": {
+    "hull": 0.7,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "21.5",
+     "router": "19.690330034689616",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 16.125,
+     "scores": {
+      "image_only": 1.0,
+      "router": 1.0,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "24.6",
+     "router": "21.71528345820065",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 19.612128846,
+     "scores": {
+      "image_only": 0.7,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "Kimi": {
+     "image_only": "",
+     "router": "",
+     "router_reason": "invalid_or_negative_model_raw_fallback",
+     "calibrated_model": null,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.0,
+      "calibrated_fusion": 0.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "18.397583593923127",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    }
+   }
+  },
+  {
+   "qid": 3823,
+   "group": 1,
+   "scene": "scene0608_00",
+   "reference": 22.2,
+   "hull": 22.452025,
+   "calibrated_hull": 19.914132079324254,
+   "scores": {
+    "hull": 1.0,
+    "calibrated_hull": 0.8
+   },
+   "models": {
+    "q3": {
+     "image_only": "24.7",
+     "router": "20.39420905857837",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.525,
+     "scores": {
+      "image_only": 0.8,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "29.6",
+     "router": "23.0180447169463",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 23.598333896000003,
+     "scores": {
+      "image_only": 0.4,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "Kimi": {
+     "image_only": "30.0",
+     "router": "23.9743996796583",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.599999999999998,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "17.778102656319827",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.9,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    }
+   }
+  },
+  {
+   "qid": 3824,
+   "group": 2,
+   "scene": "scene0025_01",
+   "reference": 17.5,
+   "hull": 18.6538875,
+   "calibrated_hull": 16.545321834794667,
+   "scores": {
+    "hull": 0.9,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "19.2",
+     "router": "16.389508229352092",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.399999999999999,
+     "scores": {
+      "image_only": 0.9,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "14.6",
+     "router": "14.735196097084186",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 11.639718746,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    },
+    "Kimi": {
+     "image_only": "",
+     "router": "",
+     "router_reason": "invalid_or_negative_model_raw_fallback",
+     "calibrated_model": null,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.0,
+      "calibrated_fusion": 0.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "16.20474971532484",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.8,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    }
+   }
+  },
+  {
+   "qid": 3825,
+   "group": 2,
+   "scene": "scene0030_02",
+   "reference": 33.2,
+   "hull": 34.54795,
+   "calibrated_hull": 30.642778964030658,
+   "scores": {
+    "hull": 1.0,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "28.9",
+     "router": "27.364700185640622",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 21.674999999999997,
+     "scores": {
+      "image_only": 0.8,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    },
+    "q36": {
+     "image_only": "42.6",
+     "router": "34.253957620848674",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 33.962467026,
+     "scores": {
+      "image_only": 0.5,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "Kimi": {
+     "image_only": "40.0",
+     "router": "34.34001591923529",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 34.13333333333333,
+     "scores": {
+      "image_only": 0.6,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "30.0",
+     "router": "27.00936797860337",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 21.11575241377868,
+     "scores": {
+      "image_only": 0.9,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    }
+   }
+  },
+  {
+   "qid": 3827,
+   "group": 2,
+   "scene": "scene0050_01",
+   "reference": 14.8,
+   "hull": 15.593975000000002,
+   "calibrated_hull": 13.831290397711587,
+   "scores": {
+    "hull": 0.9,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "16.2",
+     "router": "13.764693830594272",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.149999999999999,
+     "scores": {
+      "image_only": 0.9,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "23.6",
+     "router": "17.128890522809353",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.814887836,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.7,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "",
+     "router": "",
+     "router_reason": "invalid_or_negative_model_raw_fallback",
+     "calibrated_model": null,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.0,
+      "calibrated_fusion": 0.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "14.816173938113586",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.3,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    }
+   }
+  },
+  {
+   "qid": 3828,
+   "group": 2,
+   "scene": "scene0077_01",
+   "reference": 11.0,
+   "hull": 13.9233625,
+   "calibrated_hull": 12.34951768552326,
+   "scores": {
+    "hull": 0.5,
+    "calibrated_hull": 0.8
+   },
+   "models": {
+    "q3": {
+     "image_only": "12.5",
+     "router": "11.425039318860131",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 9.375,
+     "scores": {
+      "image_only": 0.8,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "q36": {
+     "image_only": "12.6",
+     "router": "11.826388812076626",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.045236726,
+     "scores": {
+      "image_only": 0.8,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "Kimi": {
+     "image_only": "15.0",
+     "router": "13.349870411356058",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.799999999999999,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.6,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "14.000054174116386",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.5,
+      "calibrated_fusion": 0.7
+     }
+    }
+   }
+  },
+  {
+   "qid": 3829,
+   "group": 2,
+   "scene": "scene0081_02",
+   "reference": 34.5,
+   "hull": 37.162825,
+   "calibrated_hull": 32.9620782753811,
+   "scores": {
+    "hull": 0.9,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "34.2",
+     "router": "30.874365762716486",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.650000000000002,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "q36": {
+     "image_only": "56.4",
+     "router": "40.877914170764186",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 44.964392964,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.7,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "200.0",
+     "router": "79.63953457088174",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 170.66666666666666,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.0,
+      "calibrated_fusion": 0.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "100.0",
+     "router": "51.14427343950916",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 70.38584137926226,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.1,
+      "calibrated_fusion": 0.3
+     }
+    }
+   }
+  },
+  {
+   "qid": 3831,
+   "group": 2,
+   "scene": "scene0088_01",
+   "reference": 18.7,
+   "hull": 22.591462500000002,
+   "calibrated_hull": 20.03780808591212,
+   "scores": {
+    "hull": 0.6,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "24.7",
+     "router": "20.457439791247097",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.525,
+     "scores": {
+      "image_only": 0.4,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "q36": {
+     "image_only": "42.6",
+     "router": "27.699490974120184",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 33.962467026,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.1,
+      "calibrated_fusion": 0.3
+     }
+    },
+    "Kimi": {
+     "image_only": "30.0",
+     "router": "24.048730527826205",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.599999999999998,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.5,
+      "calibrated_fusion": 0.6
+     }
+    },
+    "GPT-4o": {
+     "image_only": "30.0",
+     "router": "21.841147607558664",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 21.11575241377868,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.7,
+      "calibrated_fusion": 0.9
+     }
+    }
+   }
+  },
+  {
+   "qid": 3834,
+   "group": 1,
+   "scene": "scene0144_00",
+   "reference": 13.0,
+   "hull": 14.2304125,
+   "calibrated_hull": 12.62185990209199,
+   "scores": {
+    "hull": 0.9,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "18.0",
+     "router": "13.860395692403591",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 13.5,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "q36": {
+     "image_only": "12.6",
+     "router": "11.95608055640014",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.045236726,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "15.0",
+     "router": "13.496269114092234",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.799999999999999,
+     "scores": {
+      "image_only": 0.7,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "15.0",
+     "router": "12.257362422151457",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.55787620688934,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    }
+   }
+  },
+  {
+   "qid": 3835,
+   "group": 2,
+   "scene": "scene0146_01",
+   "reference": 5.3,
+   "hull": 5.8101,
+   "calibrated_hull": 5.153348029591178,
+   "scores": {
+    "hull": 0.9,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "10.9",
+     "router": "6.891847901687907",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 8.175,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.4,
+      "calibrated_fusion": 0.6
+     }
+    },
+    "q36": {
+     "image_only": "7.0",
+     "router": "5.694238311258759",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 5.58068707,
+     "scores": {
+      "image_only": 0.4,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "Kimi": {
+     "image_only": "6.0",
+     "router": "5.4541463126689225",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 5.119999999999999,
+     "scores": {
+      "image_only": 0.8,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "4.0",
+     "router": "4.044496393854996",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 2.8154336551704904,
+     "scores": {
+      "image_only": 0.6,
+      "router": 0.6,
+      "calibrated_fusion": 0.5
+     }
+    }
+   }
+  },
+  {
+   "qid": 3837,
+   "group": 1,
+   "scene": "scene0153_00",
+   "reference": 4.2,
+   "hull": 4.979512499999999,
+   "calibrated_hull": 4.416647033648239,
+   "scores": {
+    "hull": 0.7,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "6.2",
+     "router": "4.8119365254541755",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 4.65,
+     "scores": {
+      "image_only": 0.1,
+      "router": 0.8,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "q36": {
+     "image_only": "4.0",
+     "router": "3.984907313756557",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 3.18896404,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "4.5",
+     "router": "4.372794072443842",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 3.84,
+     "scores": {
+      "image_only": 0.9,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "4.0",
+     "router": "3.7442605516766787",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 2.8154336551704904,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    }
+   }
+  },
+  {
+   "qid": 3839,
+   "group": 2,
+   "scene": "scene0169_01",
+   "reference": 31.7,
+   "hull": 39.270312499999996,
+   "calibrated_hull": 34.83134327176895,
+   "scores": {
+    "hull": 0.6,
+    "calibrated_hull": 0.9
+   },
+   "models": {
+    "q3": {
+     "image_only": "27.4",
+     "router": "28.407832051654342",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 20.549999999999997,
+     "scores": {
+      "image_only": 0.8,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "q36": {
+     "image_only": "29.6",
+     "router": "30.441976719248416",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 23.598333896000003,
+     "scores": {
+      "image_only": 0.9,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "30.0",
+     "router": "31.706781608987058",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.599999999999998,
+     "scores": {
+      "image_only": 0.9,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "GPT-4o": {
+     "image_only": "40.0",
+     "router": "33.25100892628108",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 28.154336551704905,
+     "scores": {
+      "image_only": 0.5,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    }
+   }
+  },
+  {
+   "qid": 3840,
+   "group": 2,
+   "scene": "scene0193_01",
+   "reference": 9.0,
+   "hull": 17.3969375,
+   "calibrated_hull": 15.430452760975864,
+   "scores": {
+    "hull": 0.0,
+    "calibrated_hull": 0.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "16.0",
+     "router": "14.44864180468185",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.0,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.0,
+      "calibrated_fusion": 0.0
+     }
+    },
+    "q36": {
+     "image_only": "10.6",
+     "router": "12.125067069839774",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 8.450754706,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.4,
+      "calibrated_fusion": 0.5
+     }
+    },
+    "Kimi": {
+     "image_only": "12.0",
+     "router": "13.347083576572073",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.239999999999998,
+     "scores": {
+      "image_only": 0.4,
+      "router": 0.1,
+      "calibrated_fusion": 0.3
+     }
+    },
+    "GPT-4o": {
+     "image_only": "15.0",
+     "router": "13.55266440608602",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.55787620688934,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.0,
+      "calibrated_fusion": 0.2
+     }
+    }
+   }
+  },
+  {
+   "qid": 3841,
+   "group": 1,
+   "scene": "scene0196_00",
+   "reference": 24.9,
+   "hull": 32.997212499999996,
+   "calibrated_hull": 29.267331030253587,
+   "scores": {
+    "hull": 0.4,
+    "calibrated_hull": 0.7
+   },
+   "models": {
+    "q3": {
+     "image_only": "34.8",
+     "router": "29.34667351251245",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 26.099999999999998,
+     "scores": {
+      "image_only": 0.3,
+      "router": 0.7,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "46.0",
+     "router": "34.78663000279695",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 36.67308646,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.3,
+      "calibrated_fusion": 0.4
+     }
+    },
+    "Kimi": {
+     "image_only": "50.0",
+     "router": "37.521741253127715",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 42.666666666666664,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.0,
+      "calibrated_fusion": 0.2
+     }
+    },
+    "GPT-4o": {
+     "image_only": "60.0",
+     "router": "37.3299067637422",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 42.23150482755736,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.1,
+      "calibrated_fusion": 0.2
+     }
+    }
+   }
+  },
+  {
+   "qid": 3842,
+   "group": 2,
+   "scene": "scene0203_01",
+   "reference": 26.1,
+   "hull": 29.8738375,
+   "calibrated_hull": 26.497010656779064,
+   "scores": {
+    "hull": 0.8,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "24.5",
+     "router": "23.429292863048598",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.375,
+     "scores": {
+      "image_only": 0.9,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "q36": {
+     "image_only": "32.6",
+     "router": "27.864363212229946",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.990056926,
+     "scores": {
+      "image_only": 0.6,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "Kimi": {
+     "image_only": "30.0",
+     "router": "27.654479564801072",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.599999999999998,
+     "scores": {
+      "image_only": 0.8,
+      "router": 0.9,
+      "calibrated_fusion": 1.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "20.507048484191266",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.6,
+      "router": 0.6,
+      "calibrated_fusion": 0.5
+     }
+    }
+   }
+  },
+  {
+   "qid": 3843,
+   "group": 2,
+   "scene": "scene0207_02",
+   "reference": 30.2,
+   "hull": 35.040037500000004,
+   "calibrated_hull": 31.07924273376121,
+   "scores": {
+    "hull": 0.7,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "25.3",
+     "router": "25.785358472639086",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.975,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "q36": {
+     "image_only": "29.6",
+     "router": "28.755634311441668",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 23.598333896000003,
+     "scores": {
+      "image_only": 1.0,
+      "router": 1.0,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "30.0",
+     "router": "29.950374955916665",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 25.599999999999998,
+     "scores": {
+      "image_only": 1.0,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "22.2095588492811",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.4,
+      "router": 0.5,
+      "calibrated_fusion": 0.4
+     }
+    }
+   }
+  },
+  {
+   "qid": 3845,
+   "group": 2,
+   "scene": "scene0221_01",
+   "reference": 24.8,
+   "hull": 27.5548125,
+   "calibrated_hull": 24.440119568101988,
+   "scores": {
+    "hull": 0.8,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "24.7",
+     "router": "22.5932047652054",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 18.525,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "q36": {
+     "image_only": "24.6",
+     "router": "23.2466886475767",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 19.612128846,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "Kimi": {
+     "image_only": "25.0",
+     "router": "24.2453294471327",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 21.333333333333332,
+     "scores": {
+      "image_only": 1.0,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "19.695017958155372",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.7,
+      "router": 0.6,
+      "calibrated_fusion": 0.5
+     }
+    }
+   }
+  },
+  {
+   "qid": 3846,
+   "group": 2,
+   "scene": "scene0222_01",
+   "reference": 17.5,
+   "hull": 22.3461875,
+   "calibrated_hull": 19.82025805442247,
+   "scores": {
+    "hull": 0.5,
+    "calibrated_hull": 0.8
+   },
+   "models": {
+    "q3": {
+     "image_only": "18.4",
+     "router": "17.560677307552805",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 13.799999999999999,
+     "scores": {
+      "image_only": 0.9,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "q36": {
+     "image_only": "16.0",
+     "router": "16.88326844761967",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.75585616,
+     "scores": {
+      "image_only": 0.9,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "15.0",
+     "router": "16.912456947469224",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.799999999999999,
+     "scores": {
+      "image_only": 0.8,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "17.73615070304858",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.8,
+      "router": 1.0,
+      "calibrated_fusion": 1.0
+     }
+    }
+   }
+  },
+  {
+   "qid": 3847,
+   "group": 1,
+   "scene": "scene0231_00",
+   "reference": 39.3,
+   "hull": 44.957274999999996,
+   "calibrated_hull": 39.87547280374498,
+   "scores": {
+    "hull": 0.8,
+    "calibrated_hull": 1.0
+   },
+   "models": {
+    "q3": {
+     "image_only": "34.7",
+     "router": "34.20545397849588",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 26.025000000000002,
+     "scores": {
+      "image_only": 0.8,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    },
+    "q36": {
+     "image_only": "43.0",
+     "router": "39.25807793432395",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 34.28136343,
+     "scores": {
+      "image_only": 0.9,
+      "router": 1.0,
+      "calibrated_fusion": 0.9
+     }
+    },
+    "Kimi": {
+     "image_only": "60.0",
+     "router": "47.97720792209567",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 51.199999999999996,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.6,
+      "calibrated_fusion": 0.8
+     }
+    },
+    "GPT-4o": {
+     "image_only": "40.0",
+     "router": "35.57727154796372",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 28.154336551704905,
+     "scores": {
+      "image_only": 1.0,
+      "router": 0.9,
+      "calibrated_fusion": 0.8
+     }
+    }
+   }
+  },
+  {
+   "qid": 3848,
+   "group": 1,
+   "scene": "scene0246_00",
+   "reference": 17.4,
+   "hull": 17.206575,
+   "calibrated_hull": 15.261608125895048,
+   "scores": {
+    "hull": 1.0,
+    "calibrated_hull": 0.8
+   },
+   "models": {
+    "q3": {
+     "image_only": "16.4",
+     "router": "14.547882062348458",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 12.299999999999999,
+     "scores": {
+      "image_only": 0.9,
+      "router": 0.7,
+      "calibrated_fusion": 0.6
+     }
+    },
+    "q36": {
+     "image_only": "12.6",
+     "router": "13.147019400558953",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 10.045236726,
+     "scores": {
+      "image_only": 0.5,
+      "router": 0.6,
+      "calibrated_fusion": 0.5
+     }
+    },
+    "Kimi": {
+     "image_only": "",
+     "router": "",
+     "router_reason": "invalid_or_negative_model_raw_fallback",
+     "calibrated_model": null,
+     "scores": {
+      "image_only": 0.0,
+      "router": 0.0,
+      "calibrated_fusion": 0.0
+     }
+    },
+    "GPT-4o": {
+     "image_only": "20.0",
+     "router": "15.563413884044719",
+     "router_reason": "geometric_fusion",
+     "calibrated_model": 14.077168275852452,
+     "scores": {
+      "image_only": 0.8,
+      "router": 0.8,
+      "calibrated_fusion": 0.7
+     }
+    }
+   }
+  }
+ ]
+}
