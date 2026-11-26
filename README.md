@@ -12,10 +12,10 @@ Zero-shot 3D spatial question answering with vision-language models accessed thr
 | --- | --- |
 | 绝对距离 | Mask3D 给出多个候选距离时，在对数尺度上选与模型看图估计最接近的那个 |
 | 房间面积 | 模型答案乘以校正系数，再与物体框凸包面积取几何平均 |
-| 物体尺寸 | 看图时附上 3D 物体清单（是否启用由开发集校准决定） |
+| 物体尺寸 | 看图时附上 3D 物体清单（两个千问固定附上；Kimi 和 GPT-4o 按开发集门槛决定，结果都启用） |
 | 其余题型 | 沿用看图答案 |
 
-确证结果（度量题 MRA，路由器减看图基线；每批内做 Holm 校正；第二批来自 40 个此前未用过的场景）：
+确证结果（三类度量题的 MRA，路由器减看图基线；每批内做 Holm 校正）。第一批是开发集场景里的新题（42 个场景中 41 个也出现在开发集），第二批来自 40 个此前未用过的场景：
 
 | 模型 | 第一批（184 题） | 第二批（202 题） | 两批合并 [95% CI] | 结果目录 |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ Zero-shot 3D spatial question answering with vision-language models accessed thr
 | Kimi K2.5 | +15.3 | +14.2 | +14.7 [10.7, 18.7] | routed_confirm_kimi_v1 |
 | GPT-4o | +16.0 | +18.7 | +17.4 [13.1, 21.7] | gpt4o_vsi_v1 |
 
-八项主检验的 Holm p 均 ≤ 0.0008。
+八项主检验的 Holm p 均 ≤ 0.0008。四个模型用的是同一批题，两个千问出自同一家公司，所以这是跨模型的重复，不是互相独立的样本。路由器只改三类度量题；把第一批全部 483 题逐题等权算，涨幅为 4.2–6.1 分。见[范围核对](work/gpt4scene_smoke/results/router_scope_posthoc/POSTHOC_SCOPE.md)。
 
 其他主要结论：
 
@@ -39,6 +39,7 @@ Zero-shot 3D spatial question answering with vision-language models accessed thr
 
 - 只在 ScanNet 场景上验证，并依赖 Mask3D 的预测框。
 - 距离和面积的答案有一部分由程序算出，属于工具增强的流程。
+- 大模型本身没有微调，但路由规则和每个模型的两项设置（面积系数、是否附清单）是用带参考答案的开发题定下的。
 - 两批留出题已用于四个模型的评估。规则从未在留出题上调整，各结果目录的 DISCLOSURE.md 逐项说明了此前的使用情况。
 - Kimi 和 GPT-4o 的数值题提示多了一句格式要求，它们的原始分数不能与千问直接比较，但路由器带来的增益可以比较。
 - 不同阶段的题目、输入和评分不同，分数不能跨阶段直接比较。
