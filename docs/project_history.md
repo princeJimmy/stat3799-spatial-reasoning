@@ -1,10 +1,8 @@
 # 研究过程与历史备份
 
-2026-11-25 从 README 迁出，内容未改。
+下面三节是 2026-11-25 从根 README 原样迁出的，只修正了因移动而失效的相对链接（见文末）。文中说的“上面的当前状态”“实验索引”，指的是原来的 README；现在分别见[根 README](../README.md)和[实验总索引](../work/gpt4scene_smoke/results/README.md)。
 
-文中'上面的当前状态''实验索引'指原 README，现分别见[根 README](../README.md)与[实验总索引](../work/gpt4scene_smoke/results/README.md)。
-
-[2026-11-02 的早期审计快照](../work/gpt4scene_smoke/analysis/)只覆盖当时的 ScanQA 实验。后续实验已更新“尚无完整验证集结果”等结论。快照保留当时的内容，由同目录的 [audit.py](../work/gpt4scene_smoke/analysis/audit.py) 生成。
+另有一份 [2026-11-02 的早期审计快照](../work/gpt4scene_smoke/analysis/)，由同目录的 [audit.py](../work/gpt4scene_smoke/analysis/audit.py) 生成，只覆盖当时的 ScanQA 实验。其中“尚无完整验证集结果”等说法已被后来的实验更新，快照本身保持原样。
 
 ## 早期背景（10 月）
 
