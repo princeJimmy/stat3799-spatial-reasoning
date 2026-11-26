@@ -1,0 +1,307 @@
+{
+ "analysis": "router_scope_posthoc",
+ "date": "2026-11-26",
+ "status": "post-hoc descriptive analysis; not preregistered; no model calls; archived files unchanged",
+ "units": "MRA and differences on the 0-1 scale; reports multiply by 100",
+ "sources": {
+  "gpt4o_vsi_v1/predictions_A.json": "127cf6c32197d5850539d54453941c2d8007cedf2085e7002f0fb73806100fb7",
+  "gpt4o_vsi_v1/predictions_B.json": "351d9e69eaa0166a59ade6e9fb51824de2386a728d4078c4ed8e85fbed148cb3",
+  "gpt4o_vsi_v1/scores_A.json": "842a0cc644ef962f2835b7b099132ecb62a4765a0152ac72edfd2e05346eff54",
+  "gpt4o_vsi_v1/calibration_values.json": "003d53f45f93770ac3677b0100d280b5b4628fb068f8b0082c52b29eaf6bcbd9",
+  "routed_confirm_v1/per_question.json": "6b7c58a06e6afefb394d9d41a49892d9a382c7693c629f6560dc93cd19f4e768",
+  "routed_confirm_q3_v1/per_question.json": "4a9ee5ad7eb44c6d4cbb73f6f53a20948a1cfcf2e10703de2542e7f6cc42be57",
+  "routed_confirm_kimi_v1/amended/per_question.json": "f9257cfab9ed4584addb9e16d36ec78853be119a9a68fc72e762930262f2c678",
+  "routed_confirm_kimi_v1/amended/calibration_values.json": "ff586db531db9d8b012f2996629ef51d5dd643d9438b7c070653708f7e7aca15",
+  "vsi_objlist_v1/paired_scores.json": "21bb4656cb8eacf8189d029d4111e39c2149b84995051d4875bdfa5eb5a0574c"
+ },
+ "metric_tasks": [
+  "object_abs_distance",
+  "room_size_estimation",
+  "object_size_estimation"
+ ],
+ "list_rule": {
+  "min_gain": 0.03,
+  "ci_lower_above": 0.0
+ },
+ "statistics": "vsi_v1_analysis.inference: 1,000 paired bootstrap draws, 10,000 sign flips and a scene bootstrap, seed 0; vsi_metric_confirm_v2_analysis.fixed_effect across the two sets",
+ "question_sets": {
+  "development": {
+   "questions": 570,
+   "scenes": 45
+  },
+  "set1": {
+   "questions": 483,
+   "scenes": 46,
+   "scenes_in_development": 45,
+   "metric_questions": 184,
+   "metric_scenes": 42,
+   "metric_scenes_in_development": 41,
+   "metric_questions_from_development_scenes": 182,
+   "metric_scenes_not_in_development": [
+    "scene0621_00"
+   ],
+   "question_ids_shared_with_development": 0
+  },
+  "set2": {
+   "questions": 202,
+   "scenes": 40,
+   "scenes_in_development": 0,
+   "metric_questions": 202,
+   "metric_scenes": 40,
+   "metric_scenes_in_development": 0,
+   "metric_questions_from_development_scenes": 0,
+   "metric_scenes_not_in_development": [
+    "scene0025_01",
+    "scene0030_02",
+    "scene0046_01",
+    "scene0050_01",
+    "scene0077_01",
+    "scene0081_02",
+    "scene0086_02",
+    "scene0088_01",
+    "scene0095_01",
+    "scene0146_01",
+    "scene0164_02",
+    "scene0169_01",
+    "scene0193_01",
+    "scene0203_01",
+    "scene0207_02",
+    "scene0221_01",
+    "scene0222_01",
+    "scene0277_02",
+    "scene0307_02",
+    "scene0357_01",
+    "scene0378_01",
+    "scene0435_02",
+    "scene0474_04",
+    "scene0488_01",
+    "scene0568_02",
+    "scene0574_01",
+    "scene0575_01",
+    "scene0580_01",
+    "scene0591_01",
+    "scene0616_01",
+    "scene0629_01",
+    "scene0651_02",
+    "scene0664_02",
+    "scene0671_01",
+    "scene0684_01",
+    "scene0696_01",
+    "scene0697_01",
+    "scene0700_02",
+    "scene0702_02",
+    "scene0704_01"
+   ],
+   "question_ids_shared_with_development": 0
+  },
+  "scenes_shared_between_sets": 0
+ },
+ "gains": {
+  "q3": {
+   "1": {
+    "metric_questions": 184,
+    "metric_gain": 0.11086956521739132,
+    "all_questions": 483,
+    "all_questions_gain": 0.0422360248447205
+   },
+   "2": {
+    "metric_questions": 202,
+    "metric_gain": 0.08861386138613861,
+    "all_questions": 202,
+    "all_questions_gain": 0.08861386138613861
+   }
+  },
+  "q36": {
+   "1": {
+    "metric_questions": 184,
+    "metric_gain": 0.12934782608695652,
+    "all_questions": 483,
+    "all_questions_gain": 0.04927536231884058
+   },
+   "2": {
+    "metric_questions": 202,
+    "metric_gain": 0.11485148514851487,
+    "all_questions": 202,
+    "all_questions_gain": 0.11485148514851487
+   }
+  },
+  "Kimi": {
+   "1": {
+    "metric_questions": 184,
+    "metric_gain": 0.15271739130434783,
+    "all_questions": 483,
+    "all_questions_gain": 0.05817805383022775
+   },
+   "2": {
+    "metric_questions": 202,
+    "metric_gain": 0.1415841584158416,
+    "all_questions": 202,
+    "all_questions_gain": 0.1415841584158416
+   }
+  },
+  "GPT-4o": {
+   "1": {
+    "metric_questions": 184,
+    "metric_gain": 0.15978260869565217,
+    "all_questions": 483,
+    "all_questions_gain": 0.0608695652173913
+   },
+   "2": {
+    "metric_questions": 202,
+    "metric_gain": 0.18712871287128713,
+    "all_questions": 202,
+    "all_questions_gain": 0.18712871287128713
+   }
+  }
+ },
+ "dev_list_gains": {
+  "q3": {
+   "n": 108,
+   "difference": 0.0212962962962963,
+   "ci95": [
+    -0.024074074074074078,
+    0.06944444444444445
+   ],
+   "as_run": "attached unconditionally (routed_confirm preregistration)",
+   "meets_rule": false
+  },
+  "q36": {
+   "n": 108,
+   "difference": 0.08796296296296297,
+   "ci95": [
+    0.037939814814814815,
+    0.13798611111111111
+   ],
+   "as_run": "attached unconditionally (routed_confirm preregistration)",
+   "meets_rule": true
+  },
+  "Kimi": {
+   "n": 108,
+   "difference": 0.19907407407407407,
+   "ci95": [
+    0.12405092592592595,
+    0.267662037037037
+   ],
+   "as_run": "enabled by the rule",
+   "meets_rule": true
+  },
+  "GPT-4o": {
+   "n": 108,
+   "difference": 0.24166666666666672,
+   "ci95": [
+    0.1583101851851852,
+    0.32962962962962955
+   ],
+   "as_run": "enabled by the rule",
+   "meets_rule": true
+  }
+ },
+ "without_list": {
+  "q3": {
+   "groups": {
+    "1": {
+     "as_run": {
+      "difference": 0.11086956521739132,
+      "ci95": [
+       0.058138586956521736,
+       0.1619701086956522
+      ],
+      "p": 9.999000099990002e-05
+     },
+     "without_list": {
+      "difference": 0.10271739130434784,
+      "ci95": [
+       0.057595108695652174,
+       0.14838315217391307
+      ],
+      "p": 9.999000099990002e-05,
+      "scene_ci95": [
+       0.06067613487273681,
+       0.14551204532470005
+      ]
+     }
+    },
+    "2": {
+     "as_run": {
+      "difference": 0.08861386138613861,
+      "ci95": [
+       0.04653465346534655,
+       0.13168316831683166
+      ],
+      "p": 9.999000099990002e-05
+     },
+     "without_list": {
+      "difference": 0.08762376237623763,
+      "ci95": [
+       0.05345297029702971,
+       0.12527227722772274
+      ],
+      "p": 9.999000099990002e-05,
+      "scene_ci95": [
+       0.052818819989971594,
+       0.12329215244009606
+      ]
+     }
+    }
+   },
+   "pooled": {
+    "as_run": {
+     "estimable": true,
+     "estimate": 0.09777118945212178,
+     "se": 0.01649205891878933,
+     "ci95": [
+      0.06544734794038211,
+      0.13009503096386144
+     ],
+     "studies": [
+      {
+       "study": "1",
+       "n": 184,
+       "effect": 0.11086956521739132,
+       "variance": 0.0006610317435722624,
+       "weight": 1512.7866546860957,
+       "normalized_weight": 0.4114598278003657
+      },
+      {
+       "study": "2",
+       "n": 202,
+       "effect": 0.08861386138613861,
+       "variance": 0.0004621400886948455,
+       "weight": 2163.846038165945,
+       "normalized_weight": 0.5885401721996342
+      }
+     ],
+     "confirmatory": false
+    },
+    "without_list": {
+     "estimable": true,
+     "estimate": 0.0933452616675767,
+     "se": 0.014023395969473867,
+     "ci95": [
+      0.06585991062646376,
+      0.12083061270868964
+     ],
+     "studies": [
+      {
+       "study": "1",
+       "n": 184,
+       "effect": 0.10271739130434784,
+       "variance": 0.0005187883494995197,
+       "weight": 1927.5683445179716,
+       "normalized_weight": 0.3790671758654017
+      },
+      {
+       "study": "2",
+       "n": 202,
+       "effect": 0.08762376237623763,
+       "variance": 0.00031670999965372626,
+       "weight": 3157.4626664562106,
+       "normalized_weight": 0.6209328241345984
+      }
+     ],
+     "confirmatory": false
+    }
+   }
+  }
+ }
+}

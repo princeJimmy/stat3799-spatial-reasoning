@@ -58,6 +58,7 @@
 - 千问与 GPT-4o 的英文数词对照：[rescore.py](results/qwen_posthoc_format/rescore.py) 按两套解析规则重算编号效应，[report.py](results/qwen_posthoc_format/report.py) 生成报告，[test_rescore.py](results/qwen_posthoc_format/test_rescore.py) 检查解析和计分。
 - 面积题的事后对照：[area_posthoc.py](results/area_posthoc_hull/area_posthoc.py) 为凸包拟合系数，重算四个模型的面积题并生成报告；[test_area_posthoc.py](results/area_posthoc_hull/test_area_posthoc.py) 检查计分、系数和按场景留一。
 - 面积题按 ReVSI 复核：[area_revsi.py](results/area_posthoc_revsi/area_revsi.py) 用 ReVSI 的房间边界重算面积题，也能从 ReVSI 原文件重建面积表；[test_area_revsi.py](results/area_posthoc_revsi/test_area_revsi.py) 检查面积计算、匹配规则和结果重现。
+- 路由器结果的范围核对：[scope.py](results/router_scope_posthoc/scope.py) 统计两批留出题与开发集的重叠、全部题的涨幅和清单规则改动的影响；[test_scope.py](results/router_scope_posthoc/test_scope.py) 检查这些数能否重现。
 - 随各自实验归档的还有：[人工复核文件校验](results/protocol_revision_v2/human_review/validate_review.py)、[元数据审计和上游投影源码](results/protocol_revision_v2/metadata_sources/)、[早期 OCR 版本](results/sparse_v1/ocr_revision0/)、[离线字幕指标依赖](results/analysis_v2/deps/pycocoevalcap/)，以及 analysis_v2 的[命令执行与日志包装脚本](results/analysis_v2/supplemental_runtime/operations/execute_logged.py)。
 
 ## 共享模块
